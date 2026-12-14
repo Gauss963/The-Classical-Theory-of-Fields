@@ -1,0 +1,50 @@
+158 THE PROPAGATION OF LIGHT § 61
+For the case of a large number of slits (W— oo), this formula can be written in another form. For
+values g = an/d, where n is an integer, dl/dqg has a maximum; near such a maximum (i.e. for
+qd = nnz-~e, with € small)
+sin ga\* sin? Ne
+f= ae |) ag.
+d Joa ( qa ) nNe? dq
+But for N—»oc, we have the formulat
+. sin? Nx
+lim SI8_A* 6(x).
+Now mNx? (x)
+We therefore have, in the neighborhood of each maximum:
+a [sin ga\?
+dl = Ip (42) 5(e) de,
+d\ qa
+i.e., in the limit the widths of the maxima are infinitely narrow and the total light intensity in the
+ath maximum 1s
+1 =I a sin? (nnald)
+na nw
+
+3. Find the distribution of intensity over direction for the diffraction of light which is incident
+normal to the plane of a circular aperture of radius a.
+
+Solution: We introduce cylindrical coordinates z, r, ¢ with the z axis passing through the center
+of the aperture and perpendicular to its plane. It is obvious that the diffraction is symmetric about
+the z axis, so that the vector q has only a radial component g, = g = k0. Measuring the angle ¢
+from the direction q, and integrating in (61.1) over the plane of the aperture, we find:
+
+a Qn a
+Ug = Uo | [en '9"898¢ db dr = 2nuo | Jo(gr)rdr,
+00 C)
+where Jo is the zero’th order Bessel function. Using the well-known formula
+a
+Jo(qr)r dr = q J1(aq),
+0
+we then have
+a
+lg = 2x T° Jag),
+and according to (61.4) we obtain for the intensity of the light diffracted into the element of solid
+angle do:
+J3(ak 6)
+di/= Ip 76? do,
+where Jp is the total intensity of the light incident on the aperture.
+t For x # 0 the function on the left side of the equation is zero, while according to a well-known formula
+of the theory of Fourier series.
+in2
+lim (: | f(xy Nx ax) =f).
+N-?>O n Nx
+From this we see that the properties of this function actually coincide with those of the 6-function (see the
+footnote on p. 70).

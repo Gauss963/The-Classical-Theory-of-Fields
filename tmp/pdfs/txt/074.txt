@@ -1,0 +1,52 @@
+62 CHARGES IN ELECTROMAGNETIC FIELDS § 24
+ized momentum vector (16.5), while the time component is &/c, where & is the total energy
+of the charge in the field.
+
+§ 24. Lorentz transformation of the field
+
+In this section we find the transformation formulas for fields, that is, formulas by means
+of which we can determine the field in one inertial system of reference, knowing the same
+field in another system.
+
+The formulas for transformation of the potentials are obtained directly from the general
+formulas for transformation of four-vectors (6.1). Remembering that A‘ = (@, A), we get
+easily
+
+V V
+e+ — A, A,+ —
+g= Je ve A,= Jee 7 A,=A,,  A,= Ay. (24.1)
+c? c?
+
+The transformation formulas for an antisymmetric second-rank tensor (like F'*) were
+found in problem 2 of § 6: the components F?3 and F°! do not change, while the com-
+ponents F°, F°?, and F!?, F'? transform like x° and x’, respectively. Expressing the
+components of F“ in terms of the components of the fields E and H, according to (23.5),
+we then find the following formulas of transformation for the electric field:
+
+V V
+E,+ 7. H; E,- . Hy
+E, = E., E, = Je E, = Nima (24.2)
+1-— 1-—
+c? c
+and for the magnetic field:
+V V
+. Hy- - E; Hy+ 7 E,
+H, = H,, H, = —=—=, H,= =>. (24.3)
+J V2 /\ v2
+ie Nears
+
+Thus the electric and magnetic fields, like the majority of physical quantities, are relative;
+that is, their properties are different in different reference systems. In particular, the electric
+or the magnetic field can be equal to zero in one reference system and at the same time be
+present in another system.
+
+The formulas (24.2), (24.3) simplify considerably for the case V <c. To terms of order
+V/c, we have:
+
+V V
+E, = E,, E, = E,+ THe E, = E,- 7 Ay
+V V
+H, = H,, H, = H,- z E;, H, = H,+ : E,.
+These formulas can be written in vector form
+1 1
+E=E'+-H’xV,H=H'—-E'xV. (24.4)

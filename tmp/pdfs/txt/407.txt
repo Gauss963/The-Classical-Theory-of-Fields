@@ -1,0 +1,56 @@
+§ 119 THE GENERAL COSMOLOGICAL SOLUTION 395
+
+Finding such a solution in exact form, for all space and over all time, is clearly impossible.
+But to solve our problem it is sufficient to study the form of the solution only near the
+singularity.
+
+The singularity of the Friedmann solution is characterized by the fact that the vanishing
+of spatial distances occurs according to the same law in all directions. This type of singula-
+rity is not sufficiently general: it is typical of a class of solutions that contain only three
+physically arbitrary coordinate functions (cf. the problem in § 113). We also note that these
+solutions exist only for a space filled with matter.
+
+The singularity of oscillatory type, considered in the preceding section, is general in
+character—there exists a solution of the Einstein equations with such a singularity and
+containing the required set of arbitrary functions. We shall briefly describe the way to
+construct such a solution, without going into the details of the calculation.t
+
+As in the homogeneous model (§ 118) the regime of approach to the singularity consists
+of successive series of Kasner epochs replacing one another. In the course of each epoch,
+the main terms (in I/r) in the spatial metric tensor (in the synchronous reference frame)
+have the form (118.1) with functions of the time a, 6, c from (118.10), but the vectors
+], m, n are now arbitrary functions of the space coordinates (and not definite functions,
+as in the homogeneous model). Now the p,, p,,, P, are also functions (and not simply
+numbers), again related by the formulas (118.11). The metric constructed in this way satisfies
+the equations Rj = 0 and R? = 0 for the vacuum field (at least, their leading terms) over
+a certain finite time interval. The equations R° = 0 give rise to three relations (not contain-
+ing the time) that must be imposed on the arbitrary functions of the space coordinates
+that are contained in the y,,. These relations connect ten different functions: three compo-
+nents of each of the three vectors I, m, n and one function of the time exponents (since the
+functions p;, Pm» P, are connected by two conditions (118.11). In determining the number of
+physically arbitrary functions we must also consider that the synchronous reference frame
+still admits transformations of the three spatial coordinates that do not affect the time.
+Thus the metric contains altogether 10—3—3 = 4 arbitrary functions—just the number
+one should have in the general solution for the field in vacuum.
+
+The replacement of one Kasner regime by another occurs (just as in the homogeneous
+model) because of the presence in three of the six equations R® = 0 of terms which, with
+decreasing #, increase more rapidly than the others, thus playing the role of a perturba-
+tion destroying the Kasner regime. These equations, in the general case, have a form differing
+from (118.14) only in a factor depending on the space coordinates (I-curl1/I-m x n) on
+their right sides (where it is understood that of the three exponents p,, P,,, Py» P; is negative). ¢
+Since, however, eqs. (118.14) are a system of ordinary differential equations with respect
+to the time, this difference in no way affects their solution or the law that follows from
+this solution concerning the shift of Kasner exponents (118.16), or any of the further
+conclusions presented in § 118.§
+
+The degree of generality of the solution is not reduced if matter is introduced: the matter
+
++ They can be found in V. A. Belinskii, E. M. Lifshitz and I. M. Khalatnikov, Adv. in Physics. 31, 639 (1982).
+
+* For the homogeneous model, this factor coincides with the square of the structure constant C'', and
+is constant by definition.
+
+3 If we impose on the arbitrary functions in the solution the supplementary condition I-curll = 0,
+the oscillations disappear. and the Kasner regime will continue right up to the point r = 0. Such a solution,
+however, contains one function fewer than is required in the general case.

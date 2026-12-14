@@ -1,0 +1,57 @@
+212 RADIATION OF ELECTROMAGNETIC WAVES § 76
+FIN! —r/c? (see the transformation formulas in § 24). Therefore F must satisfy the
+condition 3
+e-F
+—== <i. (76.5)
+2.4 ve
+mect fy
+ce
+At the same time. the ratio of the damping force (76.4) to the external force (~ eF) is of
+the order of 3
+eF
+_—_s
+v
+24
+mec" {l-s
+( =)
+and we see that, even though the condition (76.5) is satisfied, it may happen (for sufficiently
+high energy of the particle) that the damping force is large compared with the ordinary
+Lorentz force acting on the particle in the electromagnetic field.t Thus for an ultrarelativistic
+particle we can have the case where the radiation damping is the main force acting on the
+particle.
+
+In this case the loss of (kinetic) energy of the particle per unit length of path can be
+equated to the damping force f, alone; keeping in mind that the latter is proportional to the
+square of the energy of the particle, we write
+
+dey
+—=— = —k(x)Efins
+where we denote by k(x) the coefficient, depending on the x coordinate and expressed in
+terms of the transverse components of the field in accordance with (76.4). Integrating this
+differential equation, we find
+x
+oe | k(x)d
+—=— x) dx,
+Ovi &o
+—-2
+where & represents the initial energy of the particle (its energy for x - — 00). In particular,
+the final energy &, of the particle (after passage of the particle through the field) is given by
+the formula
++x
++ | k(x)d
+_—=> x) dx.
+6; 6
+-—o
+We see that for &9— oo, the final &, approaches a constant limit independent of &
+(I. Pomeranchuk, 1939). In other words, after passing through the field, the energy of the
+particle cannot exceed the energy ©,;,, defined by the equation
++a
+| k(x) d.
+—_— = (x) dx,
+Crcrit
+-o
++ We should emphasize that this result does not in any way contradict the derivation given earlier of the
+relativistic expression for the four-force g‘, in which it was assumed to be “‘small’* compared with the four-
+force (e/c)F'*u,. It is sufficient to satisfy the requirement that the components of one vector be small com-
+pared to those of another in just one frame of reference; by virtue of relativistic invariance. the four-
+dimensional formulas obtained on the basis of such an assumption will be valid in any other reference frame.

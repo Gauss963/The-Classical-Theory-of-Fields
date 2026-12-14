@@ -1,0 +1,61 @@
+§ 6 FOUR-VECTORS 15
+
+Such sums are customarily written simply as 4‘A,, omitting the summation sign. One
+agrees that one sums over any repeated index, and omits the summation sign. Of the pair
+of indices, one must be a superscript and the other a subscript. This convention for sum-
+mation over “dummy” indices is very convenient and considerably simplifies the writing of
+formulas.
+
+We shall use Latin letters i, k, /,..., for four-dimensional indices, taking on the values
+0, 1, 2, 3.
+
+In analogy to the square of a four-vector, one forms the scalar product of two different
+four-vectors:
+
+A‘B, = A°By+A'B, + A7B, + A°B3.
+It is clear that this can be written either as A‘B; or A;B'—the result is the same. In general
+one can switch upper and lower indices in any pair of dummy indices.t
+
+The product A’‘B, is a four-scalar—it is invariant under rotations of the four-dimensional
+coordinate system. This is easily verified directly,t but it is also apparent beforehand (from
+the analogy with the square 4‘A,) from the fact that all four-vectors transform according to
+the same rule.
+
+The component A? is called the time component, and A', A”, A® the space components of
+the four-vector (in analogy to the radius four-vector). The square of a four-vector can be
+positive, negative, or zero; such vectors are called, timelike, spacelike, and null-vectors,
+respectively (again in analogy to the terminology for intervals).§
+
+Under purely spatial rotations (i.e. transformations not affecting the time axis) the three
+space components of the four-vector A’ form a three-dimensional vector A. The time
+component of the four-vector is a three-dimensional scalar (with respect to these trans-
+formations). In enumerating the components of a four-vector, we shall often write them as
+
+Ai =(A®, A).
+
+The covariant components of the same four-vector are A; = (A°, —A), and the square of
+the four-vector is A'A, = (A°)?—A?. Thus, for the radius four-vector:
+
+x'=(ct,r), x,=(ct,—r), — x!'x; = c7?=—r?.
+For three-dimensional vectors (with coordinates x, y, z) there is no need to distinguish
+between contra- and covariant components. Whenever this can be done without causing
+confusion, we shall write their components as A, (« = x, y, z) using Greek letters for sub-
+scripts. In particular we shall assume a summation over x, y, z for any repeated index (for
+example, A: B = A, B,).
+
+A four-dimensional tensor (four-tensor) of the second rank is a set of sixteen quantities
+A‘, which under coordinate transformations transform like the products of components of
+two four-vectors. We similarly define four-tensors of higher rank.
+
+t In the literature the indices are often omitted on four-vectors, and their squares and scalar products are
+written as A?, AB. We shall not use this notation in the present text.
+
+t One should remember that the law for transformation of a four-vector expressed in covariant components
+differs (in signs) from the same law expressed for contravariant components. Thus, instead of (6.1), one will
+have: y y
+
+A'p— -A’, A's— Ab
+Ao = ——_, A, = ———, Az = Ai, A3= A's.
+v2 v2
+J oe J a
+§ Null vectors are also said to be ésotropic.

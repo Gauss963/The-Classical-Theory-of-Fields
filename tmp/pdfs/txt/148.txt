@@ -1,0 +1,52 @@
+136 THE PROPAGATION OF LIGHT § 55
+
+If in W(r, r’) one of the radius vectors, say r’, is fixed, then w as a function of r describes
+a definite bundle of rays, namely, the bundle of rays passing through the point r’. Then w
+must satisfy equation (55.1), where the differentiations are applied to the components of r.
+Similarly, if r is assumed fixed, we again obtain an equation for y(r, r’), so that
+
+(V,w)? = 1, (V,,W)? = 1. (55.2)
+
+The direction of the ray is determined by the gradient of its phase. Since y(r, r’) is the
+difference in phase at the points r and r’, the direction of the ray at the point r’ is given by
+the vector n’ = dy/dr', and at the point r by the vector n = —0W/ér. From (55.2) it is clear
+that n and n’ are unit vectors:
+
+n =n? =1, (55.3)
+
+The four vectors r, r’, n, n’ are interrelated, since two of them (n, n’) are derivatives of a
+certain function w with respect to the other two (r, r’). The function y itself satisfies the
+auxiliary conditions (55.2).
+
+To obtain the relation between n, n’, r, r’, it is convenient to introduce, in place of w,
+another quantity, on which no auxiliary condition is imposed (i.e., is not required to satisfy
+any differential equations). This can be done as follows. In the function w the independent
+variables are r and r’, so that for the differential dy we have
+
+() (7)
+dy = wart oa = —n-dr+n'-dr’.
+We now make a Legendre transformation from r, r’ to the new independent variables n,
+n’, that is, we write
+dy = —d(n-r)+r-dn+d(n'-r')—r'- dn’,
+from which, introducing the function
+y=n'-r’—n-r—y, (55.4)
+we have
+dy = —r-dn+r'- dn’. (55.5)
+
+The function y is called the angular eikonal; as we see from (55.5), the independent
+variables in it are mand n’. No auxiliary conditions are imposed on y. In fact, equation (55.3)
+now States only a condition referring to the independent variables: of the three components
+N,, Ny, M,, of the vector n (and similarly for n’), only two are independent. As independent
+variables we shall use ny, Nz, Ny, nz; then
+
+ng=Vi-n=n?, np =V1—ni =n.
+Substituting these expressions in
+dy = —xdn,—ydn,—zdn,+x' dn,+y' dn,+2z' dn,,
+we obtain for the differential dy:
+n n, , ny \,, , NY),
+dy = - (y- 22x) dn (2x) dn,+ (y ~ 2 x!) dns (2 — 2x!) dn
+From this we obtain, finally, the following equations:
+en n, Ox
+y n, x= on,’ 2 n, * én,’ 55.6
+, My yt = Oh z' me Oh ( $)
+y nm, On}? no” @n??

@@ -1,0 +1,66 @@
+§ 61 FRAUNHOFER DIFFRACTION 157
+
+| K
+
+!
+
+!
+
+|
+
+|
+
+|
+
+a rs rT y
+
+\
+
+1 \
+
+aN
+
+| \
+
+! K’
+
+\
+
+!
+
+I
+
+x
+
+Fic. 13.
+The intensity of the diffracted light in the angular range d@ is
+Io |uq|?dq Ip sin? kaé
+d=— |= — =—__ 948,
+2a i 2x nak 6? ,
+
+where k = w/c, and Jp is the total intensity of the light incident on the slit.
+
+dl/d@ as a function of diffraction angle hes the form shown in Fig. 14. As 6 increases toward
+either side from @=0, the intensity goes through a series of maxima with rapidly decreasing
+height. The successive maxima are separated by minima at the points 0 =nz/ka (where n is an
+integer); at the minima, the intensity falls to zero.
+
+sin? x
+i.
+x
+Fic. 14.
+
+2. Calculate the Fraunhofer diffraction by a diffraction grating—a plane screen in which are cut
+a series of identical parallel slits (the width of the slits is 2a, the width of opaque screen between
+neighboring slits is 2b, and the number of slits is N).
+
+Solution: We choose the plane of the grating as the yz plane, with the z axis parallel to the slits.
+Diffraction occurs only in the xy plane, and integration of (61.1) gives:
+
+N-1 ] —e7 2iNqd
+Ug =U 2 e72ingd us ; aaa’
+where d= a+, and u; is the result of the integration over a single slit. Using the results of problem
+1, we get:
+Iba [sin Nad \? /sin ga\? Ip {sin Nk@d\?sin? ka@
+dl Nx ( sin qd ga q Naak \ sin k @d 6? d
+(Ig is the total intensity of the light passing through all the slits).

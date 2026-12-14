@@ -1,0 +1,46 @@
+§ 77 SPECTRAL RESOLUTION OF THE RADIATION IN THE ULTRARELATIVISTIC CASE 215
+(r=r(t’) = vt’ is the radius vector of the particle), or
+. R
+rar (1-"2)4%
+c c
+We replace the ¢ integration by an integration over ¢’, by setting
+n-
+dt = dt’ (1 - =~),
+c
+and obtain:
+ikRo nev
+E,= o—__, | nx {(n- ") x wo} giat’ (1- =) dt’.
+CR ( y- 2 ¢
+0 Cc ©
+We treat the velocity v as constant; only the acceleration w(t’) is variable. Introducing the
+notation
+o' =e (: _ *\, (77.5)
+c
+and the corresponding frequency component of the acceleration, we write E,, in the form
+e elkRo (ay \? v
+=-,——(—]n —-)xwW,,?.
+Finally from (66.9) we get for the energy radiated into solid angle do, with frequency in do:
+e /w\*i v 2 dw
+dé ay =sox(S) mx {(»-") ar} do on (77.6)
+
+An estimate of the order of magnitude of the frequencies in which the radiation is mainly
+concentrated in the case of (77.4) is easily made by noting that the Fourier component w,,
+is significantly different from zero only if the time 1/w’, or
+
+1
+v2
+o{l-—s
+( =)
+is of the same order as the time a/v ~ a/c during which the acceleration of the particle
+changes significantly. Therefore we find:
+c
+o~ 7—s (77.7)
+1-—
+a(-3)
+The energy dependence of the frequency is the same as in (77.3), but the coefficient is
+different.
+
+In the treatment of both cases (77.2) and (77.4) it was assumed that the total loss of energy
+by the particle during its passage through the field was relatively small. We shall now show
+that the first of these cases also covers the problem of the radiation by an ultrarelativistic
+particle, whose total loss of energy is comparable with its initial energy.

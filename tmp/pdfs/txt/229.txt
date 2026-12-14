@@ -1,0 +1,61 @@
+§ 78 SCATTERING BY FREE CHARGES 217
+
+2. Determine the spectral distribution of the total (over all directions) radiated energy for the
+condition (77.4).
+
+Solution: Keeping in mind that the main role is played by the radiation at small angles to the
+direction of motion, we write:
+
+62 1 2
+of =o (1— eos o)xo(1-2+5)a5 (1-540),
+
+We replace the integration over angles do = sin 0d0d¢ =~ 0d0d¢ in (77.6) by an integration over
+d¢ dw’ /c. In writing out the square of the vector triple product in (77.6) it must be remembered that
+in the ultrarelativistic case the longitudinal component of the acceleration is small compared with
+the transverse component [in the ratio 1 —(v?/c?)], and that in the present case we can, to sufficient
+accuracy, consider w and v to be mutually perpendicular. As a result, we find for the spectral
+distribution of the total radiation the following formula:
+
+e?aodm |wol? oO v2 Od v?\2
+o.=—— i eee is ane -—{|—— "
+dew 2nc3 | ey’? I oo I c + 20? I ce? do
+§ 78..Scattering by free charges
+
+If an electromagnetic wave falls on a system of charges, then under its action the charges
+are set in motion. This motion in turn produces radiation in all directions; thereoccurs, we
+say, a scattering of the original wave.
+
+The scattering is most conveniently characterized by the ratio of the amount of energy
+emitted by the scattering system in a given direction per unit time, to the energy flux density
+of the incident radiation. This ratio clearly has dimensions of area, and is called the effective
+scattering cross-section (or simply the cross-section).
+
+Let d/ be the energy radiated by the system into solid angle do per second for an incident
+wave with Poynting vector S. Then the effective cross-section for scattering (into the solid
+angle do) is
+
+dl
+do=—= 78.1
+3 (78.1)
+(the dash over a symbol means a time average). The integral o of do over all directions is the
+total scattering cross-section.
+
+Let us consider the scattering produced by a free charge at rest. Suppose there is incident
+on this charge a plane monochromatic linearly polarized wave. Its electric field can be
+written in the form
+
+E = E, cos (k-r—wt+a).
+
+We shall assume that the velocity acquired by the charge under the influence of the incident
+wave is small compared with the velocity of light (which is usually the case). Then we can
+consider the force acting on the charge to be eE, while the force (e/c)y x H due to the mag-
+netic field can be neglected. In this.case we can also neglect the effect of the displacement of
+the charge during its vibrations under the influence of the field. If the charge carries out
+vibrations around the coordinate origin, then we can assume that the field which acts on the
+charge at all times is the same as that at the origin, that is,
+
+E = Ey cos (wi — 4).
+
+Since the equation of motion of the charge is
+
+mi = eE

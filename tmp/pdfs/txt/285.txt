@@ -1,0 +1,46 @@
+§ 94 THE ENERGY-MOMENTUM TENSOR 273
+Thus, formula (94.4) enables us to calculate the energy-momentum tensor by dif-
+ferentiating the function A with respect to the components of the metric tensor (and their
+derivatives). The tensor 7;, obtained in this way is symmetric. Formula (94.4) is convenient
+for calculating the energy-momentum tensor not only in the case of the presence of a gravita-
+tional field, but also in its absence, in which case the metric tensor has no independent
+significance and the transition to curvilinear coordinates occurs formally as an intermediate
+step in the calculation of T;,.
+The expression (33.1) for the energy-momentum tensor of the electromagnetic field must
+be written in curvilinear coordinates in the form
+1 . 1
+T= (-FuFil+ 7 Fim Pn) (94.8)
+For a macroscopic body the energy-momentum tensor is
+Ty, = (p+ e)ujuy — Poin. (94.9)
+We note that the quantity Too is always positive :t
+Too 2 0. (94.10)
+(No general statement can be made about the mixed component 7°.)
+PROBLEM
+Consider the possible cases of reduction to canonical form of a symmetric tensor of second rank
+in a pseudo-euclidean space.
+Solution: The reduction of a symmetric tensor Ay, to principal axes means that we find ‘‘eigen-
+vectors” n' for which
+Aun® = An, (1)
+The corresponding principal (or ‘‘proper’’) values 2 are obtained from the condition for consistency
+of equation (1), i.e. as the roots of the fourth degree equation
+|Au—Agu| =, (2)
+and are invariants of the tensor. Both the quantities 4 and the eigenvectors corresponding to them
+may be complex. (The components of the tensor A,, itself are of course assumed to be real.)
+From equation (1) it is easily shown in the usual fashion that two vectors 2,“ and a, which
+correspond to different principal values 4° and 4@ are ‘‘mutually perpendicular”:
+np = 0, (3)
+In particular, if equation (2) has complex-conjugate roots 2 and 4*, to which there correspond the
+complex-conjugate vectors m, and n*, then we must have
+n,n'* = 0. (4)
+The tensor A, is expressed in terms of its principal values and the corresponding eigenvectors by
+the formula
+Ay == (5)
+nn
+(so long as none of the quantities 1,’ is equal to zero—cf. below).
++ We have Too = cuz : p(ug—8o0). The first term is always positive. In the second term we write
+Oo. a
+Uo = Goo 4 GouU" = 900dX? + Jon dx"
+ds
+and obtain after a simple transformation goo p(dl/ds)*, where di is the element of spatial distance (84.6);
+from this it is clear that the second term of Too is also positive. The same result can also be shown for the
+tensor (94.8).

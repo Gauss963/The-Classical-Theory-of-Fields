@@ -1,0 +1,54 @@
+§ 65 THE LAGRANGIAN TO TERMS OF SECOND ORDER 169
+From this, it is no longer difficult to get the Lagrangian for the whole system. It is easy
+to convince oneself that this function is not the sum of the L, for all the charges, but has the
+form > 4
+m,v m,v ee e
+La tL Zt sei Me et Me mato ma)] (65.7)
+Actually, for each of the charges under a given motion of all the others, this function L
+goes over into L, as given above. The expression (65.7) determines the Lagrangian of a
+system of charges correctly to terms of second order. (It was first obtained by C. G. Darwin,
+1922.)
+
+Finally we find the Hamiltonian of a system of charges in this same approximation. This
+could be done by the general rule for calculating # from L; however it is simpler to proceed
+as follows. The second and fourth terms in (65.7) are small corrections to L'°) (65.1). On the
+other hand, we know from mechanics that for small changes of L and #, the additions to
+them are equal in magnitude and opposite in sign (here the variations of L are considered
+for constant coordinates and velocities, while the changes in # refer to constant coordinates
+and momenta).t
+
+Therefore we can at once write #, subtracting from
+
+2?
+(0) — yp Pa hd
+
+w= 2 2m, + &, Rap
+the second and fourth terms of (65.7), replacing the velocities in them by the first approxima-
+tion v, = p,/m,. Thus,
+
+Pa Pa Caeb
+# = om, YBeimi * 2, Ry
+cob _[p,- -yp)(Pp" 65.8
+- 2, Jem, m,Rey [Po * Ps + (Pa *Map)(Po* Mab) | (65.8)
+PROBLEMS
+
+1. Determine (correctly to terms of second order) the center of inertia of a system of interacting
+particles.
+
+Solution: The problem is solved most simply by using the formula
+
+Y Sorat fWrdVv
+R= 2.
+> €,+fWdv
+[see (14.6)], where &, is the kinetic energy of the particle (including its rest energy), and W is the
+energy density of the field produced by the particles. Since the &, contain the large quantities
+m, c?, it is sufficient, in obtaining the next approximation, to consider only those terms in &, and
+W which do not contain c, i.e. we need consider only the nonrelativistic kinetic energy of the particles
+and the energy of the electrostatic field. We then have:
+| Wredvar | E?rdv
+8x
+= 4 i} (Vo)?rdV
+8x
+2 2
+= { (are 5) raf VS av— x | ode rav:
+t See Mechanics, § 40.

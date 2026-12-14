@@ -1,0 +1,44 @@
+56 CHARGES IN ELECTROMAGNETIC FIELDS § 22
+We choose the direction of H as the Z axis, and the plane passing through H and E as the
+YZ plane. Then the equation of motion
+my = eE+ . vxH
+can be written in the form
+mi =" pH, mj = eE,~ = XH, mi = eE,. (22.1)
+From the third equation we see that the charge moves with uniform acceleration in the Z
+direction, that is,
+E.
+2 =F Pt vot. (22.2)
+2m
+Multiplying the second equation of (22.1) by i and combining with the first, we find
+ay ty) t+ ole + iy) =iT E,
+(@ = eH/mc). The integral of this equation, where x+/) is considered as the unknown, is
+equal to the sum of the integral of the same equation without the right-hand term and a
+particular integral of the equation with the right-hand term. The first of these is ae~‘“’, the
+second is e£,/mw = cE,/H. Thus
+. cE
+c+ip= wiot 4 oy
+x+rly ae + H
+The constant a is in general complex. Writing it in the form a = be'*, with real b and a, we
+see that since a is multiplied by e~‘“', we can, by a suitable choice of the time origin, give
+the phase « any arbitrary value. We choose this so that a is real. Then breaking up x +iy
+into real and imaginary parts, we find
+E
+x =acos wt+ =, y= —asinot. (22.3)
+At t = 0 the velocity is along the X axis.
+We see that the components of the velocity of the particle are periodic functions of the
+time. Their average values are:
+- cE, -
+c= Sey 5 = 0.
+x H y
+This average velocity of motion of a charge in crossed electric and magnetic fields is often
+called the electrical drift velocity. Its direction is perpendicular to both fields and independent
+of the sign of the charge. It can be written in vector form as:
+_ cExH
+v= “Ee (22.4)
+All the formulas of this section assume that the velocity of the particle is small compared
+with the velocity of light; we see that for this to be so, it is necessary in particular that the
+electric and magnetic fields satisfy the condition
+E,
+— <1, 22.5
+H< (22.5)
+while the absolute magnitudes of E, and H can be arbitrary.

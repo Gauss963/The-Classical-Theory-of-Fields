@@ -1,0 +1,54 @@
+152 THE PROPAGATION OF LIGHT § 60
+
+Let the distance from the light source Q to the origin be D,. We denote the x-coordinate
+of the point of observation P by D,, and its z-coordinate, i.e. its distance from the XY
+plane, by d. According to geometrical optics, the light should pass only through points
+lying above the X Y plane; the region below the XY plane is the region which according to
+geometrical optics should be in shadow (region of geometrical shadow).
+
+We now determine the distribution of light intensity on the screen near the edge of the
+geometrical shadow, i.e. for values of d small compared with D, and D,. A negative d
+means that the point P is located within the geometrical shadow.
+
+As the surface of integration in (59.2) we choose the half-plane passing through the line
+of the edge of the screen and perpendicular to the XY plane. The coordinates x and » of
+points on this surface are related by the equation x = y tan a (« is the angle between the line
+of the edge of the screen and the Y axis), and the z-coordinate is positive. The field of the
+wave produced by the source Q, at the distance R, from it, is proportional to the factor
+e*®a Therefore the field « on the surface of integration is proportional to
+
+u~ exp {iky/y? +27 +(D,+y tan «)}.
+In the integral (59.2) we must now substitute for R,
+R =\/y?+(z—d)?+(D,—y tan a)’.
+The slowly varying factors in the integrand are unimportant compared with the exponential.
+Therefore we may consider 1/R constant, and write dy dz in place of df,. We then find that
+the field at the point P is
++0 0
+ur~ i} f exp {ik(/(D,+y tan a)? +y?+2?
+-2o 0
++V(D,—y tan a)*+(z—d)?+y?)}dydz. (60.1)
+
+As we have already said, the light passing through the point P comes mainly from points
+of the plane of integration which are in the neighborhood of O. Therefore in the integral
+(60.1) only values of } and z which are small (compared with D, and D,) are important. For
+this reason we can write
+
+yr+z?
+J(D, + y tana’ + y?+2?~ D, + — +» tana,
+2D,
+, Co (z—dy+y?
+J(D, —y tana)+(z—dy+y ~D,+—zp 7 tan a.
+P
+We substitute this in (60.1). Since we are interested only in the field as a function of the
+distance d, the constant factor exp {ik(D,+D,)} can be omitted; the integral over y also
+gives an expression not containing d, so we omit it also. We then find
+u [ex ik (55 274 | (z—d)?}>d
+4 PY \20,7 * 20,7 *
+0
+This expression can also be written in the form
+e ota)? ai
+d? 2(\D,° D,/~ D,
+~e ik ———_—_— ik ——-—2____ __P- |, dz. 60.2
+eB { wa | &xP y! ri 2 (60.2)
+5 — 42
+D, Dg

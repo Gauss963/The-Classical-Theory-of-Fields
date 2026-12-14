@@ -1,0 +1,58 @@
+§ 114 THE RED SHIFT 369
+The three-dimensional Christoffel symbols, and with them the tensor Ps, are independent of the
+time in the first approximation in 1/1; the Pz, coincide with the expressions obtained when calculating
+simply with the metric a.s. Using this, we find that in equation (97.13) the terms of order 1-2
+cancel, while the terms ~ 1/r give
+3 5
+PE4 = bit = 5th =
+. P+ 5 bi+ 5 8tb =0,
+from which
+a= a4 pi 35 onP. (3)
+a 3 « ! 18 a .
+(where P = a"’P,,). In view of the identity
+1
+Pe 5 P.. =0
+[see (92.10)] the relation
+7
+bi: 6 9 bye
+is valid, so that the wv. can be written in the form:
+r
+u,= —=b.,.
+9”: (4)
+
+Thus, all six functions agg remain arbitrary, while the coefficients ba, of the next term in the
+expansion (1) are determined in terms of them. The choice of the time in the metric (1) is completely
+determined by the condition 1 =0 at the singularity; the space coordinates still permit arbitrary
+transformations that do not involve the time (which can be used, for example, to bring aes to
+diagona' form). Thus the solution contains all together three “physically different” arbitrary
+functions.
+
+We note that in this solution the spatial metric is inhomogeneous and anisotropic, while the
+density of the matter tends to become homogeneous as r—>0. In the approximation (4) the three-
+dimensional velocity vy has zero curl, while its magnitude tends to zero according to the law
+
+v® = vavg yt? w 13,
+§ 114. The red shift
+
+The main feature characteristic of the solutions we have considered is the nonstationary
+metric; the radius of curvature of the space is a function of the time. A change in the radius
+of curvature leads to a change in all distances between bodies in the space, as is already seen
+from the fact that the element of spatial distance d/ is proportional to a. Thus as a increases
+the bodies in such a space “run away” from one another (in the open model, increasing a
+corresponds to n>0, and in the closed model, to 0<n<z).
+
+Frem the point of view of an observer located on one of the bodies, it will appear as if
+all the other bodies were moving in radial directions away from the observer. The speed of
+this “running away” at a given time ¢ is proportional to the separation of the bodies.
+
+This prediction of the theory must be compared with a fundamental astronomical fact—
+the red shift of lines in the spectra of galaxies. If we regard this as a Doppler shift, we arrive
+at the conclusion that the galaxies are receding, i.e. at the present time the Universe is
+expanding.
+
+t The conclusion that the bodies are running away with increasing a(t) can only be made if the energy of
+interaction of the matter is small compared to the kinetic energy of its motion in the recession; this condition
+is always satisfied for sufficiently distant galaxies. In the opposite case the mutual separations of the bodies
+is determined mainly by their interactions; therefore, for example, the effect considered here should have
+practically no influence on the dimensions of the nebulae themselves, and even less so on the dimensions of
+stars.

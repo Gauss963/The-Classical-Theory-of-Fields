@@ -1,0 +1,55 @@
+150 THE PROPAGATION OF LIGHT § 59
+ab. We are interested in the intensity distribution in the neighborhood of the point O where the ray
+QO is tangent to the caustic; we assume the length D of the segment QO of the ray to be large. We
+denote by x the distance from the point O along the normal to the caustic, and assume positive
+values x for points on the normal in the. direction of the center of curvature.
+
+The integrand in (59.2) is a function of the distance R from the arbitrary point Q’ on the wave
+surface to the point P. From a well-known property of the evolute, the sum of the length of the seg-
+ment Q’O’ of the tangent at the point O’ and the length of the arc OO’ is equal to the length QO
+of the tangent at the point O. For points O and O’ which are near to each other we have OO’ = 6¢
+(@ is the radius of curvature of the caustic at the point O). Therefore the length Q’O’ = D— 6. The
+distance Q’O (along a straight line) is approximately (the angle @ is assumed to be small)
+
+. . 6
+Q'0 =~ O'0’-esin 0= D—Oe+esin 0 = D—e ra
+Finally, the distance R = Q’P is equal to R= Q’O—x sin 0 x Q’O — x8, that is,
+Rz D—-xd—'¢@ 6°.
+Substituting this expression in (59.2), we obtain
+-  - kre - ike gs k
+u~ | e 6 ao=2 | cos (kx0 42 0°) ao
+x C)
+(the slowly varying factor 1/D in the integrand is unimportant compared with the exponential
+factor, so we assume it constant). Introducing the new integration variable ¢= (ke/2)!/3 6, we get
+2k2\7
+Up~ ® (: 2") ),
+e
+where (7) is the Airy function.t
+For the intensity J ~ |u,!?, we write:
+D2\ 116 >p2\ 1/3
+1=2A ( T) ©? ( x 2k"
+@ @
+(concerning the choice of the constant factor, cf. below).
+For large positive values of x, we have from this the asymptotic formula
+A 4x3 !2 2k?
+’ 4 Vx exp ) — >> Tr
+t The Airy function ®(r) is defined as
+M(t) = + cos e ét } dé. qd)
+Vn 3
+oO
+(see Quantum Mechanics, Mathematical Appendices,§ b). For large positive values of the argument, the
+asymptotic expression for ®(r) is
+1 2 3/2
+O(1) & rex (=F ) (2)
+that is, @(7) goes exponentially to zero. For large negative values of 7, the function ®(r) oscillates with
+decreasing amplitude according to the law:
+! 2 3 n
+~ (2 sya 7), (3)
+O01) = (pyran sin (. t) ‘)
+
+The Airy function is related to the MacDonald function (modified Hankel function) of order 1/3:
+
+O(1) = V1/32 Ky, 3Gt*?). (4)
+Formula (2) corresponds to the asymptotic expansion of K.(r):
+~ TN o-r
+K\(t) J * ev’.

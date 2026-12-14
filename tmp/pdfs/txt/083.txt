@@ -1,0 +1,57 @@
+§ 29 THE EQUATION OF CONTINUITY 71
+vector (28.2) is cg. Thus
+J =(co,j). (28.4)
+
+The total charge present in all of space is equal to the integral | gdV over all space. We
+
+can write this integral in four-dimensional form:
+1 1 .
+| odV = ~ { stay = ~ {748i (28.5)
+
+where the integral is taken over the entire four-dimensional hyperplane perpendicular to the
+x° axis (clearly this integration means integration over the whole three-dimensional space).
+Generally, the integral
+
+1 .
+
+~ {#as,
+
+c
+over an arbitrary hypersurface is the sum of the charges whose world lines pass through this
+surface.
+
+Let us introduce the current four-vector into the expression (27.7) for the action and
+transform the second term in that expression. Introducing in place of the point charges e a
+continuous distribution of charge with density @, we must write this term as
+
+1 .
+- | eA;dx'dV,
+replacing the sum over the charges by an integral over the whole volume. Rewriting in the
+form
+1 dx'
+-- — A,dvdt,
+-{ @ dt
+we see that this term is equal to
+1 .
+~> | A,j'dQ.
+c
+Thus the action S takes the form
+1 . 1 .
+S=- ds— = | A,j'dQ-— —— | F;, F'*dQ. 28.
+> J me s C2 | iJ 16xc | ik ( 6)
+§ 29. The equation of continuity
+
+The change with time of the charge contained in a certain volume is determined by the
+
+derivative
+g | dV
+ar) °°":
+
+On the other hand, the change in unit time, say, is determined by the quantity of charge
+which in unit time leaves the volume and goes to the outside or, conversely, passes to its
+interior. The quantity of charge which passes in unit time through the element df of the
+surface bounding our volume is equal to ev: df, where v is the velocity of the charge at the
+point in space where the element df is located. The vector df is directed, as always, along
+the external normal to the surface, that is, along the normal toward the outside of the volume
+under consideration. Therefore ev - df is positive if charge leaves the volume, and negative
+if charge enters the volume. The total amount of charge leaving the given volume per

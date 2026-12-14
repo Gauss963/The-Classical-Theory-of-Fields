@@ -1,0 +1,53 @@
+§ 11 DECAY OF PARTICLES 33
+determined analytically from the condition that the discriminant of the quadratic equation (2)
+go to zero:
+. Po A v2
+sin 6nax = ———.
+mV
+2. Find the energy distribution of the decay particles in the L-system.
+Solution: In the C-system the decay particles are distributed isotropically in direction, i.e. the
+number of particles within the clement of solid angle doo = 27 sin 6) dp is
+|
+dN =: — doo = $|d cos Oo]. (1)
+4n
+The energy in the L-system is given in terms of quantities referring to the C-system by
+é= 6o+Dpo V cos 90
+Vi-V?
+and runs through the range of values from
+Eo—Vpo to fo+Vpo
+vVi-v? vi-v?
+Expressing d|cos 6o| in terms of d&, we obtain the normalized energy distribution (for each of the
+two types of decay particles):
+1 _
+dN = -— V1—V°dé.
+2V D0
+3. Determine the range of values in the L-system for the angle between the two decay particles
+(their separation angle) for the case of decay into two identical particles.
+Solution: In the C-system, the particles fly off in opposite directions, so that 019 = 7— O20 = Op.
+According to (5.4), the connection between angles in the C- and L-systems is given by the formulas:
+Up COS 99 + V —Uo COS On + V
+cot 6. = ———_———., cot 62 = ———_—_____—
+, Vo Sin nV 1—V? Uo sin 0b5V 1 —V?
+(since 0:9 = Veo = Vo in the present case). The required separation angle is © = 6,+62, and a
+simple calculation gives:
+cot @ = V2—-v24 V2 sin’ 9
+2VvoV1—V? sin
+An examination of the extreme for this expression gives the following ranges of possible values of
+Q:
+v
+for V<uo: 2 tan7? (¢ viz") <O<z;
+vo 1-V? on
+==: in72l —_- <=:
+for 09 < ’< Tie 0<@ <sin of T= 53
+Vo Vo —___. n
+for V > ——=— :0 <0 <2tan-?(— _—y2)<-=.
+* Tine (Gv 7?) 2
+4. Find the angular distribution in the L-system for decay particles of zero mass.
+Solution: According to (5.6) the connection between the angles of emergence in the C- and
+L-systems for particles with m = 0 is
+cos 6) = £08 IY
+° T=V cos 6°
+Substituting this expression in formula (1) of Problem 2, we find:
+1-—V2)d
+dN = _-V*)do
+4n(1—V cos 6)?

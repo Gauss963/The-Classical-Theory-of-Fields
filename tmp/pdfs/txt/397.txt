@@ -1,0 +1,55 @@
+§ 116 HOMOGENEOUS SPACES 385
+Then (116.21) reduces to an, = 0, i.e. one of the quantities a or n, must be zero. The com-
+mutation relations (116.12) take the form:
+
+[X,, X.] = -aX,+0, X3,
+
+[X2, X3] =", X, (116.22)
+
+[X3.X,) = my. X,+aX3.
+The only remaining freedom is a change of sign of the operators X, and arbitrary scale
+transformations of them (multiplication by constants). This permits us simultaneously to
+change the sign of all the 7, and also to make the quantity a positive (if it is different from
+zero). We can also make all the structure constants equal to +1, if at least one of the
+quantities a, n,, n3 vanishes. But if all three of these quantities differ from zero, the scale
+transformations leave invariant the ratio a?/n,n3.t
+
+Thus we arrive at the following list of possible types of homogeneous spaces; in the first
+column of the table we give the roman numeral by which the type is labelled according to
+the Bianchi classification (L. Bianchi, 1918):t
+
+Type a ni) ni?) ni)
+I 0 0 0 0
+Il 0 1 0 0
+VII 0 l ] 0
+VIo 0 1 -!1 0
+IX 0 1 ] 1
+VII 0 1 1 -1
+Vv 1 0 0 0
+IV 1 0 0 1
+VI, a 0 ] 1
+II @ = 1) a 0 1 -]
+VI, (a # 1)
+
+Type I is euclidean space; all components of the spatial curvature tensor vanish (cf.
+formula (116.24) below). In addition to the trivial case of a galilean metric, this also includes
+the time-dependent metric that will be considered in the next section.
+
+Type IX contains, as a special case, the space of constant positive curvature. It is obtained
+if, in the line element (116.2), we set 7,, = 54,/4A, where A is a positive constant. In fact,
+calculating from (116.24) with C!! = C?? = C*3 = 1 (the structure constants for type IX)
+gives Pray) = 46a and so
+
+Pap = Pray) e” ef” = 2AVap,
+which just corresponds to such a space [cf. (111.3).
+
+In analogous fashion the space of constant negative curvature is contained as a special
+
+t Strictly speaking, to conform to the ‘‘tensor’’ properties of the C*> we should introduce a factor 7
+in the definition (116.15) (cf. the remarks in § 83, which describe how the antisymmetric unit tensor must be
+defined with respect to arbitrary transformations of coordinates). We shall not, however, enter on these
+details here: for our purpose we can extract the law of transformation of the structure constants directly
+from eqs. (116.22).
+
++t The parameter a runs through all positive values. The corresponding types are actually one-parameter
+families of different groups. Their assignment to types VI and VII is a matter of convention.

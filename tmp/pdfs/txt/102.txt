@@ -1,0 +1,41 @@
+90 CONSTANT ELECTROMAGNETIC FIELDS § 37
+distance from the charge. This is the Coulomb law. The potential of this field is, clearly,
+e
+=-, 36.7
+o=5 (36.7)
+If we have a system of charges, then the field produced by this system is equal, according
+to the principle of superposition, to the sum of the fields produced by each of the particles
+individually. In particular, the potential of such a field is
+ea
+i) = x R,’
+where R, is the distance from the charge e, to the point at which we are determining the
+potential. If we introduce the charge density g, this formula takes on the form
+Q
+= | —dV, 6.8
+o- [6 (36.8)
+where R is the distance from the volume element dV to the given point of the field.
+We note a mathematical relation which is obtained from (36.4) by substituting the values
+of g and ¢ for a point charge, i.e. @ = e 6(R) and ¢ = e/R. We then find
+i
+A (3) = —4n 5(R). (36.9)
+§ 37. Electrostatic energy of charges
+We determine the energy of a system of charges. We start from the energy of the field, that
+is, from the expression (31.5) for the energy density. Namely, the energy of the system of
+charges must be equal to
+ty
+U=— | E*dV,
+8x |
+where E is the field produced by these charges, and the integral goes over all space. Sub-
+stituting E = —grad ¢, U can be changed to the following form:
+1 1 . I .
+U= ~ g; [E-erad g av = - 5, [ava avs g, | odivEav.
+According to Gauss’ theorem, the first integral is equal to the integral of Ed over the surface
+bounding the volume of integration, but since the integral is taken over all space and sincé
+the field is zero at infinity, this integral vanishes. Substituting in the second integral,
+div E = 47g, we find the following expression for the energy of a system of charges:
+U=4/ opav. (37.1)
+For a system of point charges, e,, we can write in place of the integral a sum over the
+charges
+U=4) eda (37.2)
+where ¢, is the potential of the field produced by all the charges, at the point where the
+charge e, is located.

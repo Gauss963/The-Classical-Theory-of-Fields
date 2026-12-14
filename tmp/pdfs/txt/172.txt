@@ -1,0 +1,49 @@
+160 THE FIELD OF MOVING CHARGES § 62
+charge density is g@ = de(t) 6(R), where R is the distance from the origin. Thus we must
+solve the equation
+1 @
+Ado- a id = —4nde(t) 6(R). (62.5)
+Everywhere, except at the origin, 6(R) = 0, and we have the equation
+1 ah
+Aéd- 3-5; =9. .
+$ c? Ot? (62.6)
+
+It is clear that in the case we are considering ¢ has central symmetry, i.e., @ is a function
+only of R. Therefore if we write the Laplace operator in spherical coordinates, (62.6) reduces
+to
+
+AE (RS) 129 9
+R?éR\ dR) 2 a
+To solve this equation, we make the substitution ¢ = x(R, t)/R. Then, we find for x
+ox 1844
+dR? cot
+But this is the equation of plane waves, whose solution has the form (see § 47):
+R R
+= t-— t+—]}.
+x i ®) 44: (+45)
+
+Since we only want a particular solution of the equation, it is sufficient to choose only one
+of the functions /, and f,. Usually it turns out to be convenient to take f, = 0 (concerning
+this, see below). Then, everywhere except at the origin, @ has the form
+
+(-2)
+$= "We 62.7
+=. (62.7)
+
+So far the function x is arbitrary; we now choose it so that we also obtain the correct
+value for the potential at the origin. In other words, we must select y so that at the origin
+equation (62.5) is satisfied. This is easily done noting that as R - 0, the potential increases
+to infinity, and therefore its derivatives with respect to the coordinates increase more rapidly
+than its time derivative. Consequently as R — 0, we can, in equation (62.5), neglect the term
+(1/c)/(6?/dt?) comparcd with Ad. Then (62.5) goes over into the familiar equation (36.9)
+leading to the Coulomb law. Thus, near the origin, (62.7) must go over into the Coulomb
+law, from which it follows that y(¢) = de(r), that is,
+
+R
+de (:- *)
+p=.
+
+From this it is easy to get to the solution of equation (62.4) for an arbitrary distribution of
+charges (x, y, z, t). To do this, it is sufficient to write de = @ dV (dV is the volume element)
+and integrate over the whole space. To this solution of the inhomogeneous equation (62.4)
+we can still add the solution @ of the same equation without the right-hand side. Thus,

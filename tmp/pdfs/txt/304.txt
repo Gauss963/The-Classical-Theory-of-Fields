@@ -1,0 +1,41 @@
+292 THE GRAVITATIONAL FIELD EQUATIONS § 98
+also introduce a tetrad of reciprocal vectors e‘*" (labeled by superscript axial indices),
+and defined by the conditions
+ein, = 5%, (98.2)
+i.e., each of the vectors e{* is orthogonal to the three vectors e/,, with 64a. Multiplying
+(98.2) by cf, we get (et,,e!”)el,, = ef), from which we see that in addition to (98.2), the
+equation
+(a)ok = Of 98.3
+ej a) i ( . )
+is also automatically satisfied.
+Multiplying the equation ¢(,)€2); = Nac ON both sides by n°, we get:
+CaN) = of:
+comparing with (98.2), we find that
+ef Nees Cem = Nbc (98.4)
+Thus the lowering and raising of tetrad indices is done with the matrices n,. and n”°. The
+importance of the tetrads thus introduced is that one can express the metric tensor in
+terms of them. In fact, according to the definition of the relation between co- and contra-
+variant components of a four-vector, we have e{” = g,,e": multiplying by e,., and
+using (98.3) and (98.4), we find:
+Ix = eaviek = navel”. (98.5)
+The square of the line element with the metric tensor (98.5) is
+ds? = nap(efdx')(ep?dx*). (98.6)
+As for the arbitrarily assignable matrix n,,, the most natural choice is the ‘‘galilean”’
+form (i.e. a diagonal matrix with elements 1, —!, —1, —1); then, according to (98.1) the
+coordinate vectors will be orthogonal, with one of them timelike and the other three
+spacelike.t We emphasize, however, that this choice is by no means necessary, and that
+situations are possible where, for one or another reason (e.g., symmetry properties of the
+metric) the choice of a nonorthogonal tetrad is advantageous.
+The tetrad components of a four-vector 4‘ (and similarly for a four-tensor of any rank)
+are defined as its ‘‘projections” on the coordinate four-vectors:
+Aca) = Cay Ain A® = Ai = n°” Aip)- (98.7)
+Conversely,
+A, = &A gq, Ai = eA, (98.8)
++ Having chosen the linear forms dx'°? = e‘* dx' as the segments of the coordinate axes in the given
+element of four-space (and taken ‘“‘galilean’’ 7,,) we bring the metric in this element to galilean form.
+We emphasize once again that the forms dx‘°) are not in general exact differentials of any function of the
+coordinates.
+} The advantageous choice of the tetrad may be dictated by a previous reduction of ds? to the form (98.6)
+Thus the expression for ds? in the form (88.13) corresponds to coordinate vectors
+ei =(Vh, —Vhg), & =, e),
+where the choice of the e’ depends on the spatial form d/?.

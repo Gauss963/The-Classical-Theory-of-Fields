@@ -1,0 +1,54 @@
+362 RELATIVISTIC COSMOLOGY § 112
+where the coordinate r can go through all values from 0 to oo. The ratio of the circumference
+of a circle to its radius is now greater than 2x. The expression for d/? corresponding to
+(111.8) is obtained if we introduce the coordinate x according to r = a sinh yx (x here goes
+from 0 to oo). Then
+
+dl? = a*{dy? +sinh? y(sin? 6 dp? +d67)}. (111.12)
+
+The surface of a sphere is now equal to 4na? sinh? y and as we move away from the
+origin (increasing x), it increases without limit. The volume of a space of negative curvature
+is, Clearly, infinite.
+
+PROBLEM
+
+Transform the element of length (111.7).to a form in which it is proportional to its euclidean
+expression (conformal-euclidean coordinates).
+
+Solution: The substitution
+
+r= "
+= 3
+I+ 7
+leads to the result:
+2\-2
+dl? = (1 + is) (dr?-+r? d0?+r? sin? 6-d¢?).
+§ 112. The closed isotropic model
+
+Going on now to the study of the space-time metric of the isotropic model, we must
+first of all make a choice of our reference system. The most convenient is a ‘“‘co-moving”’
+reference system, moving, at each point in space, along with the matter located at that
+point. In other words, the reference system is just the matter filling the space; the velocity
+of the matter in this system is by definition zero everywhere. It is clear that this reference
+system is reasonable for the isotropic model—for any other choice the direction of the
+velocity of the matter would lead to an apparent nonequivalence of different directions in
+space. The time coordinate must be chosen in the manner discussed in the preceding
+section, i.e. so that at each moment of time the metric is the same over all of the space.
+
+In view of the complete equivalence of all directions, the components go, of the metric
+tensor are equal to zero in the reference system we have chosen. Namely, the three com-
+ponents gy, can be considered as the components of a three-dimensional vector which, if it
+were different from zero, would lead to a nonequivalence of different directions. Thus ds?
+must have the form ds? = go (dx°)* —dl*. The component ggg is here a function only of x°.
+Therefore we can always choose the time coordinate so that gog reduces to 1. Denoting it
+by ct, we have
+
+ds? = ¢? dt?—dl’. (112.1)
+This time ¢ is the synchronous proper time at each point in space.
+
+Let us begin with the consideration of a space with positive curvature; from now on we
+shall, for brevity, refer to the corresponding solution of the Einstein equations of gravitation
+as the ‘‘closed model”’. For dl we use the expression (111.8) in which the ‘radius of curvature”
+a is, in general, a function of the time. Thus we write ds? in the form
+
+ds? = c? dt? —a*(t){dy? + sin? y(d0? +sin? 0-d?)}. (112.2)

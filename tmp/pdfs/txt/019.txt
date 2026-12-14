@@ -1,0 +1,53 @@
+§ 3 INTERVALS 7
+(with the velocity of light) in opposite directions passing through the event O (i.e. going
+through x = 0 at t= 0). All lines representing the motion of particles can lie only in the
+regions aOc and dOb. On the lines ab and cd, x = +ct. First consider events whose world
+points lie within the region aOc. It is easy to show that for all the points of this region
+c?t?—x? > 0. In other words, the interval between any event in this region and the event O
+is timelike. In this region ft > 0, i.e. all the events in this region occur “after” the event O.
+But two events which are separated by a timelike interval cannot occur simultaneously in
+any reference system. Consequently it is impossible to find a reference system in which any
+of the events in region aOc occurred “‘before” the event O, i.e. at time t < 0. Thus all the
+events in region aOc are future events relative to O in all reference systems. Therefore this
+region can be called the absolute future relative to O.
+
+In exactly the same way, all events in the region bOd are in the absolute past relative to O;
+i.e. events in this region occur before the event O in all systems of reference.
+
+Next consider regions dOa and cOb. The interval between any event in this region and
+the event O is spacelike. These events occur at different points in space in every reference
+system. Therefore these regions can be said to be absolutely remote relative to O. However,
+the concepts “simultaneous”, “earlier”, and “‘later” are relative for these regions. For any
+event in these regions there exist systems of reference in which it occurs after the event
+O, systems in which it occurs earlier than O, and finally one reference system in which it
+occurs simultaneously with O.
+
+Note that if we consider all three space coordinates instead of just one, then instead of
+the two intersecting lines of Fig. 2 we would have a “cone” x?+y?+z?—c7r? = 0 in the
+four-dimensional coordinate system x, y, z, t, the axis of the cone coinciding with the ¢ axis.
+(This cone is called the /ight cone.) The regions of absolute future and absolute past are then
+represented by the two interior portions of this cone.
+
+Two events can be related causally to each other only if the interval between them is
+timelike; this follows immediately from the fact that no interaction can propagate with a
+velocity greater than the velocity of light. As we have just seen, it is precisely for these events
+that the concepts “earlier” and “later” have an absolute significance, which is a necessary
+condition for the concepts of cause and effect to have meaning.
+
+§ 3. Proper time
+
+Suppose that in a certain inertial reference system we observe clocks which are moving
+relative to us in an arbitrary manner. At each different moment of time this motion can be
+considered as uniform. Thus at each moment of time we can introduce a coordinate system
+rigidly linked to the moving clocks, which with the clocks constitutes an inertial reference
+system.
+
+In the course of an infinitesimal time interval dt (as read by a clock in our rest frame) the
+moving clocks go a distance Vdx? + dy? +dz*. Let us ask what time interval dt’ is indicated
+for this period by the moving clocks. In a system of coordinates linked to the moving
+clocks, the latter are at rest, i.e., dx’ = dy’ = dz’ = 0. Because of the invariance of intervals
+
+ds? = c?dt? —dx?—dy* —dz? = c7dt’?,
+from which
+dt’ = dt Ji _ dx? +dy* +dz?
+7 ede

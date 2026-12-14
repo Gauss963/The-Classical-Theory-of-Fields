@@ -1,0 +1,52 @@
+§ 73 RADIATION FROM A RAPIDLY MOVING CHARGE 195
+the dipole approximation 45>a, and we must distinguish between terms containing additional
+factors [relative to (67.5-6)]~/ Ro or ~a Ro; it is sufficient to keep only the former. These terms
+can be obtained from (72.3) and (72.5); a calculation to second order in | Ro gives:+
+E 2 nd 0
+n cR nd n (2)
+Substituting (2) and ‘“7.6) in (1), we find:
+dM 1 rar
+Ti - al (ns d)(n-d) do.
+Finally, writing the integrand in the form Capt pdynisds and averaging over the direction of n, we
+obtain:
+dM 2. .
+— —_— (3
+dt 363 ad. )
+
+We note that for a linear oscillator (d — do cos « with real amplitude do) the expression (3)
+
+vanishes; there is no loss of angular momentum in the radiation.
+§ 73. Radiation from a rapidly moving charge
+
+Now we consider a charged particle moving with a velocity which is not small compared
+with the velocity of light.
+
+The formulas of § 67, derived under the assumption that v <c, are not immediately
+applicable to this case. We can, however, consider the particle in that system of reference in
+which the particle is at rest at a given moment; in this system of reference the formulas
+referred to are of course valid (we call attention to the fact that this can be done only for the
+case of a single moving particle; for a system of several particles there is generally no system
+of reference in which all the particles are at rest simultaneously).
+
+Thus in this particular system of reference the particle radiates, in time df, the energy
+
+2e?
+dé =—,w'dt (73.1)
+3c
+[in accordance with formula (67.9], where w is the acceleration of the particle in this system
+of reference. In this system of reference, the total radiated momentum is zero:
+dP = 0. (73.2)
+In fact, the radiated momentum is given by the integral of the momentum flux density in the
+radiation field over a closed surface surrounding the particle. But because of the symmetry
+of the dipole radiation, the momenta carried off in opposite directions are equal in magnitude
+and opposite in direction; therefore the integral is identically zero.
+
+For the transformation to an arbitrary reference system, we rewrite formulas (73.1) and
+(73.2) in four-dimensional form. It is easy to see that the “radiated four-momentum” dP;
+must be written as
+
+. 2e? du‘ du, |, 2e? du‘ du, .
+dpi = — SE ok gyi EE igs, (73.3)
+3c ds ds 3c ds ds
+In fact, in the reference frame in which the particle is at rest, the space components of the
+t A nonzero value of n-H would be obtained only if one included terms of higher order in a/Ro.

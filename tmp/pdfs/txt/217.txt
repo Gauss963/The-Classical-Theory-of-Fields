@@ -1,0 +1,49 @@
+§ 75 RADIATION DAMPING 205
+As ¢ increases, the energy decreases monotonically, approaching the value 6 — mc? (for complete
+stopping of the particle) asymptotically as f--> 00.
+2. Find the asymptotic formula for the spectral distribution of the radiation at large values of n
+for a particle moving in a circle with a velocity which is not close to the velocity of light.
+Solution: We use the well known asymptotic formula of the theory of Bessel functions
+1 €
+J, (ne) ir or —— evi-@
+; V2an(l —c2)"4 | 1 Ve? ,
+which is valid for #(1 —e?)3'? >> 1. Using this formula, we find from (74.9):
+v 2n
+cH Ape p2\ 54 c WE -
+I= ee evs .
+2V anc ce : J v?
+Ii f/i-=
+c?
+This formula is applicable for n[{—(v?/c?)]/? > 1; if in addition 1 —(v?/c*) is small, the formula
+goes over into (74.15).
+3. Find the polarization of the synchrotron radiation.
+Solution: The elcctric field E,, is calculated from the vector potential A,, (74.6-7) according to the
+formula
+By, = | (kA) k= ~) K(k -A,,) : iAAy.
+Let e;, e2 be unit vectors in the plane perpendicular to k, where e, is parallel to the x axis and e2
+lies in the yz plane (their components are e, = (1, 0, 0), e2 — (0, sin 0, — cos 0); the vectors e;, eo
+and k form a right-hand system. Then the electric field will be:
+E, = ikA,,€@1 4 tk sin 0 Ayn ea,
+or, dropping the unimportant common factors:
+vl, fae .
+. E, ~-J;, (= cos ) e, | tan OV, (= cos 0) ie.
+c c c
+The wave is elliptically polarized (sce § 48).
+In the ultrarelativistic case, for large n and small angles 0, the functions J, and J; are expressed
+in terms of K,,, and K.,,, where we set
+vee, ve me?\? —
+1-7 cos* Oz I-a : OF (*F) -, 0?
+in the arguments. As a result we get:
+now\ a, me?\?__
+E, =e, yKp ( ”) i fez OK,,, ( ”), vy Ve) 1 OF.
+For @=0 the elliptical polarization degenerates into linear polarization along e:. For large
+0(| 0] > me2/é, n° > 1), we have K,)4(x) % Kza(x) % Vn/2x e7*, and the polarization tends to
+become circular: E, ~ e, + ie,; the intensity of the radiation, however, also becomes exponentially
+small. In the intermediate range of angles the minor axis of the ellipse lies along e2 and the major
+axis along e,. The direction of rotation depends on the sign of the angle 0 (0 > 0 if the directions
+of H and k lie on opposite sides of the orbit plane, as shown in Fig. 16).
+§ 75. Radiation damping
+In § 65 we showed that the expansion of the potentials of the field of a system of charges
+in a series of powers of r/c leads in the second approximation to a Lagrangian completely
+describing (in this approximation) the motion of the charges. We now continue the expansion
+of the field to terms of higher order and discuss the effects to which these terms lead.

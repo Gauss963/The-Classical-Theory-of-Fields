@@ -1,0 +1,53 @@
+§ 18 GAUGE INVARIANCE 49
+
+According to (17.3) and (17.4), this does not change the scalar potential, while the vector
+potential changes sign:
+
+o>, A> —A, (17.9)
+
+Thus, if a certain motion is possible in an electromagnetic field, then the reversed motion
+
+is possible in a field in which the direction of H is reversed.
+PROBLEM
+
+Express the acceleration of a particle in terms of its velocity and the electric and magnetic field
+intensities.
+
+Solution: Substitute in the equation of motion (17.5) p = vé\in/c?, and take the expression for
+dé\;,/dt from (17.7). As a result, we get
+
+2 v? Jl. 1
+vet [iB {est yxn- Sup}.
+§ 18. Gauge invariance
+
+Let us consider to what extent the potentials are uniquely determined. First of all we call
+attention to the fact that the field is characterized by the effect which it produces on the
+motion of a charge located in it. But in the equation of motion (17.5) there appear not the
+potentials, but the field intensities E and H. Therefore two fields are physically identical if
+they are characterized by the same vectors E and H.
+
+If we are given potentials A and ¢, then these uniquely determine (according to (17.3) and
+(17.4)) the fields E and H. However, to one and the same field there can correspond different
+potentials. To show this, let us add to each component of the potential the quantity — 0//dx*,
+where f is an arbitrary function of the coordinates and the time. Then the potential A, goes
+over into
+
+, of
+Ai = Aa Si (18.1)
+As a result of this change there appears in the action integral (16.1) the additional term
+e of e
+-- dx*=d({-f), 18.2
+¢ dxt “* (: f) (18.2)
+which is a total differential and has no effect on the equations of motion. (See Mechanics,
+§ 2.)
+If in place of the four-potential we introduce the scalar and vector potentials, and in place
+of x!, the coordinates cr, x, y, z, then the four equations (18.1) can be written in the form
+14
+A’ =A+grad f, gag-it (18.3)
+cot
+It is easy to check that electric and magnetic fields determined from equations (17.3) and
+(17.4) actually do not change upon replacement of A and @ by A’ and @’, defined by (18.3).
+Thus the transformation of potentials (18.1) does not change the fields. The potentials are
+therefore not uniquely defined; the vector potential is determined to within the gradient of
+an arbitrary function, and the scalar potential to within the time derivative of the same
+function.

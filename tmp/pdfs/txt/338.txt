@@ -1,0 +1,53 @@
+326 THE FIELD OF GRAVITATING BODIES § 104
+As a preliminary, we show that, from the general point of view, the property of unidirec-
+tional passage of world lines of moving particles holds for any null hypersurface (i.e. a
+hypersurface whose normal at every point is a null vector). Suppose the hypersurface is
+defined by the equation f(x°, x', x?, x3) = const. Its normal is directed aiong the four-
+gradient n' = Of/dx', so that for a null hypersurface we have n,n' = 0. This means, in other
+words, that the direction of the normal lies in the surface itself: along the hypersurface
+df = n,dx' = 0, and this equation is satisfied when the directions of the four-vectors
+dx’ and n‘ coincide. From this same property n,n' = 0, the element of length on the hyper-
+surface in this same direction is ds = 0. In other words, along this direction the hyper-
+surface is tangent, at the given point, to the light cone constructed on the point. Thus,
+the light cones constructed at each point of a null hypersurface (say, in the direction of
+the future) lie entirely on one side of it, and are tangent to the hypersurface (at these points)
+along one of their generators. But this means precisely that (directed into the future) the
+world lines of particles or light rays can cross the hypersurface in only one direction.
+
+This property of null hypersurfaces is usually physically trivial: unidirectional passage
+through these surfaces simply expresses the impossibility of motion with a velocity greater
+than the light velocity (the simplest example of this sort is the hypersurface x = f in a flat
+space-time). A nontrivial new physical situation arises when the null hypersurface does not
+extend out to spatial infinity, so that its sections f = const are closed spatial surfaces;
+these surfaces are the event horizon in the same sense as the Schwarzschild sphere was in
+the centrally symmetric gravitational field.
+
+What is the surface S,,, in the Kerr field? The condition n,n' = 0 for the hypersurface
+of the form f(r, @) = const in the Kerr field has the form
+
+of\? ary? 1 fy? (af?
+[with g from (104.6)]. This equation is not satisfied on So, but is satisfied on S,,, (where
+ofjed = 0, A = 0).
+
+Continuation of the Kerr metric inside the surface of the horizon (as was done in §§ 102,
+103 for the Schwarzschild metric) has no physical meaning. Such a continuation would
+depend on only the same two parameters (m and a) as the field outside of S,,,,, from which
+it is already clear that it could have no connection with the physical question of the fate of
+the collapsing body after its passing under the horizon. The effects of nonsphericity are not
+at all damped out in the comoving reference frame, and, on the contrary, must increase
+with further contraction of the body, so there is no reason to expect that the field beyond
+the horizon should be determined solely by the mass and angular momentum of the body.t
+
+Let us consider the properties of the surface Sy and the space between it and the horizon
+(this region of the Kerr field is called the ergosphere).
+
+The fundamental property of the ergosphere is that no particle in it can remain at rest
+relative to the frame of a distant observer: when r, 0, @ = const, we have ds? <0, i.e. the
+interval is not timelike, as it should be for the world line of a particle; the variable 7 loses
+its temporal character. Thus a rigid reference frame cannot be extended from infinity into
+the ergosphere, and in this sense the surface Sy might be called the limit of stationarity.
+
+The character of the motion of a particle in the ergosphere is essentially different from
+
+t Mathematically, this situation manifests itself in the violation of the causality principle (mentioned
+above) when we extend the Kerr metric into the interior of Sy...

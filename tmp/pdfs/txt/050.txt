@@ -1,0 +1,54 @@
+38 RELATIVISTIC MECHANICS § 13
+Let x be the angle of scattering in the C-system—the angle through wiich the momenta
+Pio and pyo are rotated by the collision. This quantity completely determines the scattering
+process in the C-system, and therefore also in any other reference system. It is also con-
+venient in describing the collision in the L-system and serves as the single parameter which
+remains undetermined after the conservation of momentum and energy are applied.
+
+We express the final energies of the two particles in the L-system in terms of this para-
+meter. To do this we return to (13.2), but this time write out the product p,;p/i in the C-
+system:
+
+PuiP = © 0€10—Pr0 ‘Pio = &t0— Po COS X = Po(1—cos x)+mj
+(in the C-system the energies of the particles do not change in the collision: &49 = & 9).
+We write out the other two products in the L-system, i.e. we use (13.4). As a result we get:
+€,,—&, = —(p2/m,)(1—cos x). We must still express p2 in terms of quantities referring to
+the L-system. This is easily done by equating the values of the invariant p,;p; in the L- and
+C-systems:
+€10F20—Pio P20 = 61 M2,
+or
+V (po + mi)(po +m) = &, mz — po.
+Solving the equation for p2, we get:
+2 m6} ~ mi) 3
+Po m?+m3+2m,6; (13.10)
+Thus, we finally have:
+m,(6{ —m')
+6, = é,- =F (I-60 x). 13.11
+' 1 m?+m24+2m.6, ( i) ( )
+The energy of the second particle is obtained from the conservation law: 6, +m, =6,+6&}.
+Therefore
+m2(6? —m?)
+é,= = (1-008 x). 13.12
+? mat Py mit lm,e, (1—cos x) ( )
+
+The second terms in these formulas represent the energy lost by the first particle and trans-
+
+ferred to the second particle. The maximum energy transfer occurs for x = 7, and is equal to
+2m(8j—m}) ‘
+
+64 max — M2 = 6-64 min = 13.13
+
+2 max — 2 1 1 min m2 4+m2+2m6, ( )
+
+The ratio of the minimum kinetic energy of the incident particle after collision to its
+
+initial energy is:
+€ 1 min— M1 = rts =a)" . (13.14)
+é,;-—m, mi +mz+2m,é,
+In the limiting case of low velocities (when & + m+mv7/2), this relation tends to a constant
+limit, equal to
+m,+m,/ °
+In the opposite limit of large energies &,, relation (13.14) tends to zero; the quantity 2 min
+tends to a constant limit. This limit is
+= m?+m}
+lmin — 2m, .

@@ -1,0 +1,62 @@
+§ 113 THE OPEN ISOTROPIC MODEL 367
+
+For material in the form of dust, we find:t
+
+a,.
+a =a,(cosh n—1), t= c (sinh n—n), (113.6)
+3c?
+3
+
+a” = — Ap. 113.7
+L 4nk 7° ( )
+The formulas (113.6) determine the function a(r) in parametric form. In contrast to the
+closed model, here the radius of curvature changes monotonically, increasing from zero
+at ¢ = 0(» = 0) to infinity for s+ 00 (y+ 00 ). Correspondingly, the matter density decreases
+monotonically from an infinite value when ¢ = 0 (when 7<1, the monotonic decrease
+
+is given by the same approximate formula (112.12) as in the closed model).
+
+For large densities the solution (113.6-7) is not applicable, and we must again go to the
+case p = e/3. We again get the relation
+
+3c4a?
+4 1
+£ a” =const = —~-— 113.8
+Birk’ ( )
+and find for the function a(r):
+. a,
+a =a, sinhn, t = — (cosh y—-1)
+c
+or, when n <1,
+a= 2a, ct (113.9)
+[with the earlier formula (112.15) for e(t)]. Thus in the open model, also, the metric has a
+singularity (but only one, in contrast to the closed model).
+
+Finally, in the limiting case of the solutions under consideration, corresponding to an
+infinite radius of curvature of the space, we have a model with a flat (euclidean) space. The
+interval ds? in the corresponding space-time can be written in the form
+
+ds? = c? dt? —b*(t)(dx? +dy? +dz’) (113.10)
+(for the space coordinates we have chosen the “cartesian” coordinates x, y, z). The time-
+dependent factor in the element of spatial distance does not change the euclidean nature of
+the space metric, since for a given t this factor is a constant, and can be made unity by a simple
+coordinate transformation. A calculation similar to those in the previous paragraph leads to
+
++ We note that, by the transformation
+
+r= Ae" sinh x, ct = Ae" cosh x,
+Aet=Vert—r?, tanhy=-,
+ct
+the expression (113.2) is reduced to the “‘conformal-galilean” form
+ds? = f(r, t)[c? dr? —dr? —r2(d8? + sin? @ d?)).
+Specifically, in the case of (113.6), setting A equal to ao/2,
+ao ‘ .
+ds? = ( 1— —2— | [c? de? —dr?—r (a0? + sin? 6 d9?
+s?. ( Waza)! Ir? — r( i ¢")]
+
+(V. A. Fock, 1955). For large values of Vc?72—r? (which correspond to 7 >> 1), this metric tends toward a
+galilean form, as was to be expected since the radius of curvature tends toward infinity. a
+
+In the coordinates r, 6, ¢, 7, the matter is not at rest and its distribution is not uniform; the distribution
+and motion of the matter turns out to be centrally symmetric about any point of space chosen as the origin
+of coordinates r, 0, ¢.

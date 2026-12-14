@@ -1,0 +1,46 @@
+60 CHARGES IN ELECTROMAGNETIC FIELDS § 23
+The case where the particle also has a longitudinal velocity v,( along n) reduces to the previous case
+if we go over to a reference frame which is rotating about the instantaneous center of curvature of
+the force line (which is the trajectory of the guiding center) with angular velocity v1/p. In this
+reference system the particle has no longitudinal velocity, but there is an additional transverse force,
+the centrifugal force mv?/p. Thus the total transverse force is
+m v3
+f,=v—(vi+—]}.
+This force is equivalent to a constant electric field of strength f,/e. According to (22.4) it
+causes a drift of the guiding center of the orbit with a velocity
+2
+va= = (% + P) vxm
+@p 2
+The sign of this velocity depends on the sign of the charge.
+§ 23 The electromagnetic field tensor
+In § 17, we derived the equation of motion of a charge in a field, starting from the
+Lagrangian (16.4) written in three-dimensional form. We now derive the same equation
+directly from the action (16.1) written in four-dimensional notation.
+The principle of least action states
+b
+e Pa
+6s=5 [ (-meds—£ A,ds') =o. (23.1)
+c
+a
+Noting that ds = Vdx; dx’, we find (the limits of integration a and b are omitted for brevity):
+dx,ddx' e . @ .
+6S = — | (me ——_ + - A;ddx'+ - bids") =0.
+ds c c
+We integrate the first two terms in the integrand by parts. Also, in the first term we set
+dx;/ds = u;, where u; are the components of the four-velocity. Then
+: e F e ; e ;
+| (me du; 6x'+ : 5x! dA;— 704i ax') — [ (meus , A) ox =0. (23.2)
+The second term in this equation is zero, since the integral is varied with fixed coordinate
+values at the limits. Furthermore:
+OA; . OA; ,
+5A; = 33 Ox", dA; = 4 4x,
+and therefore
+. @0A;.; e0A; ,,
+i} (med, dx! + - — 5x! dx*-—- — dx'dx*) = 0.
+c Ox c Ox
+In the first term we write du; = (du,/ds)ds, in the second and third, dx! = u/ds. In addition,
+in the third term we interchange the indices i and k (this changes nothing since the indices i
+and k are summed over). Then
+du; e é OA\ ,
+me—~—-b aa era dx'ds = 0.
+| ds_ c\éx' Ba

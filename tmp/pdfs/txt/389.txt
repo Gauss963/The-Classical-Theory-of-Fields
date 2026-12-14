@@ -1,0 +1,54 @@
+§ 115 GRAVITATIONAL STABILITY OF AN ISOTROPIC UNIVERSE 377
+dimensional P? are zero. The variations 5P# are calculated from formulas (108.3-4): it is
+obvious that dP! is expressed in terms of the 5y,, just as the four-tensor 6R,, is expressed
+in terms of the 6g,,, all tensor operations being done in the three-dimensional space with the
+metric (115.1); because this metric is euclidean, all the covariant differentiations reduce
+to simple differentiations with respect to the coordinates x* (for the contravariant deriva-
+tives we must still divide by a”). Taking all this into account (and changing from derivatives
+with respect to 7 to derivatives with respect to 7), we get, after some simple calculations:
+1 1, @ .,, a .,
+BRe = — 573 (ht hig 2 hess Wh) — 5 ha” — aa ha’ — 573 58,
+1 a’
+bRR=—-— h"- Gh,
+° 2a? 2a3
+1
+OR = Fai (h'*— he)’, (115.5)
+(h = h). Here both the upper and lower indices following the comma denote simple
+differentiations with respect to the x* (we continue to write indices above and below only to
+retain uniformity of the notation).
+
+We obtain the final equations for the perturbations A? by substituting in (115.4) the
+components 67;, expressed in terms of the dR} according to (115.2). For these equations
+it is convenient to choose the equations obtained from (115.4) for «#B, and those obtained
+by contracting on x, B. They are:
+
+2a’
+(heyy + hy d= hyo — hes) + he’ + — hg =0, a # B,
+1 dp a’ dp
+~ (ho y— he?) (143 —) +h"+h' —(243—)=0. 115.6
+5 ans (14 z)+ + = (2+ -) ( )
+
+The perturbations of the density and matter velocity can be determined from the known
+
+h® using formulas (115.2-3). Thus we have for the relative change of the density:
+de ct* 1 c* 2a’
+— = — _(6R§— = 6R) = ——], (he t—h t+ — hh’). .
+é aa o- 2 lénkea? \"™e— et (115.7)
+
+Among the solutions of equations (115.6) there are some that can be eliminated by a simple
+transformation of the reference system (without destroying the condition of synchronism),
+and so do not represent a real physical change of the metric. The form of such solutions can
+be established by using formulas (1) and (2) in problem 3 of § 97. Substituting the unper-
+turbed values y,g = 476.4, we get from them the following expressions for fictitious perturba-
+tions of the metric:
+
+dn a’
+n= fast [T+ S foie tel HS". (115.8)
+where the fo, f, are arbitrary (small) functions of the coordinates x, y, z.
+
+Since the metric in the small regions of space we are considering is assumed to be euclidean,
+an arbitrary perturbation in such a region can be expanded in plane waves. Using x, y, z for
+cartesian coordinates measured in units of a, we can write the periodic space factor for the
+plane waves in the form e®", where n is a dimensionless vector, which represents the wave
+vector measured in units of 1/a (the wave vector is k = n/a). If we have a perturbation over
+a portion of space of dimensions ~/, the expansion will involve waves of length

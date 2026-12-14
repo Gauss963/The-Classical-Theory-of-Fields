@@ -1,0 +1,52 @@
+314 THE FIELD OF GRAVITATING BODIES § 102
+(101.4), or, in differential form:
+| dr |
+ee ee 62—U? _ 2) 1
+ray redr ~ & a7 UO) )
+where
+. M? w2
+U(r) = me? {(1-- (1 + Cn
+r mcr?
+(m is the mass of the particle, r, = 2km’:c? is the gravitational radius of the central body with
+mass m’). The function U(r) plays the role of an ‘‘effective potential energy™ in the sense that the
+condition &9:- U(r) determines the admissible range of the motion (in analogy to nonrelativistic
+theory). Figure 21 shows curves of U(/) for various values of the angular momentum M of the
+particle.
+U(N/mc?
+\
+|
+I
+|
+1 a! 't
+AM = 2merg
+| \
+0943 Hi “7m - Bmcerg
+I
+I
+| MO
+\
+|
+Fic. 21.
+
+The radii of curvature of the orbits and the corresponding values of 6) and M are determined
+by the extrema of the function U(r), where the minima correspond to stable, and the maxima to
+unstable orbits. Simultaneous solution of the equations U(r) = &o, U(r) = 0 gives:
+
+r _  M ie | a
+r, 7 mcr? | M? \
+&o = Mc J2( -*),
+rr, r
+where the upper sign refers to stable, and the lower to unstable orbits. The stable orbit closest to
+the center has the parameters
+= 3r,,M = V3 & = [8 me?
+r = 3r,, = mer,, @o = g me :
+The minimum radius for an unstable orbit is 3r,/2 and is reached in the limit M-~>0, Eo ro.
+Figure 22 shows the dependence of rir, on M/mcr,; the upper branch gives the radius for stable,
+and the lower for unstable orbits.T
+
+2. For motion in this same field determine the cross-section for gravitational capture of (a) non-
+relativistic, (b) ultrarelativistic, particles coming from infinity (Ya. B. Zel'dovich and I. D. Novikov,
+1964).
+
++ For comparison we recall that in a Newtonian field circular orbits would be possible (and stable) at
+any distance from the center (the radius being related to the angular momentum by the formular = M?/km’m?.

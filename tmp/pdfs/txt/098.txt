@@ -1,0 +1,52 @@
+86 THE ELECTROMAGNETIC FIELD EQUATIONS § 35
+in (34.4), where E, and H, are the fields produced by the a’th particle. Similarly in (34.3)
+we should make the replacementt
+FE? +H
+[rear [rsav 4S EBay
+7 84
+§ 35. The energy-momentum tensor for macroscopic bodies
+
+In addition to the energy-momentum tensor for a system of point particles (33.5), we shall
+also need the expression for this tensor for macroscopic bodies which are treated as being
+continuous.
+
+The flux of momentum through the element df of the surface of the body is just the force
+acting on this surface element. Therefore —o,. dfs is the «-component of the force acting
+on the element. Now we introduce a reference system in which a given element of volume
+of the body is at rest. In such a reference system, Pascal’s law is valid, that is, the pressure p
+applied to a given portion of the body is transmitted equally in all directions and is every-
+where perpendicular to the surface on which it acts.{ Therefore we can write Oj, df, =
+—pdf,, so that the stress tensor is 6,, = —p6,,. As for the components 7”, which represent
+the momentum density, they are equal to zero for the given volume element in the reference
+system we are using. The component 7™ is as always the energy density of the body, which
+we denote by ¢€; ¢/c? is then the mass density of the body, i.e. the mass per unit volume.
+We emphasize that we are talking here about the unit “proper” volume, that is, the volume
+in the reference system in which the given portion of the body is at rest.
+
+Thus, in the reference system under consideration, the energy-momentum tensor (for the
+given portion of the body) has the form:
+
+e 0 0 0
+. 0 pod oO
+TK = 35.1
+00 po0 (35.1)
+000 p
+
+Now it is easy to find the expression for the energy-momentum tensor in an arbitrary
+reference system. To do this we introduce the four-velocity u! for the macroscopic motion
+of an element of volume of the body. In the rest frame of the particular element, u' = (1, 0).
+The expression for 7‘* must be chosen so that in this reference system it takes on the form
+(35.1). It is easy to verify that this is
+
+T* = (p+eulu*— pg", (35.2)
+or, for the mixed components,
+Tt = (p+e)u;u* — pot
+This expression gives the energy-momentum tensor for a macroscopic body. The
+EF? Ww 2
+
+tNote that without this change the expression -[r: Wve { fot te dV +5 is essentially
+positive and cannot vanish. 8x a /1—v;3/c?
+
+$ Strictly speaking, Pascal’s law is valid only for liquids and gases. However, for solid bodies the maximum
+possible difference in the stress in different directions is negligible in comparison with the stresses which can play
+a role in the theory of relativity, so that its consideration is of no interest.

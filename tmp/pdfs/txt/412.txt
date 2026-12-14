@@ -1,0 +1,60 @@
+400 INDEX
+Electric field intensity 47 Geodesic line 245
+Electromagnetic field tensor 60 Geometrical optics 130
+Electromagnetic waves 109 Gravitational collapse 309, 316
+Electromotive force 67 Gravitational constant 268
+Electrostatic energy 90 Gravitational field 226, 276
+Electrostatic field 89 centrally symmetric 299
+Element of spatial distance 234 Gravitational mass 334
+Elementary particles 26, 43 Gravitational potential 227
+Elliptical polarization 116 Gravitational radius 301
+Energy 26 . Gravitational stability 376
+density 75 Gravitational waves 345
+flux 75 Group of motions 381
+Energy-momentum pseudotensor 280 Guiding center 55, 59
+Energy-momentum tensor 77, 80, 270
+for macroscopic bodies 98
+Equation of continuity 71 Hamiltonian 26
+Era 363 Hamilton-Jacobi equation 28, 46, 94, 113, 131,
+Euler constant 186 308
+Event horizon 312 Hankel function 150
+Events 3 Heaviside system 69
+Homocentric bundle 137
+Homogeneous space 381
+Fermat’s principle 133, 253 Hubble constant 372
+Field Huygens’ principle 147
+constant 50 Hypersurface 19, 73
+Lorentz transformation of 62
+quasiuniform 54
+uniform electric 52 Impact parameter 96
+uniform magnetic 53 Incoherent scattering 221
+Flat space-time 228 Incoherent waves 123
+Flux 66 Inertial mass 334
+Focus 134 Inertial system 1
+Four-acceleration 22 Interval 3
+Four-dimensional geometry 4 Invariants of a field 63
+Four-force 28 Isotropic coordinates 304
+Four-gradient 19 Isotropic space 358
+Four-momentum 27
+Four-potential 45
+Four-scalar 15 Jacobi identity 384
+Four-vector 14
+Four-velocity 21
+Fourier resolution 120, 125, 126 Kasner solution 388
+Frame vector 356 Kerr metric 323
+Fraunhofer diffraction 154 Killing equations 271
+Frequency 115 Killing vector 383
+Fresnel diffraction 151, 155
+integrals 153
+Friedmann solution 359 Laboratory system 31
+Lagrangian 24, 69
+density 77
+Galilean system 229 to fourth order 237
+Galileo transformation 9 to second order 166
+Gamma function 186 Laplace equation 89
+Gauge invariance 49 Larmor precession 108
+Gauss’ theorem 20 Larmor theorem 106
+Gaussian curvature 264 Legendre polynomials 99
+Gaussian system of units 69 Lens 138
+General cosmological solution 394 Lie group 383
+Generalized momentum 45 Lienard—Wiechert potentials 161, 172, 180

@@ -1,0 +1,47 @@
+184 RADIATION OF ELECTROMAGNETIC WAVES § 70
+we usc the formula
+1 /2\'3 ay?3 >
+J,(né) = —= | - co) I) (=<) (70.9)
+Jn n 2
+n>, l-e <1,
+where ® is the Airy function defined on p. 149.+
+Substituting in (70.8) gives:
+I 64-2" wet ( é2\" (1-27)? a *)) +
+= a —e*)b? | (— —é
+" 32 c3a? \my omg 2
+2 2/3 > n 2/3
++ (“) o’* (5) ad -)]|. (70.10)
+n 2
+This result can also be expressed in terms of the MacDonald function K,:
+64 n°E4/e, e,\ n n
+1,=(1-eP —5— (+ - =} (Ki) 5 (1 - ?)P? | + K3n] (1 — 0???
+(1 09) So aa8 (ns me) PRE gl 2? | + Ko] gd = 27)
+(the necessary formulas are given in the footnote on p. 202).
+Next, we consider the collision of two attracting charged particles. Their relative motion is
+described as the motion of a particle with mass y in the hyperbola
+2
+a(e*—1
+L+ecos¢ ="! ——) (70.11)
+r
+where
+a 2EM
+a=-—, e=,/1+— 70.12
+2€ ya? ( )
+(now & > 0). The time dependence of r is given by the parametric equations
+r= a(ecosh €—1), t=, /— (esinh €—§), (70.13)
+a
+where the parameter € runs through values from — 00 to +00. For the coordinates x, ),we
+have
+x=a(e—coshé), y=ave?—I sinhé. (70.14)
+t+ For n>1, the main contributions to the integral
+1 r .
+J, (ne) = = f cos [n(E—c sin €)] dé
+:
+come from small values of & (for larger values of €, the integrand oscillates rapidly). In accordance with this,
+we expand the argument of the cosine in powers of €:
+=! feos fn (Lee en 2) ae:
+J, (ne) =f cos [»( z €+ =) | dt;
+0
+because of the rapid convergence of the integral, the upper limit has been replaced by oc; the term in &
+must be kept because the first order term contains the small coefficient 1 —¢ ~ (1 —c?)/2. The integral above
+is reduced to the form (70.9) by an obvious substitution.

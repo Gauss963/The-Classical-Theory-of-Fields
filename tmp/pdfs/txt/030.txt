@@ -1,0 +1,58 @@
+18 THE PRINCIPLE OF RELATIVITY § 6
+
+In this connection we note some analogous properties of three-dimensional vectors and
+tensors. The completely antisymmetric unit pseudotensor of rank 3 is the set of quantities
+4g, Which change sign under any transposition of a pair of indices. The only nonvanishing
+components of e,,, are those with three different indices. We set e,,. = 1; the others are 1
+or —1, depending on whether the sequence «a, £, y can be brought to the order x, y, z by an
+even or an odd number of transpositions.f
+
+The products e,»,¢;,, form a true three-dimensional tensor of rank 6, and are therefore
+expressible as combinations of products of components of the unit three-tensor 6,.t
+
+Under a reflection of the coordinate system, i.e. under a change in sign of all the co-
+ordinates, the components of an ordinary vector also change sign. Such vectors are said to
+be polar. The components of a vector that can be written as the cross product of two polar
+vectors do not change sign under inversion. Such vectors are said to be axial. The scalar
+product of a polar and an axial vector is not a true scalar, but rather a pseudoscalar: it
+changes sign under a coordinate inversion. An axial vector is a pseudovector, dual to some
+antisymmetric tensor. Thus, if C = Ax B, then
+
+C, = 4€ag,Cp,, Where C,, = A,B,—A,Bg.
+
+Now consider four-tensors. The space components (i, k, = 1, 2, 3) of the antisymmetric
+tensor A form a three-dimensional antisymmetric tensor with respect to purely spatial
+transformations; according to our statement its components can be expressed in terms of
+the components of a three-dimensional axial vector. With respect to these same trans-
+formations the components A°!, A°?, A°? form a three-dimensional polar vector. Thus the
+components of an antisymmetric four-tensor can be written as a matrix:
+
+O Px Py Ps
+iky _ | Px 0 —a, ay
+(A*) -p, a, 0 -a,)’ (6.10)
+-P, —4, a, 0
+where, with respect to spatial transformations, p and a are polar and axial vectors, re-
+spectively. In enumerating the components of an antisymmetric four-tensor, we shall write
+them in the form
+A™ = (p,a);
+then the covariant components of the same tensor are
+Axx = (—p, a).
+
+Finally we consider certain differential and integral operations of four-dimensional tensor
+analysis.
+
++ The fact that the components of the four-tensor e'" are unchanged under rotations of the four-
+dimensional coordinate system, and that the components of the three-tensor easy are unchanged by rotations
+of the space axes are special cases of a general rule: any completely antisymmetric tensor of rank equal to
+the number of dimensions of the space in which it is defined is invariant under rotations of the coordinate
+system in the space.
+
+t For reference, we give the appropriate formulas:
+
+Oar Say Sav
+CapyCruy = be Oeu a
+Ova Ow Ow
+Contracting this tensor on one, two and three pairs of indices, we get:
+CapyCauy = Oar Osu — Sau Opa
+Capy Cay = 20aa,
+apy Capy = 6.

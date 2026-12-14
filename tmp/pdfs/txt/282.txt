@@ -1,0 +1,52 @@
+270 THE GRAVITATIONAL FIELD EQUATIONS § 94
+can assert only that we can impose auxiliary conditions on the g;,, such that when they are
+fulfilled the action has a minimum with respect to variations of the gj,.t
+
+Keeping these remarks in mind, we now show that the gravitational constant must be
+positive. As the four auxiliary conditions mentioned, we use the vanishing of the three
+components go,, and the constancy of the determinant |g,,| made up from the components
+of Gap:
+
+Jor =9, —|gag| = const;
+from the last of these conditions we have
+gi? O98 o 1, |=0
+woos ax® Ax 1798
+We are here interested in those terms in the integrand of the expression for the action which
+contain derivatives of g, with respect to x° (cf. p. 68). A simple calculation using (93.3)
+shows that these terms in G are
+_! g%8g?%q°° ©9ay 995
+4 Ox® Ax?"
+It is easy to see that this quantity is essentially negative. Namely, choosing a spatial system
+of coordinates which is cartesian at a given point at a given moment of time (so that
+Jap = 9°° = —5,5), we obtain:
+_ } 400 (3 ;
+4 éx° } ?
+and, since g°° = 1/goo > 0, the sign of the quantity is obvious.
+
+By a sufficiently rapid change of the components g,, with the time x° (within the time
+interval between the limits of integration of x°) the quantity G can consequently be made
+as large as one likes. If the constant k were negative, the action would then decrease without
+limit (taking on negative values of arbitrarily large absolute magnitude), that is, there could
+be no minimum.
+
+§ 94. The energy-momentum tensor
+
+In § 32 the general rulé was given for calculating the energy-momentum tensor of any
+physical system whose action is given in the form of an integral (32.1) over four-space. In
+curvilinear coordinates this integral must be written in the form
+
+1
+s=1 | aV=aan (94.1)
+c
+(in galilean coordinates g = —1, and S goes over into { A dV dt). The integration extends
+over all the three-dimensional space and over the time between two given moments, i.e., over
+the infinite region of four-space contained between two hypersurfaces.
+
+As already discussed in § 32, the energy-momentum tensor, calculated from the formula
+(32.5), is generally not symmetric, as it should be. In order to symmetrize it, we had to add
+
++ We must emphasize, however, that everything we have said has no effect on the derivation of the field
+equations from the principle of least action (§ 95). These equations are already obtained as a result of the
+requirement that the action be an extremum (i.e., vanishing of the first derivative), and not necessarily a
+
+minimum. Therefore in deriving them we can vary all of the gu, independently.

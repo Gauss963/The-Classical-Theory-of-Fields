@@ -1,0 +1,57 @@
+§ 109 STRONG GRAVITATIONAL WAVES 351
+It then follows that g,. g°= 0, or g° = 0, i.e. g° = const. We can, therefore, by a transforma-
+tion x*+g*x'—x’, bring the metric to the form
+
+ds? = 2dx!' dn+ga(n)dx*dx°. (109.6)
+
+The determinant —g of this metric tensor coincides with the determinant |g,,|, while
+
+the only nonzero Christoffel symbols are the following:
+
+Tho = ins Cay = — 4K ap.
+where we have introduced the two-dimensional tensor ky = gay. Ko = g'k,,. Of all the
+components of the Ricci tensor, the only one that does not vanish identically is Rog, so that
+we have the equation
+
+Roo = —$Ka—4KaK, = 0. (109.7)
+
+Thus, the three functions g,,(), 923(n), g33(n) must satisfy just one equation. Therefore
+two of them can be chosen arbitrarily. It is convenient to write (109.7) in another form
+writing the g,, in the form
+
+Jar = —X7 Vans |Ya| =1. (109.8)
+Then the determinant —g = |g,,| = x*, and substitution in (109.7) gives, after simple
+transformations,
+
+Xt Hac” Mioay™)x = 0 (109.9)
+(y® is the two-dimensional tensor reciprocal to y,,). If we assign arbitrary functions y,,(7)
+(related to one another through the relation |y,,| = 1) these equations determine the
+function x(n).
+
+We thus arrive at a solution containing two arbitrary functions. It is easy to see that it is
+a generalization of the case considered in § 107 of a weak plane gravitational wave pro-
+pagating in one direction.t The latter is obtained if we make the transformation
+
+t+x \ t-x
+=—, X = -=
+7" R V2
+and set y,, = 6.,+/,,(n) (where the A,, are small quantities, subject to the condition
+hy, +h33 = 0) and y = |; a constant value of y satisfies (109.9) if we neglect small second-
+order terms.
+
+Suppose that a weak gravitational wave of finite extent (a “wave packet”) is passing
+some point x. At the beginning of the passage we have h,, = 0, y = 1; at the end of the
+passage we again have A,, = 0, 87/0? = 0, but the inclusion of second order terms in
+(109.9) leads to the appearance of a nonzero negative value of dy/dt:
+
+1 ( /dhy\?
+ay/at~ ~—|( —*) dt<0
+xl 8 {( ot )
+(the integral is taken over the time of passage of the wave). Thus, after the wave has passed,
+x = 1—const-t, and after a finite time interval, y changes its sign. But vanishing of y means
+vanishing of the metric determinant g, i.e. a singularity in the metric. This singularity,
+however, is not physical in character; it is related only to the unsatisfactory nature of the
+
+t Asolution of similar character in a larger number of variables is given in I. Robinson and A. Trautman,
+
+Phys. Rev. Lett. 4, 431 (1960); Proc. Roy. Soc. A 265, 463 (1962).

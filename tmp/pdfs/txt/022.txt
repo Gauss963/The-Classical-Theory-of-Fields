@@ -1,0 +1,58 @@
+10 THE PRINCIPLE OF RELATIVITY § 4
+formation must be expressible mathematically as a rotation of the four-dimensional
+x, y, Z, ct, coordinate system.
+
+Every rotation in the four-dimensional space can be resolved into six rotations, in the
+planes xy’, zy, xz, tx, ty, tz (just as every rotation in ordinary space can be resolved into three
+rotations in the planes xy, zy, and xz). The first three of these rotations transform only the
+space coordinates; they correspond to the usual space rotations.
+
+Let us consider a rotation in the fx plane; under this, the y and z coordinates do not
+change. In particular, this transformation must leave unchanged the difference (ct)? —x?,
+the square of the “distance” of the point (cf, x) from the origin. The relation between the
+old and the new coordinates is given in most general form by the formulas:
+
+x =x’ cosh W+ct’ sinh y, ct = x’ sinh ¥+ct’ cosh y, (4.2)
+where y is the “angle of rotation”; a simple check shows that in fact c?t? —x? = c?t’?—x’?.
+Formula (4.2) differs from the usual formulas for transformation under rotation of the co-
+ordinate axes in having hyperbolic functions in place of trigonometric functions. This is the
+difference between pseudo-euclidean and euclidean geometry.
+
+We try to find the formula of transformation from an inertial reference frame K to a
+system K’ moving relative to K with velocity V along the x axis. In this case clearly only the
+coordinate x and the time ¢ are subject to change. Therefore this transformation must have
+the form (4.2). Now it remains only to determine the angle W, which can depend only on the
+relative velocity V.t
+
+Let us consider the motion, in the K system, of the origin of the K’ system. Then x’ = 0
+and formulas (4.2) take the form:
+
+x =cf’ sinh y, ct = ct’ cosh y,
+or dividing one by the other,
+x
+— =tanh yp.
+ct
+But x/t is clearly the velocity V of the K’ system relative to K. So
+V
+tanh y =-.
+v c
+From this
+14
+inh y = c hy 1
+sinh p = jie cosh y = Jin
+1--— 1-+>
+c? c?
+Substituting in (4.2), we find:
+U+ Ve
+’ ’ zx
+x'+Vt , , c?
+x= ———,» y=), zZ=2Z, t= ———.. (4.3)
+J : J Z
+1-—+ 1-+
+a oe
+This is the required transformation formula. It is called the Lorentz transformation, and is of
+fundamental importance for what follows.
+
+t Note that to avoid confusion we shall always use V to signify the constant relative velocity of two
+
+inertial systems, and v for the velocity of a moving particle, not necessarily constant.

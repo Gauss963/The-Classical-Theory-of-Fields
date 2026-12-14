@@ -1,0 +1,55 @@
+44 CHARGES IN ELECTROMAGNETIC FIELDS § 16
+occur. Therefore the total length of the radius as measured by the observer at rest, being the
+sum of its segments, will be the same as when the disk was at rest. On the other hand, the
+length of each element of the circumference of the disk, passing by the observer at rest at a
+given moment, undergoes a Lorentz contraction, so that the length of the whole circum-
+ference (measured by the observer at rest as the sum of the lengths of its various segments)
+turns out to be smaller than the length of the circumference of the disk at rest. Thus we
+arrive at the result that due to the rotation of the disk, the ratio of circumference to radius
+(as measured by an observer at rest) must change, and not remain equal to 27. The absurdity
+of this result shows that actually the disk cannot be rigid, and that in rotation it must
+necessarily undergo some complex deformation depending on the elastic properties of the
+material of the disk.
+
+The impossibility of the existence of rigid bodies can be demonstrated in another way.
+Suppose some solid body is set in motion by an external force acting at one of its points. If
+the body were rigid, all of its points would have to be set in motion at the same time as the
+point to which the force is applied; if this were not so the body would be deformed. How-
+ever, the theory of relativity makes this impossible, since the force at the particular point is
+transmitted to the others with a finite velocity, so that all the points cannot begin moving
+simultaneously. :
+
+From this discussion we can draw certain conclusions concerning the treatment of
+“elementary” particles, i.e., particles whose state we assume to be described completely by
+giving its three coordinates and the three components of its velocity as a whole. It is obvious
+that if an elementary particle had finite dimensions, i.e. if it were extended in space, it could
+not be deformable, since the concept of deformability is related to the possibility of in-
+dependent motion of individual parts of the body. But, as we have seen, the theory of
+relativity shows that it is impossible for absolutely rigid bodies to exist.
+
+Thus we come to the conclusion that in classical (non-quantum) relativistic mechanics,
+we cannot ascribe finite dimensions to particles which we regard as elementary. In other
+words, within the framework of classical theory elementary particles must be treated as
+points.
+
+§ 16. Four-potential of a field
+
+For a particle moving in a given electromagnetic field, the action is made up of two parts:
+the action (8.1) for the free particle, and a term describing the interaction of the particle with
+the field. The latter term must contain quantities characterizing the particle and quantities
+characterizing the field.
+
+It turns outt that the properties of a particle with respect to interaction with the electro-
+magnetic field are determined by a single parameter—the charge e of the particle, which can
+be either positive or negative (or equal to zero). The properties of the field are characterized
+
+ft Quantum mechanics makes a fundamental change in this situation, but here again relativity theory
+
+makes it extremely difficult to introduce anything other than point interactions.
+' $ The assertions which follow should be regarded as being, to a certain extent, the consequence of experi-
+mental data. The form of the action for a particle in an electromagnetic field cannot be fixed on the basis of
+general considerations alone (such as, for example, the requirement of relativistic invariance). The latter
+would permit the occurrence in formula (16.1) of terms of the form f 4 ds, where A is a scalar function.
+
+To avoid any misunderstanding, we repeat that we are considering classical (and not quantum) theory, and
+therefore do not include effects which are related to the spins of particles.

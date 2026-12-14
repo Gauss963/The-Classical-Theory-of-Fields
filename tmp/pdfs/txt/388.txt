@@ -1,0 +1,55 @@
+376 RELATIVISTIC COSMOLOGY § 115
+§ 115. Gravitational stability of an isotropic universe
+
+Let us consider the question of the behavior of small perturbations in the isotropic model,
+i.e. the question of its gravitational stability (E. M. Lifshitz, 1946). We shall restrict our
+treatment to perturbations over relatively small regions of space—regions whose linear
+dimensions are small compared to the radius a.f
+
+In every such region the spatial metric can be assumed to be euclidean in the first approxi-
+mation, i.e. the metric (111.8) or (111.12) is replaced by the metric
+
+dl? = a?(n)(dx? + dy? +. dz’), (115.1)
+where x, y, Z are cartesian coordinates, measured in units of the radius a. We again use the
+parameter 7 as time coordinate.
+
+Without loss of generality we shall again describe the perturbed field in the synchronous
+reference system, i.e. we impose on the variations 5g,, of the metric tensor the conditions
+5900 = 59oq = 0. Varying the identity g;,u‘u* = 1 under these conditions (and remembering
+that the unperturbed values of the components of the four-velocity of the matter are
+u° = 1/a, u* = 0),t we get ggg u°du° = 0,s0 that du° = 0. The perturbations du" are in general
+different from zero, so that the reference system is no longer co-moving.
+
+We denote the perturbations of the spatial metric tensor by hag = dy_g = —6gag. Then
+dy"? = —h**, where the raising of indices on fy, is done by using the unperturbed metric
+Yap:
+
+In the linear approximation, the small perturbations of the gravitational field satisfy the
+equations
+
+. 8xk
+dRi— 45, 5R = ~ 4 STi. (115.2)
+In the synchronous reference system the variations of the components of the energy-
+momentum tensor (94.9) are:
+6T' = —S5'dp, 5T3=a(p+ejou*, 573 =e. (115.3)
+Because of the smallness of 5e and dp, we can write dp = (dp/de)de, and we obtain the
+relations:
+f AP 0
+OTE = —d) — To. (115.4)
+dé
+
+Formulas for 5R* can be gotten by varying the expression (97.10). Since the unperturbed
+
+metric tensor yg = a Sag, the unperturbed values are
+24a 2a’ 2a’
+Xap = a Yap = a Yap> xe = a 5,
+where the dot denotes differentiation with respect to ct, and the prime with respect to y. The
+perturbations of x4, and x8 = x,,y” are:
+1 lop
+OxXap = hag = a hig, «EB = — hx, +P", = hb = ait
+where Af = y*?h,,. For the euclidean metric (115.1) the unperturbed values of the three-
+
++ A more detailed presentation of this question, including the investigation of perturbations over regions
+whose size is comparable to a, is given in Adv. in Physics 12, 208 (1963).
+
+¢ In this section we denote unperturbed values of quantities by letters without the auxiliary superscript “.

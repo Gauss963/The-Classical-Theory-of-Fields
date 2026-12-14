@@ -1,0 +1,58 @@
+§ 58 THE LIMITS OF GEOMETRICAL OPTICS 145
+We see that a wave is the more monochromatic (i.e. the smaller Aw) the larger Avs, i.e. the
+slower the variation of the amplitude at a given point in space.
+
+Relations similar to (58.1) are easily derived for the wave vector. Let Ax, Ay, Az be the
+orders of magnitude of distances along the X, Y, Z axes, in which the wave amplitude
+changes significantly. At a given time, the field of the wave as a function of the coordinates
+has the form
+
+E,(r)e**'',
+where ky is some average value of the wave vector. By a completely analogous derivation to
+that for (58.1) we can obtain the interval Ak of values contained in the expansion of the wave
+into a Fourier integral:
+Ak,Ax~1,  Ak,Ay~t, Ak, Az~ 1. (58.2)
+
+Let us consider, in particular, a wave which is radiated during a finite time interval. We
+denote by Ar the order of magnitude of this interval. The amplitude at a given point in space
+changes significantly during the time Af in the course of which the wave travels completely
+past the point. Because of the relations (58.1) we can now say that the ‘lack of mono-
+chromaticity” of such a wave, Ac», cannot be smaller than 1/Ar (it can of course be larger):
+
+|
+Ao s—. 58.
+* At (58.3)
+
+Similarly, if Ax, Ay, Az are the orders of magnitude of the extension of the wave in space,
+then for the spread in the values of components of the wave vector, entering in the resolution
+of the wave, we obtain
+
+l ] 1
+Ak, %—, Ak,e—, Ak, S—. 38.4
+xF Ax »™ Ay > Az 08-4)
+
+From these formulas it follows that if we have a beam of light of finite width, then the
+direction of propagation of the light in such a beam cannot be strictly constant. Taking the
+X axis along the (average) direction of light in the beam, we obtain
+
+| 2
+6,23 — ~-—, 58.5
+»F kAv Ay (38.5)
+where 0, is the order of magnitude of the deviation of the beam from its average direction in
+the X Y plane and 2 is the wavelength.
+
+On the other hand, the formula (58.5) answers the question of the limit of sharpness of
+optical image formation. A beam of light whose rays, according to geometrical optics, would
+all intersect in a point, actually gives an image not in the form of a point but in the form of a
+spot. For the width A of this spot, we obtain, according to (58.5),
+
+A 14 (58.6)
+
+k0 O° ‘
+
+where 0 is the opening angle of the beam. This formula can be applied not only to the image
+but also to the object. Namely, we can state that in observing a beam of light emerging
+from a luminous point, this point cannot be distinguished from a body of dimensions 7/0.
+In this way formula (58.6) determines the limiting resolring power of a microscope. The
+minimum value of A, which is reached for 0 ~ 1, is 4, in complete agreement with the fact
+that the limit of geometrical optics is determined by the wavelength of the light.

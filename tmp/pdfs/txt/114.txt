@@ -1,0 +1,56 @@
+102 CONSTANT ELECTROMAGNETIC FIELDS § 43
+Let us assume that there are two systems, each having total charge zero, and with dipole
+moments d, and d,, respectively. Their mutual distance is assumed to be large in comparison
+with their internal dimensions. Let us determine their potential energy of interaction, U. To
+do this we regard one of the systems as being in the field of the other. Then
+U = —d,-E,.
+where E, is the field of the first system. Substituting (40.8) for E,, we find:
+d, -d,)R? —3(d, -R)(d,-R
+y = dida)R?= 34s “RVG R) (42.7
+R
+where R is the vector separation between the two systems.
+For the case where one of the systems has a total charge different from zero (and equal
+to e), we obtain similarly
+d-R
+U=e Re (42.8)
+where R is the vector directed from the dipole to the charge.
+
+The next term in the expansion (42.1) is
+
+t ao
+QoL oe
+U 5 CXqXp bx, dx,
+
+Here, as in § 41, we omit the index numbering the charge; the value of the second
+derivative of the potential is taken at the origin; but the potential ¢ satisfies Laplace’s
+equation,
+
+a2 oe?
+ce = Sup Oo? _o,
+Ox; Cx, 0X4
+Therefore we can write
+1 67d ( 1
+U'?) =~ — = bygr?
+2 Bx,dx, © (22% 3 Ons"
+or, finally,
+Dip oo
+UO) = =F 70, 42.9
+6 0x, 0x, (42.9)
+
+The general term in the series (42.2) can be expressed in terms of the 2'-pole moments
+D‘) defined in the preceding section. To do this, we first expand the potential ¢(r) in
+spherical harmonics; the general form of this expansion is
+
+Sy | Yin(0 42.10)
+r= r —— AimYim(O, $), .
+G00) = YY AL ayy im Yin(O, 8) (
+where r, 0, ¢ are the spherical coordinates of a point and the a,,, are constants. Forming the
+sum (42.1) and using the definition (41.13), we obtain:
+I
+UMP = VY ap,Q”. (42.11)
+m=-l
+§ 43. Constant magnetic field
+
+Let us consider the magnetic field produced by charges which perform a finite motion, in
+which the particles are always within a finite region of space and the momenta also always
+remain finite. Such a motion has a “stationary” character, and it is of interest to consider

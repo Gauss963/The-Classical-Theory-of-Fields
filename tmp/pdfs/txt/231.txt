@@ -1,0 +1,54 @@
+§ 78 SCATTERING BY FREE CHARGES 219
+is
+1/e\? 5 -
+do ==(— +) (l+cos* ©) do, (78.7)
+2 \nic
+
+The occurrence of scattering leads, in particular, to the appearance of a certain force
+acting on the scattering particle. One can verify this by the following considerations. On the
+average, in unit time, the wave incident on the particle loses energy cWo, where W is the
+average energy density, and a is the total effective scattering cross-section. Since the momen-
+tum of the field is equal to its energy divided by the velocity of light, the incident wave loses
+momentum equal in magnitude to Vo. On the other hand, in a system of reference in which
+the charge carries out only small vibrations under the action of the force eE, and its velocity
+v is small, the total flux of momentum in the scattered wave is zero, to terms of higher order
+in v/c (in § 73 it was shown that in a reference system in which v = 0, radiation of momentum
+by the particle does not occur). Therefore all the momentum lost by the incident wave is
+“absorbed” by the scattering particle. The average force f acting on the particle is equal to
+the average momentum absorbed per unit time, i.e.
+
+f=oWn, (78.8)
+(Mp is a unit vector in the direction of propagation of the incident wave). We note that the
+average force appears as a second order quantity in the field of the incident wave, while the
+“instantaneous” force (the main part of which is eE) is of first order in the field.
+
+Formula (78.8) can also be obtained directly by averaging the damping force (75.10). The
+first term, proportional to E, goes to zero on averaging, as does the average of the main part
+of the force, eE. The second term gives
+
+2e* = 8n / e2 \? E2
+3mec 3 \ine*] 4n
+which, using (78.5), coincides with (78.8).
+PROBLEMS
+
+1. Determine the effective cross-section for scattering of an elliptically polarized wave by a free
+charge.
+
+Solution: The field of the wave has the form E = A cos (et !-«) ' Bsin (1-4 a), where A and B
+are mutually perpendicular vectors (see $ 48). By a derivation similar to the one in the text, we find
+_ (.e? \? (An)? | (By n?
+do == Ca) APB? do.
+
+2. Determine the effective cross-scction for scattering of a linearly polarized wave by a charge
+carrying out small vibrations under the influence of an elastic force (oscillator).
+Solution: The equation of motion of the charge in the incident field E = Eo cos (m1 ~ a) is
+f+oer= £ Eo cos (ct -+ a),
+m
+where (uo is the frequency of its free vibrations. For the forced vibrations, we then have
+r= eEo cos (cut -> @)
+mow)
+Calculating d from this, we find
+e? \? co* so
+=(—) —-—_—; 0
+da (=) ao sin? Odo
+(0 is the angle between E and n’).

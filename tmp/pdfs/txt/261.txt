@@ -1,0 +1,54 @@
+§ 88 THE CONSTANT GRAVITATIONAL FIELD 249
+
+Thus proper time elapses the more slowly the smaller the gravitational potential at a given
+point in space, i.e., the larger its absolute value (later, in § 96, it will be shown that the poten-
+tial ¢ is negative). If one of two identical clocks is placed in a gravitational field for some
+time, the clock which has been in the field will thereafter appear to be slow.
+
+As was already indicated above, in a static gravitational field the components go, of the
+metric tensor are zero. According to the results of § 84, this means that in such a field
+synchronization of clocks is possible over all space. We note also that the element of spatial
+distance in a static field is simply:
+
+dl? = —g,, dx* dx?. (88.3)
+
+In a stationary field the go, are different from zero and the synchronization of clocks
+over all space is impossible. Since the g,, do not depend on x°, formula (84.14) for the dif-
+ference between the values of world time for two simultaneous events occurring at different
+points in space can be written in the form
+
+a
+axo= — [ edt (88.4)
+Joo
+for any two points on the line along which the synchronization of clocks is carried out. In
+the synchronization of clocks along a closed contour, the difference in the value of the world
+time which would be recorded upon returning to the starting point is equal to the integral
+a
+Ax? = — f face (88.5)
+Joo
+taken along the closed contour.f
+
+Let us consider the propagation of a light ray in a constant gravitational field. We have
+seen in § 53 that the frequency of the light is the time derivative of the eikonal w (with
+opposite sign). The frequency expressed in terms of the world time x°/c is therefore
+Wy = —c(Gw/dx°). Since the eikonal equation (87.9) in a constant field does not contain x°
+explicitly, the frequency w, remains constant during the propagation of the light ray. The
+frequency measured in terms of the proper time is w = —(@w/0t); this frequency is different
+at different points of space.
+
+From the relation
+
+cw Gh Ox®) OW oe
+dt Ax° Ar Ax® G00.
+we have
+w= (88.6)
+V Goo
+In a weak gravitational field we obtain from this, approximately,
+O = Wo (: - 5) (88.7)
+a
+We see that the light frequency increases with increasing absolute value of the potential of
+the gravitational field, i.e. as we approach the bodies producing the field; conversely, as the
+light recedes from these bodies the frequency decreases. If a ray of light, emitted at a point
+t The integral (88.5) is identically zero if the sum goq dx?/go0 is an exact differential of some function of
+the space coordinates. However, such a case would simply mean that we are actually dealing with a static
+field, and that all the go, could be made equal to zero by a transformation of the form x°— x° + f(x‘).

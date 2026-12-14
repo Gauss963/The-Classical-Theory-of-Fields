@@ -1,0 +1,54 @@
+50 CHARGES IN ELECTROMAGNETIC FIELDS § 19
+
+In particular, we see that we can add an arbitrary constant vector to the vector potential,
+and an arbitrary constant to the scalar potential. This is also clear directly from the fact that
+the definitions of E and H contain only derivatives of A and ¢, and therefore the addition of
+constants to the latter does not affect the field intensities.
+
+Only those quantities have physical meaning which are invariant with respect to the trans-
+formation (18.3) of the potentials; in particular all equations must be invariant under this
+transformation. This invariance is called gauge invariance (in German, eichinvarianz).+
+
+This nonuniqueness of the potentials gives us the possibility of choosing them so that they
+fulfill one auxiliary condition chosen by us. We emphasize that we can set one condition,
+since we may choose the function fin (18.3) arbitrarily. In particular, it is always possible to
+choose the potentials so that the scalar potential ¢ is zero. If the vector potential is not zero,
+then it is not generally possible to make it zero, since the condition A = 0 represents three
+auxiliary conditions (for the three components of A).
+
+§ 19. Constant electromagnetic field
+
+By a constant electromagnetic field we mean a field which does not depend on the time.
+Clearly the potentials of a constant field can be chosen so that they are functions only of the
+coordinates and not of the time. A constant magnetic field is equal, as before, to H = curl A.
+A constant electric field is equal to
+
+E = —grad ¢. (19.1)
+Thus a constant electric field is determined only by the scalar potential and a constant
+magnetic field only by the vector potential.
+
+We saw in the preceding section that the potentials are not uniquely determined. However,
+it is easy to convince oneself that if we describe the constant electromagnetic field in terms of
+potentials which do not depend on the time, then we can add to the scalar potential, without
+changing the fields, only an arbitrary constant (not depending on cither the coordinates or
+the time). Usually ¢ is subjected to the additional requirement that it have a definite value
+at some particular point in space; most frequently ¢ is chosen to be zcro at infinity. Thus the
+arbitrary constant previously mentioned is determined, and the scalar potential of the con-
+stant field is thus determined uniquely.
+
+On the other hand, just as before, the vector potential is not uniquely determined even
+for the constant electromagnetic field; namely, we can add to it the gradient of an arbitrary
+function of the coordinates.
+
+We now determine the energy of a charge in a constant electromagnetic field. If the field
+is constant, then the Lagrangian for the charge also does not depend explicitly on the time.
+As we know, in this case the energy is conserved and coincides with the Hamiltonian.
+
+According to (16.6), we have
+
+Eé= ne - +e. (19.2)
+c
+
+t We emphasize that this is related to the assumed constancy of e in (18.2). Thus the gauge invariance of
+
+the equations of electrodynamics (see below) and the conservation of charge are closely related to one

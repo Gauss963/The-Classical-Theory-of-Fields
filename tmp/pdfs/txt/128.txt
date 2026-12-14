@@ -1,0 +1,50 @@
+116 ELECTROMAGNETIC WAVES § 48
+So long as we perform only linear operations, we can omit the sign Re for taking the real
+part, and operate with complex quantities as such.t Thus, substituting
+A= Apel ren
+in (47.3), we find the relation between the intensities and the vector potential of a plane
+monochromatic wave in the form
+E = ikA, H = ikxA. (48.6)
+We now treat in more detail the direction of the field of a monochromatic wave. To be
+specific, we shall talk of the electric field
+E= Re{E, ef F-}
+(everything stated below applies equally well, of course, to the magnetic field). The quantity
+E, is a certain complex vector. Its square E@ is (in general) a complex number. If the argument
+of this number is — 2a (i.e. E> = |E3|e~ 7%), the vector b defined by
+Ey = be7 (48.7)
+will have its square real, b? = |E,|?. With this definition, we write:
+E = Ref{ber-@t- 9}. (48.8)
+We write b in the form
+b =b, + ib,
+where b, and b, are real vectors. Since b? = bj —b3+2ib,:b, must be a real quantity,
+b, -b, =0, i.e. the vectors b, and b, are mutually perpendicular. We choose the direction
+of b, as the y axis (and the x axis along the direction of propagation of the wave). We then
+have from (48.8):
+E, = b, cos (wt—k-r+a), (48.9)
+E, = +b, sin (wt—k-r+a), ,
+where we use the plus (minus) sign if b, is along the positive (negative) z axis. From (48.9) it
+follows that
+E2 BE?
+Stoel. (48.10)
+bt 3
+
+Thus we see that, at each point in space, the electric field vector rotates in a plane perpen-
+dicular to the direction of propagation of the wave, while its endpoint describes the ellipse
+(48.10). Such a wave is said to be elliptically polarized. The rotation occurs in the direction
+of (opposite to) a right-hand screw rotating along the x axis, if we have the plus (minus) sign
+in (48.9).
+
+If b, = bp, the ellipse (48.10) reduces to a circle, i.e. the vector E rotates while remaining
+constant in magnitude. In this case we say that the wave is circularly polarized. The choice
+of the directions of the y and z axes is now obviously arbitrary. We note that in such a wave
+
+t If two quantities A(t) and B(r) are written in complex form
+
+A(t) = Aoe"™, B(t) = Boe" ™,
+then in forming their product we must first, of course, separate out the real part. But if, as it frequently
+happens, we are interested only in the time average of this product, it can be computed as
+4 Re {A-B*}.
+In fact, we have:
+Re A-Re B= }(A,e~ + Aj e™”)-(Bye- + BS e™”).
+When we average, the terms containing factors e+” vanish, so that we are left with
+Re A: Re B= !(AyB* + A*-By) = } Re(A-B¥*).

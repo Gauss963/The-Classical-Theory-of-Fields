@@ -1,0 +1,66 @@
+304 THE FIELD OF GRAVITATING BODIES § 100
+the ‘tplanes” which pass through the centre, their Gaussian curvature K<0; this means that.the
+sum of the angles of a small triangle in such a “plane” is less than 2 (however this does not refer
+to the triangles embracing the centre—the sum of the angles in such a triangle is greater than z).
+
+3. Determine the form of the surface of rotation on which the geometry would be the same as on
+a “plane” passing through the origin in a centrally symmetric gravitational field in vacuo.
+
+Solution: The geometry on the surface of rotation z= z(r) is determined (in cylindrical co-
+ordinates) by the element of length:
+
+dl? = dr?+ dz?+-r2dy? = dr*(1 4-22) + r2dg?.
+Comparing with the element of length (100.15) in the “plane @ = 2/2
+2
+dl? =rdge4 A
+1—r,/r
+we find
+r.\7}
+l427=(1-%) ;
+r
+from which ee
+z= 2V r(r—r,).
+
+For r = r, this function has a singularity—a branch point. The reason for this is that the spatial
+metric (100.15) in contrast to the space-time metric (100.14), actually has a singularity at r = ro.
+
+The general properties of the geometry on “planes” passing through the center, which were
+mentioned in the preceding problem, can also be found by considering the curvature in the pictorial
+model given here.
+
+4. Transform the interval (100.14) to such coordinates that its element of spatial distance has
+conformal—euclidean form, i.e. d/? is proportional to its euclidean expression.
+
+Solution: Setting
+
+={1 "9 ;
+r ( + i) p,
+we get from (100.14)
+r 2
+1-2
+4p ons rg \*_, 5 .
+ds? = [= ce dt? — (1 + i) (dp? + p? d0?4- p? sin? 0 dy?).
+g
+1+ 4p
+The coordinates p, 9, y are called isotropic spherical coordinates; instead of them we can also
+introduce isotropic cartesian coordinates x, y, z. In particular, at large distances (p > r,) we have
+approximately:
+ds? = (: - 2 c? dt? — (: + “) (dx? + dy? + dz).
+p Pp
+
+5. Find the equations for a centrally symmetric gravitational field in matter in the comoving
+reference system.
+
+Solution: We make use of the two possible transformations of the coordinates r, ¢ in the element
+of interval (100.1) in order to, first, make the coefficient a(r, 7) of dr dt vanish, and, second, to make
+the radial velocity of the matter vanish at each point (because of the central symmetry the other
+components are not present). After this is done, r and ¢ can still be subjected to an arbitrary trans-
+formation of the form r = r(r’) and ft = ¢(t’).
+
+We denote the radial coordinate and time selected in this way by R and rt, and the coefficients
+h, k, | by —e*, —e*, e”, respectively (where 4, » and » are functions of R and t.) We then have
+for the line element:
+
+ds? = c?e’dr* —e*dR? —e#(d6? +sin? 6 dp”). (1)
+In the comoving reference system the components of the energy-momentum tensor are:
+TR=e, T]=7}=T} = ~p.

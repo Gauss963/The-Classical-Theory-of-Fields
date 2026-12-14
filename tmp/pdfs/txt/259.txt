@@ -1,0 +1,42 @@
+§ 87 MOTION OF A PARTICLE IN A GRAVITATIONAL FIELD 247
+Comparing this with the expression S = —mc J ds, we see that in the limiting case under
+consideration
+2
+v
+ds = (c- —+ 7) dt.
+2c c¢
+Squaring and dropping terms which vanish for c > 00, we find
+ds? = (c? +2) dt? — dr’. (87.11)
+where we have used the fact that v dt = dr.
+Thus in the limiting case the component goo of the metric tensor is
+2
+doo = 1+ ae (87.12)
+As for the other components, from (87.11) it would follow that gag = 5a, You = 9.
+Actually, however, the corrections to them are, generally speaking, of the same order of
+magnitude as the corrections to goo (for more detail, see § 106). The impossibility of deter-
+mining these corrections by the method given above is related to the fact that the corrections
+to the g,g, though of the same order of magnitude as the correction to goo, would give rise
+to terms in the Lagrangian of a higher order of smallness (because in the expression for ds?
+the components g,, are not multiplied by c?, while this is the case for goo).
+PROBLEM
+Derive the equation of motion (87.3) from the principle of least action (87.1).
+Solution: We have:
+p
+6ds? = 2ds dds = 6( gy, dx' dx*) = dx' dx* st 6x! 4-2gix dx! ddx*.
+Therefore
+_ 1 dx! dx agin. , dx! dix*
+oS = me | OG a a ox tom as as {
+_ 1 dx'dx* ign. , 3d dx* wl oo.
+= me | {3 ds ds axt © — as \ 9 gs ) OPH
+(in integrating by parts, we use the fact that dx* = 0 at the limits). In the second term in the integral,
+we replace the index k by the index /. We then find, by equating to zero the coefficient of the arbitrary
+variation dx!:
+1. on «4d py gg Gtx du‘ a
+zu ox! ds (gual) = 5 wu ar 90% ult y= 0.
+Noting that the third term can be written as
+1 ‘ 89n , 29x
+au (3: + ax}
+and introducing the Christoffel symbols I;,, in accordance with (86.2), we have:
+du'
+Gu a +11, eu! u* = 0,
+Equation (87.3) is obtained from this by raising the index /.

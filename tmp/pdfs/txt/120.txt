@@ -1,0 +1,13 @@
+108 CONSTANT ELECTROMAGNETIC FIELDS § 45
+magnetic moment are proportional to one another, and we find by using formulas (44.5)
+and (45.4):
+
+dM
+
+— = -QxM. .
+
+a x (45.5)
+This equation states that the vector M (and with it the magnetic moment m™) rotates with
+angular velocity —Q around the direction of the field, while its absolute magnitude and the
+angle which it makes with this direction remain fixed. (This motion is called the Larmor
+precession.)

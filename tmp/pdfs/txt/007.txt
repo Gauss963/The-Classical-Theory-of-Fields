@@ -1,0 +1,56 @@
+vi CONTENTS
+
+CHAPTER 5. CONSTANT ELECTROMAGNETIC FIELDS 89
+36 Coulomb’s law 89
+37 Electrostatic energy of charges 90
+38 The field of a uniformly moving charge 92
+39 Motion in the Coulomb field 94
+40 The dipole moment 97
+41 Multipole moments 98
+42 System of charges in an external field 101
+43 Constant magnetic field 102
+44 Magnetic moments 104
+45 Larmor’s theorem 106
+
+CHAPTER 6. ELECTROMAGNETIC WAVES 109
+46 The wave equation 109
+47 Plane waves 111
+48 Monochromatic plane waves 115
+49 Spectral resolution 119
+50 Partially polarized light 120
+51 The Fourier resolution of the electrostatic field 125
+52 Characteristic vibrations of the field 126
+
+CHAPTER 7. THE PROPAGATION OF LIGHT 130
+53 Geometrical optics 130
+54 Intensity 133
+55 The angular eikonal 135
+56 Narrow bundles of rays 137
+57 Image formation with broad bundles of rays 142
+58 The limits of geometrical optics 144
+59 Diffraction 146
+60 Fresnel diffraction 151
+61 Fraunhofer diffraction 154
+
+CHAPTER 8. THE FIELD OF MOVING CHARGES 159
+62 The retarded potentials 159
+63 The Lienard—Wiechert potentials 161
+64 Spectral resolution of the retarded potentials 164
+65 The Lagrangian to terms of second order 166
+
+CHAPTER 9. RADIATION OF ELECTROMAGNETIC WAVES 171
+66 The field of a system of charges at large distances 171
+67 Dipole radiation 174
+68 Dipole radiation during collisions 178
+69 Radiation of low frequency in collisions 180
+70 Radiation in the case of Coulomb interaction 182
+71 Quadrupole and magnetic dipole radiation 189
+72 The field of the radiation at near distances 191
+73 Radiation from a rapidly moving charge 195
+74 Synchrotron radiation (magnetic bremsstrahlung) 199
+75 Radiation damping 205
+76 Radiation damping in the relativistic case 210
+77 Spectral resolution of the radiation in the ultrarelativistic case 213
+78 Scattering by free charges 217
+79 Scattering of low-frequency waves 221
+80 Scattering of high-frequency waves 223

@@ -1,0 +1,47 @@
+§ 70 RADIATION IN THE CASE OF COULOMB INTERACTION 185
+The calculation of the Fourier components (we are now dealing with expansion in a
+Fourier integral) proceeds in complete analogy to the preceding case. We find the result:
+na nay/e?—1
+xy =— HY" (ive), yy = — ——— H8 (ive). (70.15)
+(60) WE
+where H{}) is the Hankel function of the first kind, of order iv, and we have introduced the
+notation
+2% (70.16)
+v= =-G .
+a BY
+pa?
+(vp is the relative velocity of the particles at infinity; the energy & = yv3/2).t In the calcula-
+tion we have used the formula from the theory of Bessel functions:
++a
+i} ers ixsiobs d= = in!) (ix). (70.17)
+=o
+Substituting (70.15) in the formula
+4w* py? (: e,\? dw
+dé, = (—- —-—) (x, 7 +]y.]7) —
+° 3c3 \m, sa) ([xol? + [r'0l?) 2n
+[see (67.10)], we get:
+24 27,,2 2 2
+mprarw* fe, ez hye e°—] .
+dé, = Ege (2 - ss) {us OY ive)? + a [HW ive wha. (70.18)
+A quantity of greater interest is the ‘“‘effective radiation” during the scattering of a parallel
+beam of particles (see § 68). To calculate it, we multiply d&,, by 27g dg and integrate over
+all g@ from zero to infinity. We transform from an integral over g to one over e (between the
+limits 1 and 00) using the fact that 27@d@ = 2na*e de; this relation follows from the definition
+(70.12), in which the angular momentum M and the energy & are related to the impact
+parameter g and the velocity vg by
+32
+M = 100, C= >
+The resultant integral can be directly integrated with the aid of the formula
+2
+, P 2 d ,
+2 [z+ (5 - 1) z3| =o (2Z,Z;),
+where Z,(z) is an arbitrary solution of the Bessel equation of order p.t Keeping in mind that
+for e- 00, the Hankel function H!!) (ive) goes to zero, we get as our result the following
+formula:
+4 2,3 e 2 ;
+di, = 3—= (2 - a) JH (iv) |” (iv) deo. (70.19)
+3c"pvg \m, =m,
++ Note that the function H{) (ive) is purely imaginary, while its derivative H()” (ive) is real.
+t This formula is a direct consequence of the Bessel equation
+nals, _P'\ 5
+z"+22'+(1-2)z=0.

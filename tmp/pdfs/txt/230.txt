@@ -1,0 +1,61 @@
+218 _ RADIATION OF ELECTROMAGNETIC WAVES § 78
+and its dipole moment d = er, then
+2
+4 e
+d=—E. (78.2)
+m
+
+To calculate the scattered radiation, we use formula (67.7) for dipole radiation (this is
+justified, since the velocity acquired by the charge is assumed to be small). We also note that
+the frequency of the wave radiated by the charge (i.e., scattered by it) is clearly the same as
+the frequency of the incident wave.
+
+Substituting (78.2) in (67.7), we find
+
+4
+e
+dl = — (Exn’)’ do.
+4nm?c3 (
+where n’ is a unit vector in the scattering direction. On the other hand, the Poynting vector
+of the incident wave is
+Cc
+S=—E’. (78.3)
+4n
+From this we find, for the cross-section for scattering into the solid angle do,
+e\?_,
+do =|—, }) sin* Odo, (78.4)
+mc
+where @ is the angle between the direction of scattering (the vector n), and the direction of
+the electric field E of the incident wave. We see that the effective scattering cross-section of a
+free charge is independent of frequency.
+
+We determine the total cross-section ¢. To do this, we choose the polar axis along E.
+Then do = sin 6 dO dd; substituting this and integrating with respect to 0 from 0 to z,
+and over ¢ from 0 to 2z, we find
+
+8x / e? \?
+o=—\|—>). 78.5
+3 (Ss) (78.5)
+(This is the Thomson formula.)
+
+Finally, we calculate the differential cross-section do in the case where the incident wave
+is unpolarized (ordinary light). To do this we must average (78.4) over all directions of the
+vector E in a plane perpendicular to the direction of propagation of the incident wave
+(direction of the wave vector k). Denoting by e the unit vector along the direction of E, we
+write:
+
+sin? 9 = 1—(n-e)? = 1—n,nge, ep.
+The averaging is done using the formula
+— | kak
+f2€p = 5 (50 “8 (78.6)
+and gives
+—— +=! (n-k)? 1
+a) 2
+sin* 0 =—|{ 1+ —— ] = - (1+cos
+3 ( Re ) 2 (I + cos" @)
+where @ is the angle between the directions of the incident and scattered waves (the scattering
+angle). Thus the effective cross-section for scattering of an unpolarized wave by a free charge
+
+t In fact, e, eg is a symmetric tensor with trace equal to 1, which gives zero when nuiltiplied by k,, because
+
+e and k are perpendicular. The cxpression given here satisfies these conditions.

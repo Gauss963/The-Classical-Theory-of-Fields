@@ -1,0 +1,46 @@
+84 THE ELECTROMAGNETIC FIELD EQUATIONS § 34
+PROBLEM
+Find the law of transformation of the energy density, the energy flux density, and the components
+of the stress tensor under a Lorentz transformation.
+Solution: Suppose that the K’ coordinate system moves relative to the K system along the x axis
+with velocity V. Applying the formulas of problem 1, §6 to the symmetric tensor T“, we find:
+1 ve we,
+w= (w +h 8.- Gai)
+1—-—
+ce
+1 v? , , ,
+S.=—sal (1 +a ) S.-W" Vos, |
+1-—
+ce
+1 , ,
+Sy “a _ Vo'y),
+J'-2
+1 , 4 , v? o
+Fax = Fal Ox — 25S. Ww’),
+1--5
+c
+Oy = Oy, 6,2 =O, Oy, = O25
+1 a
+y= (0-555)
+ars
+and similar formulas for S, and o,,.
+§ 34. The virial theorem
+Since the sum of the diagonal terms of the energy-momentum tensor of the electro-
+magnetic field is equal to zero, the surn T; for any system of interacting particles reduces to
+the trace of the energy-momentum tensor for the particles alone. Using (33.5), we therefore
+have:
+. ds ds v?
+Ti= Toe = cu.u' — = c-— = c2 1-<.
+i i= MCU; dt u at Me oe
+Let us rewrite this result, shifting to a summation over the particles, i.e. writing as the sum
+(33.4). We then get finally:
+2
+v
+T= L mc? fix 850-9 (34.1)
+We note that, according to this formula, we have for every system:
+Ti>0, (34.2)
+where the equality sign holds only for the electromagnetic field without charges.
+Let us consider a closed system of charged particles carrying out a finite motion, in which
+all the quantities (coordinates, momenta) characterizing the system vary over finite ranges. T
+t Here we also assume that the electromagnetic field of the system goes to zero sufficiently rapidly at infinity.
+In specific cases this condition may require the neglect of radiation of electromagnetic waves by the system.

@@ -1,0 +1,52 @@
+34 RELATIVISTIC MECHANICS § 12
+
+5. Find the distribution of separation angles in the L-system for a decay into two particles of
+zero mass.
+
+Solution: The relation between the angles of emergence, 6;, 02 in the L-system and the angles
+610 = 90, G20 = m—O in the C-system is given by (5.6), so that we have for the separation angle
+(0) = 0, +62:
+
+cos @ = 2V2—1—V? cos? 0
+~ 1—V? cos? 0
+and conversely, _
+1-—v? (0)
+cos w= fi SF cott 9.
+Substituting this expression in formula (1) of problem 2, we find:
+—-vV2
+dN > ae er cee
+16xV_ sin? > of v2 cos! 5
+The angle © takes on values from x to @,,,, = 2cos7! V.
+
+6. Determine the maximum energy which can be carried off by one of the decay particles, when
+a particle of mass M at rest decays into three particles with masses #71,, 712, and 713.
+
+Solution: The particle m, has its maximum energy if the system of the other two particles mz and
+mg has the least possible mass; the latter is equal to the sum m_.-+mzg (and corresponds to the case
+where the two particles move together with the same velocity). Having thus reduced the problem
+to the decay of a body into two parts, we obtain from (11.3):
+
+é _ M?+mj—(m2+ms3)?
+1 max ~— 2M .
+§ 12. Invariant cross-section
+
+Collision processes are characterized by their invariant cross-sections, which determine
+the number of collisions (of the particular type) occurring between beams of colliding
+particles.
+
+Suppose that we have two colliding beams; we denote by m, and n, the particle densities
+in them (i.e. the numbers of particles per unit volume) and by v, and v, the velocities of the
+particles. In the reference system in which particle 2 is at rest (or, as one says, in the rest
+frame of particle 2), we are dealing with the collision of the beam of particles 1 witha stationary
+target. Then according to the usual definition of the cross-section o, the number of collisions
+occurring in volume @V in time dt is
+
+dv = ov,.n,n, Vat,
+where v,,; is the velocity of particle 1 in the rest system of particle 2 (which is just the definition
+of the relative velocity of two particles in relativistic mechanics).
+
+The number dy is by its very nature an invariant quantity. Let us try to express it ina form
+which is applicable in any reference system:
+
+dv = An,n,dVdt, (12.1)
+where A is a number to be determined, for which we know that its value in the rest frame of

@@ -1,0 +1,54 @@
+54 CHARGES IN ELECTROMAGNETIC FIELDS § 21
+
+From (21.5) and (21.7), it is clear that the charge moves in a uniform magnetic field along
+a helix having its axis along the direction of the magnetic field and with a radius r given by
+(21.6). The velocity of the particle is constant. In the special case where v9, = 0, that is, the
+charge has no velocity component along the field, it moves along a circle in the plane
+perpendicular to the field.
+
+The quantity w, as we see from the formulas, is the angular frequency of rotation of the
+particle in the plane perpendicular to the field.
+
+If the velocity of the particle is low, then we can approximately set & = mc?. Then the
+frequency w is changed to
+
+o= eH (21.8)
+mc
+
+We shall now assume that the magnetic field remains uniform but varies slowly in
+magnitude and direction. Let us see how the motion of a charged particle changes in this
+case.
+
+We know that when the conditions of the motion are changed slowly, certain quantities
+called adiabatic invariants remain constant. Since the motion in the plane perpendicular to
+the magnetic field is periodic, the adiabatic invariant is the integral
+
+I= 1 P,- di
+taken over a complete period of the motion, i.e. over the circumference of a circle in the
+present case (P, is the projection of the generalized momentum on the plane perpendicular
+to Hf). Substituting P, = p,t(e/c)A, we have:
+1 1 e
+Dah Prde= = G prdrt © G Acar,
+In the first term we note that p, is constant in magnitude and directed along dr; we apply
+Stokes’ theorem to the second term and write curl A = H:*
+=p 2 Hr = SPP.
+IT =rp, Hr’ = eH (21.9)
+From this we see that, for slow variation of H, the tangential momentum p, varies propor-
+tionally to VH.
+
+This result can also be applied to another case, when the particle moves along a helical
+path in a magnetic field that is not strictly homogeneous (so that the field varies little over
+distances comparable with the radius and step of the helix). Such a motion can be considered
+as a motion in a circular orbit that shifts in the course of time, while relative to the orbit the
+
+t See Mechanics, § 49. In general the integrals § p dg, taken over a period of the particular coordinate
+q, are adiabatic invariants. In the present case the periods for the two coordinates in the plane perpendicular
+to H coincide, and the integral J which we have written is the sum of the two corresponding adiabatic in-
+variants. However, each of these invariants individually has no special significance, since it depends on the
+(non-unique) choice of the vector potential of the field. The nonuniqueness of the adiabatic invariants which
+results from this is a reflection of the fact that, when we regard the magnetic field as uniform over all of space,
+we cannot in principle determine the electric field which results from changes in H, since it will actually
+depend on the specific conditions at infinity.
+
+*By inspecting the direction of motion of a charge along the orbit for a given direction of H, we observe that it
+is counterclockwise if we look along H. Hence the negative sign in the second term.

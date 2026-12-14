@@ -1,0 +1,57 @@
+242 PARTICLE IN A GRAVITATIONAL FIELD § 86
+so that it does not change the value of any tensor (including the tensor g,) at the given point,
+so that we can make the Christoffel symbols vanish at the same time as we bring the g, to
+galilean form.
+
+§ 86. The relation of the Christoffel symbols to the metric tensor
+
+Let us show that the covariant derivative of the metric tensor g,, is zero. To do this we
+
+note that the relation
+DA; = g,DA*
+is valid for the vector DAj,, as for any vector. On the other hand, 4; = g; A‘. so that
+DA; = D(gi,A*) = 9,DA*+ A'Dgix-
+
+Comparing with DA; = g,, DA‘, and remembering that the vector A* is arbitrary?
+
+Dg. = 9.
+Therefore the covariant derivative
+
+Gix:1 = 9. (86.1)
+Thus g;, may be considered as a constant during covariant differentiation.
+
+The equation g;,,,; = 0 can be used to express the Christoffel symbols Ii, in terms of the
+metric tensor g;,. To do this we write in accordance with the general definition (85.14):
+
+0g; m m _ Gi
+Ik; = zh = Imi GimV i = Ox! —Tya- Tia = 9.
+Thus the derivatives of g;, are expressed in terms of the Christoffel symbols.t We write
+the values of the derivatives of g;,, permuting the indices i, k, /:
+09;
+Sal =Patli a
+09;
+at = Vi, at r,, iks
+eg -
+~ all = Tiel
+NX
+Taking half the sum of these equations, we find (remembering that T; ,, = Tie nw)
+1 (0g Ogu Og ?
+Tyg == (e+ St "). 86.2
+nn) (4 + ax* ax! (86.2)
+From this we have for the symbols Fi, = gi", gr.
+. 4 0g 0g 0g
+ri,=-.- ( mk pm ki . 3
+w= 99 \ at t ox* = ax™ (86.3)
+
+These formulas give the required expressions for the Christoffel symbols in terms of the
+metric tensor.
+
+We now derive an expression for the contracted Christoffel symbol Ti; which will be
+important later on. To do this we calculate the differential dg of the determinant g made up
+from the components of the tensor g;,; dg can be obtained by taking the differential of each
+component of the tensor g;, and multiplying it by its coefficient in the determinant, i.e. by
+the corresponding minor. On the other hand, the components of the tensor g'* reciprocal
+to gy, are equal to the minors of the determinant of the g,, divided by the determinant.
+
+t Choosing a locally-geodesic system of coordinates therefore means that at the given point all the first
+derivatives of the components of the metric tensor vanish.

@@ -1,0 +1,57 @@
+296 THE FIELD OF GRAVITATING BODIES § 99
+1 0 10
+M0 = 50 OF = oe
+we find
+1a76 1
+RO = oa aye = (3 AO
+
+Thus the Einstein equations give
+
+Ad = 4nkp. (99.2)
+
+This is the equation of the gravitational field in nonrelativistic mechanics. It is completely
+analogous to the Poisson equation (36.4) for the electric potential, where here in place of
+the charge density we have the mass density multiplied by —k. Therefore we can immediately
+write the general solution of equation (99.2) by analogy with (36.8) in the form
+
+paV
+= —k | —_. 99.3
+= Kf (99.3
+This formula determines the potential of the gravitational field of an arbitrary mass distribu-
+tion in the nonrelativistic approximation.
+In particular, we have for the potential of the field of a single particle of mass m
+km
+=-—_ 99.4
+o=-— (99.4)
+and, consequently, the force F = —m'(0¢/0R), acting in this field on another particle
+(mass m’), is equal to
+kmm'
+F=-—r. (99.5)
+This is the well-known /aw of attraction of Newton.
+
+The potential energy of a particle in a gravitational field is equal to its mass multiplied by
+the potential of the field, in analogy to the fact that the potential energy in an electric field is
+equal to the product of the charge and the potential of the field. Therefore, we may write, by
+analogy with (37.1), for the potential energy of an arbitrary mass distribution, the expression
+
+1
+U= 5 | dV. (99.6)
+
+For the Newtonian potential of a constant gravitational field at large distances from the
+masses producing it, we can give an expansion analogous to that obtained in §§ 40-41 for
+the electrostatic field. We choose the coordinate origin at the inertial center of the masses.
+Then the integral | ur dV, which is analogous to the dipole moment of a system of charges,
+vanishes identically. Thus, unlike the case of the electrostatic field, in the case of the gravita-
+tional field we can always eliminate the “dipole terms”. Consequently, the expansion of the
+potential @ has the form:
+
+M 1 a 1
+= —-ki—+-Dy,.=>>> >t --- 99.7
+$ {it 6 3X,0X, Ro* } (99.7)
+where M = { dV is the total mass of the system, and the quantity
+Dap = [ U(3%e%p—175qg) dV (99.8)
+may be called the mass quadrupole moment tensor.t \t is related to the usual moment of
+
+t We here write all indices «, 8 as subscripts, not distinguishing between co- and contravariant components,
+
+in accordance with the fact that all operations are carried out in ordinary Newtonian (Euclidean) space.

@@ -1,0 +1,48 @@
+§ 54 INTENSITY 133
+Wo(x, y, 2) = const. The rays themselves are at each point normal to the corresponding
+wave surface; their direction is determined by the gradient Vilo.
+
+As is well known, in the case where the energy is constant, the principle of least action
+for particles can also be written in the form of the so-called principle of Maupertuis:
+
+5S =5 { p-dl=0,
+where the integration extends over the trajectory of the particle between two of its points.
+In this expression the momentum is assumed to be a function of the energy and the co-
+ordinates. The analogous principle for rays is called Fermat’s principle. In this case, we
+can write by analogy:
+
+dy = 5 [ k-dl=0. (53.12)
+In vacuum, k = (w/c)n, and we obtain (dl-n = d/):
+
+5 [ dl =0, (53.13)
+
+which corresponds to rectilinear propagation of the rays.
+§ 54. Intensity
+
+In geometrical optics, the light wave can be considered as a bundle of rays. The rays
+themselves, however, determine only the direction of propagation of the light at each point;
+there remains the question of the distribution of the light intensity in space.
+
+On some wave surface of the bundle of rays under consideration, we isolate an in-
+finitesimal surface element. From differential geometry it is known that every surface has.
+at each of its points, two (generally different) principal radii of curvature. Let ac and bd
+(Fig. 7) be elements of the principal circles of curvature, constructed at a given element of
+
+b <|
+
+A ES B
+
+. | >, O;
+
+a
+
+Ca
+Fic. 7.
+
+the wave surface. Then the rays passing through a and c meet at the corresponding center of
+curvature O,, while the rays passing through b and d meet at the other center of curvature
+02.
+
+For fixed angular openings of the beams starting from O, and O,, the lengths of the arcs
+ac and bd are, clearly, proportional to the corresponding radii of curvature R, and Rj (i.e.
+to the lengths O, O and O, O). The area of the surface element is proportional to the product

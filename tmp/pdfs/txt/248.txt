@@ -1,0 +1,46 @@
+236 PARTICLE IN A GRAVITATIONAL FIELD § 84
+is the three-dimensional metric tensor, determining the metric, i.e., the geometric properties
+of the space. The relations (84.7) give the connection between the metric of real space and
+the metric of the four-dimensional space-time.t
+However, we must remember that the g;,, generally depend on x°, so that the space metric
+(84.6) also changes with time. For this reason, it is meaningless to integrate d/; such an
+integral would depend on the world line chosen between the two given space points. Thus,
+generally speaking, in the general theory of relativity the concept of a definite distance
+between bodies loses its meaning, remaining valid only for infinitesimal distances. The only
+case where the distance can be defined also over a finite domain is that in which the g,,
+do not depend on the time, so that the integral jal along a space curve has a definite
+meaning.
+It is worth noting that the tensor— 74g is the reciprocal of the contravariant three-dimen-
+sional tensor g**. In fact, from g‘*g,, = 6!, we have, in particular,
+97°96, +9°°G0, = 5) 9 Gp0+9"°Go0 =0, 9° 950+ 9°°Go0 = 1. (84.8)
+Determining g*° from the second equation and substituting in the first, we obtain:
+— 9° py = 55.
+This result can be formulated differently, by the statement that the quantities —g** form
+the contravariant three-dimensional metric tensor corresponding to the metric (84.6):
+y? = —g, (84.9)
+We also state that the determinants g and y, formed respectively from the quantities 9;,
+and ),g, are related to one another by
+—9 =9oo?- (84.10)
+In some of the later applications it will be convenient to introduce the three-dimensional
+vector g, whose covariant components are defined as
+Ja = — 2%. (84.11)
+Joo
+Considering g as a vector in the space with metric (84.6), we must define its contravariant
+components as g* = »*g,. Using (84.9) and the second of equations (84.8), it is easy to see
+that
+g* = ¥°°95 = —9™. (84.12)
+We also note the formula
+9°? = ~9 9", (84.13)
+Joo
+which follows from the third of equations (84.8).
+t The quadratic form (84.6) must clearly be positive definite. For this, its coefficients must, as we know
+from the theory of forms, satisfy the conditions
+' ‘Yar Vie r13
+Yur > 0, [Yaa yes 0, lou Yee Yas > 0.
+{Y21 Yee! lyay Yoo a3!
+Expressing y,, in terms of g,,., it is easy to show that these conditions take the form
+'
+lao gx <0, late gir oai>0, 9 <0.
+‘ lg20 gai 922
+These conditions, together with the condition (84.3), must be satisfied by the components of the metric
+tensor in every system of reference which can be realized with the aid of real bodies.

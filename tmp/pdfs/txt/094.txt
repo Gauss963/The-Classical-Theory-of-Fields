@@ -1,0 +1,58 @@
+82 THE ELECTROMAGNETIC FIELD EQUATIONS § 33
+etc., or
+1
+Cup = {+ E,E, + H, Hy — 559(E? + H’)}. (33.3)
+This tensor is called the Maxwell stress tensor.
+
+To bring the tensor 7;, to diagonal form, we must transform to a reference system in
+which the vectors E and H (at the given point in space and moment in time) are parallel to
+one another or where one of them is equal to zero; as we know (§ 25), such a transformation
+is always possible except when E and H are mutually perpendicular and equal in magnitude.
+It is easy to see that after the transformation the only non-zero components of 7‘ will be
+
+T°? = -T'! = T?? = T33 =W
+(the x axis has been taken along the direction of the field).
+
+But if the vectors E and H are mutually perpendicular and equal in magnitude, the tensor
+
+T** cannot be brought to diagonal form.t The non-zero components in this case are
+T° = T? = T°° =W
+(where the x axis is taken along the direction of E and the y axis along H).
+
+Up to now we have considered fields in the absence of charges. When charged particles are
+present, the energy-momentum tensor of the whole system is the sum of the energy-
+momentum tensors for the electromagnetic field and for the particles, where in the latter the
+particles are assumed not to interact with one another.
+
+To determine the form of the energy-momentum tensor of the particles we must describe
+their mass distribution in space by using a ‘‘mass density” in the same way as we describe a
+distribution of point charges in terms of their density. Analogously to formula (28.1) for
+the charge density, we can write the mass density in the form
+
+w=) m, 6(r—r,), (33.4)
+a
+where r, are the radius-vectors of the particles, and the summation extends over all the
+particles of the system.
+
+The “four-momentum density” of the particles is given by jicu;. We know that this density
+is the component T°/c of the energy-momentum tensor, i.e. T°? = yt c?u*(a = 1, 2, 3). But
+the mass density is the time component of the four-vector ju/c (dx*/dt) (in analogy-to the
+charge density; see § 28). Therefore the energy-momentum tensor of the system of non-
+interacting particles is
+
+, dx! dx* . ds
+T= po — —=peu'iuk—, (33.5
+} ds dt H dt )
+As expected, this tensor is symmetric.
+
+We verify by a direct computation that the energy and momentum of the system, defined
+as the sum of the energies and momenta of field and particles, are actually conserved. In
+other words we shall verify the equations.
+
+oO (TI 4 TH) = 0, (33.6)
+Ox,
+which express these conservation laws.
+
+t The fact that the reduction of the symmetric tensor 7 to principal axes may be impossible is related to
+
+the fact that the four-space is pseudo-euclidean. (See also the problem in § 94.)

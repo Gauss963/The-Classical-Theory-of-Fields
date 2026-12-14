@@ -1,0 +1,51 @@
+§ 96 THE ENERGY-MOMENTUM PSEUDOTENSOR 283
+material. Therefore the quantity (96.11) must be identified with the total four-momentum
+of matter plus gravitational field. The set of quantities r’* is called the energy-momentum
+pseudo-tensor of the gravitational field.
+
+The integration in (96.11) can be taken over any infinite hypersurface, including all of
+the three-dimensional space. If we choose for this the hypersurface x° = const, then P!
+can be written in the form of a three-dimensional space integral:
+
+P= | (—g)(T* +1t'°) dV. (96.12)
+
+This fact, that the total four-momentum of matter plus field is expressible as an integral
+of the quantity (—g) (7'*+1"") which is symmetric in the indices i, k, is very important. It
+means that there is a conservation law for the angular momentum, defined as (see § 32)f
+
+M* = J (x! dP*—x* dP’) = - {xi(TM +) — xT" + t")}(—9) dS). (96.13)
+
+Thus, also in the general theory of relativity, for a closed system of gravitating bodies
+the total angular momentum is conserved, and, moreover, one can again define a center of
+inertia which carries out a uniform motion. This latter point is related to the conservation
+of the components M ° (see § 14) which is expressed by the equation
+
+x? f (T?° + 1°°)(—g) dV— i} x%(T°° + 19°) —g) dV = const,
+so that the coordinates of the center of inertia are given by the formula
+[ #(79° + 19° —g) av
+XO se. (96.14)
+J (7° + 199g) av
+
+By choosing a coordinate system which is inertial in a given volume element, we can
+make all the r* vanish at any point in space-time (since then all the Ij, vanish). On the other
+hand, we can get values of the ¢’* different from zero in flat space, i.e. in the absence of a
+gravitational field, if we simply use curvilinear coordinates instead of cartesian. Thus, in
+any case, it has no meaning to speak of a definite localization of the energy of the gravita-
+tional field in space. If the tensor 7, is zero at some world point, then this is the case for
+any reference system, so that we may say that at this point there is no matter or electro-
+magnetic field. On the other hand, from the vanishing of a pseudo-tensor at some point in
+one reference system it does not at all follow that this is so for another reference system, so
+that it is meaningless to talk of whether or not there is gravitational energy at a given place.
+This corresponds completely to the fact that by a suitable choice of coordinates, we can
+“annihilate” the gravitational field in a given volume element, in which case, from what
+has been said, the pseudotensor t'* also vanishes in this volume element.
+
+The quantities P! (the four-momentum of field plus matter) have a completely definite
+
+{ It is.necessary to note that the expression obtained by us for the four-momentum of matter plus field is
+by no means the only possible one. On the contrary, one can, in an infinity of ways (see, for example, the
+problem in this section), form expressions which in the absence of a field reduce to 7'*, and which upon
+integration over dS,, give conservation of some quantity. However, the choice made by us is the only one for
+which the energy-momentum pseudotensor of the field contains only first (and not higher) derivatives of gix
+(a condition which is completely natural from the physical point of view), and is also symmetric, so that it is
+possible to formulate a conservation law for the angular momentum.

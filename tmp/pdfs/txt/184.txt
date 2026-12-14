@@ -1,0 +1,59 @@
+172 RADIATION OF ELECTROMAGNETIC WAVES § 66
+and E from the formulas:t
+1, 1,
+H=-Axn, E =~ (Axn)xn. (66.3)
+c
+
+.We note that the field at large distances is inversely proportional to the first power of the
+distance Ry from the radiating system. We also note that the time f enters into the expressions
+(66.1) to (66.3) always in the combination t—(Ro/c).
+
+For the radiation produced by a single arbitrarily moving point charge, it turns out to be
+convenient to use the Lienard-Wiechert potentials. At large distances, we can replace the
+radius vector R in formula (63.5) by the constant vector Ro, and in the condition (63.1)
+determining t’, we must set R = Ro—ro‘n(ro(t) is the radius vector of the charge). Thus,}
+
+t’
+Az ev(t’) at (66.4)
+ney
+cRo (1 - —)
+c
+where t’ is determined from the equality
+ro(t' R
+t'— roll) =t-—, (66.5)
+c c
+The radiated electromagnetic waves carry off energv. The energy flux is given by the
+Poynting vector which, for a plane wave, is
+H?
+S=c—n.
+can
+The intensity d/ of radiation into the element of solid angle do is defined as the amount of
+energy passing in unit time through the element df = R2 do of the spherical surface with
+center at the origin and radius Ro. This quantity is clearly equal to the energy flux density S
+multiplied by df, i.e.
+H?
+dl = c — R2do. (66.6)
+4x
+Since the field H is inversely proportional to Ro, we see that the amount of energy radiated
+by the system in unit time into the element of solid angle do is the same for all distances (if
+the values of t—(Ro/c) are the same for them). This is, of course, as it should be, since the
+energy radiated from the system spreads out with velocity c into the surrounding space, not
+accumulating or disappearing anywhere.
+
+We derive the formulas for the spectral resolution of the field of the waves radiated by the
+system. These formulas can be obtained directly from those in § 64. Substituting in (64.2)
+R= R,—r-n (in which we can set R = Ry in the denominator of the integrand), we get for
+the Fourier components of the vector potential:
+
+eikRo
+A, = — [ise™rav (66.7)
+
+cRo
+(where k = kn). The components H, and E, are determined using formula (66.3). Sub-
+stituting in it for H, E, A, respectively, H, e~', E,,e7'', A,e~', and then dividing by
+
+t The formula E = —(1/c)A [see (47.3)] is here not applicable to the potentials ¢, A, since they do not
+satisfy the same auxiliary condition as was imposed on them in § 47. .
+
+t In formula (63.8) for the electric field, the present approximation corresponds to dropping the first
+term in comparison with the second.

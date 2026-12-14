@@ -1,0 +1,58 @@
+§ 79 SCATTERING OF LOW-FREQUENCY WAVES 221
+
+7. Calculate the motion of a charge under the action of the average force exerted upon it by the
+wave scattered by it.
+
+Solution: The force (78.8), and therefore the velocity of the motion under consideration, is along
+the direction of propagation of the incident wave (X axis). In the auxiliary reference system Ko,
+in which the particle is at rest ( we recall that we are dealing with the motion averaged over the
+period of the small vibrations), the force acting on it is cWo, and the acceleration acquired by it
+under the action of this force is
+
+Wo= = We
+m
+(the index zero refers to the reference system Ko). The transformation to the original reference
+system K (in which the charge moves with velocity v) is given by the formulas obtained in the problem
+of § 7 and by formula (47.7), and gives:
+1?
+d v _ 1 dv _Wo Cc
+dt 2 / w\2a mv
+jy (1 - # 1+-
+c2 c c
+Integrating this expression, we find
+v v
+_ 14-5 2°
+Wo t= 1 . ce 2
+mc 3 1’ 41-2? 3
+c c
+which determines the velocity v = dx/dt as an implicit function of the time (the integration con-
+stant has been chosen so that rv = 0 at ¢ = 0).
+
+8. Determine the effective cross-section for scattering of a linearly polarized wave by an oscillator,
+taking into account the radiation damping.
+
+Solution: We write the equation of motion of the charge in the incident field in the form
+
+. e py, 2e7 2
+fF +oer= 7 Boe tut Smo r.
+In the damping force, we can substitute approximately F = — wr; then we find
+e
+F+yi+ om =— E,e~™,
+where y = (2e?/3mc*)cw§. From this we obtain
+e e7 tot
+r=-—E, ar ee er
+mM 9-0" —twy
+The effective cross-section is
+8x / e? \? w4
+o=—(— | —-—_—_——.
+3 \imc?} (w3 — w’) + wy?
+§ 79. Scattering of low-frequency waves
+
+The scattering of a wave by a system of charges differs from the scattering by a single
+charge (at rest), first of all in the fact that because of the presence of internal motion of the
+charges of the system, the frequency of the scattered radiation can be different from the
+frequency of the incident wave. Namely, in the spectral resolution of the scattered wave
+there appear, in addition to the frequency w of the incident wave, frequencies w’ differing
+from w by one of the internal frequencies of motion of the scattering system. The scattering
+with changed frequency is called incoherent (or combinational), in contrast to the coherent
+scattering without change in frequency.

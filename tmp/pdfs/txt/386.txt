@@ -1,0 +1,52 @@
+374 RELATIVISTIC COSMOLOGY § 114
+To the increase of a(n) there corresponds the interval 0 < 7 < 7; therefore we get
+
+0<t< 2 114.17
+
+3H’ ( . )
+
+Next we determine the intensity J of the light arriving at the observer from a source
+located at a distance corresponding to a definite value of the coordinate y. The flux density of
+light energy at the point of observation is inversely proportional to the surface of the sphere,
+drawn through the point under consideration with center at the location of the source; in a
+space of negative curvature the area of the surface of the sphere equals 47a? sinh? y.
+Light emitted by the source during the interval dt = (1/c)a(n—y)dn will reach the point
+of observation during a time interval
+
+a(n) _1
+dt ———- = - a(n) dn.
+a(n—x) c "
+Since the intensity is defined as the flux of light energy per unit time, there appears in Ja
+factor a(n—x)/a(n). Finally, the energy of a wave packet is proportional to its frequency
+[see (53.9)]; since the frequency changes during propagation of the light according to the
+law (114.5), this results in the factor a(y —y)/a(n) appearing in J once more. AS a result, we
+finally obtain the intensity in the form
+a*(n—x)
+I = const -—————-. 114.18
+a‘(n) sinh? x ( )
+For the closed model we would similarly obtain
+a*(n—-y)
+I = const —————;--. .
+ons a*() sin? 7 (114.19)
+These formulas determine the dependence of the apparent brightness of an observed object
+on its distance (for a given absolute brightness). For small y we can set a(n —) ~ a(n), and
+then J ~ 1/a?(n)y? = 1/17, that is, we have the usual law of decrease of intensity inversely
+as the square of the distance.
+
+Finally, let us consider the question of the so-called proper motions of bodies. In speaking
+of the density and motion of matter, we have always understood this to be the average
+density and average motion; in particular, in the system of reference which we have always
+used, the velocity of the average motion is zero. The actual velocities of the bodies will under-
+go a certain fluctuation around this average value. In the course of time, the velocities of
+proper motion of the bodies change. To determine the law of this change, let us consider a
+freely moving body and choose the origin of coordinates at any point along its trajectory.
+Then the trajectory will be a radial line, @ = const, ¢ =const. The Hamilton-Jacobi
+equation (87.6), after substitution of the values of g'*, takes the form
+
+as\?_/aS\?
+a) _ (3) +m7*c?a?(n) =0. (114.20)
+ox on
+Since x does not enter into the coefficients in this equation (i.e., x is a cyclic coordinate), the
+conservation law @S/dz = const is valid. The momentum p of a moving body is equal, by
+definition, to p = 0S/0l = 0S/a dy. Thus for a moving body the product pa is constant:
+pa =const. (114.21)

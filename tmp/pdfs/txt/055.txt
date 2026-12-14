@@ -1,0 +1,43 @@
+CHAPTER 3
+CHARGES IN ELECTROMAGNETIC FIELDS
+§ 15. Elementary particles in the theory of relativity
+
+The interaction of particles can be described with the help of the concept of a field of force.
+Namely, instead of saying that one particle acts on another, we may say that the particle
+creates a field around itself; a certain force then acts on every other particle located in this
+field. In classical mechanics, the field is merely a mode of description of the physical
+phenomenon—the interaction of particles. In the theory of relativity, because of the finite
+velocity of propagation of interactions, the situation is changed fundamentally. The forces
+acting on a particle at a given moment are not determined by the positions at that same
+moment. A change in the position of one of the particles influences other particles only
+after the lapse of a certain time interval. This means that the field itself acquires physical
+reality. We cannot speak of a direct interaction of particles located at a distance from one
+another. Interactions can occur at any one moment only between neighboring points in
+space (contact interaction). Therefore we must speak of the interaction of the one particle
+with the field, and of the subsequent interaction of the field with the second particle.
+
+We shall consider two types of fields, gravitational and electromagnetic. The study of
+gravitational fields is left to Chapters 10 to 14 and in the other chapters we consider only
+electromagnetic fields.
+
+Before considering the interactions of particles with the electromagnetic field, we shall
+make some remarks concerning the concept of a “‘particle” in relativistic mechanics.
+
+In classical mechanics one can introduce the concept of a rigid body, i.e., a body which is
+not deformable under any conditions. In the theory of relativity it should follow similarly
+that we would consider as rigid those bodies whose dimensions all remain unchanged in the
+reference system in which they are at rest. However, it is easy to see that the theory of
+relativity makes the existence of rigid bodies impossible in general.
+
+Consider, for example, a circular disk rotating around its axis, and let us assume that it is
+rigid. A reference frame fixed in the disk is clearly not inertial. It is possible, however, to
+introduce for each of the infinitesimal elements of the disk an inertial system in which this
+element would be at rest at the moment; for different elements of the disk, having different
+velocities, these systems will, of course, also be different. Let us consider a series of line
+elements, lying along a particular radius vector. Because of the rigidity of the disk, the
+length of each of these segments (in the corresponding inertial system of reference) will be
+the same as it was when the disk was at rest. This same length would be measured by an
+observer at rest, past whom this radius swings at the given moment, since each of its seg-
+ments is perpendicular to its velocity and consequently a Lorentz contraction does not
+
+43

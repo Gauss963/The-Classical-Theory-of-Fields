@@ -1,0 +1,48 @@
+§ 47 PLANE WAVES 111
+§ 47. Plane waves
+We consider the special case of electromagnetic waves in which the field depends only on
+one Coordinate, say x (and on the time). Such waves are said to be plane. In this case the
+equation for the field becomes
+af , oF
+CF _ 2 FJ 9 47.1
+ae * Gx? (47-1)
+where by fis understood any component of the vectors E or H.
+To solve this equation, we rewrite it in the form
+() 0\ (a ()
+~or—){— —)f=0,
+(5 6 x) (5 re au
+and introduce new variables
+E=t-= =t+"
+c TIT MEETS
+so that t= x(n + ¢), x =5(n —¢). Then
+eas of 5 =3 (S465)
+ae 2\er ax)’ & 2\éat°  ax/’
+so that the equation for f becomes
+as
+=~ = 0.
+0&0n
+The solution obviously has the form f = f,(€)+/2(n), where f, and /, are arbitrary functions.
+Thus
+x x
+S=h (:- *) thr (1+ a) (47.2)
+Suppose, for example, /, = 0, so that
+x
+=f, (t-—}.
+f=h(t-4)
+Let us clarify the meaning of this solution. In each plane x = const, the field changes with
+the time; at each given moment the field is different for different x. It is clear that the field
+has the same values for coordinates x and times t which satisfy the relation t—(x/c) = const,
+that is,
+xX =const+ct.
+This means that if, at some time t = 0, the field at a certain point x in space had some
+definite value, then after an interval of time ¢ the field has that same value at a distance ct
+along the X axis from the original place. We can say that all the values of the electromagnetic
+field are propagated in space along the X axis with a velocity equal to the velocity of light, c.
+Thus,
+x
+t-— _—
+represents a plane wave moving in the positive direction along the X axis. It is easy to show
+that
+x
+(#2)
+represents a wave moving in the opposite, negative, direction along the X axis.

@@ -1,0 +1,56 @@
+§75 RADIATION DAMPING 207
+
+Thus the third order terms in the expansion of the field lead to certain additional forces
+acting on the charges, not contained in the Lagrangian (65.7); these forces depend on the
+time derivatives of the accelerations of the charges.
+
+Let us consider a system of charges carrying out a stationary motiont and calculate the
+average work done by the field (75.4) per unit time. The force acting on each charge e is
+f = eE, that is,
+
+t=7%4 (75.5
+~ 3c" 5)
+The work done by this force in unit time is fv, so that the total work performed on all the
+
+charges is equal to the sum, taken over all the charges:
+
+2 2 2d . 2.
+f-v=—,d-) ev=—.d-d=-—,—(d-d)- = dd)’.
+» 33 2 3¢3 3c? dt (da) 3c3 (¢)
+When we average over the time, the first term vanishes, so that the average work is equal to
+Yfv=— 2 (75.6)
+3c3
+The expression standing on the right is (except for a sign reversal) just the average energy
+radiated by the system in unit time [see (67.8)]. Thus, the forces (75.5) appearing in third
+approximation, describe the reaction of the radiation on the charges. These forces are called
+radiation damping or Lorentz frictional forces.
+
+Simultaneously with the energy loss from a radiating system of charges, there also occurs
+a certain loss of angular momentum. The decrease in angular momentum per unit time,
+aM/dt, is easily calculated with the aid of the expression for the damping forces. Taking the
+time derivative of the angular momentum M=Zrxp, we have M=2rxp, since
+Li x p = 2 m(v x v) = 0. We replace the time derivative of the momentum of the particle
+by the friction force (75.5) acting on it, and find
+
+M=Srxf=—; verxd=—, dxd.
+33 3¢3
+We are interested in the time average of the loss of angular momentum for a stationary
+motion, just as before, we considered the time average of the energy loss. Writing
+d . .
+dxd = — (dxd)-—dxd
+dt
+and noting that the time derivative (first term) vanishes on averaging, we finally obtain the
+following expression for the average loss of angular momentum of a radiating system: +
+dM —
+—=-s3dxd. 75.7
+dt 3c? (75-7)
+Radiation damping occurs also for a single charge moving in an external field. It is
+equal to
+2e?
+f=—.~¥. (72,8)
+3c3
+
+t More precisely, a motion which, although it would have been stationary if radiation were neglected,
+proceeds with continual slowing down.
+
+t In agreement with the result (3) obtained in problem 2 of § 72.

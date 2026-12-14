@@ -1,0 +1,57 @@
+290 THE GRAVITATIONAL FIELD EQUATIONS § 97
+field equations exclude the possibility of existence of such families, so that the time lines in a
+synchronous reference system necessarily intersect one another.f
+
+We mentioned earlier that for dustlike matter the synchronous reference system can also
+be comoving. In this case the density of the matter goes to infinity at the caustic—simply
+as a result of the intersection of the world trajectories of the particles, which coincide with
+the time lines. It is, however, clear that this singularity of the density can be eliminated by
+introducing an arbitrarily small nonzero pressure of the matter, and in this sense is not
+physical in character.
+
+PROBLEMS
+
+1. Find the form of the solution of the gravitational field equations in vacuum in the vicinity of a
+point that is not singular, but regular in the time.
+
+Solution: Having agreed on the convention that the time under consideration is the time origin,
+we look for yas in the form:
+
+Yas = Qus+thastt Cast ..., (1)
+where das, bas, Cas are functions of the space coordinates. In this same approximation the reciprocal
+tensor is:
+
+yrs =q—sh%+74 2(b* 7b —c*4),
+where a” is the tensor reciprocal to aas, and the raising of indices of the other tensors is done by
+using a%°, We also have:
+
+Map = Dag t 2tCyg, “ef = bE +1(2ch — bb").
+The Einstein equations (97.11-13) lead to the following relations:
+Ro= —c + 46464 =0, (2)
+RY = (bh, ~ ba) + tl-c., + 2(b3b4).4 + che + {b4b., ~ 5(b258). 9] = 0, (3)
+
+Ro = —P® —365b+4b1bo—c2 =0 (4)
+(b = bt, c =c*). The operations of covariant differentiation are carried out in the three-dimensional
+space with metric a.,; the tensor Pz, is also defined with respect to this metric.
+
+From (4) the coefficients cas are completely determined in terms of the coefficients aus and bus.
+Then (2) gives the relation
+P+ 4b?—3b2b5 =0. (5)
+From the terms of zero order in (3) we have:
+bisa = bya. (6)
+The terms ~1 in this equation vanish identically when we use (2) and (4)—(6) and the identity
+P! 5 =4P., [see (92.10)].
+
+Thus the twelve quantities acs, bas are related to one another by the one relation (5) and the
+three relations (6), so that there remain eight arbitrary functions of the three space coordinates.
+Of these, three are related to the possibility of arbitrary transformations of the three space co-
+
++ For the analytic construction of the metric in the vicinity of a fictitious singularity in a synchronous
+reference system, see E. M. Lifshitz, V. V. Sudakov and I. M. Khalatnikov, JETP 40, 1847, 1961, (Soviet
+Phys.—JETP, 13, 1298, 1961). The general character of the metric is clear from geometrical considerations.
+Since the caustic hypersurface always contains timelike intervals (the line elements of the geodesic time
+lines at their points of tangency to the caustic), it is not spacelike. Furthermore, on the caustic one of the
+principal values of the metric tensor y,, vanishes, corresponding to the vanishing of the distance (0) between
+two neighboring geodesics that intersect one another at their point of tangency to the caustic. The quantity
+6 goes to zero as the first power of the distance (/) to the point of intersection. Thus the principal value of
+the metric tensor, and with it the determinant y, goes to zero like /?.

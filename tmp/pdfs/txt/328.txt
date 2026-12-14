@@ -1,0 +1,52 @@
+316 THE FIELD OF GRAVITATING BODIES § 103
+correspond to the unshaded part of the plane. The curve has a minimum at the point
+3V3 3
+o9=—r, r=sr..
+oe y fe 2'«
+For smaller values of the impact parameter the particle does not reach the turning point, i.e. it
+moves to the Schwarzschild sphere. Then we get for the capture cross-section
+27,
+c= 4s:
+§ 103. Gravitational collapse of a dustlike sphere
+
+A discussion of the course of change of the internal state of a collapsing body (including
+in the course of the process its compression below the Schwarzschild sphere) requires the
+solution of the Einstein equations for the gravitational field in a material medium. In the
+centrally symmetric case the field equations can be solved in general form if we neglect
+the pressure of the matter: p = 0(R. Tolman, 1934). Although the approximation made is
+not usually admissible in real situations, the general solution of this problem has consider-
+able methodological interest.
+
+As was shown in § 97, for a dustlike medium one can choose a reference system which is
+both synchronous and comoving.t Denoting the time and the radial coordinate chosen
+in this way by t and R, we write the spherically symmetric line element in the form}
+
+ds? = dt? —e**®)qdR? — r7(1,R)(d0? + sin? 6 dd’). (103.1)
+The function r(t, R) is the “‘radius,”’ defined so that 2zr is the circumference of a circle
+(with center at the origin). The form (103.1) fixes the choice of t uniquely, but still permits
+arbitrary transformations of the radial coordinate of the form R = R(R’).
+
+The calculation of the components of the Ricci tensor for this metric leads to the following
+system of Einstein equations :§
+
+—eo*r 2 42rF+i741 = 0, (103.2)
+-4 4 32 .
+e rh = Ae DF
+-— — (2r"°—r'/')4+—4+A424+-- = 0, (103.3)
+r r 2 sr
+e4 1 .
+sy (2rr"+ rere) + =, (rrAt+ 7? +1) = 8rke, (103.4)
+r r
+2r’—Ar' = 0, (103.5)
+where the prime denotes differentiation with respect to R, and the dot with respect to t.
+
++ The matter must move “without rotation” (cf. the footnote on p. 288). In the present case this condition
+is surely satisfied, since spherical symmetry implies purely radial motion of the material.
+
+3 In this section, we set c = 1.
+
+§ Compare problem 5 of § 100. Equations (103.2-5) are obtained, respectively, from eqs. (2)-(5) of the
+problem if we set » = 0, e“ = r?, p = 0. We note that the second of eqs. (6) of this same problem gives
+v’ = 0, i.e., » = (7), when p = 0; the remaining arbitrariness in the metric (1) in the choice of 7 therefore
+allows us to make v equal to zero, which again demonstrates the possibility of introducing a synchronous-
+comoving teference frame.

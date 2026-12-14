@@ -1,0 +1,56 @@
+§ 27 THE ACTION FUNCTION OF THE ELECTROMAGNETIC FIELD 67
+which the left side is integrated. From (26.1) we find, integrating both sides for any surface,
+16
+
+E-dli= —-— | H-df. 26.4
+
+$ c Al (26.4)
+
+The integral of a vector over a closed contour is called the circulation of the vector around
+
+the contour. The circulation of the electric field is also called the electromotive force in the
+
+given contour. Thus the electromotive force in any contour is equal to minus the time
+derivative of the magnetic flux through a surface bounded by this contour.
+
+The Maxwell equations (26.1) and (26.2) can be expressed in four-dimensional notation.
+Using the definition of the electromagnetic field tensor
+
+Fj, = 0A,/dx' — 0A,/dx*,
+it is easy to verify that
+
+OF x, OF y OF;
+
+stat a =0. 26.5
+
+ax! + xt + Bye (26.5)
+The expression on the left is a tensor of third rank, which is antisymmetric in all three indices.
+The only components which are not identically zero are those with i # k # /. Thus there are
+altogether four different equations which we can easily show [by substituting from (23.5)]
+coincide with equations (26.1) and (26.2).
+
+We can construct the four-vector which is dual to this antisymmetric four-tensor of rank
+three by multiplying the tensor by e“"" and contracting on three pairs of indices (see § 6).
+Thus (26.5) can be written in the form
+
+ikl OF im
+m— “= 0, 26.6
+ee a (26.6)
+which shows explicitly that there are only four independent equations.
+§ 27. The action function of the electromagnetic field
+
+The action function S for the whole system, consisting of an electromagnetic field as well
+as the particles located in it, must consist of three parts:
+
+S = S5+Sn+Snys (27.1)
+where S,, is that part of the action which depends only on the properties of the particles,
+that is, just the action for free particles. For a single free particle, it is given by (8.1). If there
+are several particles, then their total action is the sum of the actions for each of the individual
+particles. Thus,
+
+S, = —Yme | ds. (27.2)
+
+The quantity S,,, is that part of the action which depends on the interaction between
+the particles and the field. According to § 16, we have for a system of particles:
+
+Sap = — LS [ Avast (27.3)

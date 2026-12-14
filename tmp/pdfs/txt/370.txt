@@ -1,0 +1,45 @@
+CHAPTER 14
+RELATIVISTIC COSMOLOGY
+§ 111. Isotropic space
+
+The general theory of relativity opens new avenues of approach to the solution of prob-
+lems related to the properties of the universe on a cosmic scale. The new remarkable
+possibilities which arise are related to the non-galilean nature of space-time (first noted by
+Einstein in 1917).
+
+Before proceeding to a systematic construction of relativistic cosmological models,
+we make the following comment concerning the basic field equations from which we start.
+
+The requirements formulated in § 93 as conditions for determining the action for the
+gravitational field will still be satisfied if we add a constant term to the scalar G, i.e. if we set
+
+3 ;
+S, = ——— | (G+2A),/=—g dQ,
+~~ f6nk | (G+2A)/—9
+where A is a new constant (with dimensions cm~?). Such a change leads to the appearance
+in the Einstein equations of an auxiliary term Ag ;,:
+82k
+Rue—-4RGn = - Ty tAG i:
+
+If one ascribes a small value to the ‘cosmological constant’ A, the presence of this term
+will not significantly affect gravitational waves over not too large regions of space-time,
+but it will lead to the appearance of new types of “‘cosmological solutions” which could
+describe the universe as a whole.t At the present time, however, there are no cogent and
+convincing reasons, observational or theoretical, for such a change in the form of the
+fundamental equations of the theory. We emphasize that we are talking about changes that
+have a profound physical significance: introducing into the Lagrange density a constant
+term which is generally independent of the state of the field would mean that we ascribe
+to space-time a curvature which cannot be eliminated in principle and is not associated
+with either matter or gravitational waves. All of the remaining presentation in this section
+is therefore based on the Einstein equations in their classical form without the “cosmological
+constant”’.
+
+We know that the stars are distributed over space in a very nonuniform manner; they
+are concentrated into separate star systems (galaxies). But in studying the universe on a
+“large scale’ one should disregard ‘local’ inhomogeneities produced by the condensation
+
+t In particular, one can now have stationary solutions which do not occur for .\ = 0. It was precisely
+for this reason that the “cosmological term” was introduced by Einstein before the discovery by Friedmann
+of nonstationary solutions of the field equations—cf. below.
+
+358

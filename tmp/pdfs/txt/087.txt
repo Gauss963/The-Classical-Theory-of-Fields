@@ -1,0 +1,44 @@
+§ 31 ENERGY DENSITY AND ENERGY FLUX 75
+first pair of Maxwell equations they completely determine the electromagnetic field, and are
+the fundamental equations of the theory of such fields, i.e. of electrodynamics.
+Let us write these equations in integral form. Integrating (30.4) over a volume and
+applying Gauss’ theorem
+[ div Edv = § E-df,
+we get
+f E-df = 4x f odv. (30.5)
+Thus the flux of the electric field through a closed surface is equal to 4z times the total charge
+contained in the volume bounded by the surface.
+Integrating (30.3) over an open surface and applying Stokes’ theorem
+[curl H-df = § H-dl,
+we find
+1a 4x f,
+bu a=75{e ats = fj df. (30.6)
+The quantity
+1 OE
+—_—— 30.7
+4n Ot (30.7)
+is called the “displacement current”. From (30.6) written in the form
+4n 1 OE
+H-dl = — i+ —— )-df, 0.8
+$ c [lz i) af (30.8)
+we see that the circulation of the magnetic field around any contour is equal to 4z/c times
+the sum of the true current and displacement current passing through a surface bounded by
+this contour.
+From the Maxwell equations we can obtain the already familiar continuity equation (29.3).
+Taking the divergence of both sides of (30.3), we find
+4
+div curl H = 1 é div E+ = div j.
+c ot c
+But div curl H = 0 and div E = 47g, according to (30.4). Thus we arrive once more at
+equation (29.3). In four-dimensional form, from (30.2), we have:
+PF* ana
+ax'ax* se x"
+But when the operator 0?/@xidx*, which is symmetric in the indices i and k, is applied to
+the antisymmetric tensor F"*, it gives zero identically and we arrive at the continuity
+equation (29.4) expressed in four-dimensional form.
+§ 31. Energy density and energy flux
+Let us multiply both sides of (30.3) by E and both sides of (26.1) by H and combine the
+resultant equations. Then we get
+1_ 0E 1. 6H 4
+~E- 4 -H-< = — j-E-(H-curl E—E-curl H).
+c 6 6Ot_ Ce at c

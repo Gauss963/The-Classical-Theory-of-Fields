@@ -1,0 +1,49 @@
+§ 63 THE LIENARD—WIECHERT POTENTIALS 161
+the general solution has the form:
+P| R
+o(r, 1) = | <9 («. t— ) dV' +do, (62.8)
+R c
+R=r-r, dV’ = dx’ dy" dz’
+where
+r=(x,y,z) re =(x',y, 2’);
+Ris the distance from the volume element dV to the “‘field point” at which we determine the
+potential. We shall write this expression briefly as
+o= [ Sav +66, (62.9)
+where the subscript means that the quantity g is to be taken at the time f—(R/c), and the
+prime on dV has been omitted.
+Similarly we have for the vector potential:
+1 jeer;
+A=- f bm RO dy +4 Ay, (62.10)
+cd R
+where Ao is the solution of equation (62.3) without the right-hand term.
+
+The potentials (62.9) and (62.10) (without ¢ 9 and Ao) are called the retarded potentials.
+
+In case the charges are at rest (i.e. density @ independent of the time). formula (62.9) goes
+over into the well-known formula (36.8) for the electrostatic field; for the case of stationary
+motion of the charges, formula (62.10), after averaging, goes over into formula (43.5) for the
+vector potential of a constant magnetic field.
+
+The quantities Ay and @o in (62.9) and 62.10) are to be determined so that the conditions
+of the problem are fulfilled. To do this it is clearly sufficient to impose initial conditions, that
+is, to fix the values of the field at the initial time. However we do not usually have to deal
+with such initial conditions. Instead we are usually given conditions at large distances from
+the system of charges throughout all of time. Thus, we may be told that radiation is incident
+on the system from outside. Corresponding to this, the field which is developed as a result
+of the interaction of this radiation with the system can differ from the external field only by
+the radiation originating from the system. This radiation emitted by the system must, at large
+distances, have the form of waves spreading out from the system, that is, in the direction of
+increasing R. But precisely this condition is satisfied by the retarded potentials. Thus these
+solutions represent the field produced by the system, while ¢ 9 and Ap must be set equal to
+the external field acting on the system.
+
+§ 63. The Lienard—Wiechert potentials
+
+Let us determine the potentials for the field produced by a charge carrying out an assigned
+motion along a trajectory r = ro(f).
+
+According to the formulas for the retarded potentials, the field at the point of observation
+P(x, y, z) at time t is determined by the state of motion of the charge at the earlier time t’,
+for which the time of propagation of the light signal from the point ro(t’), where the charge
+was located,to the field point P just coincides with the difference r—t'. Let R(t) = r—ro(t)
+be the radius vector from the charge e to the point P; like ro(t) it is a given function of the

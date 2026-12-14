@@ -1,0 +1,56 @@
+CONTENTS vii
+
+CHAPTER 10. PARTICLE IN A GRAVITATIONAL FIELD 226
+
+81 Gravitational fields in nonrelativistic mechanics 226
+
+82 The gravitational field in relativistic mechanics 227
+
+83 Curvilinear coordinates 230
+
+84 Distances and time intervals 234
+
+85 Covariant differentiation 237
+
+86 The relation of the Christoffel symbols to the metric tensor 242
+
+87 Motion of a particle in a gravitational field 244
+
+88 The constant gravitational field 248
+
+89 Rotation 254
+90 The equations of electrodynamics in the presence of a gravitational field 255
+CHAPTER 11. THE GRAVITATIONAL FIELD EQUATIONS 259
+91 The curvature tensor 259
+92 Properties of the curvature tensor 262
+93 The action function for the gravitational field 268
+94 The energy-momentum tensor 270
+95 The Einstein equations 274
+96 The energy-momentum pseudotensor of the gravitational field 280
+97 The synchronous reference system 286
+98 The tetrad representation of the Einstein equations 29)
+CHAPTER 12. THE FIELD OF GRAVITATING BODIES 295
+99 Newton's law 295
+100 The centrally symmetric gravitational field 299
+101 Motion in a centrally symmetric gravitational field 306
+102 Gravitational collapse of a spherical body 309
+103 Gravitational collapse of a dustlike sphere 316
+104 Gravitational collapse of nonspherical and rotating bodies 32)
+105 Gravitational fields at large distances from bodies 330
+106 The equations of motion of a system of bodies in the second approximation 337
+CHAPTER 13. GRAVITATIONAL WAVES 345
+107 Weak gravitational waves 345
+108 Gravitational waves in curved space-time 347
+109 Strong gravitational waves 350
+110 Radiation of gravitational waves 352
+CuaPTER 14. RELATIVISTIC COSMOLOGY 358
+111 Isotropic space 358
+112 The closed isotropic model 362
+113 The open isotropic model 366
+114 The red shift 369
+115 Gravitational stability of an isotropic universe 376
+116 Homogeneous spaces 381
+117 The fiat anisotropic model 387
+118 Oscillating regime of approach to a singular point 390
+119 The time singularity in the general cosmological solution of the Einstein equations 394
+INDEX 399

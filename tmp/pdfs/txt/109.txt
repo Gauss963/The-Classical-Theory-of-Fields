@@ -1,0 +1,53 @@
+§ 40 THE DIPOLE MOMENT 97
+§ 40. The dipole moment
+
+We consider the field produced by a system of charges at large distances, that is, at
+distances large compared with the dimensions of the system.
+
+We introduce a coordinate system with origin anywhere within the system of charges.
+Let the radius vectors of the various charges be r,. The potential of the field produced by
+all the charges at the point having the radius vector Ro is
+
+e
+=yV tt 40.1
+g=) IR, —r (40.1)
+(the summation goes over all charges); here Ry —r, are the radius vectors from the charges
+e, to the point where we are finding the potential.
+We must investigate this expansion for large Ro(Ro >r,). To do this, we expand it in
+powers of r,/Ro, using the formula
+f(Ro—¥) = f(Ro) —1 grad f(Ro)
+(in the grad, the differentiation applies to the coordinates of the vector Ro). To terms of first
+order,
+gant Yet, grad — (40.2)
+= =" — ) e,r,: grad —. .
+Ry ava g Ry
+The sum
+d=) e,r, (40.3)
+is called the dipole moment of the system of charges. It is important to note that if the sum
+of all the charges, & e,, is zero, then the dipole moment does not depend on the choice of
+the origin of coordinates, for the radius vectors r, and r, of one and the same charge in two
+different coordinate systems are related by
+r,=r,+a,
+where a iS some constant vector. Therefore if Xe, =0, the dipole moment is the same
+in both systems:
+d=) er, =>) er, +a) ¢,=d.
+If we denote by e*, r, and e,, r; the positive and negative charges of the system and
+their radius vectors, then we can write the dipole moment in the form
+d=) efri —-Yerry =R} Yes -Ri Yer (40.4)
+where
++o+ -.-
+Rr -2 gp hee (40.5
+Ler Le
+are the radius vectors of the ‘“‘charge centers” for the positive and negative charges. If
+Let =Le; =e, then
+d=eR,_, (40.6)
+where R,_ = R*—R° is the radius vector from the center of negative to the center of
+positive charge. In particular, if we have altogether two charges, then R,_ is the radius
+vector between them.
+
+If the total charge of the system is zero, then the potential of the field of this system at large
+
+distances is
+1 d-Ro
+= -d:-V—=——. 40.7
+b RR (40.7)

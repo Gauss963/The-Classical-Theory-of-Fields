@@ -1,0 +1,51 @@
+6 THE PRINCIPLE OF RELATIVITY § 2
+the two events in this system is
+, Lp 2
+te =-Ver?,—-P, =. (2.7)
+c c
+
+If two events occur in one and the same body, then the interval between them is always
+timelike, for the distance which the body moves between the two events cannot be greater
+than ct,,, since the velocity of the body cannot exceed c. So we have always
+
+lia <cty2.
+
+Let us now ask whether or not we can find a system of reference in which the
+two events occur at one and the same time. As before, we have for the K and K’ systems
+c71?,-2, = c?t;,—1'3,. We want to have t,, = 0, so that
+
+s,=—-l, <0.
+
+Consequently the required system can be found only for the case when the interval s,>
+between the two events is an imaginary number. Imaginary intervals are said to be spacelike.
+
+Thus if the interval between two events is spacelike, there exists a reference system in
+which the two events occur simultaneously. The distance between the points where the
+events occur in this system is
+
+Na = Vie ths = i812. (2.8)
+
+The division of intervals into space- and timelike intervals is, because of their invariance,
+an absolute concept. This means that the timelike or spacelike character of an interval is
+independent of the reference system.
+
+Let us take some event O as our origin of time and space coordinates. In other words, in
+the four-dimensional system of coordinates, the axes of which are marked x, y, z, ¢, the
+world point of the event O is the origin of coordinates. Let us now consider what relation
+other events bear to the given event O. For visualization, we shall consider only one space
+dimension and the time, marking them on two axes (Fig. 2). Uniform rectilinear motion of a
+particle, passing through x = 0 at ¢ = 0, is represented by a straight line going through O
+and inclined to the ¢ axis at an angle whose tangent is the velocity of the particle. Since the
+maximum possible velocity is c, there is a maximum angle which this line can subtend with
+the ¢ axis. In Fig. 2 are shown the two lines representing the propagation of two signals
+
+t
+a | Cc
+Absolute
+future
+Absolutely Absolutely
+separated 0 separated x
+Absoiute
+pust
+G b
+Fic. 2

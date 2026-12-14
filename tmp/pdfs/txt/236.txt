@@ -1,0 +1,58 @@
+224 RADIATION OF ELECTROMAGNETIC WAVES § 80
+
+For scattering by an atom (or molecule), we can neglect the terms in the sum in (80.3)
+which come from the nuclei, because their masses are large compared with the electron mass.
+Later we shall be looking at just this case, so that we remove the factor e?/m from the sum-
+mation sign, and understand by e and mm the charge and mass of the electron.
+
+For the field H’ of the scattered wave we find from (66.3):
+
+Eyxn' _. Ro\ e? ;
+H’=——¢ °\" 2) ear, 80.5
+c?Ro (re m 2 (80.5)
+The energy flux into an element of solid angle in the direction n’ is
+'yy/|2 4 2
+c|H | 3 ¢ _, |?
+——— Ro do = (nx Ey)? Ye "| do.
+8x ° 8x3 m? ( oo
+Dividing this by the energy flux c|Eo|?/8z of the incident wave, and introducing the angle 0
+between the direction of the ficld E of the incident wave and the direction of scattering, we
+finally obtain the effective scattering cross-section in the form
+e 2 ; 2
+do = (5) Yi e7 4! sin? 6 do. (80.6)
+mc
+The dash means a time average, i.e. an average over the motion of the charges of the system;
+it appears because the scattering is observed over a time interval large compared with the
+periods of motion of the charges of the system.
+
+For the wavelength of the incident radiation, there follows from the condition (80.1) the
+inequality 4 <ac/v. As for the relative values of 2 and a, both the limiting cases 2 > a
+and A < aare possible. In both these cases the general formula (80.6) simplifies considerably.
+
+In the case of A > a, in the expression (80.6) q-r < 1, since q ~ 1/A, and r is of order of a.
+Replacing e~'*"" by unity in accordance with this, we have:
+
+Ze*\? |
+do = (5) sin? 0 do (80.7)
+me
+that is, the scattering is proportional to the square of the atomic number Z.
+
+We now go over to the case of 2 < a. In the square of the sum which appears in (80.6), in
+addition to the square modulus of each term, there appear products of the form e7! 4 ("1 —"2),
+
+In averaging over the motion of the charges, i.e. over their mutual separations, r, —Tr2
+takes on values in an interval of order a. Since q~ 1/A, 4 <a, the exponential factor
+e7 ia (1-2) is a rapidly oscillating function in this interval, and its average value vanishes.
+Thus for 2 < a, the effective scattering cross-section is
+
+e 2
+ds = Z| —,) sin? 6 do
+me , (80.8)
+that is, the scattering is proportional to the first power of the atomic number. We note that
+this formula is not applicable for small angles of scattering (© ~ 4/a), since in this case
+q ~ ©/A ~ 1/a and the exponent q:r is not large compared to unity.
+
+To determine the effective coherent scattering cross-section, we must separate out that
+part of the field of the scattered wave which has the frequency w. The expression (80.5)
+depends on the time through the factor e~', and also involves the time in the sum
+x e'4'". This latter dependence leads to the result that in the field of the scattered wave there

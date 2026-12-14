@@ -1,0 +1,66 @@
+<div data-bbox="32 11 62 28" data-label="Page-Header">20</div>
+<div data-bbox="333 14 669 29" data-label="Page-Header">THE PRINCIPLE OF RELATIVITY</div>
+<div data-bbox="928 12 969 31" data-label="Page-Header">§ 6</div>
+<div data-bbox="32 40 970 120" data-label="Text">
+<p>determinant of the third rank formed from the components of the vectors. One obtains analogously the projections of the volume of the parallelepiped (i.e. the "areas" of the hypersurface) spanned by three four-vectors <math>dx^i, dx'^i, dx''^i</math>; they are given by the determinants</p>
+</div>
+<div data-bbox="362 124 638 186" data-label="Equation-Block">
+<math display="block">dS^{ikl} = \begin{vmatrix} dx^i &amp; dx'^i &amp; dx''^i \\ dx^k &amp; dx'^k &amp; dx''^k \\ dx^l &amp; dx'^l &amp; dx''^l \end{vmatrix},</math>
+</div>
+<div data-bbox="32 192 970 250" data-label="Text">
+<p>which form a tensor of rank 3, antisymmetric in all three indices. As element of integration over the hypersurface, it is more convenient to use the four-vector <math>dS^i</math>, dual to the tensor <math>dS^{ikl}</math>:</p>
+</div>
+<div data-bbox="270 254 969 275" data-label="Equation-Block">
+<math display="block">dS^i = -\frac{1}{8}e^{iklm}dS_{klm}, \quad dS_{klm} = e_{nklm}dS^n. \quad (6.12)</math>
+</div>
+<div data-bbox="32 275 90 292" data-label="Text">
+<p>Here</p>
+</div>
+<div data-bbox="294 294 667 314" data-label="Equation-Block">
+<math display="block">dS^0 = dS^{123}, \quad dS^1 = dS^{023}, \dots</math>
+</div>
+<div data-bbox="32 322 969 404" data-label="Text">
+<p>Geometrically <math>dS^i</math> is a four-vector equal in magnitude to the "areas" of the hypersurface element, and normal to this element (i.e. perpendicular to all lines drawn in the hypersurface element). In particular, <math>dS^0 = dx dy dz</math>, i.e. it is the element of three-dimensional volume <math>dV</math>, the projection of the hypersurface element on the hyperplane <math>x^0 = \text{const}</math>.</p>
+</div>
+<div data-bbox="55 404 930 424" data-label="Text">
+<p>(4) Integral over a four-dimensional volume; the element of integration is the scalar</p>
+</div>
+<div data-bbox="339 430 967 452" data-label="Equation-Block">
+<math display="block">d\Omega = dx^0 dx^1 dx^2 dx^3 = c dt dV. \quad (6.13)</math>
+</div>
+<div data-bbox="28 456 969 496" data-label="Text">
+<p>The element is a scalar: it is obvious that the volume of a portion of four-space is unchanged by a rotation of the coordinate system.†</p>
+</div>
+<div data-bbox="28 496 966 536" data-label="Text">
+<p>Analogous to the theorems of Gauss and Stokes in three-dimensional vector analysis, there are theorems that enable us to transform four-dimensional integrals.</p>
+</div>
+<div data-bbox="28 536 966 577" data-label="Text">
+<p>The integral over a closed hypersurface can be transformed into an integral over the four-volume contained within it by replacing the element of integration <math>dS_i</math> by the operator</p>
+</div>
+<div data-bbox="404 584 964 623" data-label="Equation-Block">
+<math display="block">dS_i \rightarrow d\Omega \frac{\partial}{\partial x^i}. \quad (6.14)</math>
+</div>
+<div data-bbox="32 632 588 652" data-label="Text">
+<p>For example, for the integral of a vector <math>A^i</math> we have:</p>
+</div>
+<div data-bbox="361 659 966 702" data-label="Equation-Block">
+<math display="block">\oint A^i dS_i = \int \frac{\partial A^i}{\partial x^i} d\Omega. \quad (6.15)</math>
+</div>
+<div data-bbox="32 710 590 730" data-label="Text">
+<p>This formula is the generalization of Gauss' theorem.</p>
+</div>
+<div data-bbox="28 730 966 772" data-label="Text">
+<p>An integral over a two-dimensional surface is transformed into an integral over the hypersurface "spanning" it by replacing the element of integration <math>df_{ik}^*</math> by the operator</p>
+</div>
+<div data-bbox="359 779 964 819" data-label="Equation-Block">
+<math display="block">df_{ik}^* \rightarrow dS_i \frac{\partial}{\partial x^k} - dS_k \frac{\partial}{\partial x^i}. \quad (6.16)</math>
+</div>
+<div data-bbox="28 844 966 879" data-label="Footnote">
+<p>† Under a transformation from the integration variables <math>x^0, x^1, x^2, x^3</math> to new variables <math>x'^0, x'^1, x'^2, x'^3</math>, the element of integration changes to <math>J d\Omega'</math>, where <math>d\Omega' = dx'^0 dx'^1 dx'^2 dx'^3</math></p>
+</div>
+<div data-bbox="393 887 604 925" data-label="Equation-Block">
+<math display="block">J = \frac{\partial(x'^0, x'^1, x'^2, x'^3)}{\partial(x^0, x^1, x^2, x^3)}</math>
+</div>
+<div data-bbox="25 934 968 985" data-label="Footnote">
+<p>is the Jacobian of the transformation. For a linear transformation of the form <math>x'^i = \alpha_i^k x^k</math>, the Jacobian <math>J</math> coincides with the determinant <math>|\alpha_i^k|</math> and is equal to unity for rotations of the coordinate system; this shows the invariance of <math>d\Omega</math>.</p>
+</div>

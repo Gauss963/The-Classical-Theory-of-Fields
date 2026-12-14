@@ -1,0 +1,51 @@
+§ 118 OSCILLATING REGIME OF APPROACH TO A SINGULAR POINT 393
+Now determining «, 8, y, and then 2, using (118.6), we find
+eT eT, BN olPrt2rie gy. olpst 2pi)t
+tr elt t2re
+ie.
+ant bx tm ow Pm,
+where
+,_ _Ipal , _ Po—2ipi| ps — 2p,
+
+‘ 1-2|p,|’ Pm 1—2|p,|’ Pn = 1—2|p,| , (118.15)
+
+Thus the action of the perturbation results in the replacement of one Kasner regime
+by another, with the negative power of ¢ shifting from one direction I to another m: if we
+had p, <0, then now p,, <0. In the course of the shift the function a(t) goes through a maxi-
+mum, and the function b(t) through a minimum: the quantity b(t) which previously de-
+creased, begins to increase, the rising function a(t) starts to drop, while c(t) continues to fall
+off. The perturbation itself [the terms a* in (118.7)] which were rising, begin to drop and are
+damped out. Further evolution of the perturbation leads in an analogous way to increase
+of the perturbation due to the terms b* in (118.7), another shift of Kasner regime, etc.
+
+The rule for the shift of exponents (118.15) is conveniently represented by the parametriza-
+tion (118.12): if
+
+Pi = Pi(t), Pm = P24), Pn = P3(U),
+then
+Pi = PoU-1), Pm = Pr(u-1), pa = p3(u—1). (118.16)
+The larger of the two positive exponents remains positive.
+
+This process of shifting of Kasner regimes is the key to understanding the character of the
+evolution of the metric as we approach the singularity.
+
+The successive shifts (118.16) with bouncing of the negative exponent between the direc-
+tions | and m continues so long as the integral part of the initial value of u is not exhausted
+and u becomes less than unity. The value u < 1 is transformed into u> 1, according to (118.13);
+at that moment, either p, or p,, is negative, while p, becomes the smaller of the two positive
+numbers (p, = Pz). The following series of shifts will now bounce the negative exponent
+between the directions n and I or between n and m. For an arbitrary (irrational) initial value
+of u, the process of shifting continues without end.
+
+In an exact solution the exponents p,, pz and p, will, of course, lose their literal meaning.
+We note that the smearing that this produces in the definition of these numbers (and with
+them, the parameter u) although small, makes it meaningless to consider any special (e.g.
+rational) values of u. This is why it is only meaningful to consider those regularities that are
+typical of the general case with irrational u,
+
+Thus the process of evolution of the model toward the singular point is made up of
+successive series of oscillations, during which the distances along two of the space axes
+oscillate, while they fall off monotonically along the third; the volume drops off according
+to a law that is close to ~1. In going from one series to the next, the direction along which
+there is a monotonic dropoff of distances shifts from one direction to another. Asymptoti-
+cally the order of these shifts takes on the character of a random process. The order of

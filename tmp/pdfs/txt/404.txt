@@ -1,0 +1,45 @@
+392 RELATIVISTIC COSMOLOGY § 118
+10 a
+J EX
+| |p
+os a |
+Bap 28
+ATT
+TTT I
+NOE Es
+ae
+Lt
+EE»
+Fic. 25.
+
+We assume that the right sides of (118.7) are small over some time interval, so that they
+can be neglected and we have a “‘Kasner-like”’ regime (118.10). Such a situation cannot
+continue indefinitely as 0, since some of the terms must be increasing. Thus, if the
+negative exponent belongs to the function a(r) (so that p, = p, <0), then the disruption
+of the Kasner regime arises from the terms a*; the other terms will drop off as r decreases.
+
+Keeping only these terms on the right of (118.7), we get the system of equations
+
+Qe = —4e*, Bie = Vier = te**. (118.14)
+The solution of these equations should describe the evolution of the metric from the
+“initial” state,t in which it is described by (118.10) with a definite choice of exponents
+(with p, <0); let p, = Py, Pm = P2s Py = P3, SO that
+
+a=??*, b= tP?, c= 1?
+(the proportionality coefficients in these expressions can be set equal to unity without any
+loss of generality in the result obtained below). Since abc = t, t = In t+const, the initial
+conditions for (118.14) are formulated in the form
+a. =P, B. = Pra Vr = P3-
+
+The first of equations (118.14) has the form of the equation of one-dimensional motion
+of a particle in the field of an exponential potential wall, where « plays the role of the co-
+ordinate. In this analogy, to the initial Kasner regime there corresponds a free motion with
+constant velocity «, = p,. After reflection from the wall, the particle will again move freely
+with the opposite sign of the velocity: «, = —p,. We also note that from equations (118.14),
+a. +B, = const, and «,+7, = const, hence we find that 8, and y, take the values
+
+Be = P2+2Pi, Yc = P3t2Pi-
+
+t We recall that we are considering the evolution of the metric as t—>0, so that the initial conditions corres-
+
+pond to a later, and not to an earlier time.

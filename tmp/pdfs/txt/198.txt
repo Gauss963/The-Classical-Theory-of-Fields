@@ -1,0 +1,48 @@
+186 RADIATION OF ELECTROMAGNETIC WAVES § 70
+
+Let us consider the limiting cases of low and high frequencies. In the integral
+
++7
+[ eimsosinn 8) ge = iH! (iv) (70.20)
+defining the Hankel function, the only important range of the integration parameter € is
+that in which the exponent is of order unity. For low frequencies (v < 1), only the region of
+large € is important. But for large € we have sinh € > €. Thus, approximately,
++0
+Hy) (iv) = - - | eWWvsinh’ dé = Hy) (iv).
+Similarly, we find that
+HY (iv) & A$? (iv).
+Using the approximate expression (for small x) from the theory of Bessel functions:
+2, 2
+iHSP (ix) = = In —
+m 4X
+(y = e°, where C is the Euler constant; y = 1.781...). we get the following expression for
+the effective radiation at low frequencies:
+16 2 2 2 43 3
+dz, = — (=: _2 In (32 dw for w< Po. (70.21)
+3voce> \m, =m, yoo, %
+It depends logarithmically on the frequency.
+
+For high frequencies (v > 1), on the other hand, the region of small & is important in the
+integral (70.20). In accordance with this, we expand the exponent of the integrand in powers
+of & and get, approximately, ,
+
+F +a _ivg3 3 “ _ivgs
+Hi (iv) = — - | e °dg= ~ Sre([« 6 at).
+n 7
+OH Oo
+By the substitution /vé>/6 = 7, the integral goes over into the T-function, and we obtain the
+result:
+i /6\'?_ /1
+‘YO (iy) = ——_(- r(-).
+A (OS n/3 (:) (3)
+Similarly, we find
+1 /6\?2_ /2
+m/3 \v 3
+Next, using the formula of the theory of the T-function,
+T(x)P(-x) = ——,
+sin 1X
+we obtain for the effective radiation at high frequencies:
+l6na? /e, e,\? pv}
+dx, = payee (=: - =) dw, for w> a (70.22)
+that is, an expression which is independent of the frequency.
+We now proceed to the radiation accompanying the collision of two particles repelling

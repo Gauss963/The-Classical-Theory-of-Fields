@@ -1,0 +1,56 @@
+§ 53 GEOMETRICAL OPTICS 131
+terms of first order, we have
+oy ow
+= _— t—
+¥=Worr er + ot
+(the origin for coordinates and time has been chosen within the space region and time
+interval under consideration; the derivatives are evaluated at the origin). Comparing this
+expression with (53 1), we can write
+ow ow
+k = — = grad y, =---, 53.3
+ar Bad, = (53:3)
+which corresponds to the fact that in each small region of space (and each small interval of
+time) the wave can be considered as plane. In four-dimensional form, the relation (53.3) is
+expressed as
+0
+k,=—- oy (53.4)
+ox’
+where k; is the wave four-vector.
+We saw in § 48 that the components of the four-vector k! are related by k;k' = 0. Sub-
+stituting (53.4), we obtain the equation
+Ow ow
+— —=0. 53.5
+Ox; Ox" (53.5)
+This equation, the eikonal equation, is the fundamental equation of geometrical optics.
+The eikonal equation can also be derived by direct transition to the limit 4-0 in the
+wave equation. The field f satisfies the wave equation
+oe?
+F 9,
+0x; 0x'
+Substituting f = ae'”, we obtain
+ea , da oy , ay oy ow
+—— e*+2i — — e*+if — - — -— f= 53.6
+Ox, 0x' ° ‘ Ox; Ox! ° + Y aax! Ox; axit 0. (93.6)
+But the eikonal w, as we pointed out above, is a large quantity; therefore we can neglect
+the first three terms compared with the fourth, and we arrive once more at equation (53.5).
+
+We shall give certain relations which, in their application to the propagation of light in
+vacuum, lead only to completely obvious results. Nevertheless, they are important because,
+in their general form, these derivations apply also to the propagation of light in material
+media.
+
+From the form of the eikonal equation there results a remarkable analogy between
+geometrical optics and the mechanics of material particles. The motion of a material
+particle is determined by the Hamilton-Jacobi equation (16.11). This equation, like the
+eikonal equation, is an equation in the first partial derivatives and is of second degree. As
+we know, the action S is related to the momentum p and the Hamiltonian # of the particle
+by the relations
+
+os os
+
+=~, H=-—.
+
+D or ot
+Comparing these formulas with the formulas (53.3), we see that the wave vector plays the
+same role in geometrical optics as the momentum of the particle in mechanics, while the
+frequency plays the role of the Hamiltonian, i.e., the energy of the particle. The absolute

@@ -1,0 +1,42 @@
+254 PARTICLE IN A GRAVITATIONAL FIELD § 89
+we obtain:
+1 @o 2 ale
+h 3) Yank kt = 0.
+Noting that the vector k* must have the direction of the vector dx*, we then find:
+kre 0
+cVh dl
+where d/ (84.6) is the element of spatial distance along the ray. In order to obtain the expression for
+ka, we write
+ke= gk, = gko +9™k-p = -g" “ —y"“"ka,
+so that
+Mo o [ Yas ax
+ka = —yan (ko + 2g 2) = — <2 ( = — +9),
+Finally, multiplying by dx", we obtain Fermat's principle in the form (dropping the constant factor
+(o/c):
+dl
+é — +90 dx* = 0.
+| (7 )
+In a static field, we have simply:
+6[{2=o.
+VA
+We call attention to the fact that in a gravitational field the ray does not propagate along the
+shortest line in space, since the latter would be defined by the equation 6 f d/ = 0.
+§ 89. Rotation
+As a special case of a stationary gravitational field, let us consider a uniformly rotating
+reference system. To calculate the interval ds we carry out the transformation from a system
+at rest (inertial system) to the uniformly rotating one. In the coordinates r’, ¢’, 2’, t of the
+system at rest (we use cylindrical coordinates r’, #’, z’), the interval has the form
+ds? = c? dt? —dr'? —r? do’? —dz”. (89.1)
+Let the cylindrical coordinates in the rotating system be r, @, z. If the axis of rotation
+coincides with the axes Z and Z’, then we have r’ =r, 2’ =z, ¢’ = 6+Q1, where QQ is the
+angular velocity of rotation. Substituting in (89.1), we find the required expression for ds?
+in the rotating system of reference:
+ds? = (c?—Q?r?) dt? —2Qr? do dt—dz?—r? dg? — dr’. (89.2)
+It is necessary to note that the rotating system of reference can be used only out to distances
+equal to c/Q. In fact, from (89.2) we see that for r > c/2, go9 becomes negative, which is
+not admissible. The inapplicability of the rotating reference system at large distances is
+related to the fact that there the velocity would become greater than the velocity of light,
+and therefore such a system cannot be made up from real bodies.
+As in every stationary field, clocks on the rotating body cannot be uniquely synchronized
+at all points. Proceeding with the synchronization along any closed curve, we find, upon
+returning to the starting point, a time differing from the initial value by an amount [see

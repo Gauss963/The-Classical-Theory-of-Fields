@@ -1,0 +1,59 @@
+§ 92 PROPERTIES OF THE CURVATURE TENSOR 265
+
+By choosing a coordinate system that is galilean at the given point and considering the
+transformations that rotate this system (so that the g, at the point are not changed), one
+can achieve the vanishing of six of the components of the curvature tensor (since there are
+six independent rotations of a four-dimensional coordinate system). Thus, in the general
+case the curvature of four-space is determined at each point by fourteen quantities.
+
+If R, =0,f then the curvature tensor has a total of ten independent components in an
+arbitrary coordinate system. By a suitable transformation we can then bring the tensor
+Rixtm (at the given point of four-space) to a “canonical” form, in which its components are
+expressed in general in terms of four independent quantities; in special cases this number may
+be even smaller.
+
+If. however, Rj, # 0, then the same classification can be used for the curvature tensor
+after one has subtracted from it a particular part that is expressible in terms of the
+components R,,. Namely, we construct the tensort
+
+Cigtm = Rikim FRit Jan FER im In + ERG im — $RamGi F+ERGitGsm—IJimGu)- (92.14)
+It is easy to see that this tensor has all the symmetry properties of the tensor Rigim, but
+vanishes when contracted on a pair of indices (i/ or km).
+
+Let us show how one classifies the possible types of canonical forms of the curvature
+tensor when R;, = 0. (A. Z. Petrov, 1950).
+
+We shall assume that the metric at the given point in four-dimensional space has been
+brought to galilean form. We write the set of twenty independent components of the tensor
+Rixim a8 a Collection of three-dimensional tensors defined as follows:
+
+Aap = Roaop: Cup = Fl ayspinRyoays Bap = $e.,5Ropys (92.15)
+(e,,, is the unit antisymmetric tensor; since the three-dimensional metric is cartesian,
+there is no need to deal with the difference between upper and lower indices in the summa-
+tion). The tensors A,, and C,, are symmetric by definition; the tensor B,, is asymmetric,
+while its trace is zero because of (92.13). According to the definitions (92.15) we have,
+for example.
+Bi = Rois, By, = Rois, By, = Roi, C11 = Ro3235---
+
+It is easy to see that the conditions Ryn = 9" Rikin = 0 are equivalent to the following
+relations between the components of the tensors (92.15):
+
+A, = 0, Bug = Bea, Agg = —Cap- (92.16)
+
+We also introduce the symmetric complex tensor
+
+Dag = HAgg t+ 2iByg—Cag) = Agg t+ iBzg. (92.17)
+
+This combining of the two real three-dimensional tensors A,, and B,, into one complex
+tensor corresponds precisely to the combination (in § 25) of the two vectors E and H into
+the complex vector F, while the resulting relation between D,, and the four-tensor Risim
+
++ We shall see later (§ 95) that the curvature tensor forl the gravitational field in vacuum has this property.
+
+{This complicated expression can be written more compactly in the form:
+
+Civim = Rakim — Rei Germ+ Ri Ger + $ RO Jrms
+where the square brackets imply antisymmetrization over the indices contained in them:
+Auni = MAy _ Axa).
+
+The tensor (92.14) is called the Weyl tensor.

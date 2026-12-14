@@ -1,0 +1,52 @@
+§ 63 THE LIENARD—WIECHERT POTENTIALS 163
+required derivatives we must first calculate the derivatives of 1’. Differentiating the relation
+R(t’) = c(t—t’) with respect to ¢, we get
+OR OROt' | R-vdt (1 ot’
+a ovdt6|2|€CUR tC ar]
+(The value of dR/dt’ is obtained by differentiating the identity R? = R? and substituting
+OR(t')/dt’ = —v(t’). The minus sign is present because R is the radius vector from the charge
+e to the point P, and not the reverse.)
+Thus,
+ot’ |
+— = ———--, 63.6
+ot 1 v'R (63.6)
+Re
+Similarly, differentiating the same relation with respect to the coordinates, we find
+1 1 /6R R
+ad t' = —- grad R(t’) = — - | — grad t’+ -
+gr C grad R(t’) , (5 gradt + Ry
+so that
+R
+grad t' = — ———___., (63.7)
+R-v
+c (R - ~)
+c
+With the aid of these formulas, there is no difficulty in carrying out the calculation of the
+fields E and H. Omitting the intermediate calculations, we give the final results:
+2
+I-32 ;
+v
+B= 4, (r-*r) + 5px {(R-TR) xi, (63.8)
+(Ey Gy
+c co
+H= 1 RxE (63.9)
+=R . .
+Here, ¥ = dv/dt’; all quantities on the right sides of the equations refer to the time t’. It is
+interesting to note that the magnetic field turns out to be everywhere perpendicular to the
+electric.
+
+The electric field (63.8) consists of two parts of different type. The first term depends only
+on the velocity of the particle (and not on its acceleration) and varies at large distances like
+1/R?. The second term depends on the acceleration, and for large R it varies like 1/R. Later
+(§ 66) we shall see that this latter term is related to the electromagnetic waves radiated by the
+particle.
+
+As for the first term, since it is independent of the acceleration it must correspond to the
+field produced by a uniformly moving charge. In fact, for constant velocity the difference
+
+v
+R,- , Ry = Ry —v(t—1')
+is the distance R, from the charge to the point of observation at precisely the moment of
+observation. It is also easy to show directly that
+1 2 | 2 v
+Ry~ 7 Ryv= Rr- 4 (vxR,) =R, 1— 5 sin 6,

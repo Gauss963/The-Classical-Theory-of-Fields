@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mechanics　逐頁校對</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#183649;background:#e7ecee;font:15px system-ui,sans-serif}header,nav{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;padding:10px 2vw}header{background:#10394a;color:white}strong{font:600 22px Georgia;margin-right:1em}button,select,input{font:inherit;border:1px solid #bdcbd0;color:#123a48;background:white;border-radius:5px;padding:5px 9px}button,select{cursor:pointer}button:hover,button:focus-visible{background:#d5f2ed}input[type=number]{width:5em}main{display:grid;grid-template-columns:1fr 1fr;gap:1vw;padding:0 1vw}article{min-width:0}h2{font-size:15px;margin:0 0 9px 1vw;font-weight:600}section{height:calc(100vh - 150px);min-height:310px;overflow:auto;background:#cdd8dc;border-radius:4px}img{width:100%;display:block;margin:0 auto 12px;box-shadow:0 1px 4px #0003}a{color:#075974}label{display:inline-flex;align-items:center;gap:5px}small{color:#c9e9ef} @media(max-width:720px){main{grid-template-columns:1fr}section{height:54vh}article{margin-bottom:10px}}
+</style>
+<header><strong>Mechanics</strong><span>逐頁校對</span><small>原稿 199 頁　新版 168 頁</small>
+<select id="chapter" aria-label="章節"><option value="1">書前資料</option><option value="8">序言</option><option value="10">傳記</option><option value="30">I　運動方程</option><option value="42">II　守恆定律</option><option value="54">III　運動方程的積分</option><option value="70">IV　粒子間的碰撞</option><option value="87">V　小振動</option><option value="125">VI　剛體運動</option><option value="160">VII　正則方程</option><option value="197">索引</option></select>
+<select id="fig" aria-label="插圖"><option value="0">跳至插圖</option></select></header>
+<nav><button id="back">← 上一頁</button><label>原稿頁序 <input type="number" min="1" max="199" id="num"></label><button id="forward">下一頁 →</button><label>縮放 <input type="range" id="zoom" min="70" max="200" value="100" step="5"><span id="pct">100%</span></label><span>圖版</span><a href="proof/plate1.png">1–20</a><a href="proof/plate21.png">21–40</a><a href="proof/plate41.png">41–56</a></nav>
+<main><article><h2 id="l"></h2><section id="left"></section></article><article><h2 id="r"></h2><section id="right"></section></article></main>
+<script>
+const ranges=MAPDATA,orig=FIGDATA,figs=FIGNEW,$=id=>document.getElementById(id)
+let n=1
+orig.forEach((v,i)=>$('fig').add(new Option('Fig. '+(i+1),i+1)))
+function photo(side,j){let im=new Image();im.src='proof/'+side+'/'+String(j).padStart(3,'0')+'.png';im.alt=(side==='new'?'新版':'原稿')+'第 '+j+' 頁';im.style.width=$('zoom').value+'%';return im}
+function go(x,f=0){
+ n=Math.max(1,Math.min(199,Math.round(Number(x))||1));$('num').value=n
+ if(location.hash!=='#'+n)location.hash=n
+ let [a,b]=ranges[n-1];if(f)a=b=figs[f]
+ $('chapter').value=Array.from($('chapter').options).filter(z=>Number(z.value)<=n).pop().value
+ $('fig').value=f;$('l').textContent='原稿　第 '+n+' 頁'+(n>29?'　·　印刷頁碼 '+(n-29):'')
+ $('r').textContent='新版　第 '+a+(a===b?'':'–'+b)+' 頁'+(f?'　·　Fig. '+f:'')
+ $('left').replaceChildren(photo('old',n));$('right').replaceChildren()
+ for(let j=a;j<=b;j++)$('right').append(photo('new',j))
+ for(let id of ['left','right'])$(id).scrollTop=$(id).scrollLeft=0
+}
+$('fig').onchange=e=>go(orig[e.target.value-1]||n,Number(e.target.value))
+$('chapter').onchange=$('num').onchange=e=>go(e.target.value)
+$('back').onclick=()=>go(n-1);$('forward').onclick=()=>go(n+1)
+$('zoom').oninput=e=>{$('pct').textContent=e.target.value+'%';document.querySelectorAll('img').forEach(im=>im.style.width=e.target.value+'%')}
+window.onhashchange=()=>{if(+location.hash.slice(1)!==n)go(location.hash.slice(1))}
+window.onkeydown=e=>{if(!['INPUT','SELECT'].includes(e.target.tagName)){if(e.key==='ArrowRight')go(n+1);if(e.key==='ArrowLeft')go(n-1)}}
+go(location.hash.slice(1))
+</script></html>

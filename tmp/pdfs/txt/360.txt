@@ -1,0 +1,46 @@
+348 GRAVITATIONAL WAVES § 108
+symbols expressed in terms of the h;,:
+ry? = HA t hin — hu), (108.1)
+which can be verified by direct calculation (here, as in the sequel, all tensor operations of
+raising and lowering of indices, and covariant differentiation, are done with the nongalilean
+metric g{?’). We find for the corrections to the curvature tensor:
+RO on = ENjmst + Mh ast _~ Rum ~~ Histon - Nicks + Nt! im)- (108.2)
+The corrections to the Ricci tensor are then
+R™,, = RO, = Hig + Riis _~ hixi'y ~ hing). (108.3)
+The corrections to the mixed components of the Ricci tensor are obtained from the relations
+kh
+RE FREY = (ROG + ROG — hh),
+so that
+RY e gh ORO, _ h# RO. (108.4)
+
+The exact metric in vacuum must satisfy the exact Einstein equations R;, = 0. Since the
+unperturbed metric g‘° satisfies the equations R‘?, = 0, we find for the perturbation,
+RY, = 0,i.e.,
+
+Bi gctt Misia — Aik at — Ayia = O- (108.5)
+
+In the general case of arbitrary gravitational waves, simplification of this equation to a
+form like (107.8) is not possible. This can, however, be done in the important case of waves
+of high frequency: when the wavelength J and the oscillation period A/c are small compared
+to the characteristic distances L and times L/c over which the ‘*background field’’ changes.
+Each differentiation of a component A/;, increases the order of the quantity by a factor L/A
+relative to derivatives of the unperturbed metric g‘?’. If we limit the accuracy to terms of the
+two highest orders [(L/2)? and (L/A)] we can interchange the orders of differentiation;
+in fact, the difference
+
+Niet - Nite TRO gg — AERO a
+is of order (L/A)°, whereas each of the expressions hi,,,, and //,,., contains terms of both
+higher orders. Imposing on A,, the supplementary conditions
+vin = 0 (108-6)
+[analogous to (107.5)], we get the equation
+hii = 0" (108.7)
+which generalizes (107.8).
+
+For the reasons given in § 107, the condition (108.6) does not fix a unique choice of coordi-
+nates. They can still be subjected to a transformation x’! = x'+é', where the small quanti-
+ties ¢' satisfy the equation é'“, = 0. These transformations can be used, in particular,
+to impose on the A,, the condition h=h' = 0. Then w* = A‘, so that the A‘ are subjected
+to conditions
+
+hk, =0, h=0. (108.8)
+After this the set of admissible transformations is reduced to the requirement ¢',; = 0.

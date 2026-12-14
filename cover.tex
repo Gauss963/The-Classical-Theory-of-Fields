@@ -1,0 +1,93 @@
+% Adapted from cover/Field-theory.tex and the series layout.
+\thispagestyle{empty}
+\begingroup
+\def\coColors{%
+  \definecolor{cText}{RGB}{9,9,9}%
+  \definecolor{cLine}{RGB}{67,67,67}%
+  \definecolor{cRule}{RGB}{240,64,66}%
+  \definecolor{cBg}{RGB}{205,61,35}%
+  \definecolor{cLeft}{RGB}{240,64,68}%
+  \definecolor{cRight}{RGB}{236,129,34}%
+  \definecolor{cEd}{RGB}{215,45,55}}
+\def\coTitleTop{The Classical}
+\def\coTitle{Theory of Fields}
+\def\coEdition{\color{cEd}Fourth Revised English Edition}
+\def\coSeries{}
+\def\coCourse{Course of Theoretical Physics}
+\def\coVolume{Volume 2}
+\def\coAuthors{L.D. Landau and E.M. Lifshitz}
+\def\coInst{Institute of Physical Problems, USSR Academy of Sciences, Moscow}
+\def\coTransl{}
+\newfontfamily\hbfont{texgyreheros}[Extension=.otf,UprightFont=*-bold]
+\newfontfamily\hrfont{texgyreheros}[Extension=.otf,UprightFont=*-regular]
+\coColors
+
+% A4 = 595.276bp x 841.890bp
+\newlength{\pxx}\setlength{\pxx}{0.860226bp}  % 595.276/692
+\newlength{\pxy}\setlength{\pxy}{0.841890bp}  % 841.890/1000
+
+% \slot{x}{baseline y}{font}{size in bp}{letter spacing}{text}
+\newcommand{\slot}[6]{%
+  \node[anchor=base west,inner sep=0pt,outer sep=0pt,text=cText]
+    at (#1,#2) {\fontsize{#4bp}{#4bp}#3\addfontfeature{LetterSpace=#5}#6\strut};}
+
+
+\noindent\begin{tikzpicture}[remember picture,overlay]
+\begin{scope}[shift={(current page.north west)},x=\pxx,y=-\pxy]
+  \useasboundingbox (0,0) rectangle (692,1000);
+  \fill[white] (0,0) rectangle (692,1000);
+
+  % ---------- title block ----------
+  \slot{69}{59.6}{\hbfont}{43.7}{2.5}{\coTitleTop}
+  \slot{69}{116.6}{\hbfont}{43.7}{2.5}{\coTitle}
+  \slot{67}{155.7}{\hbfont}{27.9}{4.3}{\coEdition}
+
+  \fill[cLine] (0,185) rectangle (692,193.5);
+
+  \slot{66}{214.8}{\hbfont}{19.0}{9.3}{\coSeries}
+  \slot{67}{249.5}{\hbfont}{28.8}{2.0}{\coCourse}
+  \slot{67}{276.8}{\hbfont}{18.3}{13.0}{\coVolume}
+
+  \fill[cLine] (0,289) rectangle (692,299);
+
+  % ---------- author band ----------
+  \fill[cRule] (0,327) rectangle (692,431);
+  \slot{64}{354.6}{\hbfont}{21.0}{2.0}{\coAuthors}
+  \slot{64}{373.0}{\hrfont}{11.3}{0}{\coInst}
+  \slot{64}{408.4}{\hbfont}{14.0}{2.1}{\coTransl}
+
+  % ---------- graphic ----------
+  \begin{scope}
+    \clip (0,433.5) rectangle (692,952.5);
+    \fill[cBg] (0,433.5) rectangle (692,952.5);
+
+    \def\r{23.6bp}
+    % small left discs
+    \foreach \x/\y in {52.6/495.8, 132.6/498.1, 212.7/497.6, 293.6/510.9,
+                       52.8/899.3, 133.3/901.8, 212.7/900.8, 291.7/886.7}
+      \fill[cLeft] (\x,\y) circle (\r);
+    % small right discs
+    \foreach \x/\y in {414.1/505.7, 492.9/491.9, 571.9/490.2, 653.7/490.1,
+                       412.1/881.0, 492.8/894.5, 572.8/894.1, 651.7/895.1}
+      \fill[cRight] (\x,\y) circle (\r);
+
+    % big discs, white lens where they overlap
+    \def\R{134.5bp}
+    \fill[cLeft]  (219,696.5) circle (\R);
+    \fill[cRight] (492,695.5) circle (\R);
+    \begin{scope}
+      \clip (219,696.5) circle (\R);
+      \fill[white] (492,695.5) circle (\R);
+    \end{scope}
+
+    % small white discs
+    \foreach \x/\y in {353.8/552.1, 310.0/617.7, 296.9/694.7, 312.2/772.7, 353.2/839.1,
+                       396.4/618.5, 410.1/696.6, 393.0/773.5}
+      \fill[white] (\x,\y) circle (\r);
+  \end{scope}
+
+  % bottom band (a thin white gap above it)
+  \fill[cRight] (0,953.5) rectangle (692,1000);
+\end{scope}
+\end{tikzpicture}
+\endgroup

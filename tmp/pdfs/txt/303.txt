@@ -1,0 +1,48 @@
+§ 98 THE TETRAD REPRESENTATION OF THE EINSTEIN EQUATIONS 291
+Ordinates, and one to the arbitrariness in choosing the initial hypersurface for setting up the
+synchronous reference system. Therefore we are left with the correct number (see the end of § 95)
+of four “physically different” arbitrary functions.
+2. Calculate the components of the curvature tensor Ryim in the synchronous reference system.
+Solution: Using the Christoffel symbols (97.9) we find from (92.1):
+Rasys = —PasystA(xae %6y— Kay Xp0)y
+Roasy = 4(%ay; 6 — Xue: y)s
+R 12 1
+aos => 5, Xap — | Xay%py
+Oa0s 2 at 8 4 ys
+where Pas,» is the three-dimensional curvature tensor corresponding to the three-dimensional
+metric yas.
+3. Find the general form of the infinitesimal transformation from one synchronous reference
+system to another.
+Solution: The transformation has the form
+ttt (xt, x7, x9), xe xtt O9(x1, x?, x°, 2),
+where g and ¢* are small quantities. We are guaranteed that the condition goo = | is satisfied by
+keeping g independent of ¢; to maintain the condition go. =0, we must satisfy the equations
+ag ay
+708 or axe?
+‘from which
+og e
+a a It @, x} x?, x? > 1
+é xe | y* dt+f2(x', ) (1)
+where the f* are again small quantities (forming a three-dimensional vector f). The spatial metric
+tensor yas is replaced by . .
+Yap— Yap — Sa; p — Sp, a — PXap (2)
+[as can be easily verified using (94.3)].
+Thus the transformation contains four arbitrary functions (9, f*) of the space coordinates.
+§ 98. The tetrad representation of the Einstein equations
+The determination of the components of the Ricci tensor (and the resulting formulation
+of the Einstein equations) for a metric of some special form generally involves quite compli-
+cated calculations. It is therefore important to consider various formulas that enable one
+to simplify these calculations in some cases and to represent the result in a more easily
+understood form. Among such formulas is the expression for the curvature tensor in
+tetrad form.
+We introduce a set of four linearly independent coordinate four-vectors e(,) (labeled by
+the index a) and subject only to the condition that
+Cay&(b)i = Nav» (98.1)
+where n,, iS a given constant symmetric matrix with signature + ———,; we denote the
+matrix reciprocal to ng by n°(n*n., = 5$).t Together with the tetrad of vectors e(.), we
++ In this section we use early Latin letters a, b,c, . . . for indices labeling coordinate vectors; four-tensor
+indices are again labeled by i, k, /.... In the literature the indices of axes are usually enclosed in brackets.
+To avoid too cumbersome writing of formulas we shall use brackets only when indices for axes appear along
+with tensor indices and omit them for quantities which by their definition involve only coordinate axis
+indices (for example, 7,, and later y,,., 4,,.). A summation is understood throughout over repeated indices
+of both types.

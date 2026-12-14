@@ -1,0 +1,46 @@
+§ 102 GRAVITATIONAL COLLAPSE OF A SPHERICAL BODY 309
+with respect to M = @)/we:
+OA day 2r,R
+Ag = - OAV, == aaa + i=.
+OM OM ov R°-@
+Finally, going to the limit R — oo, and noting that the straight ray corresponds to Ad = z,
+we get: or
+Ag =n+ —.
+Q
+This means that under the influence of the field of attraction the light ray is bent: its
+trajectory is a curve which is concave toward the center (the ray is “‘attracted’’ toward the
+center), so that the angle between its two asymptotes differs from x by
+2r,  4km'
+69 = =; (101.9)
+@ ce
+in other words, the ray of light, passing at a distance g from the center of the field, is
+deflected through an angle 6¢.f
+§ 102. Gravitational collapse of a spherical body
+In the Schwarzschild metric (101.14), goo goes to zero and g,, to infinity at r = r, (on the
+“Schwarzschild sphere’’). This could give the basis for concluding that there must be a
+singularity of the space-time metric and that it is therefore impossible for bodies to exist
+that have a “radius” (for a given mass) that is less than the gravitational radius. Actually,
+however, this conclusion would be wrong. This is already evident from the fact that the
+determinant g = —r* sin? @ has no singularity at r, =r, so that the condition g < 0 (82.3)
+is not violated. We shall see that in fact we are dealing simply with the impossibility of
+establishing a rigid reference system for r<r,.
+To make clear the true character of the space-time metric in this domain} we make a
+transformation of the coordinates of the form:
+id d
+r= ters (LO, R=ets [ (102.1)
+r r,
+1-~ (1 - «) f(r)
+r r
+Then
+1-79
+r .
+ds? = i=? (c?dt? —f?dR*) —r?(d0? + sin? 0 do’).
+We eliminate the singularity at r = r, by choosing f(r) so that f(r,) = 1. If we set f(r) = Vr,/r.
+then the new coordinate system will also be synchronous (g,, = 1). First choosing the upper
+sign in (102.1), we have:
+1—f?)dr r 2 rn?
+1- I 9 g
+(1-3)
++ For a ray just skirting the edge of the Sun, d¢ = 1.75”.
+t The physical meaning of the Schwarzschild singularity was first explained by D. Finkelstein (1958)
+using a different transformation. The metric (102.3) was first found by Lemaitre (1938).

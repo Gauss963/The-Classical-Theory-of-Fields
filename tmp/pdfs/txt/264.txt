@@ -1,0 +1,45 @@
+252 PARTICLE IN A GRAVITATIONAL FIELD § 88
+are
+v* 1 g,v"
+ut = ————- sw? = ———__ + ee (88.14)
+ve? i 7 . ve
+Cf l--5 Vi fl- , e¢,f/l- ,
+c c c
+The energy is
+Ey = me7goui = me7h(u® —g,u"),
+and after substituting (88.14), takes the form (88.9).
+In the limiting case of a weak gravitational field and low velocities, by substituting
+Joo = 1+(2¢/c?) in (88.9), we get approximately:
+2
+mv
+9 = mc? + > +m, (88.15)
+where m@ is the potential energy of the particle in the gravitational field, which is in agree-
+ment with the Lagrangian (87.10).
+PROBLEMS
+1. Determine the force acting on a particle in a constant gravitational field.
+Solution: For the components of I; which we need, we find the following expressions:
+1
+Too = 3 he’,
+h . 1 . a
+Via 5 (yf agus") —5 gah, )
+‘x 7% h a x rd a l ag
+Th, = Ag, + 3 [anos — 9%) + 9.(9}" — 93) + 3 g;h".
+In these expressions all the tensor operations (covariant differentiation, raising and lowering of
+indices) are carried out in the three-dimensional space with metric yus, on the three-dimensional
+vector g* and the three-dimensional scalar A (88.11); 23, is the three-dimensional Christoffel
+symbol, constructed from the components of the tensor 7, in just the same way as I}, is con-
+structed from the components of g;,; in the computations we use (84.9-12).
+Substituting (1) in the equation of motion
+du*
+z= —Tho(u°)? — 219 gu Pu! — T3,uPu?
+and using the expression (88.14) for the components of the four-velocity, we find after some simple
+transformations:
+d v* hie Vig! 6 — Gn" v* Ag, viv”
+ds 2 v? v? v\ a
+e fy—e 2 (1-5) (1-5) #(1-5)
+Po c c c
+The force f acting on the particle is the derivative of its momentum p with respect to the (syn-
+chronized) proper time, as defined by the three-dimensional covariant differential:
+a v? Dp* _ v2 dome y _inv'y”
+POO 2a oN as fa th ie
+1 _ c 1 _ Cc

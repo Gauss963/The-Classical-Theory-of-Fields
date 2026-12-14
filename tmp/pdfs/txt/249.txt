@@ -1,0 +1,58 @@
+§ 85 COVARIANT DIFFERENTIATION 237
+
+We now turn to the definition of the concept of simultaneity in the general theory of
+relativity. In other words, we discuss the question of the possibility of synchronizing clocks
+located at different points in space, i.e. the setting up of a correspondence between the
+readings of these clocks.
+
+Such a synchronization must obviously be achieved by means of an exchange of light
+signals between the two points. We again consider the process of propagation of signals
+between two infinitely near points A and B, as shown in Fig. 18. We should regard as simul-
+taneous with the moment x° at the point A that reading of the clock at point B which is half-
+way between the moments of departure and return of the signal to that point, i.e. the moment
+
+X° FAX? = x94 4 (dx? 4 dx),
+Substituting (84.5), we thus find that the difference in the values of the “time” x° for two
+simultaneous events occurring at infinitely near points is given by
+a
+Ax? = — 908 2g axe, (84.14)
+Joo
+
+This relation enables us to synchronize clocks in any infinitesimal region of space. Carry-
+ing out a similar synchronization from the point A, we can synchronize clocks, i.e. we can
+define simultaneity of events, along any open curve.t
+
+However, synchronization of clocks along a closed contour turns out to be impossible in
+general. In fact. starting out along the contour and returning to the initial point, we would
+obtain for Ax® a value different from zero. Thus it is, a fortiori, impossible to synchronize
+clocks over all space. The exceptional cases are those reference systems in which all the
+components go, are equal to zero.t
+
+It should be emphasized that the impossibility of synchronization of all clocks is a property
+of the arbitrary reference system, and not of the space-time itself. In any gravitational field,
+it is always possible (in infinitely many ways) to choose the reference system so that the three
+quantities gg, become identically equal to zero, and thus make possible a complete synchro-
+nization of clocks (see § 97).
+
+Even in the special theory of relativity, proper time elapses differently for clocks moving
+relative to one another. In the general theory of relativity, proper time ‘elapses differently
+even at different points of space in the same reference system. This means that the interval
+of proper time between two events occurring at some point in space, and the interval of
+time between two events simultaneous with these at another point in space, are in general
+different from one another.
+
+§ 85. Covariant differentiation
+
+In galilean coordinates§ the differentials dA; of a vector A; form a vector, and the
+derivatives 24,/@x* of the components of a vector with respect to the coordinates form a
+tensor. In curvilinear coordinates this is not so; dA; is not a vector, and 04,/Ox* is not a
+
++ Multiplying (84.14) by goo and bringing both terms to one side, we can state the condition for syn-
+chronization in the form dxo = go.dx' = 0: the “covariant differential’ dx. between two infinitely near
+simultaneous events must be equal to zero.
+
++ We should also assign to this class those cases where the go. can be made equal to zero by a simple
+transformation of the time coordinate, which does not involve any choice of the system of objects serving
+for the definition of the space coordinates.
+
+$ In general, whenever the quantities g,, are constant.

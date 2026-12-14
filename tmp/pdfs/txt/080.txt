@@ -1,0 +1,58 @@
+68 THE ELECTROMAGNETIC FIELD EQUATIONS § 27
+In each term of this sum, A, is the potential of the field at that point of spacetime at which
+the corresponding particle is located. The sum S,,+S,,, is already familiar to us as the action
+(16.1) for charges in a field.
+
+Finally S, is that part of the action which depends only on the properties of the field itself,
+that is, S, is the action for a field in the absence of charges. Up to now, because we were
+interested only in the motion of charges in a given electromagnetic field, the quantity S,,
+which does not depend on the particles, did not concern us, since this term cannot affect
+the motion of the particles. Nevertheless this term is necessary when we want to find
+equations determining the field itself. This corresponds to the fact that from the parts
+Sn+Smyz Of the action we found only two equations for the field, (26.1) and (26.2), which
+are not yet sufficient for complete determination of the field.
+
+To establish the form of the action S, for the field, we start from the following very
+important property of electromagnetic fields. As experiment shows, the electromagnetic field
+satisfies the so-called principle of superposition. This principle consists in the statement that
+the field produced by a system of charges is the result of a simple composition of the fields
+produced by each of the particles individually. This means that the resultant field intensity
+at each point is equal to the vector sum of the individual field intensities at that point.
+
+Every solution of the field equations gives a field that can exist in nature. According to the
+principle of superposition, the sum of any such fields must be a field that can exist in nature,
+that is, must satisfy the field equations.
+
+As is well known, linear differential equations have just this property, that the sum of any
+solutions is also a solution. Consequently the field equations must be linear differential
+equations.
+
+From the discussion, it follows that under the integral sign for the action S, there must
+stand an expression quadratic in the field. Only in this case will the field equations be linear;
+the field equations are obtained by varying the action, and in the variation the degree of the
+expression under the integral sign decreases by unity.
+
+The potentials cannot enter into the expression for the action S,, since they are not
+uniquely determined (in S,,, this lack of uniqueness was not important). Therefore S, must
+be the integral of some function of the electromagnetic field tensor F;,. But the action must
+be a scalar and must therefore be the integral of some scalar. The only such quantity is the
+product F;, F*.+
+
+Thus S, must have the form:
+
+S,;=a J J F,,F*dVdt, dV =dx dy dz,
+where the integral extends over all of space and the time between two given moments; a is
+some constant. Under the integral stands F,, F’* = 2(H?—E7”). The field E contains the
+derivative GA/dt; but it is easy to see that (@A/dt)? must appear in the action with the
+positive sign (and therefore E* must have a positive sign). For if (0A/dr)’ appeared in S,
+
+t The function in the integrand of S, must not include derivatives of F,,, since the Lagrangian can contain,
+aside from the coordinates, only their first time derivatives. The role of ‘‘coordinates” (i.e., parameters to be
+varied in the principle of least action) is in this case played by the field potential 4,; this is analogous to the
+Situation in mechanics where the Lagrangian of a mechanical system contains only the coordinates of the
+particles and their first time derivatives.
+
+As for the quantity e'"F,, Fin (§ 25), as pointed out in the footnote on p. 63, it is a complete four-
+divergence, so that adding it to the integrand in S, would have no effect on the “equations of motion”. It is
+interesting that this quantity is already excluded from the action for a reason independent of the fact that it is
+a pseudoscalar and not a true scalar.

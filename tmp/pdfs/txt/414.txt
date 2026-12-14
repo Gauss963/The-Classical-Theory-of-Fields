@@ -1,0 +1,44 @@
+402 INDEX
+Scalar curvature 63 dual 17
+Scalar density 233 electromagnetic field 60
+Scalar potential 45 hermitian 121
+Scalar product 15 irreducible 99
+Scattering 217 mixed 231
+Schwarzschild sphere 309 moment-of-inertia 296
+Secular shift symmetric 16, 21
+of orbit 335 Tetrad 291
+of perihelion _ 342 Thomson formula 218
+Self-energy 90 Time component 15
+Signal velocity 2 Timelike interval 5
+Signature 229 Transverse vector 15
+Singular point 390 wave 112
+Space component 15 Trochoidal motion 57
+Spacelike interval 6
+Spacelike vector 15
+Spatial Ultrarelativistic region 27, 197, 204
+curvature 303 Unit four-tensor 16
+distance 234 Unpolarized light 122
+metric tensor 251
+Spectral resolution 119, 164, 213
+Spherical harmonics 99 Vector
+Static gravitational field 248 axial 18, 47
+Stationary gravitational field 248 density 233
+Stokes’ parameters 123 polar 18, 47
+Stokes’ theorem 20 potential 45
+Stress tensor 80 Poynting 76
+Structure constants 383 Velocity space 35
+Symmetric tensor 16, 21 Virial theorem 84
+Synchronization 237 Virtual image 137
+Synchronous reference system 286
+Synchrotron radiation 200, 205
+Wave
+equation 109
+Telescopic imaging 140 length 115
+Tensor 15 packet 132
+angular momentum 41 surface 130
+antisymmetric 16, 21 vector 117
+completely antisymmetric unit 17 zone 171
+contraction of 16 World
+contravariant 16, 230 line 4
+covariant 16, 230 point 4
+density 233 time 248

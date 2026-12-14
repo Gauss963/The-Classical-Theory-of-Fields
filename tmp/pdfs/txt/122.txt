@@ -1,0 +1,46 @@
+110 ELECTROMAGNETIC WAVES §46
+In fact, substituting for E from (46.4) in div E = 0, we have
+_ OA O.,,
+div aay div A = 0,
+that is, div A is a function only of the coordinates. This function can always be made zero
+by adding to A the gradient of a suitable time-independent function.
+The equation (46.5) now becomes
+AA 1 o*A =0 46.7
+car (46.7)
+This is the equation which determines the potentials of electromagnetic waves. It is called
+the d’Alembert equation, or the wave equation.
+Applying to (46.7) the operators curl and 0/dt, we can verify that the electric and magnetic
+fields E and H satisfy the same wave equation.
+We repeat the derivation of the wave equation in four-dimensional form. We write the
+second pair of Maxwell equations for the field in the absence of charges in the form
+OFik _ 0
+ax
+(This is equation (30.2) with j‘ = 0.) Substituting F*, expressed in terms of the potentials,
+Fe = oA* _ aA!
+Ox; Ox,”
+we get
+2 gk 24i
+oA’ cA =0. (46.8)
+Ox;0x" Ox, 0x
+We impose on the potentials the auxiliary condition:
+oA*
+35k = 0. (46.9)
+(This condition is called the Lorentz condition, and potentials that satisfy it are said to be in
+the Lorentz gauge.) Then the first term in (46.8) drops out and there remains
+Ai sy, GAi _
+Ax, ox* =g ax*ax! = 0. (46.10)
+This is the wave equation expressed in four-dimensional form.
+In three-dimensional form, the condition (46.9) is:
+10d...
+Pay +div A= 0. (46:11)
+It is more general than the conditions @ = 0 and div A = 0 that were used earlier; potentials
+that satisfy those conditions also satisfy (46.11). But unlike them the Lorentz condition has
+a relativistically invariant character: potentials satisfying it in one frame satisfy it in any
+other frame (whereas condition (46.6) is generally violated if the frame is changed).
++ The wave equation is sometimes written in the form DA = 0, where
+a? 1 2
+OF ~ ae Oo ae
+is called the d’Alembertian operator.
+~ It should be mentioned that the condition (46.9) still does not determine the choice of the potentials
+uniquely. We can add to A a term grad f, and subtract a term I/c (8f/ér) from ¢, where the function f is
+not arbitrary but must satisfy the wave equation OD f= 0.

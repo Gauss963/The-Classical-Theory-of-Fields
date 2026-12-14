@@ -1,0 +1,54 @@
+§ 100 THE CENTRALLY SYMMETRIC GRAVITATIONAL FIELD 299
+§ 100. The centrally symmetric gravitational field
+
+Let us consider a gravitational field possessing central symmetry. Such a field can be
+produced by any centrally symmetric distribution of matter; for this, of course, not only the
+distribution but also the motion of the matter must be centrally symmetric, i.e. the velocity
+at each point must be directed along the radius.
+
+The central symmetry of the field means that the space-time metric, that is, the expression
+for the interval ds, must be the same for all points located at the same distance from the
+center. In euclidean space this distance is equal to the radius vector; in a non-euclidean
+space, such as we have in the presence of a gravitational field, there is no quantity which has
+all the properties of the euclidean radius vector (for example to be equal both to the distance
+from the center and to the length of the circumference divided by 27). Therefore the choice
+of a “radius vector” is now arbitrary.
+
+If we use “‘spherical"* space coordinates r, 0, @, then the most general centrally symmetric
+expression for ds? is
+
+ds? = h(r, t) dr? +k(r, t(sin? 6 db? +d0?) + I(r, t) dt? +a(r, t) dr dt, (100.1)
+where a, h, k, / are certain functions of the “‘radius vector” r and the “time” ¢. But because
+of the arbitrariness in the choice of a reference system in the general theory of relativity, we
+can still subject the coordinates to any transformation which does not destroy the central
+symmetry of ds?; this means that we can transform the coordinates r and t according to the
+formulas
+
+r=f,(r', ’), t=f,(r', ’),
+where f,, /> are any functions of the new coordinates r’, t’.
+
+Making use of this possibility, we choose the coordinate r and the time f in such a way
+that, first of all, the coefficient a(r, ) of dr dt in the expression for ds? vanishes and, secondly,
+the coefficient k(r, t) becomes equal simply to —r?.f The latter condition implies that the
+radius vector r is defined in such a way that the circumference of a circle with center at the
+origin of coordinates is equal to 2zr (the element of arc of a circle in the plane 6 = 2/2
+is equal to dl =r dq). It will be convenient to write the quantities A and / in exponential
+form, as —e? and ce” respectively, where A and v are some functions of r and t. Thus we
+obtain the following expression for ds?:
+
+ds? = e'c? dt? —r?(d0? + sin? 0 dp?) —e* dr’. (100.2)
+
+Denoting by x°, x', x”, x°, respectively, the coordinates ct, r,0,@, we have for the
+
+nonzero components of the metric tensor the expressions
+Joo =’; 911 =e", 92 =r’, 933 = —r? sin’ 0.
+Clearly,
+
+g°° =e’, giz —e74, g?= —r-?, g? = —r7? sin72 0.
+
+With these values it is easy to calculate the I’, from formula (86.3). The calculation leads
+to the following expressions (the prime means differentiation with respect to r, while a dot
+on a symbol means differentiation with respect to ct):
+
++ These conditions do not determine the choice of the time coordinate uniquely. It can still be subjected
+to an arbitrary transformation ¢ = f(t’), not containing r.

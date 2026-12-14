@@ -1,0 +1,46 @@
+§ 14 ANGULAR MOMENTUM 41
+differences x’'—x! are linear functions
+
+x— x! = x, dn (14.1)
+with infinitesimal coefficients 6Q;,. The components of the four-tensor 6Q,, are connected
+to one another by the relations resulting from the requirement that, under a rotation, the
+length of the radius vector must remain unchanged, that is, x; x"! = x,x!. Substituting for
+x" from (14.1) and dropping terms quadratic in 6Q,,, as infinitesimals of higher order, we
+find
+
+x'x*6Q;, = 0.
+This equation must be fulfilled for arbitrary x’. Since x‘x* is a symmetric tensor, dQ, must
+be an antisymmetric tensor (the product of a symmetrical and an antisymmetrical tensor is
+clearly identically zero). Thus we find that
+
+6Q,; = —6Q;,. (14.2)
+The change in the action for an infinitesimal change of coordinates of the initial point a
+and the final point b of the trajectory has the form (see 9.11):
+6S = —> p'dx,|°
+(the summation extends over all the particles of the system). In the case of rotation which
+we are now considering, 6x; = 6Q,x*, and so
+6S = —6Q, > p'x* |.
+
+If we resolve the tensor Zp‘x* into symmetric and antisymmetric parts, then the first of
+these when multiplied by an antisymmetric tensor gives identically zero. Therefore, taking
+the antisymmetric part of Zp'x*, we can write the preceding equality in the form
+
+6S = —60,3> (pix* — p* x’). (14.3)
+For a closed system the action, being an invariant, is not changed by a rotation in 4-space.
+This means that the coefficients of 6Q, in (14.3) must vanish:
+Y(pix* — pkx'), = Vi (pix* — p*x'),.
+Consequently we see that for a closed system the tensor
+M* =¥ (xip* — x*p') (14.4)
+This antisymmetric tensor is called the four-tensor of angular momentum. The space
+components of this tensor are the components of the three-dimensional angular momentum
+vector M = <r x p:
+M?? = M,, -M*=M,, M'? = M,,.
+The components M°', M°?, M°> form a vector £(tp—@r/c?). Thus, we can write the
+components of the tensor M‘** in the form:
+. 6
+uit = E 5 (»- 2), m| (14.5)
+c
+(Compare (6.10).)
+Because of the conservation of M‘* for a closed system, we have, in particular,
+ér
+> ( tp— cz ) = const.

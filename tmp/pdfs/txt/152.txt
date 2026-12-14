@@ -1,0 +1,53 @@
+140 THE PROPAGATION OF LIGHT § 56
+
+If the focal distance is positive, then objects located in front of the focus (X¥ > 0) are
+imaged erect (¥’/ ¥ > 0); such cptical systems are said to be converging. If f < 0, then for
+X >0 we have Y’/Y <0, that is, the object is imaged in inverted form; such systems are
+said to be diverging.
+
+There is one limiting case of image formation which is not contained in the formulas
+(56.8); this is the case where all three coefficients f, g, / are infinite (i.e. the optical system has
+an infinite focal distance and its principal foci are located at infinity). Going to the limit of
+infinite f, g, 4 in (56.4) we obtain
+
+h 2—gh
+x= - xh 9h
+9 9g
+Since we are interested only in the case where the object and its image are located at finite
+distances from the optical system, f, g, 4 must approach infinity in such fashion that the
+ratios h/g, (f? —gh)/g are finite. Denoting them, respectively, by a? and B, we have
+xi =a?xt B.
+For the other two coordinates we now have from the general equation (56.7):
+vo’
+—~=—-= + a.
+y ng
+Finally, again measuring the coordinates x and x’ from different origins, namely from some
+arbitrary point on the axis and from the image of this point, respectively, we finally obtain
+the equations of image formation in the simple form
+X'=27X, Y'=42Y, Z' = +02. (56.9)
+Thus the longitudinal and transverse magnifications are constants (but not equal to each
+other). This case of image formation is called telescopic.
+
+All the equations (56.5) through (56.9), derived by us for lenses, apply equally to mirrors,
+and even to an optical system without axial symmetry, if only the image formation occurs
+by means of narrow bundles of rays traveling near the optical axis. In this, the reference
+points for the x coordinates of object and image must always be chosen along the optical
+axis from corresponding points (principal foci or principal points) in the direction of propaga-
+tion of the ray. In doing this, we must keep in mind that for an optical system not possessing
+axial symmetry, the directions of the optical axis in front of and beyond the system do not lie
+in the same plane.
+
+PROBLEMS
+
+1. Find the focal distance for image formation with the aid of two axially-symmetric optical
+systems whose optical axes coincide.
+
+Solution: Let f, and fz be the focal Jengths of the two systems. For each system separately, we
+have
+
+XX,'=—-Sf/, X, X,' = —f,?.
+Since the image produced by the first system acts as the object for the second, then denoting by / the
+distance between the rear principal focus of the first system and the front focus of the second, we
+have X2, = X,' —/; expressing Y,’ in terms of Xj, we obtain
+1 Xf?
+Ma 741K

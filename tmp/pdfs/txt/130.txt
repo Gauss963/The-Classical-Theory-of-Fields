@@ -1,0 +1,50 @@
+118 ELECTROMAGNETIC WAVES § 48
+emission of the wave and the direction of motion of the source, and expressing w in terms
+of wo, we obtain:
+y2
+Je
+c
+O= Wo ~ . (48.16)
+1——cos x
+c
+This is the required formula. For V < c, and if the angle « is not too close to 7/2, it gives:
+V .
+W=Wo(1+—cos a }. (48.17)
+c
+For « = 7/2, we have:
+y? v?
+
+W = Wo 1-5 = on(1-); (48.18)
+in this case the relative change in frequency is proportional to the square of the ratio Vic.
+PROBLEMS
+
+1. Determine the direction and magnitude of the axes of the polarization ellipse in terms of the
+complex amplitude Eo.
+Solution: The problem consists in determining the vector b = b,+ ibe, whose square is real. We
+have from (48.7):
+Eo Ef =6?+62, Eyx EX = —2ib, Xba, (1)
+or
+0? +563 = A? +B, b, bz = ABsin 6,
+where we have introduced the notation
+Eo. £E
+|Eoyl= A, [Evel = B, a7 = " es
+for the absolute values of Eo, and Eo, and for the phase difference 6 between them. Then
+26,2 = /A? + B? + 2AB sind + ,/A? + B? — 2AB sin 6, (2)
+from which we get the magnitudes of the semiaxes of the polarization ellipse.
+To determine their directions (relative to the arbitrary initial axes y and z) we start from the
+equality
+Re {(Eo °b;)(E% - be) } = 0,
+which is easily verified by substituting Eo = (b, + ibz)e~'*. Writing out this equality in the y, z co-
+ordinates, we get for the angle @ between the direction of b, and the y axis:
+2AB cos 6
+tan 20 = OR (3)
+The direction of rotation of the field is determined by the sign of the x component of the vector
+b, x by. Taking its expression from (1)
+. i. E 2 Ei Zz *
+2i(b, x be), = Eo: EX, — EX; Eoy = |Eoy|? 4( =7) — (2) $,
+Ey Evy
+we see that the direction of b, x bz (whether it is along or opposite to the positive direction of the
+x axis), and the sign of the rotation (whether in the same direction, or opposite to the direction of a
+right-hand screw along the x axis) are given by the sign of the imaginary part of the ratio Eo,/Eoy
+(plus for the first case and minus for the second). This is a generalization of the rule (48.11) for the
+case of circular polarization.

@@ -1,0 +1,53 @@
+370 RELATIVISTIC COSMOLOGY § 114
+Let us consider the propagation of a light ray in an isotropic space. For this purpose it is
+simplest to use the fact that along the world line of the propagation of a light signal the
+interval ds = 0. We choose the point from which the light emerges as the origin of co-
+ordinates y, 0, @. From symmetry considerations it is clear that the light ray will propagate
+“radially”, i.e. along a line 6 = const, @ = const. In accordance with this, we set dO = dp = 0
+in (112.4) or (113.2) and obtain ds? = a?(dn?—dy’). Setting this equal to zero. we find
+dn = +dy or, integrating,
+xX = +n+const. (114.1)
+The plus sign applies to a ray going out from the coordinate origin, and the minus sign to a
+ray approaching the origin. In this form, equation (114.1) applies to the open as well as to
+the closed model. With the help of the formulas of the preceding section, we can from this
+express the distance traversed by the beam as a function of the time.
+
+In the open model, a ray of light, starting from some point, in the course of its propaga-
+tion recedes farther and farther from it. In the closed model, a ray of light, starting out from
+the initial point, can finally arrive at the “conjugate pole” of the space (this corresponds to a
+change in x from 0 to z); during the subsequent propagation, the ray begins to approach the
+initial point. A circuit of the ray “‘around the space’, and return to the initial point, would
+correspond to a change of x from 0 to 2z. From (114.1) we see that then 7 would also have
+to change by 2z, which is, however, impossible (except for the one case when the light starts
+at a moment corresponding to n = 0). Thus a ray of light cannot return to the starting point
+after a circuit “around the space’’.
+
+To a ray of light approaching the point of observation (the origin of coordinates), there
+corresponds the negative sign on 7 in equation (114.1). If the moment of arrival of the ray
+at this point is t(y9), then for 7 = no we must have x = 0, so that the equation of propagation
+of such rays is
+
+X=No—n.- (114.2)
+
+From this it is clear that for an observer located at the point y = 0, only those rays of light
+can reach him at the time t(n,), which started from points located at “distances” not
+exceeding y = %.
+
+This result, which applies to the open as well as to the closed model, is very essential.
+We see that at each given moment of time ¢(y), at a given point in space, there is accessible
+to physical observation not all of space, but only that part of it which corresponds to
+X% <n. Mathematically speaking, the “visible region” of the space is the section of the four-
+dimensional space by the light cone. This section turns out to be finite for the open as well
+as the closed model (the quantity which is infinite for the open model is its section by the
+hypersurface t = const, corresponding to the space where all points are observed at one and
+the same time f). In this sense, the difference between the open and closed models turns out
+to be much less drastic than one might have thought at first glance.
+
+The farther the region observed by the observer at a given moment of time recedes from
+him, the earlier the moment of time to which it corresponds. Let us look at the spherical
+surface which is the geometrical locus of the points from which light started out at the time
+t(n —x) and is observed at the origin at the time ¢(y). The area of this surface is 4xa7(y — x)
+sin? x (in the closed model), or 42a7(y — y) sinh? x (in the open model). As it recedes from
+the observer, the area of the “‘visible sphere” at first increases from zero (for xy = 0) and then
+reaches a maximum, after which it decreases once more, dropping back to zero for y=
+(where a(n —) = a(0) = 0). This means that the section through the light cone is not only

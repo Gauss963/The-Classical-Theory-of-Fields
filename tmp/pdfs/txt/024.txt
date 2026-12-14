@@ -1,0 +1,57 @@
+12 THE PRINCIPLE OF RELATIVITY § 5
+elapses between these two events in the K system. From (4.3), we have
+UU V v , V a
+tit 2 x to+ 2 x
+i= Jie t= Vima
+1-—> 1--—
+ce? c?
+or, subtracting one from the other,
+At’
+t,-t; = At= ————._,,
+J a
+1 — --
+C2
+in complete agreement with (3.1).
+
+Finally we mention another general property of Lorentz transformations which distin-
+guishes them from Galilean transformations. The latter have the general property of com-
+mutativity, i.e. the combined result of two successive Galilean transformations (with
+different velocities V,; and V,) does not depend on the order in which the transformations
+are performed. On the other hand, the result of two successive Lorentz transformations does
+depend, in general, on their order. This is already apparent purely mathematically from our
+formal description of these transformations as rotations of the four-dimensional coordinate
+system: we know that the result of two rotations (about different axes) depends on the order
+in which they are carried out. The sole exception is the case of transformations with parallel
+vectors V, and V, (which are equivalent to two rotations of the four-dimensional coordinate
+system about the same axis).
+
+§ 5. Transformation of velocities
+
+In the preceding section we obtained formulas which enable us to find from the coordinates
+of an event in one reference frame, the coordinates of the same event in a second reference
+frame. Now we find formulas relating the velocity of a material particle in one reference
+system to its velocity in a second reference system.
+
+Let us suppose once again that the K’ system moves relative to the K system with velocity
+V along the x axis. Let v, = dx/dt be the component of the particle velocity in the K system
+and vj}, = dx'/dt’ the velocity component of the same particle in the K’ system. From (4.3),
+we have
+
+V
+dt'+ — dx’
+dx'+Vdt’ c?
+dx = _——, dy = dy’, dz= dz’, d= —_——.
+J Z J
+1-+> 1-=
+c? c?
+Dividing the first three equations by the fourth and introducing the velocities
+y dr , ar
+=—, v=—,
+dt dt’
+we find
+Je a
+vo fJl-+= vu fl-az=
+v,tV , c? ; ros
+vy, = > by = aay b, = . (5.1)
+_V Vv _V
+1+ 5 1+ 1+. 5

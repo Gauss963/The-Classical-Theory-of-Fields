@@ -1,0 +1,41 @@
+CHAPTER 13
+GRAVITATIONAL WAVES
+§ 107. Weak gravitational waves
+
+Just as in electrodynamics, in the relativistic theory of gravitation the finite velocity of
+propagation of interactions results in the possibility of the existence of free gravitational
+fields that are not linked to bodies—gravitational waves.
+
+We consider the weak gravitational field in vacuum. As in § 105, we introduce the tensor
+hy,, describing a weak perturbation of the galilean metric:
+
+Gi = Oe +hy. (107.1)
+Then, to terms of first order in the A,,, the contravariant metric tensor is:
+
+gik = gi OW Aik, (107.2)
+and the determinant of the tensor g;,:
+
+g = 9 (1 +h), (107.3)
+where h=hi; all operations of raising and lowering tensor indices are done with the unper-
+turbed metric g.
+
+As already pointed out in § 105, the condition that the A,, be small leaves the possibility
+of arbitrary transformations of reference system of the form x’! = x'+2', with small ';
+then
+
+0g; Oy
+hi, = hy- i - =. 107.4
+* ax x! ( )
+Using this arbitrariness of gauge for the tensor h,,, we impose on it the supplementary
+condition
+ay .
+vi 8g, yk= hk 40th, (107.5)
+Ox
+after which the Ricci tensor takes the simple form (105.11):
+Ry = 4 Thy. (107.6)
+where 7 denotes the d’Alembertian operator:
+1 6?
+Se Le g!mMOA2 Aylaym oo .
+3 g jOx' Ox 733
+The conditions (107.5) still do not fix a unique choice of reference frame: if certain hj,
+345

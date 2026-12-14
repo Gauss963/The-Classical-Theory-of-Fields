@@ -1,0 +1,29 @@
+170 THE FIELD OF MOVING CHARGES § 65
+the integral over the infinitely distant surface vanishes; the second integral also is transformed
+into a surface integral and vanishes, while we substitute Ag = —4z¢ in the third integral and obtain:
+1 1
+| WrdV= ; | por av=5 » €a 9a,
+where g, is the potential produced at the point r, by all the charges other than e,.t
+Finally, we get:
+1 Po Com eo
+R=5Yre(mc?+—4+=-)Y —
+ed -( Cte tah Rp.
+(with a summation over all 6 except 6 =a), where
+Pp: Caly
+=F (mor+ 24 set)
+2 ( 2ma x Rav
+is the total energy of the system. Thus in this approximation the coordinates of the center of inertia
+can actually be expressed in terms of quantities referring only to the particles.
+2. Write the Hamiltonian in second approximation for a system of two particles, omitting the
+motion of the system as a whole.
+Solution: We choose a system of reference in which the total momentum of the two particles is
+zero. Expressing the momenta as derivatives of the action, we have
+Pit+P2 = @S/ér, + 0S/ er, = 0.
+From this it is clear that in the reference system chosen the action is a function of r=re—n, the
+difference of the radius vectors of the two particles. Therefore we have p2 = —p; =p, where
+p = ¢S/cr is the momentum of the relative motion of the particles. The Hamiltonian is
+1/1 1 1 1 1 €1€2 C1 e2
+H=-(— 4+ — 20 —+— 4 is se 2 -n)?].
+2 (2. a) P 8c? (was ais) pt r + 2m, m2c?r [p?+(p-n)?]
++ The elimination of the self-field of the particles corresponds to the mass “‘renormalization’’ mentioned
+in the footnote on p. 90).

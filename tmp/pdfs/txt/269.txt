@@ -1,0 +1,46 @@
+§ 90 EQUATIONS OF ELECTRODYNAMICS IN A GRAVITATIONAL FIELD 257
+(29.4) only in replacement of the ordinary derivatives by covariant derivatives:
+7 1 0 en
+N= a= -9s) =0 (90.5)
+Vv —-g 0x
+{using formula (86.9)].
+The second pair of Maxwell equations (30.2) is generalized similarly; replacing the
+ordinary derivatives by covariant derivatives, we find:
+| 0 — 4x.
+Fe === — (/-g PK) = - (90.6)
+\/=9 dx* c
+[using formula (86.10)].
+Finally the equations of motion of a charged particle in gravitational and electromagnetic
+fields is obtained by replacing the four-acceleration du'/ds in (23.4) by Du'/ds:
+Du' duu, e
+me—— = mc (s +Tiutu') =-F*u,. (90.7)
+ds ds c
+PROBLEM
+Write the Maxwell equations in a given gravitational field in three-dimensional form (in the
+three-dimensional space with metric js), introducing the three-vectors E, D and the antisymmetric
+three-tensors B., and H,, according to the definitions:
+Eu = Foas Bag = Fas,
+D? = —Vgo0F%, HH“ = Vgoo F**. (1)
+Solution: The quantities introduced above are not independent. Writing out the equations
+Fou = GorYum F'", Fee = gg Fin,
+and introducing the three-dimensional metric tensor jus = —Qgus +-hgu ga [with g and A from (88.11)),
+and using formulas (84.9) and 84.12), we get:
+Eu H*
+De= = +-9"Has, Bu =—_ +g9'E*—-g'E®. 2
+vi oe vi? g (2)
+We introduce the vectors B and H, dual to the tensors Bs, and Has, in accordance with the definition:
+1 1 -
+B= — Vy eBay, H.= — 3 V7 easyH” (3)
+(see the footnote on p. 252; the minus sign is introduced so that in galilean coordinates the vector:
+H and B coincide with the ordinary magnetic field intensity). Then (2) can be written in the forms
+E H
+D=-—— +Hxg, B=—- +2xE. 4
+Vh 7 8 Vh 6 4
+Introducing definition (1) in (90.2), we get the equations:
+CBas + CBya + eBoy =0,
+ex” ex? ox
+@Bus | 2Ex  0Ep _
+xo T oxt Gye
+or, changing to the dual quantities (3):
+. 1 a -
+div B= 0, curlE= eV; Py (V¥ B) (5)

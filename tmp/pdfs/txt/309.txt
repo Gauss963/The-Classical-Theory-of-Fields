@@ -1,0 +1,53 @@
+§ 99 NEWTON'S LAW 297
+inertia tensor
+Jap = [ Hr? bgp —XaXpy) UV
+by the obvious relation
+Dag = J yy Sap — 35 ap: (99.9)
+
+The determination of the Newtonian potential from a given distribution of masses is the
+subject of one of the branches of mathematical physics; the exposition of the various
+methods for this is not the subject of the present book. Here we shall for reference purposes
+give only the formulas for the potential of the gravitational field produced by a homo-
+geneous ellipsoidal body.
+
+Let the surface of the ellipsoid be given by the equation
+
+x? y? =?
+atptatl a>b>c. (99.10)
+Then the potential of the field at an arbitrary point outside the body is given by the following
+formula:
+r x? y? 2? \ds
+= —npabck I- -=—- + 5=—- - =) -— 99.11
+? meave I( a4s* b 4s ae ( )
+é
+—
+R, = \'(a? +s)(b? +s)(c* +5),
+where € is the positive root of the equation
+x2 y? 22
+sy Sy = 99.12
+art +e e+e (99.12)
+The potential of the field in the interior of the ellipsoid is given by the formula
+r x? y? z? \ds
+= —npabck }--~—— - + —- -—— } |, 99.13
+? ies I( a’+s b*4s Ta)R ( )
+Q
+which differs from (99.11) in having the lower limit replaced by zero; we note that this expres-
+sion is a quadratic function of the coordinates x, )’, z.
+
+The gravitational energy of the body is obtained, according to (99.6), by integrating the
+expression (99.13) over the volume of the ellipsoid. This integral can be done by elementary
+methods,f and gives:
+
+y = hm f [E( a? b? ¢? ) 1 ds _
+an: s\a2as Dts’ oars) | R,
+0
+3km? | E ( I ) 2 =|
+= =sd{—) -——
+8 5 R, 5R,
+oO
+4 . .
+(m = > abc p is the total mass of the body); integrating the first term by parts, we
+
++ The integration of the squares x?, 32, z? is most simply done by making the substitution x =ax',
+y = by’. z= cz’, which reduces the integral over the volume of the ellipsoid to an integral over the volume of
+the unit sphere.

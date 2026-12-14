@@ -1,0 +1,50 @@
+350 GRAVITATIONAL WAVES § 109
+Finally, using (108.9), we get eq. (108.10) in the final form
+Rip? = 4¢hg cha. (108.11)
+
+If the “background” is produced entirely by the waves themselves, (108.11) and (108.7)
+must be solved simultaneously. An estimate of the expressions on both sides of (108.11)
+shows that in this case the radius of curvature of the background metric, which is of order
+L, is related to the wavelength 4 and the order of magnitude of its field h by L7?~A?/2?,
+i.e. A/L~A.
+
+§ 109. Strong gravitational waves
+
+In this section we shall consider the solution of the Einstein equations which is a general-
+ization of the weak, plane gravitational wave in a flat space-time (I. Robinson and H. Bondi,
+1957).
+
+We shall look for a solution in which, in a suitable reference frame, all the components
+of the metric tensor are functions of a single variable, which we call x° (without, however,
+prejudging its character). This condition still permits coordinate transformations of the
+form
+
+x7 x*+ H%(x°), (109.1)
+x9 6 (x°), (109.2)
+where $°, ¢* are arbitrary functions.
+
+The character of the solution depends essentially on whether we can make all the go,
+vanish by using the three transformations (109.1). This can be done if the determinant
+\9agl #0. In fact, under the transformation (109.1), Jos>Go2tGash’ (where the dot denotes
+differentiation with respect to x°); if |g,,/#0, the system of equations
+
+Goat Guph? =0
+determines the $*(x°) that accomplish the required transformation. Such a case will be
+treated in § 117; here we shall be interested in the solution in which
+\Gap| = 0. (109.3)
+
+In this case there is no reference system in which all the go, = 0. Instead, however, the
+
+four transformations (109.1-2) can be used to make
+9o1 = 1, Joo = 9o2 = Go3 = 9. (109.4)
+
+Here the variable x° has “‘lightlike” character: for dx* = 0, dx°0, the interval ds = 0;
+we shall denote the variable x° chosen in this way by x° = n. Under the conditions (109.4)
+the line element can be written in the form
+
+ds? = 2dx! dn+gq,(dx* + g%dx')\(dx+g°dx'). (109.5)
+Throughout this section, the indices a, b, c,... take on values 2, 3; g,,(n) can be regarded
+as a two-dimensional tensor. Calculation of the quantities R,, leads to the following field
+equations:
+
+Rw = $9099 v9" = 0.

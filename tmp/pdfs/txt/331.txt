@@ -1,0 +1,58 @@
+§ 103 GRAVITATIONAL COLLAPSE OF A DUSTLIKE SPHERE 319
+
+Thus, in agreement with our remarks in § 102. there is a collapse of the whole matter
+distribution in to the center.t
+
+In the special case where the function to(R) = const (i.e. all the particles reach the center
+simultaneously), the metric inside the contracting sphere has a different character. In this
+case
+
+t ( 4 ’
+re () (to—t)8, 2 (5) ts,
+3 3/ QF 4+
+8rke = 4 103
+
+TRE “3q,-0" ( | 5)
+i.e. aS T> Tp. all distances. both tangential and radial. tend to zero according to the same
+law ~(t)—1)?: the matter density goes to infinity like (to9—1)~? and. in the limit, its
+distribution becomes uniform.
+
+We call attention to the fact that in all cases the moment of passage of the surface of the
+collapsing sphere through the Schwarzschild sphere [r(t. Ro) = ",] has no significance
+for its internal dynamics (described by the metric in the comoving reference frame). At
+each moment of time. however, a definite part of the sphere is already below its ‘event
+horizon”. Just as F(Ry). through (103.12). determines the gravitational radius of the
+sphere as a whole. so F(R) for any given value of R is the gravitational radius of the part
+of the sphere within the spherical surface R = const: thus this part of the sphere is deter-
+mined at each moment of time t by the condition r(t. R)< F(R).
+
+Finally, we show how these formulas can be used to solve the problem posed at the
+end of § 102: to construct the most complete reference system for the field of a point mass.t
+
+To achieve this goal we must start from a metric in vacuum that could contain both
+contracting and expanding space-time regions. Equation (103.8) is such a solution. in
+which we must set F = const = r,. Also choosing
+
+1 T 3
+f= ~(Rir,24 1 tT = ytd S) :
+we get:
+r 1/R?
+ry = i(p + ) ad —cos n).
+(103.16)
+T 1/R?. \3 .
+- = (q+ ) (x—n+sIin n);
+re 2\ry
+where the parameter y runs through values from 0 to 27. the time t (for a given R) decreases
+monotonically, while + increases from zero, goes through a maximum, and then again
+drops to zero.
+
+In Fig. 24, the lines ACB and A’C’B' correspond to the point r = 0 (parameter values
+n = 2n and n = 0). The curves AOA’ and BOB’ correspond to the Schwarzschild sphere
+r = r,. Between A’C’B’ and A’OB’ is the region of space-time in which only motion out
+
+¢ The case where 7) - const includes, in particular, the collapse of a completely homogeneous sphere—
+see the problem.
+
++ Such a system was first found by M. Kruskal using other variables (M. Kruskal, Phys. Rev. 119, 1743,
+1960). The form of the solution given here, in which the reference system is synchronous, is due to I. D.
+Novikov, 1963.

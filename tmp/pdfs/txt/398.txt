@@ -1,0 +1,49 @@
+386 RELATIVISTIC COSMOLOGY § 116
+case in type V. Setting n,, = 6,,/4 and calculating P,.,4) from (116.24) with C?? = —C?? = 1,
+we get
+
+Pays) = — 26.» Pap = — yap,
+which corresponds to a constant negative curvature.
+
+Finally, we show how the Einstein equations for a universe with a homogeneous space
+reduce to a system of ordinary differential equations containing only functions of the time.
+To do this we must resolve the spatial components of four-vectors and four-tensors along
+the triad of basis vectors of the space:
+
+Rrays) = Rap ea) toys Roa) = Roa &%a)s ui?) = ute),
+where all these quantities are now functions of ¢ alone; the scalar quantities, the energy
+density ¢ and the pressure of the matter p, are also functions of the time.
+
+According to (97.11-13), the Einstein equations in the synchronous frame are expressed
+in terms of three-dimensional tensors x,, and Pg. For the first we have simply
+
+Xayo) = Nab» {2} = Nac n° (116.23)
+(the dot denotes differentiation with respect to ). The components of P,.),5) can be expressed
+in terms of the quantities 7,, and the structure constants of the group by using (98.14).
+After replacing the three-index symbols 4§, = Cj, by two-index symbols C” and various
+transformations we get:
+1
+PR = - {20°4 Cag + C? Cag t CP Cag — CAC, + C,°) +
+”
++ 5°[(C4,)? —2c% Car]}- el 16.24)
+Here, in accordance with the general rule,
+C,’ = Nac Cc”, Cap = Nac Nba ca.
+We also note that the Bianchi identities for the three-dimensional tensor P,, in the homo-
+geneous space take the form
+PY, C+ PC, = 0. (116.25)
+The final expressions for the triad components of the Ricci four-tensor are:t
+0 .
+RE = — Hi — 4x88},
+0 .
+Ria = —4x(C’ca— 58 C4 tc)s
+1 _
+b .
+R® = — a (Vn *{2}) — P&S). (116.26)
+We emphasize that in setting up the Einstein equations there is thus no need to use explicit
+expressions for the basis vectors as functions of the coordinates.
+t In which we use the formulas
+Naa Wwe Tey ent = ave? "ary et = o: 6,—65 6.
+
+¢ The covariant derivatives xe, which enter in R°, are transformed using the formulas derived in the
+
+footnote on p. 293.

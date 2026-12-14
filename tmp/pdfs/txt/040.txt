@@ -1,0 +1,50 @@
+28 RELATIVISTIC MECHANICS § 9
+momentum are p; = (&/c,—p), while the contravariant components are+
+p' = (E/c, p). (9.13)
+From (9.11) we see that the components of the four-momentum of a free particle are:
+pi =meu', (9.14)
+Substituting the components of the four-velocity from (7.2), we see that we actually get
+expressions (9.1) and (9.4) for p and &.
+
+Thus, in relativistic mechanics, momentum and energy are the components of a single
+four-vector. From this we immediately get the formulas for transformation of momentum
+and energy from one inertial system to another. Substituting (9.13) in the general formulas
+(6.1) for transformation of four-vectors, we find:
+
+V
+rt ae , P
+Pyt c? ; , é + Vp,
+Px = nrry Py = Py» Pz = Pz» é=— 2" (9.15)
+J 1 l- =
+where p,, py, p, are the components of the three-dimensional vector P.
+
+From the definition (9.14) of the four-momentum, and the identity u'w, = 1, we have, for
+
+the square of the four-momentum of a free particle:
+pip'= m*c?, (9.16)
+Substituting the expressions (9.13), we get back (9.6).
+By analogy with the usual definition of the force, the force four-vector is defined as the
+derivative:
+dp dui
+'=—_=me—. 9.17
+9 ds . ds ( ”
+Its components satisfy the identity g,u' = 0. The components of this four-vector are expressed
+in terms of the usual three-dimensional force vector f = dp/dr:
+: f-v f
+g = {| ——==, —_ == |. (9.18)
+3 J v2 J v2
+c t-.¢./1i-=
+c2 7,
+The time component is related to the work done by the force.
+The relativistic Hamilton-Jacobi equation is obtained by substituting the derivatives
+—0S/dx' for p; in (9.16):
+6S OS i, OS OS 22
+ee ; 9.19
+Ox; Ox' 9 ox! ax* me (9.19)
+or, writing the sum explicitly:
+1 /dS\? /aS\? /aS\* /aS\? 22
+s={—) -(—) -(—) -(=) = . 9.20
+= (5) ~ (2) ~(5) -() = 0.20)
+t+ We call attention to a mnemonic for remembering the definition of the physical four-vectors: the
+contravariant components are related to the corresponding three-dimensional vectors (r for x', p for p') with
+the “right”, positive sign.

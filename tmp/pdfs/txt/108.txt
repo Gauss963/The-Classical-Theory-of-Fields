@@ -1,0 +1,58 @@
+96 CONSTANT ELECTROMAGNETIC FIELDS § 39
+changes by 2z, the distance r from the center does not return to its initial value. In place of
+ellipses we here get orbits in the form of open “‘rosettes”. Thus, whereas in nonrelativistic
+mechanics the finite motion in a Coulomb field leads to a closed orbit, in relativistic
+mechanics the Coulomb field loses this property.
+
+In (39.5) we must choose the positive sign for the root in case a < 0, and the negative sign
+if « > O [the opposite choice of sign would correspond to a reversal of the sign of the root in
+(39.1)].
+
+For a < 0 the trajectories (39.5) and (39.6) are spirals in which the distance r approaches
+0 as d > cw. The time required for the “‘falling in” of the charge to the coordinate origin is
+finite. This can be verified by noting that the dependence of the coordinate r on the time is
+determined by the equation 0S/G& = const; substituting (39.3), we see that the time is
+determined by an integral which converges for r— 0.
+
+PROBLEMS
+
+1. Determine the angle of deflection of a charge passing through a repulsive Coulomb field
+(a>0).
+
+Solution: The angle of deflection y equals y = 1 — 2), where 2¢, is the angle between the two
+asymptotes of the trajectory (39.4). We find
+
+_ 2cM tan (2 Vc?M?—a?
+0 eM aa ca
+where v is the velocity of the charge at infinity.
+
+2. Determine the effective scattering cross section at small angles for the scattering of particles
+in a Coulomb field.
+
+Solution: The effective cross section do is the ratio of the number of particles scattered per second
+into a given element do of solid angle to the flux density of impinging particles (i.e., to the number
+of particles crossing one square centimeter, per second, of a surface perpendicular to the beam of
+particles).
+
+Since the angle of deflection x of the particle during its passage through the field is determined
+by the impact parameter @ (i.e. the distance from the center to the line along which the particle
+would move in the absence of the field),
+
+de de do
+do = 2nede = 2ne de dx =@ dy ging’
+where do = 22 sin ydx.t The angle of deflection (for small angles) can be taken equal to the ratio
+of the change in momentum to its initial value. The change in momentum is equal to the time integral
+of the force acting on the charge, in the direction perpendicular to the direction of motion; it is
+approximately (a/r?)-(g/r). Thus we have
++x
+1 | ag dt 2a
+xX=- Taye
+PJ (@?+0°t’)” pov
+(v is the velocity of the particles). From this we find the effective cross section for small x:
+2
+do =4(%) %.
+puy x
+In the nonrelativistic case, p mv, and the expression coincides with the one obtained from the
+Rutherford formulat for small z.
+t See Mechanics, § 18.
+¢ See Mechanics, § 19.

@@ -1,0 +1,60 @@
+§ 74 SYNCHROTRON RADIATION (MAGNETIC BREMSSTRAHLUNG) 199
+with x = vt, y = 0. Performing the time integration in (73.7), we obtain:
+nese? 4c?—v?
+Aé = — 2
+12m?c%p%v_ c?—v?
+
+2. Find the directions along which the intensity of the radiation from a moving particle vanishes.
+
+Solution: From the geometrical construction (Fig. 15) we find that the required directions n lie
+in the plane passing through v and w, and form an angle x with the direction of w where
+
+: v.
+sin y =- sin a,
+c
+and a is the angle between v and w.
+
+3. Find the intensity of the radiation from a particle which is carrying out a stationary motion
+in the field of a circularly polarized plane electromagnetic wave.
+
+Solution: According to the results of problem 3 of § 48, the particle moves in a circle, and its
+velocity at each moment is parallel to H and perpendicular to E. Its kinetic energy is
+
+me? _
+=== = 2 22 = cry
+Vfowe c\ p*—mee C3
+(where we use the notation of the problem cited). From formula (73.7) we find the intensity of the
+radiation:
+p= 20. EF TES _( Fo )
+3mPci L—v? cc? — 3m} mo .
+
+4. The same problem in the field of a linearly polarized wave.
+
+Solution: According to the results of problem 2 of $48, the motion occurs in the plane xy,
+passing through the direction of propagation of the wave (the x axis) and the direction of E (the
+y axis); the field H is along the = direction (and H, = E,). From (73.7) we find:
+
+l= 2e*E? (Ive)?
+~ 3m? 1 ov? 2"
+The average over the period of the motion, which was done using a parametric representation in
+the problem cited, gives the result
+j- Fi f,_3 cn)
+~ 3me3 8 (= :
+§ 74. Synchrotron radiation (magnetic bremsstrahlung)
+
+We consider the radiation from a charge moving with arbitrary velocity in a circle in a
+uniform constant magnetic field; such radiation is called magnetic bremsstrahlung. The
+radius of the orbit r and the cyclic frequency of the motion w,, are expressible in terms of the
+field intensity H and the velocity of the particle v, by the formulas (see § 21):
+
+mcv v eH v?
+r= ——_-==5, oy == 1-8, (74.1)
+roy
+eH J 1— v c
+The total intensity of the radiation over all directions is given directly by (73.7), omitting
+the time integration, in which we must set E = 0 and H Lv:
+2e*H?v?
+I =————_.-. (74.2)
+v
+3m7e5 (1 _- s)
+c

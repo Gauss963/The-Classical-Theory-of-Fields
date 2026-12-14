@@ -1,0 +1,44 @@
+94 CONSTANT ELECTROMAGNETIC FIELDS § 39
+Thus the electric field of a rapidly moving charge at a given distance from it is large only ina
+narrow range of angles in the neighborhood of the equatorial plane, and the width of this
+interval decreases with increasing V like /1—(V 2/c?).
+The magnetic field in the K system is
+1
+H=-VxE (38.9)
+c
+{see (24.5)]. In particular, for V <c the electric field is given approximately by the usual
+formula for the Coulomb law, E = eR/R?, and the magnetic field is
+eVxR
+H=-—;, 38.10
+c R? ( )
+PROBLEM
+Determine the force (in the K system) between two charges moving with the same velocity V.
+Solution: We shall determine the force F by computing the force acting on one of the charges (e;)
+in the field produced by the other (e2). Using (38.9), we have
+ey v2 ey
+F =¢,E,+—VxH2 =e, (1—-, ) E,+ =V(V-E_).
+c c? c
+Substituting for E2 from (38.8). we get for the components of the force in the direction of motion
+(F;) and perpendicular to it (Fy):
+2 2\2
+(1-2) cosa (-) sin 6
+e1 eo c _ 1 ee c
+(1- sina) (1- Saint)
+c Cc
+where R is the radius vector from ez to e;, and @ is the angle between R and V.
+§ 39. Motion in the Coulomb field
+We consider the motion of a particle with mass m and charge e in the field produced by a
+second charge e’; we assume that the mass of this second charge is so large that it can be
+considered as fixed. Then our problem becomes the study of the motion of a charge e ina
+centrally symmetric electric field with potential ¢ = e’/r.
+The total energy & of the particle is equal to
+a
+€ =cV p?+m’c? 4 -,
+r
+where « = ee’. If we use polar coordinates in the plane of motion of the particle, then as we
+know from mechanics,
+p? = (M?/r?) +p,
+where p, is the radial component of the momentum, and M is the constant angular momen-
+tum of the particle. Then
+M4, 4
+ome |e Me emer! (39.1)

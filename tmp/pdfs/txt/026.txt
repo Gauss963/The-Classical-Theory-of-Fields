@@ -1,0 +1,58 @@
+14 THE PRINCIPLE OF RELATIVITY § 6
+
+From the same transformation formulas (5.1) it is easy to obtain for sin @ and cos @:
+
+ve V
+J 1-- cos 6’+ —
+. c c
+sin 6 = ——;——_ sin 0’, cos 9 = =>: (5.6)
+1+ — cos 0’ 1+ —cos 6’
+c c
+In case V <c, we find from this formula, correct to terms of order V/c:
+V
+sin @—sin 6’ = — — sin @’ cos 6’.
+
+c
+
+Introducing the angle A@ = 6’—@ (the aberration angle), we find to the same order of
+
+accuracy
+V.
+A@ = — sin 6’, (5.7)
+c
+which is the well-known elementary formula for the aberration of light.
+§ 6. Four-vectors
+
+The coordinates of an event (ct, x, ), z) can be considered as the components of a four-
+dimensional radius vector (or, for short, a four-radius vector) in a four-dimensional space.
+We shall denote its components by x', where the index i takes on the values 0, 1, 2, 3, and
+
+x° =ct, xi=x, xray, x=z,
+The square of the “‘length’”’ of the radius four-vector is given by
+(x°)? —(x!)? _ (x?)? —(x3)?.
+It does not change under any rotations of the four-dimensional coordinate system, in
+particular under Lorentz transformations.
+
+In general a set of four quantities A°, A’, A?, A® which transform like the components
+of the radius four-vector x' under transformations of the four-dimensional coordinate
+system is called a four-dimensional vector (four-vector) A'. Under Lorentz transformations,
+
+V V
+A+ — Al A'4+—A’?
+c
+Ao=—— At 2%) ABBA? (6.1)
+J Z J ,
+1-—+ 1-—
+c? c?
+The square magnitude of any four-vector is defined analogously to the square of the radius
+four-vector:
+(A°)?—(A1)?—(A?)? -(A?)’.
+For convenience of notation, we introduce two “types” of components of four-vectors,
+denoting them by the symbols 4' and A,, with superscripts and subscripts. These are related
+by
+Ay = A°, A, = —A}, A, = —A’, A, = —A?. (6.2)
+The quantities A‘ are called the contravariant, and the A; the covariant components of the
+four-vector. The square of the four-vector then appears in the form
+3
+¥, A‘A; = A°A,+A!A, + A7A, + A3A3.
+i=0

@@ -1,0 +1,58 @@
+§ 9 ENERGY AND MOMENTUM 27
+
+From (9.1) and (9.4) we get the following relation between the energy, momentum, and
+velocity of a free particle:
+
+v
+p=é-. (9.8)
+c
+
+For v = c, the momentum and energy of the particle become infinite. This means that a
+particle with mass m different from zero cannot move with the velocity of light. Nevertheless,
+in relativistic mechanics, particles of zero mass moving with the velocity of light can exist.
+From (9.8) we have for such particles:
+
+é
+p=-. (9.9)
+c
+The same formula also holds approximately for particles with nonzero mass in the so-called
+ultrarelativistic case, when the particle energy & is large compared to its rest energy mc’.
+
+We now write all our formulas in four-dimensional form. According to the principle of
+
+least action,
+b
+5S = —med | ds = 0.
+a
+To set up the expression for 6S, we note that ds = Vv. dx; dx! and therefore
+b 3 F b
+dx; 6d :
+6S = —me | ee =—mc f u,ddx’.
+Is
+Integrating by parts, we obtain
+1b 4 du
+6S = ~meu,6x +mc | dx! az ds. (9.10)
+
+As we know, to get the equations of ‘motion we compare different trajectories between the
+same two points, i.e. at the limits (6x'), = (6x'), = 0. The actual trajectory is then deter-
+mined from the condition 6S = 0. From (9.10) we thus obtain the equations du,;/ds = 0; that
+is, a constant velocity for the free particle in four-dimensional form.
+
+To determine the variation of the action as a function of the coordinates, one must consider
+the point a as fixed, so that (6x'), = 0. The second point is to be considered as variable, but
+only actual trajectories are admissible, i.e., those which satisfy the equations of motion.
+Therefore the integral in expression (9.10) for 5S is zero. In place of (5x'), we may write
+simply 6x!, and thus obtain
+
+6S = —mcu,6x'. (9.11)
+
+The four-vector
+
+os
+=-= 9.12
+Pi oxi (9.12)
+is called the momentum four-vector. As we know from mechanics, the derivatives ¢S/édx,
+@S/dy, 0S/dz are the three components of the momentum vector p of the particle, while the
+derivative —@S/0t is the particle energy &. Thus the covariant components of the four-
+
+t For example, light quanta and neutrinos.

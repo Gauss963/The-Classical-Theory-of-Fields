@@ -1,0 +1,38 @@
+§ 108 GRAVITATIONAL WAVES IN CURVED SPACE-TIME 347
+system of reference along the direction of propagation of the wave). Thus,
+c*
+te = pripak, 107.11
+32nk * " ( )
+The energy flux in the wave is given by the quantities —cgr~cr. In a plane wave,
+propagating along the x’ axis, in which the nonzero quantities h,; and h,, = —A3,
+depend only on the difference r—.x/c, this flux is also along x' and is equal to
+01 ce 2 2
+cre = — [ho3+h(h22.—h .
+Ténk Lh2s + h22—h33)] (107.12)
+As initial conditions for the arbitrary field of a gravitational wave we must assign four
+arbitrary functions of the coordinates: because of the transversality of the field there are
+just two independent components of h,,, in addition to which we must also assign their
+first time derivatives. Although we have made this enumeration here by starting from the
+properties of a weak gravitational field, it is clear that the result, the number 4, cannot be
+related to this assumption and applies for any free gravitational field, i.e. for any field which
+is not associated with gravitating masses.
+PROBLEMS
+Determine the curvature tensor in a weak plane gravitational wave.
+Solution: Calculating R,,,,, from (105.8), we find the following nonzero components:
+— Rozo2 = Rosos = — Ri2iz2 = Roai2 = Rossi = Raisi = o,
+Ro203 = — Rizai = — Rosia = Rozsa = 4;
+where we use the notation
++= —Higs = Boo, A= —Mis.
+In terms of the three-dimensional tensors A,, and B,, in (92.15), we have:
+0 0 O 00 O
+Aw=|0 —o w}, Bas=jO uw o |.
+O 4a 0 oc —4
+By a suitable rotation of the x?, x? axes, we can make one of the quantities o or yu vanish (at a
+given point of four-space); if we make o vanish in this way, we reduce the curvature tensor to the
+degenerate Petrov type II (type N).
+§ 108. Gravitational waves in curved space-time
+Just as we have treated the propagation of gravitational waves ‘‘on the background”
+of a flat space-time, we can consider weak perturbations relative to an arbitrary (non-
+galilean) ‘‘unperturbed” metric g{?). Also anticipating other possible applications, we
+shall write the necessary formulas in a more general form.
+Again taking the g,, in the form (107.1), we find the first order correction to the Christoffel

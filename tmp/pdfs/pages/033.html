@@ -1,0 +1,66 @@
+<div data-bbox="31 15 70 33" data-label="Page-Header">§ 6</div>
+<div data-bbox="332 18 660 33" data-label="Page-Header">FOUR-DIMENSIONAL VELOCITY</div>
+<div data-bbox="937 18 964 35" data-label="Page-Header">21</div>
+<div data-bbox="31 44 756 66" data-label="Text">
+<p>For example, for the integral of an antisymmetric tensor <math>A^{ik}</math> we have:</p>
+</div>
+<div data-bbox="189 69 964 114" data-label="Equation-Block">
+<math display="block">\frac{1}{2} \int A^{ik} df_{ik}^* = \frac{1}{2} \int \left( dS_i \frac{\partial A^{ik}}{\partial x^k} - dS_k \frac{\partial A^{ik}}{\partial x^i} \right) = \int dS_i \frac{\partial A^{ik}}{\partial x^k}. \quad (6.17)</math>
+</div>
+<div data-bbox="31 119 964 159" data-label="Text">
+<p>The integral over a four-dimensional closed curve is transformed into an integral over the surface spanning it by the substitution:</p>
+</div>
+<div data-bbox="401 162 964 201" data-label="Equation-Block">
+<math display="block">dx^i \rightarrow df^{ki} \frac{\partial}{\partial x^k}. \quad (6.18)</math>
+</div>
+<div data-bbox="31 205 472 226" data-label="Text">
+<p>Thus for the integral of a vector, we have:</p>
+</div>
+<div data-bbox="236 230 964 274" data-label="Equation-Block">
+<math display="block">\oint A_i dx^i = \int df^{ki} \frac{\partial A_i}{\partial x^k} = \frac{1}{2} \int df^{ik} \left( \frac{\partial A_k}{\partial x^i} - \frac{\partial A_i}{\partial x^k} \right), \quad (6.19)</math>
+</div>
+<div data-bbox="31 279 514 299" data-label="Text">
+<p>which is the generalization of Stokes' theorem.</p>
+</div>
+<div data-bbox="413 332 571 350" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="31 357 964 393" data-label="Text">
+<p>1. Find the law of transformation of the components of a symmetric four-tensor <math>A^{ik}</math> under Lorentz transformations (6.1).</p>
+</div>
+<div data-bbox="31 396 964 432" data-label="Text">
+<p><i>Solution:</i> Considering the components of the tensor as products of components of two four-vectors, we get:</p>
+</div>
+<div data-bbox="70 438 930 496" data-label="Equation-Block">
+<math display="block">A^{00} = -\frac{1}{1 - \frac{V^2}{c^2}} \left( A'^{00} + 2 \frac{V}{c} A'^{01} + \frac{V^2}{c^2} A'^{11} \right), \quad A^{11} = -\frac{1}{1 - \frac{V^2}{c^2}} \left( A'^{11} + 2 \frac{V}{c} A'^{01} + \frac{V^2}{c^2} A'^{00} \right),</math>
+</div>
+<div data-bbox="70 505 700 565" data-label="Equation-Block">
+<math display="block">A^{22} = A'^{22}, \quad A^{23} = A'^{23}, \quad A^{12} = \frac{1}{\sqrt{1 - \frac{V^2}{c^2}}} \left( A'^{12} + \frac{V}{c} A'^{02} \right),</math>
+</div>
+<div data-bbox="70 572 556 628" data-label="Equation-Block">
+<math display="block">A^{01} = \frac{1}{1 - \frac{V^2}{c^2}} \left[ A'^{01} \left( 1 + \frac{V^2}{c^2} \right) + \frac{V}{c} A'^{00} + \frac{V}{c} A'^{11} \right],</math>
+</div>
+<div data-bbox="70 636 398 696" data-label="Equation-Block">
+<math display="block">A^{02} = \frac{1}{\sqrt{1 - \frac{V^2}{c^2}}} \left( A'^{02} + \frac{V}{c} A'^{12} \right),</math>
+</div>
+<div data-bbox="31 702 470 722" data-label="Text">
+<p>and analogous formulas for <math>A^{33}</math>, <math>A^{13}</math> and <math>A^{03}</math>.</p>
+</div>
+<div data-bbox="52 727 491 745" data-label="Text">
+<p>2. The same for the antisymmetric tensor <math>A^{ik}</math>.</p>
+</div>
+<div data-bbox="31 748 964 785" data-label="Text">
+<p><i>Solution:</i> Since the coordinates <math>x^2</math> and <math>x^3</math> do not change, the tensor component <math>A^{23}</math> does not change, while the components <math>A^{12}</math>, <math>A^{13}</math> and <math>A^{02}</math>, <math>A^{03}</math> transform like <math>x^1</math> and <math>x^0</math>:</p>
+</div>
+<div data-bbox="198 790 780 871" data-label="Equation-Block">
+<math display="block">A^{23} = A'^{23}, \quad A^{12} = \frac{A'^{12} + \frac{V}{c} A'^{02}}{\sqrt{1 - \frac{V^2}{c^2}}}, \quad A^{02} = \frac{A'^{02} + \frac{V}{c} A'^{12}}{\sqrt{1 - \frac{V^2}{c^2}}}</math>
+</div>
+<div data-bbox="31 876 280 895" data-label="Text">
+<p>and similarly for <math>A^{13}</math>, <math>A^{03}</math>.</p>
+</div>
+<div data-bbox="31 894 963 962" data-label="Text">
+<p>With respect to rotations of the two-dimensional coordinate system in the plane <math>x^0x^1</math> (which are the transformations we are considering) the components <math>A^{01} = -A^{10}</math>, <math>A^{00} = A^{11} = 0</math>, form an antisymmetric tensor of rank two, equal to the number of dimensions of the space. Thus (see the remark on p. 18) these components are not changed by the transformations:</p>
+</div>
+<div data-bbox="437 966 547 983" data-label="Equation-Block">
+<math display="block">A^{01} = A'^{01}.</math>
+</div>

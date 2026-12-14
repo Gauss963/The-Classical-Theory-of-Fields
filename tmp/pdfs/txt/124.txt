@@ -1,0 +1,60 @@
+112 ELECTROMAGNETIC WAVES § 47
+In § 46 we showed that the potentials of the electromagnetic wave can be chosen so that
+
+¢@ = 0, and div A = 0. We choose the potentials of the plane wave which we are now con-
+sidering in this same way. The condition div A = 0 gives in this case
+
+0A,
+
+—* =0,
+
+ox
+since all quantities are independent of y and z. According to (47.1) we then have also
+67A,/ét? = 0, that is, @A,/dt = const. But the derivative @A/@t determines the electric field,
+and we see that the nonzero component A, represents in this case the presence of a constant
+longitudinal electric field. Since such a field has no relation to the electromagnetic wave, we
+can set A, =0.
+
+Thus the vector potential of the plane wave can always be chosen perpendicular to the X
+axis, i.e. to the direction of propagation of that wave.
+
+We consider a plane wave moving in the positive direction of the X axis; in this wave, all
+quantities, in particular also A, are functions only of t—(x/c). From the formulas
+
+10A
+E=---—, H = curl A,
+c Ot
+we therefore obtain
+1 x 1
+B= — 2A, H=VxA=V (1-7) «arm — inva’ (47.3)
+c c c
+where the prime denotes differentiation with respect to t—(x/c) and nis a unit vector along
+the direction of propagation of the wave. Substituting the first equation in the second, we
+obtain
+H = nxE. (47.4)
+
+We see that the electric and magnetic fields E and H of a plane wave are directed perpen-
+dicular to the direction of propagation of the wave. For this reason, electromagnetic waves
+are said to be transverse. From (47.4) it is clear also that the electric and magnetic fields of
+the plane wave are perpendicular to each other and equal to each other in absolute value.
+
+The energy flux ‘in the plane wave, i.e. its Poynting vector is
+
+S =< ExH=—Ex(nxB),
+4n 4x
+and since E-n=0,
+c c
+S =— E’n = — H’n.
+4n 4n
+Thus the energy flux is directed along the direction of propagation of the wave. Since
+1 E?
+W = — (E?+H’)=—
+8x ( ) 4n
+is the energy density of the wave, we can write
+S=cWa, (47.5)
+in accordance with the fact that the field propagates with the velocity of light.
+
+The momentum per unit volume of the electromagnetic field is S/c?. For a plane wave this
+gives (W/c)n. We call attention to the fact that the relation between energy W and momen-
+tum W/c for the electromagnetic wave is the same as for a particle moving with the velocity
+of light [see (9.9)].

@@ -1,0 +1,54 @@
+214 RADIATION OF ELECTROMAGNETIC WAVES §77
+and the time of passage through the field, t ~ a/v = a/c (where a is the distance within
+which the field is significantly different from 0). The ratio of this quantity to the momentum
+p= Mv ~ mc
+Vi-v Jc? J1—v? Jc?
+determines the order of magnitude of the small angle a:
+1 eFa J ' v?
+me? c?
+Dividing by A@, we find:
+a eFa
+—~—. 77.
+Ad mc? (77-1)
+We call attention to the fact that the ratio does not depend on the velocity of the particle,
+and is completely determined by the properties of the external field itself.
+
+We assume first that
+
+eFa> mc’, (77.2)
+that is, the total deflection of the particle is large compared with A@. Then we can say that
+radiation in a given direction occurs mainly from that portion of the trajectory in which the
+velocity of the particle is almost parallel to that direction (subtending with it an angle in the
+interval A@) and the length of this segment is small compared with a. The field F can be
+considered constant within this segment, and since a small segment of a curve can be con-
+sidered as an arc of a circle, we can apply the results obtained in § 74 for radiation during
+uniform motion in a circle (replacing H by F). In particular, we may state that the main part
+of the radiation is concentrated in the frequency range
+
+F
+on Fa (77.3)
+me{l—-—>
+(3)
+[see (74.16)].
+
+In the opposite limiting case,
+
+eFa < mc’, (77.4)
+the total angle of deflection of the particle is small compared with A@. In this case the
+radiation is directed mainly into the narrow angular range A@ around the direction of motion,
+while radiation arrives at a given point from the whole trajectory.
+
+To compute the spectral distribution of the intensity, it is convenient to start in this case
+from the Lienard—Wiechert expressions (73.8) for the field in the wave zone. Let us compute
+the Fourier component
+
+» .
+E,, = ! | Ee dt
+Qn ¢ ,
+oO
+The expression on the right of formula (73.8) is a function of the retarded time t’, which is
+determined by the condition tr’ = t—R(t')/c. At large distances from a particle which is
+moving with an almost constant velocity v, we have:
+R 1 Ryo 1
+x t—-— +—ner(t’) e t— 2 + nt!
+co co

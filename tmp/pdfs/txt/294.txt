@@ -1,0 +1,44 @@
+282 THE GRAVITATIONAL FIELD EQUATIONS § 96
+This relation, derived under the assumption 69 ;,/0x' = 0, is no longer valid when we go
+to an arbitrary system of coordinates. In the general case, the difference dhi*'/Ax'—(—g)T'*
+is different from zero; we denote it by (—g)t’*. Then we have, by definition,
+ns cay _ Ohi!
+(-g(T* +t) ==. (96.5)
+Ox
+The quantities 1 are symmetric in j and k:
+rik ws (96.6)
+This is clear immediately from their definition, since like the tensor T'*, the derivatives
+éh‘*'/¢x' are symmetric quantities. t Expressing Tin terms of R“, according to the Einstein
+equations, we get the identity
+cA , ; ; Ohik!
+—_ __ Rik _ ikR + tik = __ .
+( 2a $g°R) at (96.7)
+from which, after a rather lengthy calculation, we find the following expression for r’*:
+ik c* il i
+tH = (20 i Sp — Php Ta PB NG" gt" — 9g) +
+$99 (Tip Uhm + Cin fy — Tip Cin — Min hp) +
+9g (Cig Cent Vin fp — Cap hn — Pim 2) +
++9'"g""(VinUmp— Cin np)}s (96.8)
+or, in terms of derivatives of the components of the metric tensor,
+4
+i c i i km i in mn
+(~ gt = {919m 818 mt 49" Dim 8, pO
+=(9"G mn 9, p81 +G9"'Gmn 8”, p 9”, 1) +Gim 9G sn”, pt
++ 2g ig — 99" \(2G np Iar—F pq Inr)9™, 19°", ms (96.9)
+where gi* = ./ —g g'*, while the index .i denotes a simple differentiation with respect to x’.
+An essential property of the r“* is that they do not constitute a tensor; this is clear from
+the fact that in dh"'/dx' there appears the ordinary, and not the covariant derivative.
+However, 1" is expressed in terms of the quantities I’},, and the latter behave like a tensor
+with respect to linear transformations of the coordinates (see § 85), so the same applies
+to the 1",
+From the definition (96.5) it follows that for the sum 7" +1" the equation
+7) ok
+= (-9)(T* +t") =0 (96.10)
+Ox
+is identically satisfied. This means that there is a conservation law for the quantities
+1 .
+Plat | (—9)(T#+1") dS,. (96.11)
+In the absence of a gravitational field, in galilean coordinates, 1“ = 0, and the integral
+we have written goes over into (1/c) {7 dS,, that is, into the four-momentum of the
++ For just this purpose we took (—g) out from under the derivative sign in the expression for 7. If this
+had not been done, Gh'«'/Ox' and therefore also r'* would turn out not to be symmetric in / and k.

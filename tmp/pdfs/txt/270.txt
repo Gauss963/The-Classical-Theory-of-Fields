@@ -1,0 +1,24 @@
+258 PARTICLE IN A GRAVITATIONAL FIELD § 90
+(x° = ct; the definitions of the operations div and curl are given in the footnote on p. 252). Similarly
+we find from (90.6) the equations
+1 @ Vv;
+Vy axe yD*) = 4ze,
+1 2 - 1 2a ~ dx*
+= — (Vy H")+ —= — (V7 D*) = —420 =,
+Vy ax! Vy ax° ( ) dx?
+or, in three-dimensional notation:
+. a - 4
+divD=47,  curlH=—- 2(v D+ 2", (6)
+cv y ar c
+where s is the vector with components s* = @ dx*/dt.
+We also write the continuity equation (90.5) in three-dimensional form:
+1 0 -
+-— — (Vy @)+divs=0. (7)
+vy et )
+
+The reader should note the analogy (purely formal, of course) of equations (5) and (6) to the
+Maxwell equations for the electromagnetic field in material media. In particular, in a static gravita-
+tional field the quantity Vy drops out of the terms containing time derivatives, and relation (4)
+reduces to D = E/Vh4, B = H/V Ah. We may say that with respect to its effect on the electromagnetic
+field a static gravitational field plays the role of a medium with electric and magnetic permeabilities
+é="4= vk

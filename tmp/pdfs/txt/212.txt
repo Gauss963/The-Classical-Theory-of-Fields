@@ -1,0 +1,52 @@
+200 RADIATION OF ELECTROMAGNETIC WAVES § 74
+We see that the total intensity is proportional to the square of the momentum of the particle.
+If we are interested in the angular distribution of the radiation, then we must use formula
+(73.11). One quantity of interest is the average intensity during a period of the motion. For
+this we integrate (73.11) over the time of revolution of the particle in the circle and divide
+the result by the period T = 27/w,.
+We choose the plane of the orbit as the Y Y plane (the origin is at the center of the circle),
+and we draw the YZ plane to pass through the direction n of the radiation (Fig. 16). The
+2
+|
+|
+0) y
+<< —_—
+. v
+4 |
+x a H
+Fic. 16.
+
+magnetic field is along the negative Z axis (the direction of motion of the particle in Fig. 16
+corresponds to a positive charge e). Further, let 0 be the angle between the direction k of the
+radiation and the Y axis, and ¢ = w,,t be the angle between the radius vector of the particle
+and the X axis. Then the cosine of the angle between k and the velocity v is cos 6 cos }
+(the vector v lies in the X Y plane, and at each moment is perpendicular to the radius vector
+of the particle). We express the acceleration w of the particle in terms of the field H and the
+
+velocity v by means of the equation of motion [see (21.1)]:
+
+2.
+w= — J 1- *, vxH.
+nic c
+After a simple calculation, we get:
+2 2
+v v
+2n( | — —) sin? 0+ (-— cosOcos
+
+_ 4 p72 2 2 ( 7) (
+
+M=do Le (1) 2 | Auey NE ag (74.3)
+82*m*c c v
+0 1- : cos 8 cos @
+(the time integration has been converted into integration over @ = w,,t). The integration is
+elementary, though rather lengthy. As a result one finds the following formula:
+2 2 2 2
+e*H?v? (: - =) 2+ ~;cos? 0 (: - ay(4+5 cos? 0) cos? 6
+c c
+dl = da ———_,— | —————,, - oe
+2,5 2 5/2 2 7/2
+Samve (1~ % cos? 0) a(1-%, cos? 0)
+c
+
+(74.4)
+The ratio of the intensity of radiation for 0 = 2/2 (perpendicular to the plane of the orbit)

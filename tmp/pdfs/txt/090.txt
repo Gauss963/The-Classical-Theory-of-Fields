@@ -1,0 +1,55 @@
+78 THE ELECTROMAGNETIC FIELD EQUATIONS § 32
+we can express the relation in the form
+oT}
+—'-0. 32.4
+ax* (32.4)
+We note that if there is not one but several quantities g’, then in place of (32.3) we must
+write
+AN
+k (1) 7" * Sk
+Tj = » qi aq 6; A. (32.5)
+
+But in § 29 we saw that an equation of the form 0A*/dx* = 0, i.e. the vanishing of the
+four-divergence of a vector, is equivalent to the statement that the integral j A‘ds, of the
+vector over a hypersurface which contains all of three-dimensional space is conserved. It is
+clear that an analogous result holds for the divergence of a tensor; the equation (32.4)
+asserts that the vector P! = const | T«dS, is conserved.
+
+This vector must be identified with the four-vector of momentum of the system. We
+choose the constant factor in front of the integral so that, in accord with our previous
+definition, the time component P° is equal to the energy of the system multiplied by 1/c.
+To do this we note that
+
+P° = const f T*dS, = const i} T°°dV
+if the integration is extended over the hyperplane x° = const. On the other hand, according
+to (32.3),
+oA 0q
+T° =g—-A. (a=3
+ary 1
+
+Comparing with the usual formulas relating the energy and the Lagrangian, we see that
+this quantity must be considered as the energy density of the system, and therefore { T°°dV
+is the total energy of the system. Thus we must set const = 1/c, and we get finally for the
+four-momentum of the system the expression
+
+| .
+P= -{ T*dS,. (32.6)
+The tensor 7 is called the energy-momentum tensor of the system.
+
+It is necessary to point out that the definition of the tensor 7 is not unique. In fact, if
+
+T** is defined by (32.3), then any other tensor of the form
+
+Tik + = pitt, ist =-— yilk (32.7)
+
+Ox
+will also satisfy equation (32.4), since we have identically d?w'*"/ax*dx! = 0. The total four-
+momentum of the system does not change, since according to (6.17) we can write
+opie! 1 opi! oy"! 1 ;
+[er as=3 | (as Ge as ar) a3 | va
+
+where the integration on the right side of the equation is extended over the (ordinary) surface
+which “‘bounds” the hypersurface over which the integration on the left is taken. This surface
+is clearly located at infinity in the three-dimensional space, and since neither field nor particles
+are present at infinity this integral is zero. Thus the four-momentum of the system is, as it
+must be, a uniquely determined quantity. To define the tensor 7* uniquely we can use the

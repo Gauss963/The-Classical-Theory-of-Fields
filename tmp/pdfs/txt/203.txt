@@ -1,0 +1,58 @@
+§ 72 THE FIELD OF THE RADIATION AT NEAR DISTANCES 191
+tion of Dag, we express the first, second, and third derivatives with respect to time of x, in terms
+of the relative velocity of the particles v, as:
+. 2 mM, ey m .. Vgh—3X_tr
+Xa = Vay UXy “> x2 = = 3 ¥, =e? =
+where v, = v-r/r is the radial component of the velocity (the second equality is the equation of
+motion of the charge, and the third is obtained by differentiating the second). The calculation leads
+to the following expression for the intensity:
+B? 2e® 1
+T= 8 = OT 2 Vr)
+180c°-15m?c® r4
+(v? =v? +13); v and ry are expressible in terms of r by using the equalities
+pape 4e? 1, — Ste
+° mr’ oy
+We replace the time integration by an integration over r in the same way as was done in Problem 3
+of § 70, namely, we write
+dr dr
+t, / > ov 4e
+LT i
+r~ mr
+In the double integral (over o and r), we first carry out the integration over 9 and then over r. The
+result of the calculation is:
+4x etr3
+1=—~——.
+9 mc®
+
+2. Find the force reacting on a radiating system of particles which is carrying out a stationary
+finite motion.
+
+Solution: The required force F is obtained by calculating the loss of momentum of the system
+per unit time, i.e. it is the momentum flux carried off by the electromagnetic waves radiated by the
+system :
+
+Fy, - ~ $Oap Ug = — JogangR3 do;
+the integration is over a large sphere of radius Ro. The stress tensor is given by formula (33.3)
+and the fields E and H by (71.4). In view of the transversality of these fields, the integral reduces to
+
+Fo-i J 2H7nR? do.
+82 °
+
+The average over the direction of n is done using the formulas in the fotnoote on p. 189 (where
+the product of an odd number of components of n gives zero). The result is:t
+
+Fp = — I OB dy 2 a xii
+
+2 gxe* |150 ~28°8 * 3 Mat
+
+§ 72. The field of the radiation at near distances
+
+The formulas for the dipole radiation were derived by us for the field at distances large
+compared with the wavelength (and, all the more, large compared with the dimensions of the
+radiating system). In this section we shall assume, as before, that the wavelength is large
+compared with the dimensions of the system, but shall consider the field at distances which
+are not large compared with, but of the same order as, the wavelength.
+
++ We note that this force is of higher order in 1/c than the Lorentz frictional forces (§ 75). The latter give
+No contribution to the total force of recoil: the sum of the forces (75.5) acting on the particles of an electri-
+cally neutral system is zero.

@@ -1,0 +1,57 @@
+§ 117 THE FLAT ANISOTROPIC MODEL 387
+§ 117. The flat anisotropic model
+
+The adequacy of the isotropic model for the description of the later stages of evolution
+of the universe is in itself no reason for expecting that it will be equally suited for the
+description of early stages of the evolution, near the time singularity. This question will
+be discussed in detail in § 119, but in this and the following sections we shall, as a prelimi-
+nary, consider solutions of the Einstein equations that also have a time singularity, but
+of an essentially different type from the Friedmann singularity.
+
+We shall look for solutions in which, for a suitable choice of reference frame, all compo-
+nents of the metric tensor are functions of a single variable, the time x° = ¢.t Such a
+question was already considered in § 109, where, however, we treated only the case when
+the determinant |g,,| = 0. As was shown in § 109, in such a case, we can, without loss of
+generality, set all the go, = 0.
+
+By a transformation of the variable ¢ according to \/go9 dt—dt, we can then make goo
+equal to unity, so that we obtain a synchronous reference system, in which
+
+Joo=1, Goa=9, Gap = —Vapl(t). (117.1)
+
+We can now use the Einstein equations of gravitation in the form (97.11)-(97.13). Since
+the quantities y,,. and with them the components of the three-dimensional tensor k,, = Yap
+do not depend on the coordinates x*, Ro,=0. For the same reason, P,,=0, and as a result
+the equations of the gravitational field in vacuum reduce to the following system:
+
+watduhxs = 0, (117.2)
+1
+
+— (Vy x4) =0 (117.3)
+
+vy
+
+From equation (117.3) it follows that
+
+Vy xd = 248, (117.4)
+where the 48 are constants. Contracting on the indices « and B, we then obtain
+> 2
+wit = fe,
+a y Vy a:
+from which we see that y = const-t?. Without loss of generality we may set the constant
+equal to unity (simply by a scale change of the coordinates x*); then 4; = 1. Substitution
+of (117.4) into equation (117.2) now gives the relation
+wag = 1 (117.5)
+which relates the constants 48.
+
+Next we lower the index 8 in equations (117.4) and rewrite them as a system of ordinary
+
+differential equations:
+
+. 2
+
+Jap = 7 Ayyp- (117.6)
+The set of coefficients 4? may be regarded as the matrix of some linear substitution. By a
+suitable linear transformation of the coordinates x', x”, x3 (or, what is equivalent, of 9; ,,
+
+t To simplify writing of formulas, we set c = 1 in §§ 117-118.

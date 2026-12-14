@@ -1,0 +1,54 @@
+334 THE FIELD OF GRAVITATING BODIES § 105
+Formula (105.16) can be rewritten in vector form as t
+2k
+g= a2 nx M. (105.19)
+where M is the total angular momentum vector of the body. It was shown in problem | of
+§ 88 that in a stationary gravitational field a “Coriolis force’* acts on the body which is the
+same as that which would act on the body in a reference frame rotating with angular
+velocity c
+Q= 3 \ Joo curl g.
+We may therefore say that in the field of a rotating body a coriolis force acts on a distant
+particle with strength corresponding to an angular velocity:
+c k
+Q => curl g = = [M—3n(M‘n)]. (105.20)
+er
+
+Finally, we apply the expression (105.6) to calculate the total energy of a gravitating
+body using the integral (96.16). Computing the necessary components of fh‘ from formulas
+(96.2-3), we find to the required accuracy (we keep terms to order 1/r?):
+
+h78 = Q,
+4 a 2°54 Sap 2B 2 4a
+yor =F (googapy me? 6 (_ 8 xéx?) _ ine? nt
+l6zk 6x? 8x ax ror 4n r?
+Now, integrating in (96.16) over a sphere of radius r, we get, finally,
+P* =0, P° = me, (105.21)
+a result which was naturally to be expected. It is an expression of the equality of “‘gravita-
+tional” and “inertial”? mass (‘‘gravitational’’ mass is the mass that determines the gravita-
+tional field produced by the body, the same mass that appears in the metric tensor in a
+gravitational field, or, in particular, in Newton’s law; “‘inertial’ mass is the mass that
+determines the ratio of energy and momentum of the body; in particular, the rest energy
+of the body is equal to this mass multiplied by c?).
+
+In the case of a constant gravitational field it is possible to derive a simple expression
+for the total energy of matter plus field in the form of an integral only over the space
+occupied by the matter. We can do this, for example, by starting from the following expres-
+sion, which is valid when all quantities are independent of x°:
+
++ To the assumed accuracy, the vector gg = —9oz!900* —Jog- For this same reason, in the definitions of
+vector product and curl (cf. the footnote on p. 253) we must set y = I, so that they may be understood in
+their usual sense for cartesian vectors.
+
++ From (92.7) we have ao
+
+Re = gy Rio = gy (3 —IMo rr Ton).
+
+Ox
+and, using (86.5) and (86.8), we find that this expression can be written as
+Ro = Vea a (Vv =9 9 Tio) —9'" T8,1 Pio):
+using the same relation (86.8) it is easy to show that the second term on the right is identically eons: to
+og'™
+- nds , and, because all quantities are independent of .«°, is equal to zero. Finally. replacing the sum-
+x
+
+mation over / by one over a in the first term. for this same reason, we get (105.22).

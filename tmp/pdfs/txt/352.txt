@@ -1,0 +1,46 @@
+340 THE FIELD OF GRAVITATING BODIES § 106
+we rewrite this equation in the form
+2, 8xk go,  3v2
+A (hoo- 50 )= wim (148 +5] o(r—r,). (106.12)
+After completing all the computations, we have replaced ¢, on the right side of (106.12) by
+tom,
+db, = —k _ .p
+PORE awl
+i.e. by the potential at the point r, of the field produced by all the bodies except for the
+body m,; the exclusion of the infinite self-potential of the bodies (in the method used
+by us, which regards the bodies as pointlike) corresponds to a “renormalization” of their
+masses, as a result of which they take on their true values, which take into account the field
+produced by the bodies themselves. +
+The solution of (106.12) can be given immediately, using the familiar relation (36.9)
+1
+A r = —4n6(r).
+We thus find:
+26 267 2k md, 3k, mv?
+ho =Sata-4 yu - Fy. 106.13
+oon 2 * ct et » |r—r,| c* x |r—r,| ( )
+The mixed component of equation (106.10) gives:
+16zk 1 0
+Alta =- “ema —te) — SG (106.14)
+The solution of this linear equation ist
+4k — mv 1 6?
+hoe = cy, Mate ter
+ce J |r—r,|  c? dt Ax"
+where f is the solution of the auxiliary equation
+km
+Af=¢=-Y)—*,
+dir
+Using the relation Ar = 2/r, we find:
+k
+f=- 5 > m,|r—r,|,
+a
+and then, after a simple computation, we finally obtain:
+k m,
+Noa = 573 [=r [72+ (Vu"Ma)Mee], (106.15)
+t Actually, if there is only one body at rest, the right side of the equation will have simply (87k /c)m,0(r-r,),
+and this equation will determine correctly (in second approximation) the field produced by the body.
+¢ In the stationary case, the second term on the right of equation (106.14) is absent. At large distances
+from the system, its solution can be written immediately by analogy with the solution (44.3) of equation (43.4)
+2k
+hoa = ap ™M xn)e
+(where M = frxpvdV = L mtg X vq is the angular momentum of the system), in agreement with formula
+(105.19).

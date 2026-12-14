@@ -1,0 +1,54 @@
+70 THE ELECTROMAGNETIC FIELD EQUATIONS § 28
+expressed with the help of the 6-function in the following formf:
+eo =), e,6(r—r,) (28.1)
+a
+where the sum goes over all the charges and r, is the radius vector of the charge e,.
+
+The charge on a particle is, from its very definition, an invariant quantity, that is, it does
+not depend on the choice of reference system. On the other hand, the density g is not generally
+an invariant—only the product gdV is invariant.
+
+Multiplying the equality de = gdV on both sides with dx':
+
+dx!
+
+de dx' = gdVdx' = odVdt 7s
+On the left stands a four-vector (since de is a scalar and dx! is a four-vector). This means
+that the right side must be a four-vector. But dV dt is a scalar, and so @(dx'/dt) is a four-
+
+vector. This vector (we denote it by j') is called the current four-vector:
+dx!
+jj = og—. 28.2
+J=e7 (28.2)
+The space components of this vector form the current density vector,
+
+j= ov, (28.3)
+where v is the velocity of the charge at the given point. The time component of the four-
+
+t The d-function 5(x) is defined as follows: 5(x) = 0, for all nonzero values of x; for x = 0, 5(0) = ©, in
+such a way that the integral
+
++o
+J 6(0) dx = 1. ()
+From this definition there result the following properties: if f(x) is any continuous function, then
++o
+[ $e) 60-0 dx =f@, a
+and in particular,
+i} fix) 6x) dx =£(0). (in
+(The limits of integration, it is understood, need not be + 0; the range of integration can be arbitrary,
+provided it includes the point at which the d-function does not vanish.)
+
+The meaning of the following equalities is that the left and right sides give the same result when introduced
+
+as factors under an integral sign:
+H(—-x)=6),  Sax)= a 5(X). (Iv)
+The last equality is a special case of the more general relation
+1
+x= ¥ —— d(x-a,), (Vv)
+A = Bay Oe
+where ¢(x) is a single-valued function (whose inverse need not be single-valued) and the a, are the roots of
+the equation ¢(x) = 0.
+
+Just as 5(x) was defined for one variable x, we can introduce a three-dimensional 6-function, d(r), equal to
+zero everywhere except at the origin of the three-dimensional coordinate system, and whose integral over all
+space is unity. As such a function we can clearly use the product 5(x) 6(y) 6(z).

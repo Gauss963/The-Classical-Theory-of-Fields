@@ -1,0 +1,49 @@
+74 THE ELECTROMAGNETIC FIELD EQUATIONS § 30
+Therefore the variation of the first term in (28.6) is zero, and in the second we must not
+vary the current j'. Thus,
+1fl,, 1,
+iS = - | I {: j8Ai+ PSF} dQ =0.
+cle 8x
+(where we have used the fact that F*6F, = F, 6F). Substituting Fy, = 0A,/éx'—2A,/ax*
+we have
+1/1, 1 0 1 _, 6
+= — | - <-j'64,4+ — F* — 64,— — F* — 6A;} dQ.
+os fet tt gt Bx OA an? axk '
+In the second term we interchange the indices i and k, over which the expressions are
+summed, and in addition replace F* by — F'*, Then we obtain
+1/1 1, @
+6S = — | —4—j'5A;— — F* — 6A;> dQ.
+ine ‘ 4n° Ax* }
+The second of these integrals we integrate by parts, that is, we apply Gauss’ theorem:
+1 1, 1 oF* 1 .
+oS =—- - jit — —} 6A,dQ— — | F'*5A;dS,). 30.1
+c | {i hh _ . all 64,45; (30.1)
+In the second term we must insert the values at the limits of integration. The limits for the
+coordinates are at infinity, where the field is zero. At the limits of the time integration, that is,
+at the given initial and final time values, the variation of the potentials is zero, since in accord
+with the principle of least action the potentials are given at these times. Thus the second term
+in (30.1) is zero, and we find
+1, 1 ar
+-j'+— —; } 6A;dQ = 0.
+Gare =) ‘ 0
+Since according to the principle of least action, the variations 5A; are arbitrary, the co-
+efficients of the 6A; must be set equal to zero:
+or* 4n
+— = —— ji, 30.2
+ax* c? (30.2)
+Let us express these four (i = 0, 1, 2, 3) equations in three-dimensioral form. For i= 1:
+oF"? + oF’? + oF? re oFYo 4,
+Ox oy dz cote!
+Substituting the values for the components of F'*, we find
+OH, aH, 10E, _4n_
+dy @éz cét c de
+This together with the two succeeding equations (i = 2, 3) can be written as one vector
+equation:
+10E 4n
+1H =-—+—j. 30.3
+cur ary + ; j (30.3)
+Finally, the fourth equation (i = 0) gives
+div E = 4x. (30.4)
+Equations (30.3) and (30.4) are the second pair of Maxwell equations.t Together with the
+t The Maxwell equations in a form applicable to point charges in the electromagnetic field in vacuum
+were formulated by H. A. Lorentz.

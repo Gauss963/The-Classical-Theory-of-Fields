@@ -1,0 +1,52 @@
+§ 57 IMAGE FORMATION WITH BROAD BUNDLES OF RAYS 143
+Let us consider the conditions which must be fulfilled in order to have formation of an
+image of a small line segment using broad beams; the image is then also a small line segment.
+We choose the directions of these segments as the directions of the € and ¢’ axes, with origins
+at any two corresponding points O and O’ of the object and image. Let yw be the optical path
+length for the rays starting from O and reaching O’. For the rays starting from a point
+infinitely near to O with coordinate dé, and arriving at a point of the image with coordinate
+dé’, the optical path length is y+dy, where
+ow ow
+dy = dé+ de’.
+
+Um ae t Get
+
+We introduce the “magnification”
+w= 4
+5 dé
+
+as the ratio of the length dé’ of the element of the image to the length dé of the imaged
+element. Because of the smallness of the line segment which is being imaged, the quantity a
+can be considered constant along the line segment. Writing, as usual, Cy/é@¢ = —ng,
+Gw/0E' = nz (nz, nz are the cosines of the angles between the directions of the ray and the
+corresponding axes & and ¢’), we obtain
+
+dw = (asng—n,)dé.
+As for every pair of corresponding points of object and image, the optical path length
+w+dy must be the same for all rays starting from the point dé and arriving at the point dé’.
+From this we obtain the condition:
+
+an: — Ns = const. (57.1)
+This is the condition we have been seeking, which the paths of the rays in the optical system
+must satisfy in order to have image formation for a small line segment using broad beams.
+The relation (57.1) must be fulfilled for all rays starting from the point O.
+
+Let us apply this condition to image formation by means of an axially-symmetric optical
+system. We start with the image of a line segment coinciding with the optical axis (x axis);
+clearly the image also coincides with the axis. A ray moving along the optical axis (n, = 1),
+because of the axial symmetry of the system, does not change its direction after passing
+through it, that is, nj, is also 1. From this it follows that const in (57.1) is equal in this case
+to «,—1, and we can rewrite (57.1) in the form
+
+1—n,
+l—-n,
+Denoting by @ and 6’ the angles subtended by the rays with the optical axis at points of the
+object and image, we have
+0 ,
+1—n, = 1—cos 0 = 2 sin’ 5, 1—n, = 1—cos 6’ = 2 sin’ 5
+Thus we ubtain the condition for image formation in the form
+. Oo
+sin 5
+7 = const = Va,. (57.2)
+sin =
+ny

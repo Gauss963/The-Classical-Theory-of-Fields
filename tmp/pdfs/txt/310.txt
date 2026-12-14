@@ -1,0 +1,62 @@
+298 THE FIELD OF GRAVITATING BODIES § 99
+obtain finally: ~
+3km? f ds
+U = —-—— | —. (99.14
+10 i} R, )
+0
+
+All the integrals appearing in formulas (99.11)-(99.14) can be expressed in terms of
+elliptic integrals of the first and second kind. For ellipsoids of rotation, these integrals are
+expressed in terms of elementary functions. In particular, the gravitational energy of an
+oblate ellipsoid of rotation (a = b > c) is
+
+3km? c
+U = — —=— cos"! - (99.15)
+5Va?—c? G
+and for a prolate ellipsoid of rotation (a>b=c):
+3km? a
+U = — —=— cosh"! -. (99.16)
+5Ja?—c? c
+For a sphere (a = c) both formulas give the value U = —3km?/5a, which, of course, can
+also be obtained by elementary methods.t
+PROBLEM
+
+Determine the equilibrium shape of a homogeneous gravitating mass of liquid which is rotating
+as a whole.
+
+Solution: The condition of equilibrium is the constancy on the surface of the body of the sum of
+the gravitational potential and the potential of the centrifugal forces:
+
+Q?2
+o- z (x?+ y?) = const.
+(Q is the angular velocity; the axis of rotation is the z axis). The required shape is that of an oblate
+ellipsoid of rotation. To determine its parameters we substitute (99.13) in the condition of equi-
+librium, and eliminate z? by using equation (99.10); this gives:
+24 ya ds en Se
+(?-+y?) (a2+s)2Vc2+s 2nuka?e a? J (a?+s)(c?+5)?7| const.,
+0 0
+
+from which it follows that the expression in the square brackets must vanish. Performing the in-
+tegration, we get the equation
+
+(a?+2c*)e cos-2 6 — 3c? _ & _25 4n 173 M2 c 43
+
+(a? —c?)32 a a@—c? Inky 6\3 m'°3k \q
+(M = 3ma?Q is the angular momentum of the body around the z axis), which determines the
+ratio of the semiaxes c/a for given 2 or M. The dependence of the ratio c/a on M is single-valued;
+c/a increases monotonically with increasing M.
+
+However, it turns out that the symmetrical form which we have found is stable (with respect to
+small perturbations) only for not too large values of M.{ The stability is lost for M=
+2.89 k1/2 m5/3 w 1/6 (when c/a = 0.58). With further increase of M, the equilibrium shape becomes a
+general ellipsoid with gradually decreasing values of b/a and c/a (from 1 and from 0.58, respectively).
+This shape in turn becomes unstable for M = 3.84 k}!2 m®/3 y-1/8 (when a: b:c = 1:0.43:0.34).
+
++ The potential of the field inside a homogeneous sphere of radius a is
+
+2
+g = —2nku (#—").
+
++ References to the literature concerning this question can be found in the book by H. Lamb, Hydro-
+
+dynamics, chap. XII.

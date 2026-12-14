@@ -1,0 +1,14 @@
+\begin{tikzpicture}[mechanics]
+\fill[FieldTeal!9](-1.27,2.78)--(0,0)--(1.27,2.78)--cycle;
+\fill[BodyBlue!8](-1.27,-2.78)--(0,0)--(1.27,-2.78)--cycle;
+\draw[axisline](-3.56,0)--(3.56,0)node[right]{$x$};
+\draw[axisline](0,-3.5)--(0,3.5)node[above]{$t$};
+\foreach \s/\l/\k in {-1/a/d,1/c/b}{
+ \draw[FieldTeal,thick,->](0,0)--(\s*1.27,2.78)node[above]{$\l$};
+ \draw[track,->](0,0)--(\s*1.27,-2.78)node[below]{$\k$};
+ \node[above]at(\s*2.21,0){Absolutely};
+ \node[below]at(\s*2.21,0){separated};}
+\node[below left,inner sep=1pt]at(-.09,0){$O$};
+\node[fill=FieldTeal!9,align=center,inner sep=1pt]at(0,2.33){Absolute\\future};
+\node[fill=BodyBlue!8,align=center,inner sep=1pt]at(0,-2.33){Absolute\\past};
+\end{tikzpicture}

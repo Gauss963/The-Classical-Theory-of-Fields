@@ -1,0 +1,43 @@
+206 RADIATION OF ELECTROMAGNETIC WAVES § 75
+In the expansion of the scalar potential
+1 .
+b= [ pa-nay,
+the term of third order in 1/c is
+62 - 2S | rroav (75.1)
+6c> at? , .
+For the same reason as in the derivation following (65.3), in the expansion of the vector
+potential we need only take the term of second order in 1/c, that is,
+1 0
+A”) = - a5 [iav. (75.2)
+c’ ct
+We make a transformation of the potentials:
+1 of
+‘= -F-— TS A’ = A d ’
+= $-7 5 +grad f,
+choosing the function f so that the scalar potential ¢’°) becomes zero:
+1 @ 2
+f= -aamfR odV.
+Then the new vector potential is equal to
+16 1 0?
+A’) = —-T = | jdV-—;—,V | R?odV
+cats” 68 oF e
+10 1 @?
+=-3 > ]jdV->5 35 | RedvV.
+anf an | °
+Making the transition trom the integral to a sum over individual charges. we get for the
+first term on the right the expression
+1...
+- a > ev.
+In the second term, we write R = Ry—r, where Ro and r have their usual meaning (see § 66);
+then R = — # = —v and the second term takes the form
+| .
+302 Y ev.
+Thus,
+, 2 .
+A (2) ~ 32 y ev. (75.3)
+The magnetic field corresponding to this potential is zero (H = curl A’? = 0), since
+A’? does not contain the coordinates explicitly. The electric field E= —(1/c)A’ is
+2
+E=-—, 4, 75.
+3c3 (75.4)
+where d is the dipole moment of the system.

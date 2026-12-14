@@ -1,0 +1,52 @@
+§ 48 MONOCHROMATIC PLANE WAVES 115
+
+The final formulas for determining the motion have the form:
+
+_ @ 2 iz __é _e
+x= 5oa | (A A’)di, y= £ faa rank [ aude,
+e? 2_ 42)7e-
+c= b+ 79a (A?—A®)de; (3)
+= 2 2_ 42 aid =?
+Ps= sa (A —A?), Py = 24 Pr= ~~ Ax
+f=o4 (A?—A?) 4
+=cy 2yc . ¢ )
+§ 48. Monochromatic plane waves
+
+A very important special case of electromagnetic waves is a wave in which the field is a
+simply periodic function of the time. Such a wave is said to be monochromatic. All quantities
+(potentials, field components) in a monochromatic wave depend on the time through a
+factor of the form cos (wt+«). The quantity w is called the cyclic frequency of the wave (we
+shall simply call it the frequency).
+
+In the wave equation, the second derivative of the field with respect to the time is now
+7//dt? = —w?f, so that the distribution of the field in space is determined for a mono-
+chromatic wave by the equation
+
+2
+o
+Af+ wf=0. (48.1)
+
+In a plane wave (propagating along the x axis), the field is a function only of t—(x/c).
+Therefore, if the plane wave is monochromatic, its field is a simply periodic function of
+t—(x/c). The vector potential of such a wave is most conveniently written as the real part of
+a complex expression:
+
+A= Re {Age '-9} (48.2)
+
+Here Ag is a certain constant complex vector. Obviously, the fields E and H of such a
+wave have analogous forms with the same frequency w. The quantity
+
+2nc
+A=— 48.3
+~ (48.3)
+is called the wavelength; it is the period of variation of the field with the coordinate x at a
+fixed time ¢.
+The vector
+7)
+k=-n (48.4)
+c
+(where n is a unit vector along the direction of propagation of the wave) is called the wave
+vector. In terms of it we can write (48.2) in the form
+A = Re{Agee #2}, (48.5)
+which is independent of the choice of coordinate axes. The quantity which appears multiplied
+by iin the exponent is called the phase of the wave.

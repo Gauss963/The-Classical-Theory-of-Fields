@@ -1,0 +1,57 @@
+190 RADIATION OF ELECTROMAGNETIC WAVES §71
+D with components D, = D,,n,, and get the final expression for the vector potential:
+d 1. 1
+A=— +>5— D+ — mhxn. 71.3
+cRy 6c?Ro cRo (71.3)
+Knowing A, we can now determine the fields H and E of the radiation, using the general
+formula (66.3):
+1, 1
+H =—— <dxn+ = Dxn+(iixn)xn},
+c?Ro { 6c ( )
+1 . 1 .
+E=—— <(dxn)xn+, (Bxn)xn+nx iit}. (71.4)
+c*Ro 6c
+
+The intensity d/ of the radiation in the solid angle do is given by the general formula
+(66.6). We calculate here the total radiation, i.e., the energy radiated by the system in unit
+time in all directions. To do this, we average d// over all directions of n; the total radiation
+is equal to this average multiplied by 4x. In averaging the square of the magnetic field, all the
+cross-products of the three terms in H vanish, so that there remain only the mean squares of
+the three. A simple calculationt gives the following result for /:
+
+2. 1 . 2
+I =—d?4+ — B2,+ — iv’. 71.5
+3c3 180c> “7 3¢3 (71.5)
+Thus the total radiation consists of three independent parts; they are called, respectively,
+dipole, quadrupole, and magnetic dipole radiation.
+
+We note that the magnetic dipole radiation is actually not present for many systems.
+Thus it is not present for a system in which the charge-to-mass ratio is the same for all the
+moving charges (in this case the dipole radiation also vanishes, as already shown in § 67).
+Namely, for such a system the magnetic moment is proportional to the angular momentum
+(see § 44) and therefore, since the latter is conserved, ri = 0. For the same reason, magnetic
+dipole radiation does not occur for a system consisting of just two particles (cf. the problem
+in § 44. In this case we cannot draw any conclusion concerning the dipole radiation).
+
+PROBLEMS
+
+1. Calculate the total effective radiation in the scattering of a beam of charged particles by
+particles identical with them.
+
+Solution: In the collision of identical particles, dipole radiation (and also magnetic dipole
+radiation) does not occur, so that we must calculate the quadrupole radiation. The quadrupole
+moment tensor of a system of two identical particles (relative to their center of mass) is
+
+e 2
+Dag = 5 (3xaxXg—1? Sag),
+where x, are the components of the radius vector r between the particles. After threefold differentia-
+
++ We present a convenient method for averaging the products of components of a unit vector. Since the
+tensor “ag is symmetric, it can be expressed in terms of the unit tensor ds. Also noting that its trace is 1,
+we have: _.
+
+Na Ng = as.
+The average value of the product of four components is:
+Ta Ng Ny Me = 15(bap 51s * Jay 5a0~ Sus Spy).
+The right side is constructed from unit tensors to give a fourth-rank tensor that is symmetric in all its indices;
+the overall coefficient is determined by contracting on two pairs of indices, which must give unity.

@@ -1,0 +1,56 @@
+§ 74 SYNCHROTRON RADIATION (MAGNETIC BREMSSTRAHLUNG) 201
+to the intensity for 0 = 0 (in the plane of the orbit) is
+dl v?
+(<;) 443 a
+9/0
+/al\ = “7 pty 5/2" (74.5)
+do} 5;2 c
+As v > 0, this ratio approaches 4, but for velocities close to the velocity of light, it becomes
+very large.
+
+Next we consider the spectral distribution of the radiation. Since the motion of the charge
+is periodic, we are dealing with expansion in a Fourier series. The calculation starts con-
+veniently with the vector potential. For the Fourier components of the vector potential we
+have the formula [see (66.12)]:
+
+eikRo i ken)
+A = i(@ynt—k-r di ;
+n= ees Re x) e r
+where the integration is taken along the trajectory of the particle (the circle). For the co-
+ordinates of the particle we have x = rcosw,t, y =rsin wt. As integration variable we
+choose the angle @ = w,,t. Noting that
+k-r=krcos 6 sin @ = (nv/c) cos 0 sin @
+
+(kK =nw,,/c = nv/cr), we find for the Fourier components of the x-component of the vector
+potential:
+
+ev : ; v :
+
+A= aro [ in o- ~cosOsing : .
+xn 2ncRy e e ( ) sin Ci) dod
+oO
+We have already had to deal with such an integral in § 70. It can be expressed in terms of the
+derivative of a Bessel function:
+Ay, = — aa eikRoy’ (~ cos 0), (74.6)
+cRo c
+Similarly, one calculates A,,:
+e ; nv
+A,, = ————. el#Ro (~ 14.7
+
+Ry cos 0° " ¢ 0080 ; (74.7)
+The component along the Z axis obviously vanishes.
+
+From the formulas of § 66 we have for the intensity of radiation with frequency w = no),
+
+in the element of solid angle do:
+dl, = —|H,|? R3do = —{k x A,|? R2 do.
+n an n Qn n 0
+Noting that
+|A x k|? = 2k? 442k? sin? 0,
+and substituting (74.6) and (74.7), we get for the intensity of radiation the following formula
+(G. A. Schott, 1912):
+26472 2 nw 2
+dl, = (: - >) tan? 0-J2 (= cos 0) +5 Ji? (7 cos 9 do. (74.8)
+2nc°m c c c c
+To determine the total intensity over all directions of the radiation with frequency w = nwy,
+this expression must be integrated over all angles. However, the integration cannot be carried

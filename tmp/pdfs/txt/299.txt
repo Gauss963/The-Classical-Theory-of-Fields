@@ -1,0 +1,44 @@
+§ 97 THE SYNCHRONOUS REFERENCE SYSTEM 287
+(where we denote the action by 1). Its complete integral has the form:
+t= f(t", x')+ ACE"), (97.5)
+where f is a function of the four coordinates x' and the three parameters &*; the fourth
+constant A we treat as an arbitrary function of the three €*. With such a representation for f,
+the equations for the trajectory of the particle can be obtained by equating the derivatives
+6t/0€* to zero, i.e.
+of 0A
+ae xe me a, 97.6
+og" og (97.6)
+For each set of assigned values of the parameters €*, the right sides of equations (97.6)
+have definite constant values, and the world line determined by these equations is one of the
+possible trajectories of the particle. Choosing the quantities ¢*, which are constant along
+the trajectory, as new space coordinates, and the quantity t as the new time coordinate, we
+get the synchronous reference system; the transformation which takes us from the old
+coordinates to the new is given by equations (97.5-6). In fact it is guaranteed that for such a
+transformation the time lines will be geodesics and will be normal to the hypersurfaces
+t = const. The latter point is obvious from the mechanical analogy: the four-vector —0r/dx!
+which is normal to the hypersurface coincides in mechanics with the four-momentum of the
+particle, and therefore coincides in direction with its four-velocity u’, i.e. with the four-
+vector tangent to the trajectory. Finally the condition go99 = 1 is obviously satisfied, since the
+derivative —dt/ds of the action along the trajectory is the mass of the particle, which we set
+equal to 1; therefore |dt/ds| = 1.
+We write the Einstein equations in the synchronous reference system, separating the
+operations of space and time differentiation in the equations.
+We introduce the notation
+OYap
+Xap = 97.7
+ap Ot ( )
+for the time derivatives of the three-dimensional metric tensor; these quantities also form a
+three-dimensional tensor. All operations of shifting indices and covariant differentiation of
+the three-dimensional tensor x, will be done in three-dimensional space with the metric
+Yap-t We note that the sum xj is the logarithmic derivative of the determinant y = |y,,|= — g:
+Oyap 0
+xe = yt? —F = — In (y). 97.8
+a= a, = 52) (97.8)
+For the Christoffel symbols we find the expressions:
+To == To. = 0,
+Te = dag, TOs = 446, TS» = Aby? (97.9)
+where Ag, are the three-dimensional Christoffel symbols formed from the tensor y,,. A
+calculation using formula (92.7) gives the following expressions for the components of the
++ But this does not, of course, apply to operations of shifting indices in the space components of the four-
+tensors Rix, Tu (see the footnote on p. 251). Thus 72 must be understood as before to be 9°’Tya+ 9"°Toa,
+which in the present case reduces to g*’7,, and differs in sign from y*”7yq.

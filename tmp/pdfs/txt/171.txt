@@ -1,0 +1,45 @@
+CHAPTER 8
+THE FIELD OF MOVING CHARGES
+§ 62. The retarded potentials
+
+In Chapter 5 we studied the constant field, produced by charges at rest, and in Chapter 6,
+the variable field in the absence of charges. Now we take up the study of varying fields in the
+presence of arbitrarily moving charges.
+
+We derive equations determining the potentials for arbitrarily moving charges. This
+derivation is most conveniently done in four-dimensional form, repeating the derivation at
+the end of § 46, with the one change that we use the second pair of Maxwell equations in the
+form (30.2)
+
+OF“ 4a,
+axé ed
+The same right-hand side also appears in (46.8), and after imposing the Lorentz condition
+6A! . 1 0g
+z= 0, ce. - i =v, 62.
+axi ie oor Tava 0 (62.1)
+on the potentials, we get
+Ai dn,
+— =. 62.2
+0x,Ox* c¢ J (62.2)
+This is the equation which determines the potentials of an arbitrary electromagnetic field.
+In three-dimensional form it is written as two equations, for A and for ¢:
+107A 4n
+~i.ie ee Sj 2.
+AA 2 on co (62.3)
+1 0’¢
+Aé- = =>; = —4n@. .
+od a Gp 4no (62.4)
+For constant fields, these reduce to the already familiar equations (36.4) and (43.4), and for
+variable fields without charges, to the homogeneous wave equation.
+
+As we know, the solution of the inhomogeneous linear equations (62.3) and (62.4) can be
+represented as the sum of the solution of these equations without the right-hand side, and a
+particular integral of these equations with the right-hand side. To find the particular solution,
+we divide the whole space into infinitely small regions and determine the field produced by
+the charges located in one of these volume elements. Because of the linearity of the field
+equations, the actual field will be the sum of the fields produced by all such elements.
+
+The charge de in a given volume element is, generally speaking, a function of the time.
+If we choose the origin of coordinates in the volume element under consideration, then the
+
+159

@@ -1,0 +1,46 @@
+20 THE PRINCIPLE OF RELATIVITY § 6
+determinant of the third rank formed from the components of the vectors. One obtains
+analogously the projections of the volume of the parallelepiped (ie. the ‘‘areas” of the
+hypersurface) spanned by three four-vectors dx', dx", dx"'; they are given by the deter-
+minants
+dx' dx" dx"
+ds = |dx* dx'® dx",
+dx' dx" dx"!
+which form a tensor of rank 3, antisymmetric in all three indices. As element of integration
+over the hypersurface, it is more convenient to use the four-vector dS‘, dual to the tensor
+dsik'.
+dS' = —te™dS. 4, ASitm = Cnrim4S". (6.12)
+Here
+dS° = ds'23 ds! = d§°23
+Geometrically dS‘ is a four-vector equal in magnitude to the “areas” of the hypersurface
+element, and normal to this element (i.e. perpendicular to all lines drawn in the hyper-
+surface element). In particular, dS° = dx dy dz, i.e. it is the element of three-dimensional
+volume dV’, the projection of the hypersurface element on the hyperplane x° = const.
+(4) Integral over a four-dimensional volume; the element of integration is the scalar
+dQ = dx°dx'dx? dx? = cdtdV. (6.13)
+The element is a scalar: it is obvious that the volume of a portion of four-space is un-
+changed by a rotation of the coordinate system.t
+Analogous to the theorems of Gauss and Stokes in three-dimensional vector analysis,
+there are theorems that enable us to transform four-dimensional integrals.
+The integral over a closed hypersurface can be transformed into an integral over the four-
+volume contained within it by replacing the element of integration dS; by the operator
+td)
+dS; + dQ =. (6.14)
+ox
+For example, for the integral of a vector A‘ we have:
+. oA'
+p aids, = | = dQ. (6.15)
+Ox
+This formula is the generalization of Gauss’ theorem.
+An integral over a two-dimensional surface is transformed into an integral over the hyper-
+surface “spanning” it by replacing the element of integration dfx by the operator
+0 0
+*
+dfx nd dS; axk _- dS, axt (6.16)
++ Under a transformation from the integration variables x°, x', x7, x? to new variables x’, x’!, x’?, x’,
+the element of integration changes to J dQ’, where dQ’ = dx’? dx’! dx’? dx’?
+Sx O(x'?, x’, x’?, x’9)
+© OP x1, x7, x3)
+is the Jacobian of the transformation. For a linear transformation of the form x”! = ajx*, the Jacobian J
+Coincides with the determinant |a;| and is equal to unity for rotations of the coordinate syste; this shows
+the invariance of dQ.

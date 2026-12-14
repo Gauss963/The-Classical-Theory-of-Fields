@@ -1,0 +1,49 @@
+§ 49 SPECTRAL RESOLUTION 119
+2. Determine the motion of a charge in the field of a plane monochromatic linearly polarized
+wave.
+Solution: Choosing the direction of the field E of the wave as the y axis, we write:
+Eo.
+E, = E=E, cos wé, Ay = A= —" sin wf
+(€ = t—x/c). From formulas (3) and (4) of problem 2, § 47, we find (in the reference system in
+which the particle is at rest on the average) the following representation of the motion in terms of
+the parameter 7 = wé):
+x e’ Exc sin2 CE oc q
+= ——— $1 , = ——~ COS n, =0,
+By2@3 4 y yo? " Zz
+n e?£2 . e7ES.
+t= 7 a 50 2”, y? = m*c?+ Qo??
+e7E2 eEo .
+P= — Fai 008 2% Py=— sing, Ps = 0.
+The charge moves in the x, y plane in a symmetric figure-8 curve with its longitudinal axis along
+the y axis. During a period of the motion, 1 varies from 0 to 27.
+3. Determine the motion of a charge in the field of a circularly polarized wave.
+Solution: For the field of the wave we have:
+E, = Ey cos wé, E, = E, sin wé,
+Ay = — Fo sin wf, Ay = cos we.
+@ @
+The motion is given by the formulas:
+x=0, ym oP cos wt, ze — OE in oot,
+ya yo
+eEo . eEo
+P:=0, P= > sin ot, P= — COS wh,
+c?E2
+y= mc?+ =
+Thus the charge moves in the y, z plane along a circle of radius ecE/yw? with a momentum having
+the constant magnitude p = e£,/w; at each instant the direction of the momentum p is opposite to
+the direction of the magnetic field H of the wave.
+§ 49. Spectral resolution
+
+Every wave can be subjected to the process of spectral resolution, i.e. can be represented as
+a superposition of monochromatic waves with various frequencies. The character of this
+expansion varies according to the character of the time dependence of the field.
+
+One category consists of those cases where the expansion contains frequencies forming a
+discrete sequence of values. The simplest case of this type arises in the resolution of a purely
+periodic (though not monochromatic) field. This is the usual expansion in Fourier series;
+it contains the frequencies which are integral multiples of the “fundamental” frequency
+Wo = 2n/T, where T is the period of the field. We write it in the form
+
+LJ
+f= ¥ f,e7ivom (49.1)
+a=
+(where fis any of the quantities describing the field). The quantities f, are defined in terms

@@ -1,0 +1,52 @@
+§ 28 THE FOUR-DIMENSIONAL CURRENT VECTOR 69
+with a minus sign, then sufficiently rapid change of the potential with time (in the time
+interval under consideration) could always make S, a negative quantity with arbitrarily
+large absolute value. Consequently S, could not have a minimum, as is required by the
+principle of least action. Thus, a must be negative.
+
+The numerical value of a depends on the choice of units for measurement of the field.
+We note that after the choice of a definite value for a and for the units of measurement of
+field, the units for measurement of all other electromagnetic quantities are determined.
+
+From now on we shall use the Gaussian system of units; in this system a is a dimension-
+less quantity, equal to —(1/167).f
+
+Thus the action for the field has the form
+
+1 ik
+S,=—-—s— | Fy F"dQ, dQ=cdtdx dy dz. (27.4)
+16xc
+In three-dimensional form:
+1
+Spee | (E? — H”) dvdt. (27.5)
+8x
+In other words, the Lagrangian for the field is
+1 2 2
+L,=— | (E°-H’*)dv. (27.6)
+8x
+The action for field plus particles has the form
+e 1 .
+S=- mcds— - A,dx*— vaca | Fi F¥dQ. 27.7
+Y | meds-¥ [2 Ads 2 | Fi (7.7)
+
+We ernphasize that now the charges are not assumed to be small, as in the derivation of the
+equation of motion of a charge in a given field. Therefore A, and F;, refer to the actual field,
+that is, the external field plus the field produced by the particles themselves; A, and F;, now
+depend on the positions and velocities of the charges.
+
+§ 28. The four-dimensional current vector
+
+Instead of treating charges as points, for mathematical convenience we frequently
+consider them to be distributed continuously in space. Then we can introduce the “charge
+density” 9 such that odV is the charge contained in the volume dV. The density g is in general
+a function of the coordinates and the time. The integral of @ over a certain volume is the
+charge contained in that volume.
+
+Here we must remember that charges are actually pointlike, so that the density @ is zero
+everywhere except at points where the point charges are located, and the integral j odV
+must be equal to the sum of the charges contained in the given volume. Therefore g can be
+
+t In addition to the Gaussian system, one also uses the Heaviside system, in which a= —3. In this
+system of units the field equations have a more convenient form (42 does not appear) but on the other
+hand, x appears in the Coulomb law. Conversely, in the Gaussian system the field equations contain 4z, but
+the Coulomb law has a simple form.

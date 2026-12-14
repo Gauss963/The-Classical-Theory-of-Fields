@@ -1,0 +1,52 @@
+§ 82 THE GRAVITATIONAL FIELD IN RELATIVISTIC MECHANICS 227
+The fields to which noninertial systems are equivalent vanish as soon as we transform to
+an inertial system. In contrast to this, ‘“‘actual” gravitational fields (existing also in an inertial
+reference frame) cannot be eliminated by any choice of reference system. This is already
+clear from what has been said above concerning the difference in conditions at infinity
+between “‘actual”’ gravitational fields and fields to which noninertial systems are equivalent;
+since the latter do not approach zero at infinity, it is clear that it is impossible, by any
+choice of reference frame, to eliminate an ‘‘actual’’ field, since it vanishes at infinity.
+
+All that can be done by a suitable choice of reference system is to eliminate the gravita-
+tional field in a given region of space, sufficiently small so that the field can be considered
+uniform over it. This can be done by choosing a system in accelerated motion, the accelera-
+tion of which is equal to that which would be acquired by a particle placed in the region of
+the field which we are considering.
+
+The motion of a particle in a gravitational field is determined, in nonrelativistic mechanics,
+by a Lagrangian having (in an inertial reference frame) the form
+
+2
+mv
+
+L= 7 —md¢, (81.1)
+where ¢ is a certain function of the coordinates and time which characterizes the field and
+is called the gravitational potential.t Correspondingly, the equation of motion of the particle
+1S
+
+Vv = —grad @. (81.2)
+It does not contain the mass or any other constant characterizing the properties of the
+particle; this is the mathematical expression of the basic property of gravitational fields.
+§ 82. The gravitational field in relativistic mechanics
+
+The fundamental property of gravitational fields that all bodies move in them in the same
+way, remains valid also in relativistic mechanics. Consequently there remains also the
+analogy between gravitational fields and noninertial reference systems. Therefore in studying
+the properties of gravitational fields in relativistic mechanics, we naturally also start from
+this analogy.
+
+In an inertial reference system, in cartesian coordinates, the interval ds is given by the
+relation:
+
+ds? = ¢*dt? — dx? —dy? —dz?.
+Upon transforming to any other inertial reference system (i.e. under Lorentz transforma-
+tion), the interval, as we know, retains the same form. However, if we transform to a non-
+inertial system of reference, ds? will no longer be a sum of squares of the four coordinate
+differentials.
+
+So, for example, when we transform to a uniformly rotating system of coordinates,
+
+x =x’ cos Ot—y’ sin Qt, y =x’ sinQt+y’ cos Qt, z=2'
+(Q is the angular velocity of the rotation, directed along the Z axis), the interval takes on the
+t+ In what follows we shall seldom have to use the electromagnetic potential ¢, so that the designation of
+the gravitational potential by the same symbol cannot lead to misunderstanding.

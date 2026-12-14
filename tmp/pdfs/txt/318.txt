@@ -1,0 +1,42 @@
+306 THE FIELD OF GRAVITATING BODIES § 101
+where (0’, 2’) is some new function. At the same time e” = 0’7e-"; writing « +” = y and dropping
+the primes, we write ds? in the form
+ds? = e’c?dt? --9?e~ dh? --e’~ "(do? +dz?), (1)
+Forming the equations R? = 0, R3—R? = 0, R} = 0 for this metric, we find:
+10 / Ov er
+ta" co) a °
+dy _ ov bv _ i f(ary?_(® ‘ G)
+dz * Go éz’ Go * (a) (5)
+We note that (2) has the form of the Laplace equation in cylindrical coordinates (for a function
+independent of ¢). If this equation is solved, then the function (9, z) is completely determined by
+eqs. (2)-(3). At large distances from the body producing the field, the functions » and y should
+tend to zero.
+§ 101. Motion in a centrally symmetric gravitational field
+Let us consider the motion of a particle in a centrally symmetric gravitational field. As
+in every centrally symmetric field, the motion occurs in a single “‘plane” passing through
+the origin; we choose this plane as the plane 6 = 7/2.
+To determine the trajectory of the particle, we use the Hamilton-Jacobi equation:
+4 OS OS
+ik 2,2
+saa mc’ = 0.
+9 ax! axk
+where m is the mass of the particle (and we denote the mass of the central body by m’). Using
+the g given in the expression (100.14), we find the following equation:
+r.\~! (aS \? r,\ (aS\?_ 1 (éS\?
+1-4 — ) —-(1-2}]{— ) —-( — ] —m?c? = 0, 101.1)
+( :) (5) 2) or r?\ d¢ (
+where r, = 2km'/c? is the gravitational radius of the central body.
+By the general procedure for solving the Hamilton-Jacobi equation, we look for an
+Sin the form
+S = -—&ot+MG+S,(r), (101.2)
+with constant energy &, and angular momentum M. Substituting (101.2) in (101.1), we
+find the derivative dS,/dr, and thus:
+2 -2 M -1
+s, -| P(1-2) ~( mie *: \1-"1) “dr. (101.3)
+c r r r
+The dependence r = r(t) is given (cf. Mechanics, § 47) by the equation 0S/0é = const,
+from which
+dr
+é ay 101.4
+r mc? m2c?r? r
+The trajectory itself is determined by the equation 0S/0M = const, so that

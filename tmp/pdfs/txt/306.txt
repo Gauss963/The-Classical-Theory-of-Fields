@@ -1,0 +1,8 @@
+294 THE GRAVITATIONAL FIELD EQUATIONS § 98
+
+Finally, we call attention to the fact that our construction is essentially independent
+of the four-dimensional nature of the metric. Thus the results obtained can also be used
+to calculate the three-dimensional Riemann and Ricci tensors for a three-dimensional
+metric. Naturally, then, in place of the tetrad of four-vectors we will deal with a triad of
+three-vectors, while the matrix 7,, should have the signature + + + (we shall deal with
+such an application in § 116).

@@ -1,0 +1,68 @@
+274 THE GRAVITATIONAL FIELD EQUATIONS § 95
+Depending on the character of the roots of equation (2), the following three situations may occur.
+(a) All four eigenvalues A are real. Then the vectors 1 are also real, and since they are mutually
+
+perpendicular, three of them must have spacelike directions and one a timelike direction (and are
+
+rormalized by the conditions m,n' = —1 and m n' = 1, respectively). Choosing the directions of the
+coordinates along these vectors, we bring the tensor A, to the form
+am 0 0 0
+oO -—Aam 0 0
+An = 0 0 7 0 (6)
+0 0 0 —)2°)
+
+(b) Equation (2) has two real roots (2, 4) and two complex-conjugate roots (4’+/4”). We
+write the complex-conjugate vectors n,, n*, corresponding to the last two roots in the form a,+ib,;
+since they are defined only to within an arbitrary complex factor, we can normalize them by the
+condition n,n' = n*n'* = 1. Also using equation (4), we find
+
+a,a'-+b,b' =0, a,b' = 0, a,a'—b,b' = 1,
+so that
+aa'=}, bb! = —3,
+
+i.e. one of these vectors must be spacelike and the other timelike.t Choosing the coordinate axes
+along the vectors a’, b', n‘?", n°", we bring the tensor to the form:
+
+yn 0 0
+
+” 0 0
+
+Ax = 0 0 72 0 (7)
+
+0 oO 0 — 4°)
+
+(c) If the square of one of the vectors 7! is equal to zero (n,n' = 0), then this vector cannot be
+chosen as the direction of a coordinate axis. We can however choose one of the planes x°, x* so
+that the vector 7' lies in it. Suppose this is the x°, x! plane; then it follows from n,n! =0 that
+n° =n, and from equation (1) we have Ago+ Aoi = 4, 410+ Ai; = —4, SO that 41, = —A+4,
+Aoo = A+u, Aor. = —H, Where y is a quantity which is not invariant but changes under rotations
+in the x°, x! plane; it can always be made real by a suitable rotation. Choosing the axes x?, x*
+along the other two (spacelike) vectors n", n@!, we bring the tensor A, to the form
+
+Atm uw 0 0
+—yu —Atu 0 0
+An = (8)
+“ 0 0 -s4® 0
+0 0 0 —4°)
+
+This case corresponds to the situation when two of the roots (A, 4“) of equation (2) are equal.
+We note that for the physical energy-momentum tensor 7; of matter moving with velocities less
+
+than the velocity of light only case (a) can occur; this is related to the fact that there must always
+
+exist a reference system in which the flux of the energy of the matter, i.e. the components Tso are
+equal to zero. For the energy-momentum tensor of electromagnetic waves we have case (c) with
+
+A®@ = 4@) = 1 =0 (cf. p. 82); it can be shown that if this were not the case there would exist a
+
+reference frame in which the energy flux would exceed the value c times the energy density.
+
+§ 95. The Einstein equations
+
+We can now proceed to the derivation of the equations of the gravitational field. These
+equations are obtained from the principle of least action 5(S,,+5S,) = 0, where S, and S,,
+are the actions of the gravitational field and matter respectively. We now subject the
+gravitational field, that is, the quantities g,,, to variation.
+
++ Since only one of the vectors can have a timelike direction, it then follows that equation (2) cannot
+have two pairs of complex-conjugate roots.

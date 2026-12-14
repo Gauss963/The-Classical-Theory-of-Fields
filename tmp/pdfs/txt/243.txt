@@ -1,0 +1,55 @@
+§ 83 CURVILINEAR COORDINATES 231
+variant vectors, i.e. according to the law
+, ox! ax*
+A = — —— aim, 83.5
+ox"! ox’™ ( )
+A covariant tensor of rank two, transforms according to the formula
+A= 6x" ax’™ A
+ik = Fei Gk Alm (83.6)
+and a mixed tensor transforms as follows:
+.  @x? @x’™
+A=, AM 83.7
+k ex"! ex* m ( )
+
+The definitions given here are the natural generalization of the definitions of four-vectors
+and four-tensors in galilean coordinates (§ 6), according to which the differentials dx!
+constitute a contravariant four-vector and the derivatives 0¢/@x' form a covariant four-
+vector.f
+
+The rules for forming four-tensors by multiplication or contraction of products of other
+four-tensors remain the same in curvilinear coordinates as they were in galilean coordinates.
+For example, it is easy to see that, by virtue of the transformation laws (83.2) and (83.4), the
+scalar product of two four-vectors A‘B; is invariant:
+
+Ox! 6x’™ ox'™
+A'B. = A" B’ = ——— 4" B’ = A'B’.
+ax! axh TM Ay '
+
+The unit four-tensor 5) is defined the same as before in curvilinear coordinates: its
+components are again 6, = 0 for i # k, and are equal to | for i=k. If A* is a four-vector,
+then multiplying by 6; we get:
+
+A*5, = Ai,
+ie. another four-vector; this proves that 6) is a tensor.
+The square of the line element in curvilinear coordinates is a quadratic form in the
+differentials dx’:
+ds? = g;,dx'dx*, (83.8)
+where the g;, are functions of the coordinates; g;, is symmetric in the indices i and k:
+Jik = Iri- (83.9)
+
+Since the (contracted) product of g;, and the contravariant tensor dx! dx* is a scalar, the
+gi, form a covariant tensor; it is called the metric tensor.
+
+Two tensors A,, and B’* are said to be reciprocal to each other if
+
+A;, BY = 6.
+In particular the contravariant metric tensor is the tensor g'* reciprocal to the tensor gi,
+that is,
+
+9x9" = 6j. (83.10)
+
+The same physical quantity can be represented in contra- or co-variant components. It is
+obvious that the only quantities that can determine the connection between the different
+
++ Nevertheless, while in a galilean system the coordinates x! themselves (and not just their differentials)
+also form a four-vector, this is, of course, not the case in curvilinear coordinates.

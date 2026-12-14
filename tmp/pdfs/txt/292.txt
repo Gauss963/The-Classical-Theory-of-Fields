@@ -1,0 +1,59 @@
+280 THE GRAVITATIONAL FIELD EQUATIONS § 96
+
+The tensor 7, is calculated using formula (94.9) with the u' from (88.14) (where again we set
+ga = 0).
+
+As a result of the calculations, we obtain the following equations from (95.8):
+
+1 1 Ta A 8nk [et+p e-—p
+~ Roo = —~ (VA) 24+ = fas ft? =— [—— -—*\, 3
+j, Roo Vii‘ Jet gleof a ; m2 (3)
+~ ¢
+I Ro=— VA pup _ 3 roaVh) __ 8k pte v* (4)
+Vh ° 2 28 2 78 ct vc’
+1 _— Cc
+h 1 > 82k | (ptejvtv® e-—p
+Re = pbs favpe _  _a/pyiai 8 = — ao] 5
++5feh*, vi‘ ) el mt? (5)
+c 1-— 2
+Here P“ is a three-dimensional tensor constructed from the yas in the same way as R'* is con-
+structed from the gu..f
+§ 96. The energy-momentum pseudotensor of the gravitational field
+
+In the absence of a gravitational field, the law of conservation of energy and momentum
+of the material (and electromagnetic field) is expressed by the equation dT ‘*/dx* =0.
+The generalization of this equation to the case where a gravitational field is present is
+equation (94.7):
+
+1 ATH =9) 1 don
+T= EST" = 0. 96.1
+ik V-g Ox" 2 dx! (96.1)
+
+In this form, however, this equation does not generally express any conservation law
+whatever.{ This is related to the fact that in a gravitational field the four-momentum of the
+matter alone must not be conserved, but rather the four-momentum of matter plus gravita-
+tional field; the latter is not included in the expression for T*.
+
+To determine the conserved total four-momentum for a gravitational field plus the matter
+located in it, we proceed as follows (L. D. Landau and E. M. Lifshitz, 1947). We choose
+a system of coordinates of such form that at some particular point in spacetime all the
+
++ The Einstein equations can also be written in an analogous way for the general case of a time-dependent
+metric. In addition to space derivatives they will also contain time derivatives of the quantities yas, ga, and h.
+See A. L. Zel’manov, Doklady Acad. Sci., U.S.S.R. 107, 815 (1956).
+
+t Because the integral { T*./—gdS, is conserved only if the condition
+
+AV —-9T') _ 9
+ax* 7
+is fulfilled, and not (96.1). This is easily verified by carrying out in curvilinear coordinates all those cal-
+culations which in § 29 were done in galilean coordinates. Besides it is sufficient simply to note that these
+calculations have a purely formal character not connected with the tensor properties of the corresponding
+quantities, like the proof of Gauss’ theorem, which has the same form (83.17) in curvilinear as in cartesian
+coordinates.
+
+§ One might get the notion to apply to the gravitational field the formula (94.4), substituting A =
+—(c*t/162k)G. We emphasize, however, that this formula applies only to physical systems described by
+quantities q different from the g,.; therefore it cannot be applied to the gravitational field which is determined
+by the quantities 9, themselves. Note, by the way, that upon substituting G in place of A in (94.4) we would
+obtain simply zero, as is immediately clear from the relation (95.3) and the equations of the field in vacuum.

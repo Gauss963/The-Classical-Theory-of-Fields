@@ -1,0 +1,56 @@
+§ 105 GRAVITATIONAL FIELDS AT LARGE DISTANCES FROM BODIES 333
+
+As for the tensor ag, it is related to the total angular momentum tensor M,,, and the
+final expression for ho, has the form
+
+2k 01 2k n
+(2) = B
+hoa =a Mos 55, = ~ ox Mar (105.16)
+We show this by calculating the integral (96.17).
+
+The angular momentum M,, is related only to the Ao,, and so in calculating it we may
+assume that all other components of A;, are absent. To terms of second order in the hg,,
+we have from (96.2-3) (we note that g*° = —h?° = h,o, while —g differs from unity only
+by a term of second order:
+
+4 a 4
+ce ct 9
+p28 — (929 gh? — gig) = ~ - — (h,,6,.—h,,6.¢).
+16k éx? (gr g'—9" 9") 16xk ax | 20h — 0% ap)
+Upon substituting from (105.16), the second term under the derivative sign vanishes,
+while the first gives
+2
+pre © yg 9 gg Baty = Spy
+8x 7” dxax’ r 8x 7” r?
+Using this expression we find that, carrying out the integration in (96.16) over the surface
+of a sphere of radius r (df, = n,r?do):
+- | cower atienay, =
+c
+1 :
+= ~ Fe [Or Mey nyt Mei = —4(6,,Mg,—59,May) = 4Mag.
+An analogous calculation gives:
+1 [soy ° df =1M
+c 4 df, = ~ ténk (Azo fs — hpodfa) = Map.
+Adding these two quantities, we obtain the required value of M,p.
+
+We emphasize that in the general case, when the field near the body may not be weak,
+M,, is the total angular momentum of the body together with its gravitational field. Only
+if the field is weak at all distances can its contribution to the angular momentum be
+neglected.t
+
+Formulas (105.6-7) and (105.16) solve our problem to terms of order 1/r?.t The covariant
+components of the metric tensor are:
+
+Dix = gig thi + hy. (105.17)
+According to (105.3), to this same accuracy the contravariant components are
+
+gi* = gi pik yd nik AjOpwo. (105.18)
+~ If the rotating body is spherical in shape, the direction of M remains the only distinguished direction
+fo: the field in all the space outside the body. If the field is weak everywhere (and not just at large distances
+irom the body) formula (105.16) is valid over all the space outside the body. This formula remains valid
+over all space also for the case when the centrally symmetric part of the field is not weak everywhere, but the
+
+spherical body rotates sufficiently slowly (cf. problem 1). .
+
+{ The transformations (105.5) with ° = 0, £2 = €# (x’, x?, x?) do not change the Ao,. Thus the expression
+(105.16) does not depend on the choice of the coordinate r.

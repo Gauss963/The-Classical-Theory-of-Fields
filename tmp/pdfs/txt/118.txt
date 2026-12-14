@@ -1,0 +1,48 @@
+106 CONSTANT ELECTROMAGNETIC FIELDS § 45
+PROBLEM
+
+Find the ratio of the magnetic moment to the angular momentum for a system of two charges
+(velocities v<c).
+
+Solution: Choosing the origin of coordinates as the center of mass of the two particles we have
+m,1,+mer2 =0 and pj = —p2 =p, where p is the momentum of the relative motion. With the
+aid of these relations, we find
+
+_ 1 €: , €2\ mm
+maa (2+ 34) meme
+§ 45. Larmor’s theorem
+Let us consider a system of charges in an external constant uniform magnetic field.
+The time average of the force acting on the system,
+e— doe
+F=Y-vxH=— JY -rxH,
+u c dt d c
+is zero, as is the time average of the time derivative of any quantity which varies over a
+finite range. The average value of the moment of the forces is
+= e——_.
+K =) - (rx(vxH))
+c
+and is different from zero. It can be expressed in terms of the magnetic moment of the system,
+by expanding the vector triple product:
+e e 1d
+K = - {v(r-H)—H(v-r)} = )-4v(r-H)—=H—r?>.
+EE (e W)—Hy-n} = DE {ne-H)- 5H Fe}
+The second term gives zero after averaging, so that
+e—— 1 —_  —.
+K= Yr H) = 50 & evr H)— rv" H)}
+[the last transformation is analogous to the one used in deriving (44.3)], or finally
+K =mxH. (45.1)
+We call attention to the analogy with formula (42.6) for the electrical case.
+The Lagrangian for a system of charges in an external constant uniform magnetic field
+contains (compared with the Lagrangian for a closed system) the additional term
+e e e
+Ly=) -A‘-v=) —(Hxr)-v=) —(rxyv)-H 45.2
+w= Li AvaLS AxveL Sexy) (45.2)
+[where we have used the expression (19.4) for the vector potential of a uniform field].
+Introducing the magnetic moment of the system, we have:
+Ly = m°'H. (45.3)
+
+We call attention to the analogy with the electric field; in a uniform electric field, the
+
+Lagrangian of a system of charges with total charge zero contains the term
+L, =4d-E,
+which in that case is the negative of the potential energy of the charge system (see § 42).

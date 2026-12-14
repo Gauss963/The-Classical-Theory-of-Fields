@@ -1,0 +1,59 @@
+§ 68 DIPOLE RADIATION DURING COLLISIONS 179
+Keeping all this in mind, we find without difficulty:
+
+(dxn)? = 4(d? +.ci2) + 4(d? — 3d?) cos? 0,
+where 6 is the angle between the direction n of the radiation and the x axis.
+
+Integrating the intensity over the time and over all impact parameters, we obtain the
+following final expression giving the effective radiation as a function of the direction of
+radiation:
+
+do 3 cos? 0-1
+dx, = —, | A+B ———— |, 68.2
+" 4nc3 1 2 (68.2)
+where
+co +00 ao +0
+2 a2 1 2 42
+A=; d?dt2nodo, B= 3 (d? — 3d?) dt 2no do. (68.3)
+0 -w 0 - 2
+The second term in (68.2) is written in such a form that it gives zero when averaged over all
+directions, so that the total effective radiation is x = A/c>. We call attention to the fact that
+the angular distribution of the radiation is symmetric with respect to the plane passing
+through the scattering center and perpendicular to the beam, since the expression (68.2) is
+unchanged if we replace 0 by x—0. This property is specific to dipole radiation, and is no
+longer true for higher approximations in v/c.
+
+The intensity of the radiation accompanying the scattering can be separated into two
+parts—radiation polarized in the plane passing through the x axis and the direction n
+(we choose this plane as the xy plane), and radiation polarized in the perpendicular plane xz.
+
+The vector of the electric field has the direction of the vector
+
+nx (dx n) = n(n-d)—d
+[see (67.6)]. The component of this vector in the direction perpendicular to the xy plane is—
+d,, and its projection on the xy plane is |sin 0d,—cos Od,|. This latter quantity is most con-
+veniently determined from the z-component of the magnetic field which has the direction
+dxn.
+
+Squaring E and averaging over all directions of the vector d in the yz plane, we see first
+of all that the product of the projections of the field on the xy plane and perpendicular to it,
+vanishes. This means that the intensity can actually be represented as the sum of two
+independent parts—the intensities of the radiation polarized in the two mutually per-
+pendicular planes.
+
+The intensity of the radiation with its electric vector perpendicular to the xy plane is
+determined by the mean square of d?=4(d?—d2). For the corresponding part of the
+effective radiation, we obtain the expression
+
+o +a
+do 1 . .
+dt = 5 { | d? —d2)dt2ngdg. 68.4 J
+t= 535) | @-ddt2nede (68.4 )
+0 -a
+We note that this part of the radiation is isotropic. It is unnecessary to give the expression
+for the effective radiation with electric vector in the xy plane since it is clear that
+dx'l+dxt = dx,.
+
+In a similar way we can get the expression for the angular distribution of the effective
+
+radiation in a given frequency interval dw:

@@ -1,0 +1,52 @@
+§ 105 GRAVITATIONAL FIELDS AT LARGE DISTANCES FROM BODIES 331
+nate r is defined. Thus. if the Schwarzschild metric is written in the form (100.14) the first
+terms in its expansion for large r are given by the expression (100.18). Changing from
+spherical spatial coordinates to cartesian (for which we must write dr = n,dx*, where n
+is the unit vector in the direction of r), we obtain the following values:
+r r
+
+hoy = — i. Aly) = - , nng, hg,’ = 0, (105.6)
+where r, = 2km/c?.+
+
+Among the terms of second order proportional to I/r?, there are terms having two
+different origins. Some of the terms result from the effect of nonlinearity of the Einstein
+equations on the first-order terms. Since the latter depend only on the mass (and on no
+other characteristics of the body), these second-order terms can depend only on the mass.
+It is therefore clear that these terms can be obtained by expanding the Schwarzschild
+metric. In these coordinates, we find
+
+; r\?
+Ag = 0. hy = ("1 NyNg. (105.7)
+
+The remaining second-order terms arise as the corresponding solutions of the linearized
+field equations. Having in mind later applications, we shall carry out the linearization of the
+equations with the formulas written in more general form than is needed here; at the start
+we shall not make use of the stationarity of the field.
+
+For small /;, the quantities [,,, expressed in terms of derivatives of the hj, are also
+small. Neglecting powers higher than the first, we can keep in the curvature tensor (92.1)
+only the terms in the first bracket:
+
+1/67Nim  O7h C7lym 7h,
+Rim = 5( sage t sagem Saati kam J) (105.8)
+2\0x*éx' Gx'dx™ Ax'éx' dx*dx
+For the Ricci tensor, we have to this same accuracy:
+Ry = 9" Rime = ge“ Rims
+or
+1 07h; Ahi, ah ah
+Ry, = =({ —gi siete tt oe . (105.9)
+2 Ox'dx™ Ax*dx' dx'dx' Ax'dx'
+
+The expression (105.9) can be simplified by making use of the remaining arbitrariness
+in the choice of reference frame. We can impose on the /,, four (the number of arbitrary
+functions &') supplementary conditions
+
+ow*
+oT 0, wk = Ak— oth. (105.10)
+t If, however, we start from the Schwarzschild metric in isotropic spatial coordinates (cf. problem 4
+of § 100), we would get:
+r r
+W=—2 WY = —2 by He = 0. (105.6a)
+The shift from (105.6) to (105.6a) is accomplished by the transformation (105.5) with
+0 ae
+&=0, € van

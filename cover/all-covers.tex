@@ -1,0 +1,68 @@
+% All ten covers on two white bookshelves: volumes 1-5 on the top shelf, 6-10 on the bottom one.
+% Each cover is placed from its own compiled PDF (vector, no raster), so build the
+% single covers first:
+%   for f in *.tex; do case "$f" in cover-layout.tex|all-covers.tex) ;; *) tectonic "$f";; esac; done
+%   tectonic all-covers.tex
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage{graphicx}
+
+% sizes in bp
+\def\cw{595.276}   % cover width  (A4)
+\def\ch{841.890}   % cover height (A4)
+\def\cgap{30}      % gap between covers
+\def\rowpitch{1420}% distance from one shelf to the next
+\def\over{40}      % shelf overhang past the outer covers
+\def\topface{26}   % visible top surface of a shelf board
+\def\front{96}     % front edge of a shelf board
+\def\shadow{330}   % length of the soft shadow under a shelf
+\def\margin{300}   % white margin around everything
+
+\begin{document}
+\begin{tikzpicture}[x=1bp,y=1bp]
+  \pgfmathsetmacro{\roww}{5*\cw+4*\cgap}
+  \pgfmathsetmacro{\L}{-\over}
+  \pgfmathsetmacro{\R}{\roww+\over}
+
+  % white page
+  \fill[white] ({\L-\margin},{\ch+\margin}) rectangle ({\R+\margin},{-\rowpitch-\topface-\front-\shadow-\margin/2});
+
+  \foreach \r in {0,1} {
+    \pgfmathsetmacro{\base}{-\r*\rowpitch} % shelf top = bottom edge of the covers
+    % soft shadow cast on the wall under the shelf: stacked translucent layers,
+    % each shorter and narrower, so it is darkest right under the board and blurs out
+    \foreach \k in {1,...,16} {
+      \pgfmathsetmacro{\len}{\shadow*(1-(\k-1)/16)}
+      \pgfmathsetmacro{\ins}{20+3.5*\k}
+      \fill[black,opacity=0.022]
+        ({\L+\ins},{\base-\topface-\front}) rectangle ({\R-\ins},{\base-\topface-\front-\len});
+    }
+    % shelf board: top surface, then the front edge
+    \shade[top color=black!3, bottom color=black!10]
+      (\L,\base) rectangle (\R,{\base-\topface});
+    \shade[top color=black!6, bottom color=black!16]
+      (\L,{\base-\topface}) rectangle (\R,{\base-\topface-\front});
+    \draw[black!22,line width=1.2] (\L,{\base-\topface}) -- (\R,{\base-\topface});
+    \draw[black!28,line width=1.5] (\L,{\base-\topface-\front}) -- (\R,{\base-\topface-\front});
+    % faint contact shadow of the books on the shelf
+    \fill[black,opacity=0.12] (-4,{\base-6}) rectangle ({\roww+4},\base);
+  }
+
+  % covers, standing on the shelves
+  \foreach \file [count=\i from 0] in {
+      Mechanics, Field-theory, Quantum-Mechanics, Quantum-Electrodynamics, Statistical-Physics-1,
+      Fluid-Mechanics, Theory-of-Elasticity, Electrodynamics-of-Continuous-Media,
+      Statistical-Physics-2, Physical-Kinetics}
+  {
+    \pgfmathtruncatemacro{\col}{mod(\i,5)}
+    \pgfmathtruncatemacro{\row}{\i/5}
+    \pgfmathsetmacro{\x}{\col*(\cw+\cgap)}
+    \pgfmathsetmacro{\y}{-\row*\rowpitch-3}
+    \foreach \k in {1,...,6}
+      \fill[black,opacity=0.018]
+        ({\x-1.5*\k},{\y}) rectangle ({\x+\cw+1.5*\k},{\y+\ch+1.5*\k-4});
+    \node[anchor=south west,inner sep=0pt]
+      at ({\col*(\cw+\cgap)},{-\row*\rowpitch-3})
+      {\includegraphics[width=\cw bp,height=\ch bp]{\file.pdf}};
+  }
+\end{tikzpicture}
+\end{document}

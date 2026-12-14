@@ -1,0 +1,45 @@
+324 THE FIELD OF GRAVITATING BODIES § 104
+2
+ds? = ( - nae fo dr? — p? do? —
+p A
+rgra’ , . 2r,ra |
+—(1r?+a?+-45 sin? 6 } sin? 6 dd? + aE sin? 6 dd dt, (104.2)
+p
+where we have introduced the notation
+A=r?-rrta*, p? = r?>+a’ cos? 6, (104.3)
+while r, is again r, = 2mk. This metric depends on two constant parameters, m and a,
+whose meaning is clear from the limiting form of the metric at large distances r. To terms
+of order ~1/r, we have:
+r, roa .
+JooX1—~, go3¥—= sin’ 0;
+r r
+comparison of the first expression with (100.18) and of the second with (104.1) shows that
+mis the mass of the body, while the parameter a is related to the angular momentum M by
+M = ma (104.4)
+(M = mac in the usual units). For a = 0 the Kerr metric goes over into the Schwarzschild
+metric in its standard form (100.14).+ We also call attention to the fact that the form (104.2)
+exhibits explicitly the symmetry under time reversal: this transformation (t+ —1) also
+changes the rotation direction, i.e., the sign of the angular momentum (a— —a), so that
+ds? remains unchanged.
+The determinant of the metric tensor (104.2) is
+—g = p* sin? 0. (104.5)
+We also give the contravariant components g'*, by introducing them into the following.
+expression for the square of the four-gradient operator:
+, @ @ 1 rjra? é\? A/é\
+ik 247249 “2
+a ayer tartt+ 4s sin’ OX -) -Sl =) -
+9 ox! @xk OA (: p? . \é) p? 5)
+1/e\? 1 ror\(0\? 2r,ra 8 @
+->+(—) -— (1-4 } =] +-%- = = 104.6
+p (3) Asin? = p? \es) p’A a¢ at ( )
+When m = 0, in the absence of a gravitating mass, the metric (104.2) should become
+galilean. In fact, the expression
+2
+ds? = dt?——" —, dr? —p?d0?—(r? +.a?)sin? 6 dd? (104.7)
+r°+ta
+is the galilean metric
+ds? = dt?—dx?—dy?—dz?
+written in spatially oblate spheroidal coordinates; the transformation to cartesian coordi-
+t To terms of first order in a, the metric (104.2) for a1 differs from the Schwarzschild metric only in the
+term (2rga/r) sin? 6d¢ dt, in agreement with our remarks above about the case of weak deviations from
+spherical symmetry.

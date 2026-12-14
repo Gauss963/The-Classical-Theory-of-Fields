@@ -1,0 +1,51 @@
+144 THE PROPAGATION OF LIGHT § 58
+Next, let us consider the imaging of a small portion of a plane perpendicular to the optical
+axis of an axially symmetric system; the image will obviously also be perpendicular to this
+axis. Applying (57.1) to an arbitrary segment lying in the plane which is to be imaged, we get:
+2, sin 0’ —sin 0 = const,
+where 9 and 0’ are again the angles made by the beam with the optical axis. For rays
+emerging from the point of intersection of the object plane with the optical axis, and directed
+along this axis (0 = 0), we must have 0’ = 0, because of symmetry. Therefore const is zero,
+and we obtain the condition for imaging in the form
+sin @ const = 1. (57.3)
+sin 9’
+
+As for the formation of an image of a three-dimensional object using broad beams, it is
+easy to see that this is impossible even for a small volume, since the conditions (57.2) and
+(57.3) are incompatible.
+
+§ 58. The limits of geometrical optics
+
+From the definition of a monochromatic plane wave, its amplitude is the same everywhere
+and at all times. Such a wave is infinite in extent in all directions in space, and exists over the
+whole range of time from —0oo to +». Any wave whose amplitude is not constant every-
+where at all times can only be more or less monochromatic. We now take up the question of
+the ‘‘degree of non-monochromaticity” of a wave.
+
+Let us consider an electromagnetic wave whose amplitude at each point is a function of
+the time. Let wy be some average frequency of the wave. Then the field of the wave, for
+example the electric field, at a given point has the form Eo(t)e~*. This field, although it is of
+course not monochromatic, can be expanded in monochromatic waves, that is, in a Fourier
+integral. The amplitude of the component in this expansion, with frequency w, is propor-
+tional to the integral
+
++a
+
+[ Eo(the@-dr,
+
+~ aH
+The factor e“¢7"" is a periodic function whose average value is zero. If Ey were exactly
+constant, then the integral would be exactly zero, for w # Wo. If, however, E,(t) is variable,
+but hardly changes over a time interval of order |/|@—o|, then the integral is almost equal
+to zero, the more exactly the slower the variation of Eo. In order for the integral to be sig-
+nificantly different from Zero, it is necessary that E,(f) vary significantly over a time interval
+of the order of 1/|~@—p|.
+
+We denote by Ar the order of magnitude of the time interval during which the amplitude
+of the wave at a given point in space changes significantly. From these considerations, it now
+follows that the frequencies deviating most from wo, which appear with reasonable intensity
+in the spectral resolution of this wave, are determined by the condition 1/|~@—Wo|~Ar. If
+we denote by Aw the frequency interval (around the average frequency w ) which enters in
+the spectral resolution of the wave, then we have the relation
+
+Aw At ~ 1. (58.1)

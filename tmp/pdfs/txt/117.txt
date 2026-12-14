@@ -1,0 +1,43 @@
+§ 44 MAGNETIC MOMENTS 105
+that Ry is a constant vector)
+1d 1
+¥ e(Ro ‘rv = 5 at ¥ er(r- Ro) + 5 ¥ e[v(r-Ro)—r(v- Ro)].
+Upon substitution of this expression in A, the average of the first term (containing the time
+derivative) again goes to zero, and we get
+_ 1 —
+A= TRI Y e[v(r-Ro)—r(v- Ro)].
+We introduce the vector
+1
+n= — x 44.2
+m= > Y erxy, (44.2)
+which is called the magnetic moment of the system. Then we get for A:
+— mxR, 1 _
+A=—ps =VRxm (44.3)
+Knowing the vector potential, it is easy to find the magnetic field. With the aid of the
+formula
+curl (ax b) = (b: V)a—(a: V)b+a div b—b diva,
+we find
+_ mxR R R
+H = curl A = curl (Ta) = iit div R —(m-V) Re
+Furthermore,
+. Ro 1 1.
+div Bs = Rov grad p3 + 3 div Ro = 0
+and
+—_ Ro 1 _ _ 1 wm  3R,(7i-Ro)
+‘V) === (M-V)R,+R,(m-V) = = = - —
+(m dR Ri it ) ot o(m Re R3 R3
+Thus,
+A = nen) (44.4)
+Ro
+where n is again the unit vector along Ry. We see that the magnetic field is expressed in terms
+of the magnetic moment by the same formula by which the electric field was expressed in
+terms of the dipole moment [see (40.8)].
+If all the charges of the system have the same ratio of charge to mass, then we can write
+1 e
+m= > > erxv= mem mr xv.
+If the velocities of all the charges v <c, then mv is the momentum p of the charge and we
+get
+m=—— Yrx -._™M (44.5)
+2mc P= ome’?
+where M = Irxp is the mechanical angular momentum of the system. Thus in this case,
+the ratio of magnetic moment to the angular momentum is constant and equal to e/2me.

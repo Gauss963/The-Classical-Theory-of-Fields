@@ -1,0 +1,46 @@
+§ 100 THE CENTRALLY SYMMETRIC GRAVITATIONAL FIELD 305
+The calculation gives the following field equations:t
+82k 82k pe? , yee gs
+—ae Th =P = he~4 (‘F t+p'v 2 "Gai + B82) (2)
+82k 82k
+wae TE ei = be NW 0 4 ul tw? — pW VD tp’) +
++4e- "(di + job —Aju 2A — 2? — 2 — 9), (3)
+82k 82k _ » 1p HAN | fs. we
+a iT = wee —e *(u +m?" ) +40 * (ti +5) sen (4)
+qe Te =0= he- 42H’ +p’ —Ay’ —v'n) (5)
+(where the prime denotes differentiation with respect to R and the dot with respect to cr).
+General relations for 4, « and » can be found easily if we start from the equations 7, = 0
+which are contained in the field equations. Using formula (86.11), we get the following two equa-
+tions:
+- 2 2p’
+A+2¢ = —-—, vw = -—. 6
+a pte v pte (6)
+If p is known as a function of ¢, equation (6) can be integrated in the form:
+de dp
+A+2u = —2 | —-+fi(R), » = —2 | — +f.(r), 7
+L ie Si(R). [4 f2(7) (7)
+where the functions /,(R) and f2(t) can be chosen arbitrarily in view of the possibility mentioned
+above of making arbitrary transformations of the form R = R(R’), t = t(t’).
+6. Find the equations determining the static gravitational field in vacuum around an axially
+symmetric body at rest (H. Weyl, 1917). .
+Solution: The static line element in cylindrical space coordinates x! = ¢, x? =0, x? =z is
+assumed to have the form
+ds? = e’c*dt? —e” dp? —e"(do? +dz?),
+where », «w, « are functions of @ and z; such a representation fixes the choice of coordinates to
+within a transformation of the form @ = 9(0’, 2’), z = z(@’, 2’), which multiplies the quadratic
+form do? + dz? simply by a common factor.
+From the equations
+Ro = fe“*[2v pp t+ p(¥p +H) +2¥,,. +¥,,(¥,,+,)] = 0,
+Ri = few pp tw (ryt) +2w,,, +H ,(%,,+,,)] = 0
+(where the subscripts ,o and ,z denote differentiation with respect to @ and z), and taking their
+sum, we find:
+Opp tO'x2 = 9
+where
+o(e,z) =e?.
+Thus 0’(0, z) is a harmonic function of the variables g, z. According to the well-known properties
+of such functions, this means that there exists a conjugate harmonic function z’(g, z) such that
+o’ +iz’ = f(e+iz), where fis an analytic function of the complex variable 9 + iz. If now we choose
+0’, 2’ as new coordinates, because of the conformality of the transformation e, z9’z’ we will have
+e"(do? +dz?) = e’(do’? +dz’?),
++ The components R,, can be calculated directly as was done in the text or with formulas obtained in
+problem 2 of § 92.

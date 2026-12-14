@@ -1,0 +1,51 @@
+30 RELATIVISTIC MECHANICS § 10
+depend on the choice of reference frame. Writing it in the form
+dp,dp,d
+Sf (pe Px4Py 4p,
+ce
+and using the invariance of the ratio (10.1), we conclude that the product /(p)é is invariant.
+Thus the distribution function in the K’ system is related to the distribution function in the
+K system by the formula
+ign — 1 P)E
+
+Jp’) = eo (10.2)
+where p and & must be expressed in terms of p’ and 6” by using the transformation formulas
+(9.15).
+
+Let us now return to the invariant expression (10.1). If we introduce “spherical co-
+ordinates” in momentum space, the volume element dp, dp, dp, becomes p*dp do, where do is
+the element of solid angle around the direction of the vector p. Noting that pdp = &d&/c?
+[from (9.6)], we have:
+
+p’dpdo _ pd&do
+6é  c-
+Thus we find that the expression
+pd&do (10.3)
+is also invariant.
+
+The notion of a distribution function appears in a different aspect in the kinetic theory
+of gases: the product f(r, p) dp,dp,dp. dV is the number of particles lying in a given volume
+element dV and having momenta in definite intervals dp,, dp,, dp.. The function f(r, p) is
+called the distribution function in phase space (the space of the coordinates and momenta
+of the particle), and the product of differentials dr = d3pdvV is the element of volume
+of this space. We shall find the law of transformation of this function.
+
+In addition to the two reference systems K and K’, we also introduce the frame Kg in
+which the particles with the given momentum are at rest; the proper volume dV, of the
+element occupied by the particles is defined relative to this system. The velocities of the
+systems K and K’ relative to the system Ky coincide, by definition, with the velocities v
+and v’ which these particles have in the systems K and K’. Thus, according to (4.6), we have
+
+v? v”?
+dV =dVy /1--, dV’ =dv, |/1-—=,
+c c
+from which
+dv _ é
+dv’ €°
+Multiplying this equation by the equation d°p/d?p’ = &/6’, we find that
+dt = dt’, (10.4)
+i.e. the element of phase volume is invariant. Since the number of particles fdt is also
+invariant, by definition, we conclude that the distribution function in phase space is an
+invariant:
+S(t’, p’) = f(r, p), (10.5)
+where r’, p’ are related to r, p by the formulas for the Lorentz transformation.

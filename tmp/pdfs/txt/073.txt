@@ -1,0 +1,55 @@
+§ 23 THE ELECTROMAGNETIC FIELD TENSOR 61
+In view of the arbitrariness of 5x‘, it follows that the integrand is zero, that is,
+me du; e (5 0Ai\ ,
+—_ =- TFs yu.
+ds c\éx'  ax*
+We now introduce the notion
+0A, 94;
+F,,= = - =: 23.
+um éx! — ax* (23.3)
+The antisymmetric tensor F,, is called the electromagnetic field tensor. The equation of
+motion then takes the form:
+dui e..
+— =- Fiy,. 4
+me ae = Puy (23.4)
+
+These are the equations of motion of a charge in four-dimensional form.
+
+The meaning of the individual components of the tensor F;, is easily seen by substituting
+the values A; = (¢, —A) in the definition (23.3). The result can be written as a matrix in
+which the index i = 0, 1, 2, 3 labels the rows, and the index k& the columns:
+
+0 E, E, E, 0 -E, -E, -E,
+-E 0 -H H . E 0 -H H
+Fx, = * * 7), Fi*¥ =| : *), .
+K'|-E,  H, 0 -H, E, 4H, 0 —-H, (23.5)
+-E, —H, 4H, 0 E, -H, H, 0;
+More briefly, we can write (see § 6):
+F,=(E,H), F*=(—E,H).
+
+Thus the components of the electric and magnetic field strengths are components of the
+same electromagnetic field four-tensor. fo
+
+Changing to three-dimensional notation, it is easy to verify that the three space com-
+ponents (i = 1, 2, 3) of (23.4) are identical with the vector equation of motion (17.5), while
+the time component (i = 0) gives the work equation (17.7). The latter is a consequence of
+the equations of motion; the fact that only three of the four equations are independent can
+also easily be found directly by multiplying both sides of (23.4) by u‘. Then the left side of the
+equation vanishes because of the orthogonality of the four-vectors u! and du,/ds, while the
+right side vanishes because of the antisymmetry of Fi.
+
+If we admit only possible trajectories when we vary S, the first term in (23.2) vanishes
+identically. Then the second term, in which the upper limit is considered as variable, gives the
+differential of the action as a function of the coordinates. Thus
+
+6S = — (meu,+ * Ai) dx, (23.6)
+Then
+os e
+~ > = meu;+ * A, = pit © Ap (23.7)
+ox c c
+The four-vector —0S/dx' is the four-vector P; of the generalized momentum of the particle.
+Substituting the values of the components p; and A,, we find that
+» (xi
+Pi= (Peake? p+ A). (23.8)
+c c
+As expected, the space components of the four-vector form the three-dimensional general-

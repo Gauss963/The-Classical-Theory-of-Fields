@@ -1,0 +1,49 @@
+328 THE FIELD OF GRAVITATING BODIES § 104
+can be negative. Since, in the external space, where ¢ is the time, the energy &» cannot be
+negative, a particle with &,<0 cannot fall into the ergosphere from outside. A possible
+source for the appearance of such a particle is the breakup of a body, entering the ergo-
+sphere, into, say, two parts, one of which is captured in a ‘negative energy” orbit. This
+part can no longer emerge from the ergosphere, and is finally captured within the horizon.
+The second part can return into the external space; since & is a conserved additive quantity.
+the energy of this part is greater than the energy of the initial body, so we get an extraction
+of energy from the rotating black hole (R. Penrose, 1969).
+
+Finally, we note that although the surface Sy is not singular for the space-time metric,
+the purely spatial metric [in the reference frame (104.2)] does have a singularity there.
+Outside of Sy, where the variable ¢ has temporal character, the spatial metric tensor is
+calculated from (84.7), and the element of spatial distance has the form
+
+2 A sin? 6
+dl? =" dr?+p2do? 4+ ————, dg? (104.15)
+A l—rr,ip
+Near Sy parallels (9 = const, r = const) go to infinity according to the law 2za sin? 0/ /9oo-
+The difference in readings of clocks [cf. (88.5)] also goes to infinity here when they are
+synchronized along this closed contour.
+PROBLEMS
+
+1. Carry out the separation of variables in the Hamilton-Jacobi equation for a particle moving
+in the Kerr field (B. Carter, 1968).
+
+Solution: In the Hamilton-Jacobi equation
+
+ @S 6S
+Ba ax mn? = 0
+(m is the mass of the particle, not to be confused with the mass of the central body) with g™ from
+(104.6) the time 7 and the angle ¢ are cyclic variables; they therefore enter in the action S in the
+form —@of+Ld, where &p is the conserved energy and L denotes the component of the angular
+momentum along the axis of symmetry of the field. It turns out that the variables 9 and r can also
+be separated. Writing S in the form
+S = —&ot +Lh+S,(r) + S9(9), (1)
+we reduce the Hamilton-Jacobi equation to two ordinary differential equations (cf. Mechanics,
+§ 48):
+dS9\? a L \?
+8 &osin0=——_) +a?m? cos? 6 =
+(3) +(a o sin sin 7) a’?m? Cos K,
+2
+(>) 5? +06. al} +m??? = —K, (2)
+where K (the separation parameter) is a new arbitrary constant. The functions S, and S, are then
+determined by simple quadratures.
+The four-momentum of the particle is
+1 m dx' _ th —_ . OS
+p= as =9P =~ 9 Ox,”
+Calculating the right-hand side of this equation using (1) and (2), we get the following equations:

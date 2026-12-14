@@ -1,0 +1,45 @@
+§ 66 THE FIELD OF A SYSTEM OF CHARGES AT LARGE DISTANCES 173
+e ‘we find
+H,=ikxA,, E,= é (kx A,,) x k. (66.8)
+When speaking of the spectral distribution of the intensity of radiation, we must dis-
+tinguish between expansions in Fourier series and Fourier integrals. We deal with the expan-
+sion into a Fourier integral in the case of the radiation accompanying the collision of charged
+particles. In this case the quantity of interest is the total amount of energy radiated during the
+time of the collision (and correspondingly lost by the colliding particles). Suppose dé,,,, is the
+energy radiated into the element of solid angle do in the form of waves with frequencies in
+the interval dw. According to the general formula (49.8), the part of the total radiation lying
+in the frequency interval dw/2z is obtained from the usual formula for the intensity by
+replacing the square of the field by the square modulus of its Fourier component and multi-
+plying by 2. Therefore we have in place of (66.6):
+c dw
+dé, = — |H,|*R2do —. 66.
+no Qn | ol 040 an ( 9)
+If the charges carry out a periodic motion, then the radiation field must be expanded in a
+Fourier series. According to the general formula (49.4) the intensities of the various com-
+ponents of the Fourier resolution are obtained from the usual formula for the intensity by
+replacing the field by the Fourier components and then multiplying by two. Thus the intensity
+of the radiation into the element of solid angle do, with frequency w = nwo equals
+c
+dl, = — |H,|?Ré do. (66.10)
+2n
+Finally, we give the formulas for determining the Fourier components of the radiation
+field directly from the given motion of the radiating charges. For the Fourier integral
+expansion, we have:
+‘ : lor
+jo= | jedt.
+J
+Substituting this in (66.7) and changing from the continuous distribution of currents to a
+point charge moving along a trajectory rp = ro(t) (see § 64), we obtain:
+eke T iLeot—k-r0(t)]
+A, =— ev(telor—K'r0(9) dr, 66.11
+x | (66.11)
+Since v = drg/dt, vdt = dry and this formula can also be written in the form of a line
+integral taken along the trajectory of the charge:
+eikRo .
+Ay =e cRo | efor kr) deo, (66.12)
+According to (66.8), the Fourier components of the magnetic field have the form:
+i@e'*Ro i(wt - kro), 2
+H, = ¢ “aR e nx dro. (66.13)
+If the charge carries out a periodic motion in a closed trajectory, then the field must be
+expanded in a Fourier series. The components of the Fourier series expansion are obtained
+by replacing the integration over all times in formulas (66.11) to (66.13) by an average over

@@ -1,0 +1,59 @@
+§ 70 RADIATION IN THE CASE OF COULOMB INTERACTION 187
+each other according to the Coulomb law U = a/r(x > 0). The motion occurs in a hyper-
+bola,
+2
+a(e* —1
+—Il+ecosg@= el (70.23)
+x =a(e+coshé), y=avy'e?—1 sinh €,
+3
+1a : .
+
+t=./ . (e sinh +) (70.24)
+[a and c as in (70.12)}. All the calculations for this case reduce immediately to those given
+above, so it is not necessary to present them. Namely, the integral
+
++o
+— fa iv(esinh +) a:
+xX, = e sinh & dé
+7)
+— oO
+
+for the Fourier component of the coordinate x reduces, by making the substitution
+é— in — &, to the integral for the case of attraction, multiplied by —e~*’; the same holds
+for yg.
+
+Thus the expressions for the Fourier components x,,, ),, in the case of repulsion differ
+from the corresponding expressions for the case of attraction by the factor e~ *”. So the only
+change in the formulas for the radiation is an acditional factor e~?*". In particular, for low
+frequencies we get the previous formula (70.21) (since for v <1, e~?"" = 1). For high
+frequencies, the effective radiation has the form
+
+l6na? /e, e,\? ( 2nwa pe
+dx, = a4 | — —- — ) exp ( —-—> ] do, for w> — 70.25
+O33 W208 (= =) P ity: ) > ( )
+It drops exponentially with increasing frequency.
+PROBLEMS
+
+1. Calculate the average total intensity of the radiation for elliptical motion of two attracting
+charges.
+
+Solution: From the expression (70.1) for the dipole moment, we have for the total intensity of the
+radiation:
+
+pat (2 _&\V p_ (ea VPI
+3c3\m, m, 3c3\m, mm) r®
+where we have used the equation of motion xf = — ar/r?. We express the coordinate r in terms of ¢
+from the orbit equation (70.2) and, by using the equation dr = ur?d¢/Af, we replace the time in-.
+tegration by an integration over the angle ¢ (from 0 to 2z). As a result, we find for the average
+intensity:
+T
+; 1 23/2 ey 2 2 5/2 93] §]3/2 2|¢|M?
+1-7 [1-3 (4 m2 M® 3 ue 7
+0
+
+2. Calculate the total radiation A& for the collision of two charged particles.
+
+Solution: In the case of attraction the trajectory is the hyperbola (70.11) and in the case of
+repulsion, (70.23). The angle between the asymptotes of the hyperbola and its axis is $9, determined
+from +cos ¢o = I/e, and the angle of deflection of the particles (in the system of coordinates in
+which the center of mass is at rest) is x = | —2¢o|. The calculation proceeds the same as in Problem

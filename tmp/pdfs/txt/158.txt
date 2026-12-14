@@ -1,0 +1,53 @@
+146 THE PROPAGATION OF LIGHT § 59
+PROBLEM
+
+Determine the order of magnitude of the smallest width of a light beam produced from a parallel
+beam at a distance / from a diaphragm.
+
+Solution: Denoting the size of the aperture in the diaphragm by d, we have from (58.5) for the
+angle of deflection of the beam (the “‘diffraction angle’), 4/d, so that the width of the beam is of order
+d- (i/d)l. The smallest value of this quantity ~ Vl.
+
+§ 59. Diffraction
+
+The laws of geometrical optics are strictly correct only in the ideal case when the wave-
+length can be considered to be infinitely small. The more poorly this condition is fulfilled,
+the greater are the deviations from geometrical optics. Phenomenon which are the con-
+sequence of such deviations are called diffraction phenomena.
+
+Diffraction phenomena can be observed. for example, if along the path of propagation of
+the light f there is an obstacle—an opaque body (we call it a screen) of arbitrary form or, for
+example, if the light passes through holes in opaque screens. If the laws of geometrical optics
+were strictly satisfied, there would be beyond the screen regions of ‘‘shadow” sharply
+delineated from regions where light falls. The diffraction has the consequence that, instead
+of a sharp boundary between light and shadow, there is a quite complex distribution of the
+intensity of the light. These diffraction phenomena appear the more strongly the smaller the
+dimensions of the screens and the apertures in them, or the greater the wavelength.
+
+The problem of the theory of diffraction consists in determining, for given positions and
+shapes of the objects (and locations of the light sources), the distribution of the light, that is,
+the electromagnetic field over all space. The exact solution of this problem is possible only
+through solution of the wave equation with suitable boundary conditions at the surface of
+the body, these conditions being determined also by the optical properties of the material.
+Such a solution usually presents great mathematical difficulties.
+
+However, there is an approximate method which for many cases is a satisfactory solution
+of the problem of the distribution of light near the boundary between light and shadow. This
+method is applicable to cases of small deviation from geometrical optics, i.e. when firstly, the
+dimensions of all bodies are large compared with the wavelength (this requirement applies
+both to the dimensions of screens and apertures and also to the distances from the bodies to
+the points of emission and observation of the light); and secondly when there are only small
+deviations of the light from the directions of the rays given by geometrical optics.
+
+Let us consider a screen with an aperture through which the light passes from given
+sources. Figure 9 shows the screen in profile (the heavy line); the light travels from left to
+right. We denote by 1 some one of the components of E or H. Here we shall understand uv
+to mean a function only of the coordinates, i.e. without the factor e~" determining the time
+dependence. Our problem is to determine the light intensity, that is, the field u, at any
+point of observation P beyond the screen. For an approximate solution of this problem in
+cases where the deviations from geometrical optics are small, we may assume that at the
+points of the aperture the field is the same as it would have been in the absence of the screen.
+In other words, the values of the field here are those which follow directly from geometrical
+
++ In what follows, in discussing diffraction we shall talk of the diffraction of light; all these same con-
+siderations also apply, of course, to any electromagnetic wave.

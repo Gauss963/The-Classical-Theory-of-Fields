@@ -1,0 +1,56 @@
+§ 41 MULTIPOLE MOMENTS 99
+We can therefore write 6) in the form
+1 1 e 1
+(2) =-¥\e —-=r'6 sax (a)
+gO=5d (xx 3 +) 3X, 6X, \Ro
+The tensor
+Dap = Y, (3X a%p— 175g) (41.3)
+is called the quadrupole moment of the system. From the definition of D,, it is clear that
+the sum of its diagonal elements is zero:
+Diz = 0. (41.4)
+Therefore the symmetric tensor D,, has altogether five independent components. With the
+aid of D,s, we can write
+D e? 1
+2) = — — —___ ( 41.5
+$ 6 0X,0X, (x) (41-5)
+or, performing the differentiation,
+a? 1 3X Xp Sap
+6X,0X,Ry RS R?’
+and using the fact that 6,5 Dag = Dia = 0,
+Dygngn
+(2) ae SE ae 41.6
+$ OR: (41.6)
+
+Like every symmetric three-dimensional tensor, the tensor D,, can be brought to principal
+axes. Because of (41.4), in general only two of the three principal values will be independent.
+If it happens that the system of charges is symmetric around some axis (the z axis)f then
+this axis must be one of the principal axes of the tensor D,,, the location of the other two
+axes in the x, y plane is arbitrary, and the three principal valucs are related to one another:
+
+D,, = D,, = —4D,,. (41.7)
+Denoting the component D,, by D (in this case it is simply called the quadrupole moment),
+we get for the potential
+2 = — (3 cos? @—1) = 2. P,(cos 6) (41.8)
+4R3 2R3 7 ,
+where @ is the angle between Ry and the z axis, and P, is a Legendre polynomial.
+
+Just as we did for the dipole moment in the preceding section, we can easily show that
+the quadrupole moment of a system does not depend on the choice of the coordinate origin,
+if both the total charge and the dipole moment of the system are equal to zero.
+
+In similar fashion we could also write the succeeding terms of the expansion (41.1). The
+I’th term of the expansion defines a tensor (which is called the tensor of the 2'-pole moment)
+of rank /, symmetric in all its indices and vanishing when contracted on any pair of indices;
+it can be shown that such a tensor has 2/+ 1 independent components.}
+
+We shall express the general term in the expansion of the potential in another form, by
+using the well-known formula of the theory of spherical harmonics
+
+1 1 3 r! Pi ) (41.9)
+po3 ESS = YD, P(cos 7), ,
+[Ro-t| VR2+r?—2rR, cosy #=0 Ro"!
+
+t We are assuming a symmetry axis of any order higher than the second.
+
+t Such a tensor is said to be irreducible. The vanishing on contraction means that no tensor of lower
+rank can be formed from the components.

@@ -1,0 +1,51 @@
+§ 47 PLANE WAVES 113
+The flux of momentum of the field is determined by the components o,, of the Maxwell
+stress tensor (33.3). Choosing the direction of propagation of the wave as the X axis, we
+find that the only nonzero component of T* is
+T* = —o,, = W. (47.6)
+As it must be, the flux of momentum is along the direction of propagation of the wave, and
+is equal in magnitude to the energy density.
+
+Let us find the law of transformation of the energy density of a plane electromagnetic
+wave when we change from one inertial reference system to another. To do this we start
+from the formula
+
+1 Ve Ve.
+w-—(w +258:44 03)
+|] —-—
+ce
+(see the problem in § 33) and must substitute
+Si =cW’ cos a’,o;, = —W’ cos’ a’,
+where a’ is the angle (in the K’ system) between the X’ axis (along which the velocity V
+is directed) and the direction of propagation of the wave. We find:
+V 2
+( 1+ . cos x’)
+Ww=W' ns (47.7)
+1-—
+2
+Since W = E?/4n = H?/4n, the absolute values of the field intensities in the wave trans-
+form like VW.
+PROBLEMS
+
+1. Determine the force exerted on a wall from which an incident plane electromagnetic wave is
+reflected (with reflection coefficient R).
+
+Solution: The force f acting on unit area of the wall is given by the flux of momentum through
+this area, i.e., it is the vector with components
+
+= —OxgN5 — oxpNp,
+where N is the vcctor normal to the surface of the wall, and os and oJ, are the components of the
+energy-momentum tensors for the incident and reflected waves. Using (47.6), we obtain:
+f = Wa(N -n)+ W'n(N-n’).
+From the definition of the reflection coefficient, we have: W’ = RW. Also introducing the angle
+of incidence @ (which is equal to the refiection angle) and writing out components, we find the
+normal force (“light pressure’)
+tn = W(14+ R) cos? 6
+and the tangential force
+Si = WAR) sin 6 cos 6.
+2. Use the Hamilton-Jacobi method to find the motion of a charge in the field of a plane electro-
+magnetic wave with vector potential A[t—(x/c)].
+Solution: We write the Hamilton-Jacobi equation in four-dimensional form:
+eS ie eS e
+th — tl __ _ = 2nd
+& & i A) (Gri) m*c?, qd)

@@ -1,0 +1,51 @@
+256 PARTICLE IN A GRAVITATIONAL FIELD § 90
+The electromagnetic field tensor in the special theory of relativity is defined as
+Fy, = (0A,/0x') — (GA ,/Ox*). Clearly it must now be defined correspondingly as
+Fy, = Ay; ;— Aj; But because of (86.12),
+CA, 0A;
+F, =A, ,-A,,=—t- 90.1
+ih ki ish oxi ox! ( )
+and therefore the relation of F,, to the potential A; does not change. Consequently the first
+pair of Maxwell equations (26.5) also does not change its formt
+OF, OF, OF
+Hy t+ = 0. (90.2)
+ox' Ox cx
+
+In order to write the second pair of Maxwell equations, we must first determine the current
+four-vector in curvilinear coordinates. We do this in a fashion completcly analogous to that
+which we followed in § 28. The spatial volume element, constructed on the space coordinate
+elements dx', dx?, and dx, is Vy dV, where y is the determinant of the spatial metric
+tensor (84.7) and dV = dx! dx? dx* (see the footnote on p. 232). We introduce the charge
+density @ according to the definition de = ov'y dV, where de is the charge located within
+the volume element Vy dV. Multiplying this equation on both sides by dx’, we have:
+
+. ops 0 — dx
+de dx! = 9 dxiy'y dx! dx? dx? = =v —g dQ 78
+\ Joo ax
+[where we have used the formula —g = 7 goo (84.10)]. The product J =g9dQ is the in-
+variant element of four-volume, so that the current four-vector is defined by the expression
+; c dx!
+jo (90.3)
+V Joo dx
+(the quantities dx‘/dx° are the rates of change of the coordinates with the “time” x°, and
+do not constitute a four-vector). The component /° of the current four-vector, multiplied
+by V Goole: is the spatial density of charge.
+
+For point charges the density g is expressed as a sum of d-functions, as in formula (28.1).
+We must, however, correct the definition of these functions for the case of curvilinear co-
+ordinates. By 5(r) we shall again mean the product 6(x') 5(x?) d(x°), regardless of the
+geometrical meaning of the coordinates x', x”, x?; then the integral over dV (and not over
+vy aV) is unity: § 6(r) dV = 1. With this same definition of the 6-functions, the charge
+density is
+
+en «
+o=), 6(r-r,),
+an y
+and the current four-vector is
+4 e4e dx!
+J = by = o(r—r,) 7° (90.4)
+a Nv -9 dx
+Conservation of charge is expressed by the equation of continuity, which differs from
+t It is easily seen that the equation can also be written in the form
+Finse> Faswt Faas = 0,
+from which its covariance is obvious.

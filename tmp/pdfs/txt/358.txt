@@ -1,0 +1,57 @@
+346 GRAVITATIONAL WAVES § 107
+satisfy these conditions, then so will the A’, of (107.4), if only the é‘ are solutions of the
+equations .
+
+Oe = 0. (107.7)
+
+Equating (107.6) to zero, we thus find the equations for the gravitational field in vacuum
+in the form
+
+Chk = 0. (107.8)
+This is the ordinary wave equation. Thus gravitational fields, like electromagnetic fields,
+propagate in vacuum with the velocity of light.
+
+Let us consider a plane gravitational wave. In such a wave the field changes only along
+one direction in space; for this direction we choose the axis x’ = x. Equation (107.8) then
+changes to
+
+a2 128),
+(Fa a 5) hi = 0, (107.9)
+the solution of which is any function of t+ x/c (§ 47).
+
+Consider a wave propagating in the positive direction along the x axis. Then all the quan-
+tities ht are functions of t—x/c. The auxiliary condition (107.5) in this case gives
+wi —w? = 0, where the dot denotes differentiation with respect to t. This equality can be
+integrated by simply dropping the sign of differentiation—the integration constants can
+be set equal to zero since we are here interested only (as in the case of electromagnetic
+waves) in the varying part of the field. Thus, among the components yw’ that are left, we
+have the relations
+
+Wi=vi, Wi=¥ W=VS,  Wo= Wo: (107.10)
+
+As we pointed out, the conditions (107.5) still do not determine the system of reference
+uniquely. We can still subject the coordinates to a transformation of the form
+x! = x'+€(t—x/c). These transformations can be employed to make the four quantities
+Ww?’ WS, ¥3 +3 vanish; from the equalities (107.10) it then follows that the components
+wi, wi, wi, We also vanish. As for the remaining quantities ¥3, ¥3—w3, they cannot be
+made to vanish by any choice of reference system since, as we see from (107.4), these com-
+ponents do not change under a transformation &, = &(t—x/c). We note that y = wi also
+vanishes, and therefore y* = hi.
+
+Thus a plane gravitational wave is determined by two quantities, hy; and hy, = —/33.
+In other words, gravitational waves are transverse waves whose polarization is determined
+by a symmetric tensor of the second rank in the yz plane, the sum of whose diagonal terms,
+hy2+hg3, is zero.
+
+For the two independent polarizations we may choose the cases in which one of the two
+quantities h,, and 4(h2,—/33) differs from zero. These two polarizations are distinguished
+from one another by a rotation through 7/4 in the yz plane.
+
+Let us calculate the energy-momentum pseudotensor in a plane gravitational wave.
+The components r are second-order quantities; we must calculate them neglecting terms
+of still higher order. Since, when ’ = 0, the determinant g differs from g = —1 only by
+terms of second order, we can, in the general formula (96.9), set g,~g*, ~—h'*,. For
+a plane wave all the other nonzero terms in r* are contained in the term
+
+49°96 nF a9 9m = Shag ha
+in curly brackets in (96.9) (as is easily shown by choosing one of the axes of a galilean

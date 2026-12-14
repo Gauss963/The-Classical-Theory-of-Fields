@@ -1,0 +1,59 @@
+§ 77 SPECTRAL RESOLUTION OF THE RADIATION IN THE ULTRARELATIVISTIC CASE 213
+or, substituting the expression for k(x),
+2 e? \?
+-1 ; 24K 2A
+Onit = met (<3) | [(E,—H.) +(E,+H,) Jax. (76.6)
+~a
+PROBLEMS
+
+1. Calculate the limiting energy which a particle can have after passing through the field of a
+magnetic dipole m; the vector m and the direction of motion lie in a plane.
+
+Solution: We choose the plane passing through the vector m and the direction of motion as the
+XZ plane, where the particle moves parallel to the X axis at a distance o from it. For the transverse
+components of the field of the magnetic dipole we have (see 44.4):
+
+H, =0,
+3(m-r), — mr? m .
+H, = 3 = ay Ble cos +x sin ¢)o — (0? + x”) cos $}
+(¢ is the angle between m and the Z axis). Substituting in (76.6) and performing the integration,
+we obtain
+1 mz e \?
+—— =, . (| — 5] (15 +26 cos? ¢).
+Cort  64m2c*® (S) (15 +26 cos* ¢)
+2. Write the three-dimensional expression for the damping force in the relativistic case.
+Solution: Calculating the space components of the four-vector (76.3), we find
+3 2\ -1/2 e 1 rs)
+p= 20 — stv: V)E+-vx{—4v-V)H)>+
+3mc? ce et c cr
+2e* 1 1
++, 0 4)EXH+-Hx(Hxv)+~. Ev E)} —
+3m?c c c
+2e* | 2]
+-—— 77H" E---~vxH} — = (E-v)?>.
+3m?c5 ( 1- =) ¢ e
+Cc
+
+§ 77. Spectral resolution of the radiation in the ultrarelativistic case
+
+Earlier (in § 73) it was shown that the radiation from an ultrarelativistic particle is directed
+mainly in the forward direction, along the velocity of the particle: it is contained almost
+entirely within the small range of angles
+
+2
+v
+AO~ fJ1l-s
+Cc
+around the direction of v.
+
+In evaluating the spectral resolution of the radiation, the relation between the magnitude
+of the angular range A@ and the angle of deflection a of the particle in passing through the
+external electromagnetic field is essential.
+
+The angle « can be calculated as follows. The change in the transverse (to the direction of
+motion) momentum of the particle is of the order of the product of the transverse force eF t
+
+t If we choose the X axis along the direction of motion of the particle, then (eF)? is the sum of the squares
+of the y and z components of the Lorentz force, eE + ev/c x H, in which we can here set v Y c:
+
+F? = (E,—H,)?+ (E,+ Ay)’.

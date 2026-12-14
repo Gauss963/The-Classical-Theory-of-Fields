@@ -1,0 +1,52 @@
+310 THE FIELD OF GRAVITATING BODIES § 102
+or 3 2/3
+r= (5(x-e9) re (102.2)
+(we set the integration constant, which depends on the time origin, equal to zero). The
+element of interval is:
+dR? 3 4/3
+ds? = c?dr? — a Te [FR-en] r2/3(d0? + sin? 0 do’). (102.3)
+=— (R-c
+Bx )
+
+In these coordinates the singularity on the Schwarzschild sphere [to which there corres-
+ponds the equality } (R—ct) =+,] is absent. The coordinate R is everywhere spacelike,
+while t is timelike. The metric (102.3) is nonstationary. As in every synchronous reference
+system, the time lines are geodesics. In other words, “‘test”’ particles at rest relative to the
+reference system are particles moving freely in the given field.
+
+To given values of r there correspond world lines R—ct = const (the sloping straight
+lines in Fig. 20). The world lines of particles at rest relative to the reference system are
+shown on this diagram as vertical lines; moving along these lines, after a finite interval of
+
+4 Ae
+f Sf &%
+Yi 7
+Yo a
+Yo fe
+N a S\L,2
+PY
+4 4.3
+vn aa R
+A /
+7 /
+7
+a Fic. 20.
+proper time the particles “‘fall in” to the center of the field (r = 0), which is the location of
+the true singularity of the metric.
+
+Let us consider the propagation of radial light signals. The equation ds? =0 (for
+0, ¢ = const) gives for the derivative dr/dR along the ray:
+
+dt 1 J r,
+— = +——————__, = + ,/4 102.4
+a (Z@-9) ON? oe
+
+2r, .
+
+the two signs corresponding to the two boundaries of the light ‘‘cone”’ with its vertex at
+the given world point. When r>r, (point a in Fig. 20) the slope of these boundaries
+satisfies |c dt/dR| < 1, so that the straight line r = const (along which c dt/dR = 1) falls
+inside the cone. But in the region r < r, (point a’) we have |c dt/dR| > 1, so that the line
+r =const, the world line of a particle at rest relative to the center of the field, lies outside
+the cone. Both boundaries of the cone intersect the line r = 0 at a finite distance, approach-
+ing it along a vertical. Since no causally related events can lie on the world line outside the

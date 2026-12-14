@@ -1,0 +1,48 @@
+§ 74 SYNCHROTRON RADIATION (MAGNETIC BREMSSTRAHLUNG) 203
+472 2\ 2 3
+e"H* (mc é
+I, = 0.52 mic? () n}, len< (4) . (74.14)
+For u > 1, we can use the asymptotic expression for the Airy function (see the footnote
+on p. 149, and obtain):
+2\4
+aun (me ;
+e*H* (——_) n
+I ("z) exp{—2n(™=) > (2) 74.15
+=o -_- —_— > —
+" 2./nm?c? PI~3"\e@ y BP Ne? (74.15)
+that is, the intensity drops exponentially for large n.
+Consequently the spectrum has a maximum for
+é 3
+n~(—>),
+(we)
+and the main part of the radiation is concentrated in the region of frequencies for which
+(4) a(S) (74.16
+O~y(—) =—(-—5). .
+*\ me? me \mc? )
+These values of w are very large, compared to the distance w, between neighboring fre-
+quencies. We may say that the spectrum has a “quasicontinuous” character, consisting of a
+large number of closely spaced lines.
+In place of the distribution function J, we can therefore introduce a distribution over the
+continuous series of frequencies w = nowy, writing
+dw
+dl =I,dn =I, —.
+On
+For numerical computations it is convenient to express this distribution in terms of the
+MacDonald function K,.¢ After some simple transformations of formula (74.13), it can be
+written as
+V3 eH r
+e o
+dI = dw ——,, F { --}, F(é) = K,(é)dé, 74.17
+saa (S)  F@He | Kyeue (74.17)
+g
+where we use the notation
+3eH ( & \?
+oO, =——|—3). 74.18
+*  2mc (<<) (74.18)
+Figure 17 shows a graph of the function F(é).
++ The connection between the Airy function and the function Ki/3 is given by formula (4) of the footnote
+on p. 149, In the further transformations one uses the recursion relations
+K, -1(4) — Ky +(x) = — * Ky. 2K’\(x) = —Ky-10:) —Ky41),
+where K_,(x) = K,(x). In particular, it is easy to show that
+“ =— — 2 32
+9) = — Fe Kan € t )

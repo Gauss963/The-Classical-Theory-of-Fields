@@ -1,0 +1,52 @@
+§ 32 THE ENERGY-MOMENTUM TENSOR 79
+requirement that the four-tensor of angular momentum (see § 14) of the system be expressed
+in terms of the four-momentum by
+
+M* = i (x'dP*—x*dP') = ; i} (x'T# — x*T "dS, (32.8)
+that is its “density”? is expressed in terms of the ‘density’ of momentum by the usual
+formula.
+
+It is easy to determine what conditions the energy-momentum tensor must satisfy in order
+that this be valid. We note that the law of conservation of angular momentum can be
+expressed, as we already know, by setting equal to zero the divergence of the expression under
+the integral sign in M**. Thus
+
+Oo), ;
+3x (x'T" — x* T") = 0. (32.9)
+Noting that 6x!/dx' = 5! and that d7*'/dx' = 0, we find from this
+6iT* — ST! = Ti Tik =0
+or
+Ti = T*, (32.10)
+that is, the energy-momentum tensor must be symmetric.
+
+We note that 7"*, defined by formula (32.5), is generally speaking not symmetric, but can
+be made so by transformation (32.7) with suitable wy‘. Later on (§ 94) we shall see that
+there is a direct method for obtaining a symmetric tensor 7".
+
+As we mentioned above, if we carry out the integration in (32.6) over the hyperplane
+x° = const, then P! takes on the form
+
+; i .
+
+P= 7 { rear, (32.11)
+where the integration extends over the whole (three-dimensional) space. The space com-
+ponents of P' form the three-dimensional momentum vector of the system and the time
+component is its energy multiplied by |/c. Thus the vector with components
+
+1 T!° 1 T?° 1 T?°
+c 7 ¢ °° ¢
+may be called the “‘momentum density”, and the quantity
+W=T?
+the “‘energy density”.
+To clarify the meaning of the remaining components of 7“, we separate the conservation
+equation (32.4) into space and time parts:
+16T° oT 16T%° 67%
+-—— + —-=0, ~-—— 4. =0. (32.12)
+cot | Ox cot” Ox
+We integrate these equations over a volume V in space. From the first equation
+10 00 6T™
+-~ | T’°dvV+ | —~dvV=0
+c ot Ox*
+or, transforming the second integral by Gauss’ theorem,
+0
+a | T° dV =-c ) T°*df,, (32.13)

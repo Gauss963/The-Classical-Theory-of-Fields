@@ -1,0 +1,51 @@
+198 RADIATION OF ELECTROMAGNETIC WAVES § 73
+If the velocity and acceleration of the particle are parallel,
+e wxn
+H= ao
+c’R ( nv
+c
+and the intensity is
+2 2 ot y2
+e we sin® 0
+dl = — ee lo. (73.13)
+4nc v
+( 1——cos 0)
+c
+It is naturally, symmetric around the common direction of v and w, and vanishes along
+(6 = 0) and opposite to (0 = z) the direction of the velocity. In the ultrarelativistic case,
+the intensity as a function of 0 has a sharp double maximum in the region (73.12), with a
+steep drop to zero for 0 = 0.
+If the velocity and acceleration are perpendicular to one another, we have from (73.9):
+2
+Or* ein? 2
+ety? 1 (1- =) sin’ 8 cos*
+dl = me |7 AAT do, (73.14)
+TC v v
+(1-2 cos 0) (1-2 cos 0)
+c c
+where 6 is again the angle between n and v, and ¢ is the azimuthal angle of the vector n
+relative to the plane passing through v and w. This intensity is symmetric only with respect
+to the plane of v and w, and vanishes along the two directions in this plane which form the
+angle 0 = cos~! (v/c) with the velocity.
+PROBLEMS
+1. Find the total radiation from a relativistic particle with charge e,, which passes with impact
+parameter 0 through the Coulomb field of a fixed center (with potential ¢ = e,/r).
+Solution: In passing through the field, the relativistic particle is hardly deflected at all.t We may
+therefore regard the velocity v in (73.7) as constant, so that the field at the position of the particle is
+at nn Se
+E= ro (07-401 2)3/2°
+|
+|
+nf i;
+w, I
+|
+xf |
+xo
+Ye |
+|
+x
+t
+\ |
+| Fic. 15.
+t For v~c, deviations through sizable angles can occur only for impact parameters 9 ~ e?/mc?, which
+cannot in gencral be treated classically.

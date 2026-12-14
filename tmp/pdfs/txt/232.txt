@@ -1,0 +1,68 @@
+220 RADIATION OF ELECTROMAGNETIC WAVES § 78
+
+3. Determine the total effective cross-section for scattering of light by an electric dipole which,
+mechanically, is a rotator. The frequency « of the wave is assumed to be large compared with the
+frequency Qo, of free rotation of the rotator.
+
+Solution: Because of the condition w >> Qo, we can neglect the free rotation of the rotator, and
+consider only the forced rotation under the action of the moment of the forces d x E exerted on it
+by the scattered wave. The equation for this motion is: JQ =dxE, where J is the moment of
+inertia of the rotator and Q is the angular velocity of rotation. The change in the dipole moment
+vector, as it rotates without changing its absolute value, is given by the formula d = Q»d. From
+these two equations, we find (omitting the quadratic term in the small quantity Q):
+
+. 1 1
+d = - (dx E)xd = -~ [Ed?—(E-d)d].
+J J
+
+Assuming that all orientations of the dipole in space are equally probable, and averaging d? over
+them, we find for the total effective cross-section,
+
+162d*
+o=—a
+9ctJ2
+
+4. Determine the degree of depolarization in the scattering of ordinary light by a free charge.
+
+Solution: From symmetry considerations, it is clear that the two incoherent polarized com-
+ponents of the scattered light (see § 50) will be linearly polarized: one in the plane of scattering (the
+plane passing through the incident and scattered waves) and the other perpendicular to this plane.
+The intensities of these components are determined by the components of the field of the incident
+wave in the plane of scattering (E,) and perpendicular to it (E,), and, according to (78.4), are
+proportional respectively to
+
+(E, ~n)? = E}cos?© and (BE, xn’)? = EF}
+(where © is the angle of scattering). Since for the ordinary incident light, E? = E*, the degree of
+depolarization [see the definition in (50.9)] is:
+0 = cos? ©.
+
+5. Determine the frequency «’ of the light scattered by a moving charge.
+
+Solution: In a system of coordinates in which the charge is at rest, the frequency of the light does
+not change on scattering ( =~’). This relation can be written in invariant form as
+
+ki yu! = ky,
+where u! is the four-velocity of the charge. From this we find without difficulty
+v
+oo’ (- e cos °’) = (: — - cos 0),
+c c
+where 0 and 6’ are the angles made by the incident and scattered waves with the direction of motion
+(v is the velocity of the charge).
+
+6. Determine the angular distribution of the scattering of a linearly polarized wave by a charge
+moving with velocity v in the direction of propagation of the wave.
+
+Solution: The velocity of the particle is perpendicular to the fields E and H of the incident wave,
+and is therefore also perpendicular to the acceleration w given to the particle. The scattered intensity
+is given by (73.14), where the acceleration w of the particle must be expressed in terms of the fields
+E and H of the incident wave by the formulas obtained in the problem in § 17. Dividing the intensity
+dl by the Poynting vector of the incident wave, we get the following expression for the scattering
+cross-section:
+
+v2 v\2
+_{ v. 2
+do= (<5) i 6 [(e-Zs 6 cos ‘) ~(1-§) cos* q do,
+‘ (1—Esin 0 cos s)
+c
+where @ and ¢ arc the polar angle and azimuth of the direction n’ relative toa system of coordinates
+with Z axis along E, and X axis along v (cos (n’, E) = cos 6; cos (n’, v) -= sin@ cos ¢).

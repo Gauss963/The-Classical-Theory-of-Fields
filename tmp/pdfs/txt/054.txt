@@ -1,0 +1,53 @@
+42 RELATIVISTIC MECHANICS § 14
+Since, on the other hand, the total energy 2 @ is also conserved, this equality can be written
+in the form 6 25
+r ce) p
+= Tf = const.
+Le Ye
+(Quantities referring to different particles are taken at the same time /).
+From this we see that the point with the radius vector
+ér
+R= Ler (14.6)
+Le
+moves uniformly with the velocity
+c? > p
+v= See, (14.7)
+which is none other than the velocity of motion of the system as a whole. [It relates the total
+energy and momentum, according to formula (9.8).] Formula (14.6) gives the relativistic
+definition of the coordinates of the center of inertia of the system. If the velocities of all the
+particles are small compared to c, we can approximately set & ~ mc? so that (14.6) goes
+over into the usual classical expression
+mr
+R= Lime
+ym
+We note that the components of the vector (14.6) do not constitute the space components
+of any four-vector, and therefore under a transformation of reference frame they do not
+transform like the coordinates of a point. Thus we get different points for the center of
+inertia of a given system with respect to different reference frames.
+PROBLEM
+Find the connection between the angular momentum M of a body (system of particles) in the
+reference frame K in which the body moves with velocity V, and its angular momentum M in
+the frame Ko in which the body is at rest as a whole; in both cases the angular momentum is defined
+with respect to the same point—the center of inertia of the body in the system Ko.t
+Solution: The Ko system moves relative to the K system with velocity V; we choose its direction
+for the x axis. The components of M‘* that we want transform according to the formulas (see
+problem 2 in § 6):
+M22 4 F goon M13 +. V ygcouos
+M2 = ¢ _ M3 = — c M23 = M (0023
+ve” ye” ‘
+1- a 1- a
+Since the origin of coordinates was chosen at the center of inertia of the body (in the Ky system),
+in that system © ér =O, and since in that system Zp =0, M‘? = M3 = 0, Using the con-
+nection between the components of M/"* and the vector M, we find for the latter:
+M (0) M (0)
+M,=M®, My=—=*=-,  M,=—sate=.
+v2 y2
+/ 7 A _
+c c
+t+ We note that whereas the classical formula for the center of inertia applies equally well to interacting
+and non-interacting particles, formula (14.6) is valid only if we neglect interaction. In relativistic mechanics,
+the definition of the center of inertia of a system of interacting particles requires us to include explicitly the
+momentum and energy of the field produced by the particles.
+¢~ We remind the reader that although in the system Ko (in which Dp = 0) the angular momentum is
+independent of the choice of the point with respect to which it is defined, in the K system (in which Lp # 0)
+the angular momentum does depend on this choice (see Afechunics, § 9).

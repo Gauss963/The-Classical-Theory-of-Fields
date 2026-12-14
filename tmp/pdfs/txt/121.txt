@@ -1,0 +1,45 @@
+CHAPTER 6
+ELECTROMAGNETIC WAVES
+§ 46. The wave equation
+The electromagnetic field in vacuum is determined by the Maxwell equations in which we
+must set p = 0, j = 0. We write them once more:
+10H .
+curlE = —-—, div H =0, (46.1)
+c Ot
+16E
+curllH =-—, div E =0. (46.2)
+c Ot
+These equations possess nonzero solutions. This means that an electromagnetic field can
+exist even in the absence of any charges.
+
+Electromagnetic fields occurring in vacuum in the absence of charges are called electro-
+magnetic waves. We now take up the study of the properties of such waves.
+
+First of all we note that such fields must necessarily be time-varying. In fact, in the
+contrary case, GH/dt = GE/dt = 0 and the equations (46.1) and (46.2) go over into the
+equations (36.1), (36.2) and (43.1), (43.2) of a constant field in which, however, we now
+have p = 0, j = 0. But the solution of these equations which is given by formulas (36.8) and
+(43.5) becomes zero for p = 0, j= 0.
+
+We derive the equations determining the potentials of electromagnetic waves.
+
+As we already know, because of the ambiguity in the potentials we can always subject
+them to an auxiliary condition. For this reason, we choose the potentials of the electro-
+magnetic wave so that the scalar potential is zero:
+
+¢=0. (46.3)
+Then
+10A
+E=--—, H=curlA. (46.4)
+c Ot
+Substituting these two expressions in the first of equations (46.2), we get
+1 6A
+curl curl A = —AA+grad div A = — a aE (46.5)
+
+Despite the fact that we have already imposed one auxiliary condition on the potentials,
+the potential A is still not completely unique. Namely, we can add to it the gradient of an
+arbitrary function which does not depend on the time (meantime leaving ¢ unchanged).
+In particular, we can choose the potentials of the electromagnetic wave so that
+
+div A = 0. (46.6)
+109

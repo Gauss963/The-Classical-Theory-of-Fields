@@ -1,0 +1,8 @@
+#!/bin/zsh
+set -e
+n=$1
+d=tmp/pdfs/chapters
+tectonic main.tex --keep-logs >"$d/$n.log" 2>&1 || { tail -12 "$d/$n.log"; exit 1; }
+cp main.pdf "$d/book-$n.pdf"
+grep -E 'Overfull|Underfull|Missing character|Warning:' main.log |head -15
+tail -3 "$d/$n.log"

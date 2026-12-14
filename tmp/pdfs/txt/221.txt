@@ -1,0 +1,57 @@
+§ 75 RADIATION DAMPING 209
+If w is the frequency of the motion, then E is proportional to wE and, consequently, the
+first term is of order (e*w/mic*)E; the second is of order (e*/m?c*)EH. Therefore the condition
+for the damping force to be small compared with the force e£ exerted by the external field on
+the charge gives, first of all,
+e
+—0 <1,
+me
+or, introducing the wavelength 7 ~ c/w,
+e
+A>—,. (75.11)
+mc
+
+Thus formula (75.8) for the radiation damping is applicable only if the wavelength of the
+radiation incident on the charge is large compared with the “‘radius” of the charge e?/nc?.
+We see that once more a distance of order e?/mic? appears as the limit at which electro-
+dynamics leads to internal contradictions (sce § 37).
+
+Secondly, comparing the second term in the damping force to the force eE, we find the
+condition
+
+244
+mc
+H <—>;. (75.12)
+e
+Thus it is also necessary that the field itself be not too large. A field of order 7c*/e> also
+represents a limit at which classical electrodynamics leads to internal contradictions. Also
+we must remember here that actually, because of quantum effects, electrodynamics is
+already not applicable for considerably smaller fields.+
+
+To avoid misunderstanding, we remind the reader that the wavelength in (75.11) and the
+field value in (75.12) refer to the system of reference in which the particle is at rest at the
+given moment.
+
+PROBLEM
+Calculate the time in which two attracting charges, performing an elliptic motion (with
+velocity small compared with the velocity of light) and losing energy due to radiation, ‘‘fall in”
+toward each other.
+
+Solution: Assuming that the relative energy loss in one revolution is small, we can equate the
+time derivative of the energy to the average intensity of the radiation (which was determined in
+problem 1 of § 70):
+
+dé] (2)6|)/7u5/209 fer es \? 32161? a)
+
+dt - 3c°M5> m, Me pot ,
+where « ==|¢,e,|. Together with the energy, the particles lose angular momentum. The loss of
+angular momentum per unit time is given by formula (75.7); substituting the expression (70.1) for
+d, and noting that wf = —er/r? and M = ur Xv, we find:
+dt 3c3 m, m2 rs
+
+We average this expression over a period of the motion. Because of the slowness of the changes in
+M, it is sufficient to average on the right only over r~*; this average value is computed in precisely:
+the same way as the average of r~4 was found in problem | of § 70. As a result we find for the
+
++ For fields of order m?c3/he, i.e., when ha, ~ mc?. This limit is hc /e? = 137 times smaller than the limit set by
+the condition (75.12). The ratio of these distances to Rp is of order hc/e? ~ 137.

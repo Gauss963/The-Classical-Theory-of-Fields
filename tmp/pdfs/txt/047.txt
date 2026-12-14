@@ -1,0 +1,58 @@
+§ 12 INVARIANT CROSS-SECTION 35
+one of the particles is v,,,¢. We shall always mean by o precisely the cross-section in the
+rest frame of one of the particles, i.e. by definition, an invariant quantity. From its definition,
+the relative velocity v,,, is also invariant.
+
+In the expression (12.1) the product dVdt is an invariant. Therefore the product An, nz
+must also be an invariant.
+
+The law of transformation of the particle density is easily found by noting that the
+number of particles in a given volume element dV, ndV, is invariant. Writing ndV = ng dVo
+(the index 0 refers to the rest frame of the particles) and using formula (4.6) for the trans-
+formation of the volume, we find:
+
+No
+i (12.2)
+V1-0?
+or n = ng &/m, where & is the energy and m the mass of the particles.
+Thus the statement that An, 7, is invariant is equivalent to the invariance of the expression
+Aé, &z. This condition is more conveniently represented in the form
+é,é é,é .
+A =A>— 1+ — = inv, (12.3)
+PuiP2 €,:82—Py'P2
+where the denominator is an invariant—the product of the four-momenta of the two
+particles.
+
+In the rest frame of particle 2, we have £, = m2, p, = 0, so that the invariant quantity
+(12.3) reduces to A. On the other hand, in this frame A = ov,,;. Thus in an arbitrary reference
+system,
+
+i
+
+PriP2
+A= 00,1. ——. 12.4
+rel é; é, ( )
+
+To give this expression its final form, we express v,,; in terms of the momenta or velocities
+of the particles in an arbitrary reference frame. To do this we note that in the rest frame of
+particle 2,
+
+Pupi= ae m
+1iP2 Viv, 2:
+Then
+22
+m,m3
+toa = af t= PERE, (12.5)
+rl (Pi:P2)°
+Expressing the quantity p,;p/ = &,&,—p, ‘Pz in terms of the velocities v, and v. by using
+formulas (9.1) and (9.4):
+pupi= mm 1-v,-v,
+D = Ss,
+mee Vv = 0)
+and substituting in (12.5), after some simple transformations we get the following expression
+for the relative velocity:
+(y,—y,)2—(v, X¥>)2
+Ve = vn ¥2) (4 * v2) (12.6)
+1-v,-V2
+(we note that this expression is symmetric in v, and v,, i.e. the magnitude of the relative
+velocity is independent of the choice of particle used in defining it).

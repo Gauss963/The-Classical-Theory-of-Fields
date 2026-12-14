@@ -1,0 +1,51 @@
+338 THE FIELD OF GRAVITATING BODIES § 106
+is the Newtonian gravitational potential of a system of point objects (r, is the radius vector
+to the body with mass m,). The expression for the line element with the metric tensor
+(106. 1-2) is:
+2 2
+ds? = (1 +3 2) c? dt? — (1- a 2) (dx? + dy? +dz?). (106.3)
+
+We note that first order terms containing ¢ appear not only in goo but also in g,,; in
+§ 87 it was already stated that, in the equations of motion of the particle, the correction
+terms ing, give quantities of higher order than the terms coming from goo; aS a consequence,
+of this, by a comparison with the Newtonian equations of motion we can determine only
+Joo-
+
+As will be seen from the sequel, to obtain the required equations of motion it is sufficient
+to know the spatial components h,, to the accuracy (~ 1/c?) with which they are given in
+(106.1); the mixed components (which are absent in the 1/c? approximation) are needed to
+terms of order 1/c?, and the time component /gg to terms in 1/c*. To calculate them we turn
+once again to the general equations of gravitation, and consider the terms of corresponding
+order in these equations.
+
+Disregarding the fact that the bodies are macroscopic, we must write the energy-momen-
+tum tensor of the matter in the form (33.4), (33.5). In curvilinear coordinates, this expression
+is rewritten as
+
+m,c dx! dx*
+TK = yy —A. — — O(r-r 106.4
+LTS ds dt Ot) (106.4)
+[for the appearance of the factor 1 IV —9, see the analogous transition in (90.4)]; the sum-
+mation extends over all the bodies in the system.
+The component
+m,c? dt
+Too = Y = go — O(r—r,
+00 ry V~9 Joo ds ( a)
+in first approximation (for galilean g,,) is equal to ). m,c? 6(r—r,); in the next approxima-
+tion, we substitute for g,, from (106.3) and find, after a simple computation:
+5 v2
+Too = 5 m,c? ( + “te + 35) 5(r—r,), (106.5)
+where v is the ordinary three-dimensional velocity (v* = dx*/dt) and @, is the potential
+of the field at the point r,. (As yet we pay no attention to the fact that ¢, contains an in-
+finite part—the potential of the self-field of the particle m,; concerning this, see below.)
+
+As regards the components 7,4, Tog of the energy-momentum tensor, in this approxima-
+tion it is sufficient to keep for them only the first terms in the expansion of the expression
+(106.4)
+
+Tap = > Mg Vea Yap o(r—r,),
+Toa = — Y, MqCUqq5(F — 8). (106.6)
+
+Next we proceed to compute the components of the tensor R;,. The calculation is con-
+veniently done using the formula Ry = g'"Riim, With Rrin, given by (92.1). Here we must
+remember that the quantities 4,, and Ao contain no terms of order lower than | /c?, and hog

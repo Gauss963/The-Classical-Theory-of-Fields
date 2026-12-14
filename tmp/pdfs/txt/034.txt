@@ -1,0 +1,42 @@
+22 THE PRINCIPLE OF RELATIVITY §7
+§ 7. Four-dimensional velocity
+From the ordinary three-dimensional velocity vector one can form a four-vector. This
+four-dimensional velocity (four-velocity) of a particle is the vector
+. dx!
+u=—., 7A
+ds (7-1)
+To find its components, we note that according to (3.1),
+3
+v
+as= oat, /1-5,
+oe
+where v is the ordinary three-dimensional velocity of the particle. Thus
+ui= dxt dee
+ds pe yp
+cdt .;/1— a c,/i- a
+etc. Thus
+1 v
+ui = a a, WH . (7.2)
+J I-35 ¢ J 1-5
+c? c?
+Note that the four-velocity is a dimensionless quantity.
+The components of the four-velocity are not independent. Noting that dx,dx' = ds?, we
+have
+uu; = 1. (7.3)
+Geometrically, u' is a unit four-vector tangent to the world line of the particle.
+Similarly to the definition of the four-velocity, the second derivative
+wis d’x' = du'
+~ ds? ds
+may be called the four-acceleration. Differentiating formula (7.3), we find:
+uw! = 0, (7.4)
+i.e. the four-vectors of velocity and acceleration are “mutually perpendicular”.
+PROBLEM
+Determine the relativistic uniformly accelerated motion, i.e. the rectilinear motion for which the
+acceleration w in the proper reference frame (at each instant of time) remains constant.
+Solution: In the reference frame in which the particle velocity is y =0, the components of the
+four-acceleration w! = (0, w/c?,0,0) (where w is the ordinary three-dimensional acceleration,
+which is directed along the x axis). The relativistically invariant condition for uniform acceleration
+must be expressed by the constancy of the four-scalar which coincides with w? in the proper reference
+frame:
+q w?
+w'w, = const = — ~

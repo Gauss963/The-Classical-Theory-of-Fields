@@ -1,0 +1,62 @@
+342 THE FIELD OF GRAVITATING BODIES § 106
+The total action, for the field plus the masses distributed in space with density y, is:
+= ue 1 2
+S= ff 2 ug Bank (Vo) | dV dt. qd)
+One easily verifies that variation of S with respect to g gives the Poisson equation (99.2), as it
+should.
+
+The energy density is found from the Lagrangian density A [the integrand in (1)] by using the
+general formula (32.5), which reduces in the present case (because of the absence of time derivatives
+of g in A) to changing the signs of the second and third terms. Integrating the energy density over
+all space, where we substitute wy = (1/42k)gAg in the second term and integrate by parts, we
+finally obtain the total energy of field plus matter in the form
+
+pe? 1 2
+| E; 82k (Vo) | av.
+Consequently the energy density of the gravitational field in the Newtonian theory is
+W = —(1/82k)(V9)?.t
+
+2. Find the coordinates of the center of inertia of a system of gravitating bodies in the second
+approximation.
+
+Solution: In view of the complete formal analogy between Newton’s law for gravitational
+interaction and Coulomb’s law for electrostatic interaction, the coordinates of the center of inertia
+are given by the formula
+
+1 Po km’ my
+R=5Yra( mc?+ = —-—Y —],
+é » ° ( 2m, 2 » Tab
+P2 kma ww’ Mm
+é= mc+ —- - — —),
+y ( ° 2m, 2 y me)
+which is analogous to the formula found in Problem 1 of § 65.
+
+3. Find the secular shift of the perihelion of the orbit of two gravitating bodies of comparable
+mass (H. Robertson, 1938).
+
+Solution: The Lagrangian of the system of two bodies is
+
+2 2
+mv, me, kmm, |
+L a en + goa (mvt + mzv2)
+kmm, 2
++ FAP (B(07 + 08) — Tws-vs — (vy mygemy] — Am ma),
+cr 2c?r?
+Going over to the Hamiltonian function and eliminating from it the motion of the center of inertia
+(see problem 2 in § 65), we get:
+wp 1. kmm, pti 1
+w-F(l42 r 8c? mt mi
+k (Ma, m k?m, mm, + m2)
+— 34 Tp? -n)2 See 1
+
+2c?r [2 (z+ +7 + (ny + 2¢?r? a)
+where p is the momentum of the relative motion.
+
+We determine the radial component of momentum p, as a function of the variable r and the
+parameters M (the angular momentum) and ¢ (the energy). This function is determined from the
+equation #” = @ (in which, in the second-order terms, we must replace p? by its expression from
+the zero’th approximation):
+
+t To avoid any misunderstanding, we state that this expression is not the same as the component (—g) foo
+of the energy-momentum pseudotensor (as calculated with the gx from (106.3)); there is also a contribution
+to W from (—g) Tx.

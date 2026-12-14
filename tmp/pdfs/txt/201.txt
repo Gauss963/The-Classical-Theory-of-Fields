@@ -1,0 +1,48 @@
+§71 QUADRUPOLE AND MAGNETIC DIPOLE RADIATION 189
+where n is the unit vector in the direction of do. Expressing the integrand in terms of ¢ and per-
+forming the integration, we get:
+a? e e2
+Eo mm —— { 1 ~ 52 )2(4~ 9? ~—3n?) do.
+dé, Tey? (= i) (4—n? —3n%) do
+§ 71. Quadrupole and magnetic dipole radiation
+We now consider the radiation associated with the succeeding terms in the expansion
+of the vector potential in powers of the ratio a// of the dimensions of the system to the wave
+length. Since a// is assumed to be small, these terms are generally small compared with the
+first (dipole) term, but they are important in those cases where the dipole moment of the
+system is zero, so that dipole radiation does not occur.
+Expanding the integrand in (66.2),
+1
+A=—- | j,ruedV,
+cRo fi + c
+in powers of r-n/c, we find, correct to terms of first order:
+1 1 0
+A= — | j.dV+ —— — r-n)j,, dV.
+cRo fi c?Ry ot" | (rom
+Substituting j = ev and changing to point charges, we obtain:
+Yev 1 4
+A= **-- +-3—-— ) ewr'n). 71.1)
+cRy  ¢?Ry et 2 ev(r'n) (
+(From now on, as in § 67, we drop the index tf’ in all quantities).
+In the second term we write
+16 1 1
+v(r-n) ==—r(n-r)+=>V(n-r)—=r(n-v
+(Fon) =5 = rae) +5 van) 5 (ny)
+10 1
+=--r(n: = (rxv)xn.
+5 ay tn +5 )
+We then find for A the expression
+d 1 0 1
+A=— +—— — n-r)+—(iit x n), 71.2
+cRo + 2c?Ro dt? 2 er(n-r) cRo ( ) (71.2)
+where d is the dipole moment of the system, and
+1
+= rxyv
+m= 5 Ye
+is its magnetic moment. For further transformation, we note that we can, without changing
+the field, add to A any vector proportional to n, since according to formula (66.3), H and E
+are unchanged by this. For this reason we can replace (71.2) by
+d 1 @& 1
+A=—+—— = 3r(n-r)—nr?] + — iitxn.
+cRo + 6c?R, Ot? 2 e[3r(n-1) ] cRy
+But the expression under the summation sign is just the product n, D,, of the vector n and
+the quadrupole moment tensor D,, =  e(3x_X3—Sap r?) (see § 41). We introduce the vector

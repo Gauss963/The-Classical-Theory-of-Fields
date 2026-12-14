@@ -1,0 +1,53 @@
+238 PARTICLE IN A GRAVITATIONAL FIELD § 85
+tensor. This is due to the fact that dA; is the difference of vectors located at different (in-
+finitesimally separated) points of space; at different points in space vectors transform
+differently, since the coefficients in the transformation formulas (83.2), (83.4) are functions
+of the coordinates.
+
+It is also easy to verify these statements directly. To do this we determine the transforma-
+tion formulas for the differentials dA; in curvilinear coordinates. A covariant vector is
+transformed according to the formula
+
+Ox’k
+A, = oa A,;
+therefore
+Ox'* 6x" — Ax"* 67x"*
+dA; ~ oxi dAy + Ad | = ext dAy + Ay ia ax".
+
+Thus dA; does not transform at all like a vector (the same also applies, of course, to the
+differential of a contravariant vector). Only if the second derivatives 0?x’*/6x'éx! = 0, i.e.
+if the x’* are linear functions of the x*, do the transformation formulas have the form
+
+rk
+dA, = <; dA,,
+that is, dA; transforms like a vector.
+
+We now undertake the definition of a tensor which in curvilinear coordinates plays the
+same role as 0A,/Ax* in galilean coordinates. In other words, we must transform @A,/dx‘
+from galilean to curvilinear coordinates.
+
+In curvilinear coordinates, in order to obtain a differential of a vector which behaves like
+a vector, it is necessary that the two vectors to be subtracted from each other be located at
+the same point in space. In other words, we must somehow “translate” one of the vectors
+(which are separated infinitesimally from each other) to the point where the second is
+located, after which we determine the difference of two vectors which now refer to one and
+the same point in space. The operation of translation itself must be defined so that in galilean
+coordinates the difference shall coincide with the ordinary differential dA;. Since dA; is just
+the difference of the components of two infinitesimally separated vectors, this means that
+when we use galilean coordinates the components of the vector should not change as a result
+of the translation operation. But such a translation is precisely the translation of a vector
+parallel to itself. Under a parallel translation of a vector, its components in galilean co-
+ordinates do not change. If, on the other hand, we use curvilinear coordinates, then in
+general the components of the vector will change under such a translation. Therefore in
+curvilinear coordinates, the difference in the components of the two vectors after translating
+one of them to the point where the other is located will not coincide with their difference
+before the translation (i.e. with the differential dA)).
+
+Thus to compare two infinitesimally separated vectors we must subject one of them to a
+parallel translation to the point where the second is located. Let us consider an arbitrary
+contravariant vector; if its value at the point x! is A‘, then at the neighboring point x! + dx!
+it is equal to A'+ dA‘. We subject the vector 4! to an infinitesimal parallel displacement to
+the point x'+dx!; the change in the vector which results from this we denote by 6A‘. Then
+the difference DA' between the two vectors which are now located at the same point is
+
+DA' = dA'—5A’. (85.1)

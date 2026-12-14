@@ -1,0 +1,49 @@
+104 CONSTANT ELECTROMAGNETIC FIELDS § 44
+
+Knowing A, we can also find the magnetic field,
+
+_ _ 1fj
+H =curl A =curl — | —dV.
+cJR
+The curl operator refers to the coordinates of the field point. Therefore the curl can be
+brought under the integral sign and j can be treated as constant in the differentiation.
+Applying the well known formula
+curl fa = f curl a+grad f xa,
+where f and a are an arbitrary scalar and vector, to the product j. 1/R, we get
+j 1 _ jxR
+|—= grad — xj = —;
+cur R gra R J RD
+and consequently,
+— 1 fjxR
+H=- | -—, dV 7
+(the radius vector R is directed from dV to the field point). This is the law of Biot and
+Savart.
+§ 44. Magnetic moments
+
+Let us consider the average magnetic field produced by a system of charges in stationary
+motion, at large distances from the system.
+
+We introduce a coordinate system with its origin anywhere within the system of charges,
+just as we did in § 40. Again we denote the radius vectors of the various charges by r,, and
+the radius vector of the point at which we calculate the field by Rp. Then Rg—r, is the radius
+vector from the charge e, to the field point. According to (43.6), we have for the vector
+potential:
+
+— | e,V,
+A=-y—4++.. 44.1
+c y [Ro-r,| (44.1)
+As in § 40, we expand this expression in powers of r,. To terms of first order (we omit the
+index a), we have
+— tl 1 1
+A= —) ev—-—) ev(r-V— }.
+cRo d “ c » ( ze)
+In the first term we can write
+d
+v= — >) er.
+Dev=5y
+But the average value of the derivative of a quantity changing within a finite interval (like
+Ler) is zero. Thus there remains for A the expression
+x--! ve ! ¥. ev(r- Ro)
+=-- ‘V—)J=—) ewr: .
+c Lev\r Ry] cR8 °
+We transform this expression as follows. Noting that v= i, we can write (remembering

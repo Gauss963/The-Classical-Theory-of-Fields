@@ -1,0 +1,55 @@
+§ 13 ELASTIC COLLISIONS OF PARTICLES 39
+
+Let us assume that m, > m,, i.e. the mass of the incident particle is small compared to
+the mass of the particle at rest. According to classical mechanics the light particle could
+transfer only a negligible part of its energy (see Mechanics, § 17). This is not the case in
+relativistic mechanics. From formula (13.14) we see that for sufficiently large energies &,
+the fraction of the energy transferred can reach the order of unity. For this it is not sufficient
+that the velocity of m, be of order 1, but one must have &, ~ my, i.e. the light particle must
+have an energy of the order of the rest energy of the heavy particle.
+
+A similar situation occurs for m2 <1, i.e. when a heavy particle is incident on a light
+one. Here too, according to classical mechanics, the energy transfer would be insignificant.
+The fraction of the energy transferred begins to be significant only for energies &, ~ m?/my.
+We note that we are not talking simply of velocities of the order of the light velocity, but
+of energies large compared to 11, i.e. we are dealing with the ultrarelativistic case.
+
+PROBLEMS
+
+1. The triangle ABC in Fig. 4 is formed by the momentum vector p of the impinging particle
+and the momenta p’), p’2 of the two particles after the collision. Find the locus of the points C
+corresponding to all possible values of p’x, p’o.
+
+Solution: The required curve is an ellipse whose semiaxes can be found by using the formulas
+obtained in problem 1 of § 11. In fact, the construction given there determined the locus of the
+vectors p in the L-system which are obtained from arbitrarily directed vectors po with given length
+Po in the C-system.
+
+(a) m,>m, (b) my< mz
+Cc Cc
+an aN » ON
+= ; - ‘ y
+K A
+Fic. 4.
+
+Since the absolute values of the momenta of the colliding particles are identical in the C-system.
+and do not change in the collision, we are dealing with a similar construction for the vector p’;. for
+which
+
+Po = Pro = Pao = 2
+0 = F10 20 Vi-Vv2
+in the C-system where V is the velocity of particle m, in the C-system, coincides in magnitude with
+the velocity of the center of inertia, and is equal to V = p,/(¢; +z) (see (11.4)). As a result we find
+that the minor and major semiaxes of the ellipse are
+n= mp, Po _ mp,(E, +m)
+° Jm? + mi+2m6, J1i—v2 mit+mz+m,é,
+(the first of these is, of course, the same as (13.10)).
+
+For 6, = 0, the vector p’; coincides with p,, so that the distance AB is equal to p,. Comparing p,
+with the length of the major axis of the ellipse, it is easily shown that the point A lies outside the
+ellipse if m, > m2 (Fig. 4a), and inside it if m1, < me (Fig. 4b).
+
+2. Determine the minimum separation angle Onin of two particles after collision if the masses
+of the two particles are the same (71, = mz = mm).
+
+Solution: If m, = me, the point A of the diagram lies on the ellipse, while the minimum separation

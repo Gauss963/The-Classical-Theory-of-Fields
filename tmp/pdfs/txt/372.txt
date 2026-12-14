@@ -1,0 +1,53 @@
+360 RELATIVISTIC COSMOLOGY § 111
+
+To investigate the metric it is convenient to start from geometrical analogy, by considering
+the geometry of isotropic three-dimensional space as the geometry on a hypersurface known
+to be isotropic, in a fictitious four-dimensional space.t Such a space is a hypersphere; the
+three-dimensional space corresponding to this has a positive constant curvature. The
+equation of a hypersphere of radius a in the four-dimensional space x,, X2, X3, X4, has the
+form
+
+XP+XZ+XZ+x5 =a’,
+and the element of length on it can be expressed as
+dl? = dx? + dx? +dx? +dx?.
+
+Considering x,, x,, x3 as the three space coordinates, and eliminating the fictitious co-
+ordinate x, with the aid of the first equation, we get the element of spatial distance in the
+form
+
+x, dx,+x,dx,+x;dx3)?
+dl? = dx?-+dx3+dx34 14% a ay (111.5)
+a’—xi—xj—x}
+
+From this expression, it is easy to calculate the constant 4 in (111.2). Since we know
+beforehand that P,, has the form (111.3) over all space, it is sufficient to calculate it only for
+points located near the origin, where the Yap are equal to
+
+X,X
+Yep = Sap + —
+Since the first derivatives of the y,,, and consequently the quantities A$, Vanish at the
+origin, the calculation from the general formula (92.7) turns out to be very simple and gives
+the result
+1
+d= (111.6)
+
+We may call the quantity a the “radius of curvature” of the space. We introduce in place
+of the coordinates x,, x2, x3, the corresponding “spherical” coordinates r, 6, ¢. Then the
+line element takes the form
+
+2 dr? 2ein2 2 2
+dl? = ——, +r°(sin? 6 dd? + dO”). (111.7)
+r
+1-—
+a2
+The coordinate origin can of course be chosen at any point in space. The circumference of a
+circle in these coordinates is equal to 2nr, and the surface of a sphere to 4zr?. The “radius”
+of a circle (or sphere) is equal to
+r
+dr 1
+—————— =a sin7 (r/a)
+} Vi-r ja? ,
+0
+that is, is larger than r. Thus the ratio of circumference to radius in this space is less than 2z.
+Another convenient form for the d/? in “four-dimensional spherical coordinates” is
+t This four-space is understood to have nothing to do with four-dimensional space-time.

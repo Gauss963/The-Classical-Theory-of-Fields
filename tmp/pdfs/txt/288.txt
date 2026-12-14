@@ -1,0 +1,42 @@
+276 THE GRAVITATIONAL FIELD EQUATIONS § 95
+for the action of the field, then we would have obtained
+ch ((G\'-g) 8 AGy/-g)) . ,
+0 emk Jy ag ~ ax! ag 9
+6x!
+Comparing this with (95.2), we find the following relation:
+1 1 (&Gy—-g) 6 &Gv—g)
+Ria- 94 = = AG. = 9) -—= >? —9 . (95.3)
+2 \'-g 0g ox’ 0g
+6
+ox!
+For the variation of the action of the matter we can write immediately from (94.5):
+1 Pt ed
+Sy = 5 | T, 69" v'—g dQ, (95.4)
+where 7;, is the energy-momentum tensor of the matter (including the electromagnetic field).
+Gravitational interaction plays a role only for bodies with sufficiently large mass (because
+of the smallness of the gravitational constant), and therefore in studying the gravitational
+field we usually have to deal with macroscopic bodies. Corresponding to this we must usually
+write for 7;, the expression (94.9).
+Thus, from the principle of least action 5S,,+ 5S, = 0 we find:
+3 1 82k —
+— —— | (R,-~9,R—- — Ty ) 5g*\/— =
+<—{( ik 7 Jia cf x) 69 V¥—-g dQ=0,
+from which, in view of the arbitrariness of the dgi*:
+1 8xk
+Rix- 2 9,R = A Tixs (95.5)
+or, in mixed components,
+k
+Ri) R= ST pe (95.6)
+2 c
+These are the required equations of the gravitational field—the basic equation of the general
+theory of relativity. They are called the Einstein equations.
+Contracting (95.6) on the indices / and k, we find
+8xk
+R=- ae T; (95.7)
+(T = Tj). Therefore the equations of the field can also be written in the form
+82k J
+Ry = as (Te a Fix T), (95.8)
+The Einstein equations are nonlinear. Therefore for gravitational fields the principle of
+superposition is not valid. The principle is valid only approximately for weak fields which
+permit a linearization of the Einstein equations (in particular, the gravitational field in the
+classical Newtonian limit, cf. § 99).

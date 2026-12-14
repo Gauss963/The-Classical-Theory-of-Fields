@@ -1,0 +1,54 @@
+244 PARTICLE IN A GRAVITATIONAL FIELD § 87
+But, since A™* = — AM,
+ri,A™ = —Tji,A = 0.
+Substituting the expression (86.5) for I*,, we obtain
+. 1 a&J/—g A
+Aw, = UN 9A) (86.10)
+V-g9 ox"
+Now suppose 4, is a symmetric tensor; we calculate the expression A‘, for its mixed
+components. We have
+dA} . 1 (AK -
+Ay =O) 4 TRAIT AS = _1_adiv’=9) —rhat
+, Ox /— ax*
+V-9 cox
+The last term here is equal to
+1/069 C9u | Al
+— — (SH Se 8 oe ga,
+2 (2 tay 7 Bx
+Because of the symmetry of the tensor A“, two of the terms in parentheses cancel each other,
+leaving
+L AV =gA') 1 Ogu
+At = me 86.11
+isk J/-g axk 2 ex ( )
+
+In cartesian coordinates, 04;/@x*—0A,/éx' is an antisymmetric tensor. In curvilinear
+coordinates this tensor is A;,,—A,,;. However, with the help of the expression for Aj,,
+and since Ti, = Ti,, we have
+
+0A; OA,
+Aisne Ani = Fe > FP (86.12)
+
+Finally, we transform to curvilinear coordinates the sum 0?@/dx,;dx' of the second
+derivatives of a scalar ¢. It is clear that in curvilinear coordinates this sum goes over into
+gi}. But ¢,; = @¢/dx', since covariant differentiation of a scalar reduces to ordinary dif-
+ferentiation. Raising the index i, we have
+
+. , Ob
+if Aik
+gag ox”
+and using formula (86.9), we find
+| 1 6/;-— ,o¢
+¢; 5 = - > (v=a9" ) (86.13)
+V-9 éx' Ox*
+
+It is important to note that Gauss’ theorem (83.17) for the transformation of the integral
+of a vector over a hypersurface into an integral over a four-volume can, in view of (86.9), be
+written as
+
+§ A/=gas,= [ 4',,/—9 a0. (86.14)
+§ 87. Motion of a particle in a gravitational field
+
+The motion of a free material particle is determined in the special theory of relativity
+
+from the principle of least action,
+5S = —med | ds =0, (87.1)

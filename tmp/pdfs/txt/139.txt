@@ -1,0 +1,61 @@
+§ 52 CHARACTERISTIC VIBRATIONS OF THE FIELD 127
+vectors A, are, of course, functions of the time; from the wave equation (46.7), they satisfy
+the equation .
+
+A, +¢7k?A, = 0. (52.4)
+
+If the dimensions A, B, C of the volume are sufficiently large, then neighboring values
+of k,, ky, k, (for which n,, n,, n, differ by unity) are very close to one another. In this case
+we may speak of the number of possible values of k,, ky, k, in the small intervals Ak,, Ak,,
+Ak,.
+
+Since to neighboring values of, say, k,, there correspond values of n, differing by unity,
+the number An, of possible values of k, in the interval Ak, is equal simply to the number of
+values of 1, in the corresponding interval. Thus, we obtain
+
+A B Cc
+An, = an Ak,, An, = on Ak,, An, = on Ak,.
+The total number An of possible values of the vector k with components in the intervals
+Ak,, Ak,, Ak, is equal to the product An, An, An,, that is,
+V
+An = —, Ak, Ak, Ak,, 2.
+n= opi Ake Ak, Ak, (52.5)
+where = ABC is the volume of the field. It is easy to determine from this the number of
+possible values of the wave vector having absolute values in the interval Ak, and directed
+into the element of solid angle Ao. To get this we need only transform to polar coordinates
+in the “& space’ and write in place of Ak, Ak, Ak, the element of volume in these coordinates.
+Thus v
+An = —, k? AkAo. 52.
+n (Qn AkAo (52.6)
+Replacing Ao by 47, we find the number of possible values of k with absolute value in
+the interval AA and pointing in all directions: An = (V/2n7)k?Ak.
+We calculate the total energy
+l
+é= 5 | +H
+
+8x
+of the field, expressing it in terms of the quantities A,. For the electric and magnetic fields
+we have , 1
+
+E=--A=--YA ier
+c c ys od
+H =curlA =i) (kxA,e*. (52.7)
+k
+
+When calculating the squares of these sums, we must keep in mind that all products of
+terms with wave vectors k and k’ such that k#k’ give zero on integration over the whole
+volume. In fact, such terms contain factors of the form e’“***", and the integral, e.g. of
+
+A ,2n
+
+i a Nyx
+
+J e dx,
+
+0
+with integer n, different from zero, gives zero. In those terms with k’ = —k, the exponentials
+drop out and integration over dV gives just the volume V.
+
+As a result, we obtain
+V 1. .
+o- 2 Elna Att x Ay): (k x ao}.

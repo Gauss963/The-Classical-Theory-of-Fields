@@ -1,0 +1,61 @@
+§ 56 NARROW BUNDLES OF RAYS 141
+or
+fy fa fi fa\?
+M+ )(xj,-+)=-(22
+( wT aT i}?
+from which it is clear that the principal foci of the composite system are located at the points
+X, = —f,7/l, X,' = f,7/l and the focal length is
+__ fh
+f= —*F
+(to choose the sign of this expression, we must write the corresponding equation for the transverse
+magnification).
+3
+|
+1 2
+x- 0 XO
+Fic. 8.
+
+In case / =0, the focal length f = oo, that is, the composite system gives telescopic image for-
+mation. In this case we have X,' = X,(/2/f,)*, that is, the parameter « in the general formula
+(56.9) is a = folfi.
+
+2. Find the focal length for charged particles of a “‘magnetic lens” in the form of a longitudinal
+homogeneous field in the section of length / (Fig. 8).f
+
+Solution: The kinetic energy of the particle is conserved during its motion in a magnetic field;
+therefore the Hamilton-Jacobi equation for the reduced action So(r) (where the total action is
+S= —&t+5S>) is
+
+e 2
+(v5. c A) =p’,
+where
+¢2
+P= a —m*c? = const.
+
+Using formula (19.4) for the vector potential of the homogeneous magnetic field, choosing the x
+axis along the field direction and considering this axis as the optical axis of an axially-symmetric
+optical system, we get the Hamilton-Jacobi equation in the form:
+
+0So 2 aSo 2 e?
+
+_° Po!) 4 © pyr2,2 — p2 1
+
+(BY + ér * Ge Ar ” (1)
+
+where r is the distance from the x axis, and So is a function of x and r.
+
+For narrow beams of particles propagating close to the optical axis, the coordinate r is small, so
+
+that accordingly we try to find Sp as a power series in r. The first two terms of this series are
+So = px+ 40(x)r?, (2)
+where o(x) satisfies the equation
+e2
+‘(x)+0?-- -— H? =0. (3)
+pa (x)+o ie
+In region | in front of the lens, we have:
+ol) xe PP
+x—x,"
+where x, <0 is a constant. This solution corresponds to a free beam of particles, emerging along
+straight line rays from the point x = x, on the optical axis in region 1. In fact, the action function
+t+ This might be the field inside a long solenoid, when we neglect the disturbance of the homogeneity of the
+field near the ends of the solenoid.

@@ -1,0 +1,49 @@
+260 THE GRAVITATIONAL FIELD EQUATIONS § 91
+these three curves. In moving along the line AB, the vector 1, always retaining its angle with
+the curve unchanged, goes over into the vector 2. In the same way, on moving along BC
+it goes over into 3. Finally, on moving from C to A along the curve CA, maintaining a
+constant angle with this curve, the vector under consideration goes over into 1’, not co-
+inciding with the vector 1.
+
+We derive the general formula for the change in a vector after parallel displacement
+around any infinitesimal closed contour. This change AA, can clearly be written in the form
+$ 6A,, where the integral is taken over the given contour. Substituting in place of 5A, the
+expression (85.5), we have
+
+AA, = $ Ti,Aidx! (91.1)
+(the vector A; which appears in the integrand changes as we move along the contour).
+
+For the further transformation of this integral, we must note the following. The values of
+the vector A; at points inside the contour are not unique; they depend on the path along
+which we approach the particular point. However, as we shall see from the result obtained
+below, this non-uniqueness is related to terms of second order. We may therefore, with the
+first-order accuracy which is sufficient for the transformation, regard the components of the
+vector A; at points inside the infinitesimal contour as being uniquely determined by their
+values on the contour itself by the formulas 6A; = "A, dx', i.e., by the derivatives
+
+0A; ,
+aa = IA, (91.2)
+Now applying Stokes’ theorem (6.19) to the integral (91.1) and considering that the area
+enclosed by the contour has the infinitesimal value Af’”, we get:
+AA, = 1 [atin _ eae Af'™
+2 Ox Ox
+1 [Orin oT in , OA; ., |
+=~ |" 4A;—- — A; 4+ Tin => Ti, | Ar”.
+2 ox! ox” km ox! May J
+Substituting the values of the derivatives (91.2), we get finally:
+AA, = 4Rii™ A AS”, (91.3)
+where R’,,,, is a tensor of the fourth rank:
+Rigg = Aim — Tit sr rp, — Dg Te (91.4)
+ox! ox”
+That R',,,, is a tensor is clear from the fact that in (91.3) the left side is a vector—the dif-
+ference AA, between the values of vectors at one and the same point. The tensor R’,,,, is
+called the curvature ténsor or the Riemann tensor.
+
+It is easy to obtain a similar formula for a contravariant vector A‘. To do this we note,
+since under parallel displacement a scalar does not change, that A(A“B,) = 0, where B, is
+any covariant vector. With the help of (91.3), we then have
+
+A(A‘B,) = A‘AB, + BAA‘ = $A*B Rn Af "+ BAAS =
+= BAA‘ + $A'R‘ i Af'”) = 0,
+or, in view of the arbitrariness of the vector B,,
+AA‘ = — 4R*,,,,A‘Af'” (91.5)

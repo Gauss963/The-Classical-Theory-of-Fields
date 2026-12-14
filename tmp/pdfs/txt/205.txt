@@ -1,0 +1,54 @@
+§ 72 THE FIELD OF THE RADIATION AT NEAR DISTANCES 193
+understood that in all these formulas it is not permissible to take 1/Ry out from under the
+differentiation sign, since the ratio of terms containing 1/R§ to terms with 1/Ry is just of the
+same order as 4/Ro.
+
+Finally, we give the formulas for the Fourier components of the field. To determine H,,
+we substitute in (72.3) for H and d their monochromatic components H,,e~'” and d,,e7'.
+respectively. However, we must remember that the quantities on the right sides of cquations
+(72.1) to (72.5) refer to the time r’ = t—(Ro/c). Therefore we must substitute in place of d
+the expression
+
+- holy *o) ; ;
+d.,, e . ¢ = d,, e” fott+ thRo
+Making the substitution and dividing by e7'“", we get
+elkKo cibRo
+H, = —iA curl (a. 5- = ikd,,xV .
+Ry Ro
+or, performing the differentiation,
+ik | ;
+H,, = ikd, xn (= — =} citko, 72.6
+w= thd, xn (F — 7) (72.6)
+where n is a unit vector along Ro.
+In similar fashion, we find from (72.4):
+eikRo eikRo
+E, = kd, >" +(d,, . V)V >”?
+Ry Ro
+and differentiation gives
+Re ik LY), kK? Bik 3\
+E,, =d, (— + —- <5) ei*?¢+n(n-d, (-% —-—5 +5} ei**, 72.7
+(Ren my) OOo (et m7)
+At distances large compared to the wave length (AR, > 1), we can neglect the terms in
+1/R2 and 1/R3 in formulas (72.7) and (72.6), and we arrive at the field in the “wave zone”,
+k2 ; k2 .
+E, = — nx(d, xnje"®9) HH, = — — d, xne*®?,
+Re (d,, xn) o R
+At distances which are small compared to the wave length (ARp <« 1), we neglect the terms in
+1/Ry and 1/R} and set e®o x 1; then
+1
+E, = 53 (3nd,-n)—d,},
+Ro
+which corresponds to the static field of an electric dipole (§ 40); in this approximation, the
+magnetic field vanishes.
+PROBLEMS
+
+1. Calculate the quadrupole and magnetic dipole radiation fields at near distances.
+
+Solution: Assuming, for brevity, that dipole radiation is not present, we have (see the calculation
+carried out in § 71)
+
+1 dV 1 j-%
+=-|/j ,-~-- -V) —&
+A figs r[e ) Boa
+where we have expanded in powers of r = Ro--R. In contrast to what was done in § 71, the factor
+1/Ro cannot here be taken out from under the differentiation sign. We take the differential operator

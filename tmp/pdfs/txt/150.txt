@@ -1,0 +1,55 @@
+138 THE PROPAGATION OF LIGHT § 56
+
+To obtain general quantitative relations, determining image formation with the aid of
+narrow bundles, passing through an axially-symmetric optical system, we use the general
+equations (55.6) after determining first of all the form of the function y in the case under
+consideration.
+
+Since the bundles of rays are narrow and move in the neighborhood of the optical axis,
+the vectors n, n’ for each bundle are directed almost along this axis. If we choose the optical
+axis as the X axis, then the components n,, n,, n,, n; will be small compared with unity. As
+for the components n,, n,; n, © 1 and nj, can be approximately equal to either +1 or —1.
+In the first case the rays continue to travel almost in their original direction, emerging into
+the space on the other side of the optical system, which in this case is called a Jens. In the
+second the rays change their direction to almost the reverse; such an optical system is called
+a mirror.
+
+Making use of the smallness of n,, n,, n,, nj, we expand the angular eikonal x (n,, n,, n,,
+nz) in series and stop at the first terms. Because of the axial symmetry of the whole system,
+7 must be invariant with respect to rotations of the coordinate system around the optical
+axis. From this it is clear that in the expansion of y there can be no terms of first order,
+proportional to the first powers of the y- and z-components of the vectors mn and n’; such
+terms would not have the required invariance. The terms of second order which have the
+required property are the squares n? and n” and the scalar product n-n’. Thus, to terms of
+second order, the angular eikonal of an axially-symmetric optical system has the form
+
+7 = const + 5 (n2+n2)+f(n,ny+n,ni)+ i (nj? +37), (56.1)
+where f, g, A are constants.
+
+For definiteness, we now consider a lens, so that we set ni, x 1; for a mirror, as we shall
+show later, all the formulas have a similar appearance. Now substituting the expression
+(56.1) in the general equations (55.6), we obtain:
+
+n(x—g)—fny = y, fnytny(x'+h)=y',
+, oo , (56.2)
+n(x—g)—fn,=2z, 9 fn, tni(x'+h)=2'.
+
+We consider a homocentric bundle emanating from the point x, y, z; let the point x’, y’ z’ be
+the point in which all the rays of the bundle intersect after passing through the lens. If the first
+and second pairs of equations (56.2) were independent, then these four equations, for given
+x, ¥, Zz, x’, 3", =’, would determine one definite set of values n,, n,, n,, nz, that is, there would
+be just one ray starting from the point x, », z, which would pass through the point x’, y’, =’.
+In order that all rays starting from x, 3, z shall pass through x’, y’, 2’, it is consequently
+necessary that the equations (56.2) not be independent, that is, one pair of these equations
+must be a consequence of the other. The necessary condition for this dependence is that the
+coefficients in the one pair of equations be proportional to the coefficients of the other pair.
+Thus we must have
+
+x79 - tne, (56.3)
+f x +h yy 2’
+In particular.
+(x—g)(x' +h) = —f?. (56.4)
+
+The equations we have obtained give the required connection between the coordinates of
+
+the image and object for image formation using narrow bundles.

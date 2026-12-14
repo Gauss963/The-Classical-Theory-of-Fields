@@ -1,0 +1,53 @@
+76 THE ELECTROMAGNETIC FIELD EQUATIONS § 31
+Using the well-known formula of vector analysis,
+div (ax b) = b- curl a—a-curl b,
+we rewrite this relation in the form
+10 4n
+— ~ (E?+H?’) = —- —j-E-div(ExH
+xe ar +H"*) rs) iv (Ex H)
+or
+@ /E?+H?
+— | ———- } = -j-E-divS. 31.1
+at ( 8x ) pea (31.1)
+The vector
+c
+S=—E 2
+ro xH (31.2)
+is called the Poynting vector.
+We integrate (31.1) over a volume and apply Gauss’ theorem to the second term on the
+right. Then we obtain
+0 [ E?+H?
+5 | pay = - [inayat (31.3)
+ot 8x
+If the integral extends over all space, then the surface integral vanishes (the field is zero
+at infinity). Furthermore, we can express the integral [j-EdV as a sum = ev-E over all
+the charges, and substitute from (17.7):
+d
+‘E=— 6,3.
+ev dt kin
+Then (31.3) becomes
+d { ( E?+H?
+= ——- dV Exinp = 0. 31.4
+atl an 4 +2 vn} G1.4)
+Thus for the closed system consisting of the electromagnetic field and particles present in
+it, the quantity in brackets in this equation is conserved. The second term in this expression
+is the kinetic energy (including the rest energy of all the particles; see the footnote on p. 48),
+the first term is consequently the energy of the field itself. We can therefore call the quantity
+E?+H?
+weet (31.5)
+8x
+the energy density of the electromagnetic field; it is the energy per unit volume of the field.
+If we integrate over any finite volume, then the surface integral in (31.3) generally does
+not vanish, so that we can write the equation in the form
+é E? +H?
+= ——- dV+>&,; = - pS-at, 31.6
+ot {f 8x Le +} (31.6)
+where now the second term in the brackets is summed only over the particles present in the
+volume under consideration. On the left stands the change in the total energy of field and
+particles per unit time. Therefore the integral § S- df must be interpreted as the flux of
+field energy across the surface bounding the given volume, so that the Poynting vector S is
+this flux density—the amount of field energy passing through unit area of the surface in
+unit time.t
+t We assume that at the given moment there are no charges on the surface itself. If this were not the case,
+then on the right we would have to include the energy flux transported by particles passing through the
+surface.

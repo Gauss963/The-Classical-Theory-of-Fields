@@ -1,0 +1,45 @@
+§ 103 GRAVITATIONAL COLLAPSE OF A DUSTLIKE SPHERE 317
+Equation (103.5) is immediately integrated over the time, giving
+i (103.6)
+e = ——., .
+1+f(R)
+where f(R) is an arbitrary function, subject only to the condition that 1+f>0. Substituting
+this expression in (103.2), we get
+rrtr? —~f =0
+[substitution in (103.3) gives nothing new]. The first integral of this equation is
+. F(R)
+i? = f(R)+—, (103.7)
+where F(R) is another arbitrary function. Thus
+* dr
+t= + |
+~ F
+S+-
+r
+The function r(z, R) obtained from the integration can be written in the parametric form:
+Fi h 1) (R) F’ (sink ) f 0 103.8
+r =—(coshn—1), 1 —t =~; (sinh n—- or f >0, .
+y n 0 fF n-n f ( )
+Fa ) (R) F (n—sin n) for f <0 (103.9)
+r = ——(1-—cosy), t)(R)—t = ——., (n—sin n) for f <0, .
+—2f 4-f)?
+where t9(R) is again an arbitrary function. If f = 0.
+9F\+ Fy
+r=(7 [to(R)—t]* for f= 0. (103.10)
+In all cases, substituting (103.6) in (103.4) and eliminating f by using (103.7), we get the
+following expression for the matter density :+
+F’
+8ake = —. (103.11)
+rr
+Formulas (103.6-11) determine the required general solution. We remark that it depends
+on only two “physically different” arbitrary functions: although three functions, f, F and tT
+appear in it, the coordinate R can still be subjected to an arbitrary transformation R = R(R’).
+This number corresponds exactly to the fact that the most general centrally symmetric
+distribution of matter is given by two functions (the density distribution and the radial
+velocity of the matter), while a free gravitational field with central symmetry does not exist.
+Since the reference frame is comoving with the matter, to each particle of matter there
++ The functions F, f, 7o have only to satisfy conditions assuring the positivity of e+, r and «. In addition
+to the condition 1—/>0 given above, it follows that F>0. We shall also assume that F’>0, r’>0; this
+excludes cases that lead to crossing of spherical layers of matter during their radial motion.
+~ It does not, however, include the special case where r = r(z), and does not depend on R, so that eq.
+(103.5) reduces to an identity; cf. V. A. Ruban, JETP, 56, 1914 (1969); Sovier Phys. JETP, 29, 1027 (1969).
+This case does not, however, correspond to the conditions of the problem of collapse of a finite body.

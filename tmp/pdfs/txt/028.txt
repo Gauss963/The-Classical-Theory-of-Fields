@@ -1,0 +1,60 @@
+16 THE PRINCIPLE OF RELATIVITY § 6
+The components of a second-rank tensor can be written in three forms: covariant, Aj,
+contravariant, A*, and mixed, A‘, (where, in the last case, one should distinguish between
+A‘, and A;*, i.e. one should be careful about which of the two is superscript and which a
+subscript). The connection between the different types of components is determined from
+the general rule: raising or lowering a space index (1, 2, 3) changes the sign of the com-
+
+ponent, while raising or lowering the time index (0) does not. Thus:
+
+Apo =A, = Agy = -A?', Ay = AML,
+
+Ao? = A°®, Ay) = A°!, A°, = —A%!, A,t= All...
+
+Under purely spatial transformations, the nine quantities A’!, A'?,... form a three-
+tensor. The three components 4°’, 4°*, A°? and the three components 4'°, A?°, 43°
+constitute three-dimensional vectors. while the component A°° is a three-dimensional
+scalar.
+
+A tensor A‘ is said to be symmetric if A = A", and antisymmetric if A* = — A™. In an
+antisymmetric tensor, all the diagonal components (i.e. the components A°°, A!!....)
+are zero, since, for example, we must have A°° = — A®°. For a symmetric tensor A‘*, the
+mixed components A', and A,/ obviously coincide; in such cases we shall simply write Ai,
+putting the indices one above the other.
+
+In every tensor equation, the two sides must contain identical and identically placed
+(i.e. above or below) free indices (as distinguished from dummy indices). The free indices in
+tensor equations can be shifted up or down, but this must be done simultaneously in all
+terms in the equation. Equating covariant and contravariant components of different
+tensors is “illegal” ; such an equation, even if it happened by chance to be valid in a particular
+reference system, would be violated on going to another frame.
+
+From the tensor components A™ one can form a scalar by taking the sum
+
+A; => A°o+A',+A7,4+A3,
+(where, of course, A;' = A’;). This sum is called the trace of the tensor. and the operation for
+obtaining it is called contraction.
+
+The formation of the scalar product of two vectors, considered earlier, is a contraction
+operation: it is the formation of the scalar 4‘B; from the tensor .4‘B,. In general, contracting
+on any pair of indices reduces the rank of the tensor by 2. For example, A',,, is a tensor of
+second rank 4', BX is a four-vector, A’*;, is a scalar, etc.
+
+The unit four-tensor 6j, satisfies the condition that for any four-vector Ai,
+
+Oj A = A*. (6.3)
+It is clear that the components of this tensor are
+»_ fil, if i=h
+o = {0 if i#k (6.4)
+Its trace is 6! = 4.
+
+By raising the one index or lowering the other in 6;, we can obtain the contra- or covariant
+tensor g“ or g,,, which is called the metric tensor. The tensors g'* and g, have identical
+components, which can be written as a matrix:
+
+1 0 0 0
+
+im 7 y JO -1 0 0
+(g") = (Gix) = f 0-1 (6.5)
+
+0 0 0 -!I

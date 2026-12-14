@@ -1,0 +1,58 @@
+§ 73 RADIATION FROM A RAPIDLY MOVING CHARGE 197
+«{(0- 2) =}
+nx 4(n—-]xw
+E=-—.—1\_ 7? H=nxE (73.8)
+c?R ( =) , , ,
+1-—
+c
+
+where all the quantities on the right sides of the equations refer to the retarded time
+t'=t—(R/c).
+
+The intensity radiated into the solid angle do is dl = (c/4n)E?R? do. Expanding E?, we get
+
+v2
+1— = ) (nw)?
+e? | aca vew w ( i)
+4nc ven v-n ven
+c(1-—-—- 1--— 1-—-
+c c c
+
+If we want to determine the angular distribution of the total radiation throughout the
+whole motion of the particle, we must integrate the intensity over the time. In doing this, it is
+important to remember that the integrand is a function of t’; therefore we must write
+
+ot .
+a= 5 a’ = (1-7) dt’ (73.10)
+ot c
+[see (63.6)], after which the integration over t’ is immediately done. Thus we have the
+following expression for the total radiation into the solid angle do:
+1-83) wy
+e? 2(n- w)(v- w? -5) nw
+4nc ven ven n-v
+c{l-— 1- -— 1--—
+c c c
+
+As we see from (73.9), in the general case the angular distribution of the radiation is
+quite complicated. In the ultrarelativistic case, (1—(v/c) <1) it has a characteristic
+appearance, which is related to the presence of high powers of the difference 1 —(v-n/c) in
+the denominators of the various terms in this expression. Thus, the intensity is large within
+the narrow range of angles in which the difference 1—(v-n/c) is small. Denoting by 0 the
+small angle between n and v, we have:
+
+v v @ 4 v?
+1-- =1—--+>2 (1-++ 07);
+_ 0088 ot5 >( at )
+this difference is small for
+—
+om /1-%. (73.12)
+c
+Thus an ultrarelativistic particle radiates mainly along the direction of its own motion,
+within the small range (73.12) of angles around the direction of its velocity.
+
+We also point out that, for arbitrary velocity and acceleration of the particle, there are
+always two directions for which the radiated intensity is zero. These are the directions for
+which the vector n—(v/c) is parallel to the vector w, so that the field (73.8) becomes zero.
+(See also problem 2 of this section.)
+
+Finally, we give the simpler formulas to which (73.9) reduces in two special cases.

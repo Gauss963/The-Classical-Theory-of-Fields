@@ -1,0 +1,55 @@
+§ 6 FOUR-DIMENSIONAL VELOCITY 21
+For example, for the integral of an antisymmetric tensor A‘ we have:
+If, 1 aA‘ a Aik oA*
+= | Adfx =< dS; — —dS,— )= | dS; =. 6.17
+| Vik = 5 * ax* * ax! * xk (6.17)
+The integral over a four-dimensional closed curve is transformed into an integral over the
+surface spanning it by the substitution:
+. oO
+dx! + df —. 6.18
+if (6.18)
+Thus for the integral of a vector, we have:
+. 0A; 1 , [OA 0A;
+Avds! = [ ats [ap —+t_—t) 6.19
+$ ‘ sh ox* 2 if ox! = @x* (6.19)
+which is the generalization of Stokes’ theorem.
+PROBLEMS
+
+1. Find the law of transformation of the components of a symmetric four-tensor A‘ under
+Lorentz transformations (6.1).
+
+Solution: Considering the components of the tensor as products of components of two four-
+vectors, we get:
+
+Ao = t A’ 42 V4 + ve Ant Anal ( 4am +2 Pas + yr Ao
+v2 c c? , v2 c c ,
+bm Fs lm
+, , 1 V
+A2? = A’22, A? = A’23, Al? oz ANZ 4 4/02
+v2 c ,
+l=
+Ao. = 1 A 1+ v? - V goo. VM gr
+v2 ce} ic c ,
+1 _ Cz
+Ao? = mete Aoe 4 V gna
+v2 c ,
+~
+and analogous formulas for A°°, 41° and A,
+
+2. The same for the antisymmetric tensor A‘*.
+
+Solution: Since the coordinates x? and x° do not change, the tensor component A?* does not
+change, while the components A'?, A}* and A°, A transform like x! and x°:
+
+Al2z4 V 02 Ae VY gna
+AB = A’23 A}2 = ad A°2 = c
+, ye” Ve
+1 _ C2 1 _ c
+and similarly for 41%, A.
+
+With respect to rotations of the two-dimensional coordinate system in the plane x°x! (which are
+the transformations we are considering) the components 4°! = —4}°, 4°° = 41! =0, form an
+antisymmetric of tensor of rank two, equal to the number of dimensions of the space. Thus (see the
+remark on p. 18) these componenis are not changed by the transformations:
+
+Aol == A,

@@ -1,0 +1,52 @@
+§ 83 CURVILINEAR COORDINATES 233
+The indices of this tensor are lowered by using the formula
+e'”9 Dkr FisGm = —9 eirims
+so that its covariant components are
+—
+Exim = NV — 9 Sint: (83.14)
+In a galilean coordinate system x the integral of a scalar with respect to
+dQ’ = dx"® dx"! dx’? dx is also a scalar, i.e. the element dQ’ behaves like a scalar in
+the integration (§ 6). On transforming to curvilinear coordinates x‘, the element of integra-
+tion dQ’ goes over into
+| rt
+dQ’ aa dQ=y —gdQ.
+Thus, in curvilinear coordinates, when integrating over a four-volume the quantity J —gdQ
+behaves like an invariant.t
+
+All the remarks at the end of § 6 concerning elements of integration over hypersurfaces,
+surfaces and lines remain valid for curvilinear coordinates, with the one difference that the
+definition of dual tensors changes. The element of ‘‘area’’ of the hypersurface spanned by
+three infinitesimal displacements is the contravariant antisymmetric tensor dS‘'; the vector
+dual to it is gotten by multiplying by the tensor V —g €jx1m, SO it is equal to
+
+N= G9 dS; = —4eigim dS! —g. (83.15)
+
+Similarly, if df is the element of (two-dimensional) surface spanned by two infinitesimal
+displacements, the dual tensor is defined as}
+
+V ~9 UE = IAN 9 Cisimlf™. (83.16)
+
+We keep the designations dS; and df,* as before for § ej, dS"" and 4 iim Of” (and
+not their products by V-9); the rules (6.14-19) for transforming the various integrals
+into one another remain the same, since their derivation was formal in character and not
+related to the tensor properties of the different quantities. Of particular importance is the
+rule for transforming the integral over a hypersurface into an integral over a four-volume
+(Gauss’ theorem), which is accomplished by the substitution:
+
+0
+dS; dQ —. (83.17)
+Ox
+
++ If ¢ is a scalar, the quantity V —g ¢, which gives an invariant when integrated over dQ, is called a
+scalar density. Similarly, we speak of vector and tensor densities V —g A', V -g A", ete. These quantities
+give a vector or tensor on multiplication by the four-volume element dQ (the integral J A‘ Vv —g dQ over
+a finite region cannot, generally speaking, be a vector, since the laws of transformation of the vector 4‘ are
+different at different points). ;
+
+t It is understood that the elements dS*" and df‘ are constructed on the infinitesimal displacements
+dx', dx", dx” in the same way as in § 6, no matter what the geometrical significance of the coordinates x".
+Then the formal significance of the elements dS; and df%, is the same as before. In particular, as before
+dSo = dx; dx_ dxy = dV. We keep the earlier definition of dV for the product of differentials of the three
+space coordinates; we must, however, remember that the element of geometrical spatial volume is given in
+curvilinear coordinates not by dV, but by ¥’3dV, where y is the determinant of the spatial metric tensor
+(which will be defined in the next section).

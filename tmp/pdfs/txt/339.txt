@@ -1,0 +1,58 @@
+§ 104 GRAVITATIONAL COLLAPSE OF NONSPHERICAL AND ROTATING BODIES 327
+what we had inside the horizon of the Schwarzschild: field. In the latter case, also, particles
+could not be at rest relative to an external reference system, and we could not have r = const;
+all particles had to move radially toward the center. In the ergosphere of the Kerr field
+it is @ = const that is impossible for particles (the particles must necessarily rotate around
+the axis of symmetry of the field), while r = const is possible for a particle. Furthermore,
+particles (and light rays) can move both with increasing and decreasing r, and can emerge
+from the ergosphere into the external space. Corresponding to this last point, it is possible
+for particles coming from the external region to reach the ergosphere: the time for such
+a particle (or light ray) to reach the surface So, as measured with the clocks 7 of a distant
+observer, is finite for all of So except for :he poles, at which Sp touches S,,,; the time for
+reaching these points, just as for all points of S,,,. is again. of course, infinite.t
+
+Because of the inevitability of rotational motion of particles in the ergosphere, the
+natural form for writing the metric in this region is:
+
+903 g ;
+2?
+ds? = (+00- st) dP? +g, ,dr>-+92,d0? +953 (15432 ar) (104.13)
+933 933
+The coefficient of dr’,
+2 A
+9 Jo3 _
+_- a a a er 2a
+88 933. +a? +r,ra? sin? 0 p?
+is positive everywhere outside of S,,, (and does not vanish on So); the interval ds is timelike
+when r = const, 0 = const, db = —(go3/933)dt. The quantity
+rar
+8, (104.14)
+933 pr(r' +a*)+rgra® sin 0
+plays the role of a ‘generalized angular velocity of rotation of the ergosphere”’ relative to
+the external reference system (where this direction of rotation coincides with the direction
+of rotation of the central body).¢
+
+The energy of a particle, defined as —¢S/0t, the derivative of the action with respect
+to the proper time of the particle, synchronized along the trajectory, is always positive
+(cf. § 88). But, as explained in § 88, during motion of the particle in a field independent
+of time r, the energy &y defined as — 05/01, is conserved; this quantity coincides with the
+covariant component of four-momentum po = mug = ™go,dx' (where m is the mass of the
+particle). The fact that the variable ¢ (the time according to the clocks of the distant observer)
+does not have temporal character inside the ergosphere results in a peculiar situation:
+in this region goo <0, and thus the quantity
+
+0 3 dt dd
+Eo = MGoo" +9034") = | Joo +903 F-
+ds ds
+
++ The time for reaching particular points of So may also turn out to be infinite in particular cases of special
+values of the energy and angular momentum of the particle, chosen so that the radial velocity vanishes at
+the particular point of So.
+
++ We call attention to the fact that intervals of proper time for particles moving along the boundary
+of the ergosphere do not vanish along with goo. In this sense, So is not the surface of “infinite red shift”;
+the frequencies of light signals sent out from it by a moving source (here sources cannot be at rest) and obser-
+ved by a distant observer, do not go to zero. We recall that in the centrally symmetric field there could be
+neither sources at rest nor moving sources on the Schwarzschild sphere (since a null surface cannot contain
+timelike world lines). The “infinite red shift” arose there because, as r—r,, intervals of proper time dt = Goo
+dt (for given df), as measured with clocks at rest relative to the reference frame, went to zero.

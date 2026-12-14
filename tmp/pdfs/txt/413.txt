@@ -1,0 +1,62 @@
+INDEX 401
+Light Optical system 135
+aberration of 13 Oscillator 55
+cone 7
+pressure 113
+Linearly polarized wave 117 Parallel translation 238
+Locally-geodesic system 241, 261 Partially polarized light 120
+Locally-inertial system 245 Pascal’s law 85
+Longitudinal waves 126 Petrov classification 265
+Lorentz condition 110 Phase 115
+Lorentz contraction 11 Plane wave 111, 130
+Lorentz force 48 Poisson equation 89
+Lorentz frictional force 207 \ Polarization
+Lorentz gauge 110 circular 116 ‘
+Lorentz transformation 9, 62 elliptic 116
+L-system 31 tensor 121
+Polar vector 18, 47
+Poynting vector 76
+MacDonald function 184 Principal focus 139
+Macroscopic bodies 85 Principal points 139
+Magnetic bremsstrahlung 200 Principle
+Magnetic dipole radiation 189 of equivalence 226
+Magnetic field intensity 47 of least action 24, 27
+Magnetic lens 141 of relativity 1
+Magnetic moment 104 superposition 68
+Magnification 143 Proper
+Mass current vector 83 acceleration 52
+Mass density 82 length 11
+Mass quadrupole moment tensor 296 time 7
+Maupertuis’ principle 51, 133 volume 11
+Maxwell equations 66, 73, 255 Pseudo-euclidean geometry 4, 10
+Maxwell stress tensor 82, 113 Pseudoscalar 17, 68
+Metric Pseudotensor 17
+Kerr 323
+space-time 228
+tensor 16, 231 Quadrupole moment 99
+Mirror 138 Quadrupole potential 98
+Mixed tensor 231 Quadrupole radiation 189
+Moment-of-inertia tensor 296 Quantum mechanics 91
+Momentum 25 Quasicontinuous spectrum 203
+density 79
+four-vector of 27
+space 29 Radiation
+Monochromatic wave 115 damping 207, 210 :
+Multiple moment 98 of gravitational waves 352
+Radius of electron 91
+Rays 130
+. Real image 137
+Natural light | 123 Recession of nebulae 369
+Near zone 191 Red shift 250, 369
+Newtonian mechanics 2 Ref te 1
+Newton’s law 295 elerence system
+: : Renormalization 91, 211, 341
+Nicol prism 121 Resolvi 145
+Null vector 15 esolving Power
+Rest energy 26
+Rest frame 34
+Retarded potentials 159
+Observed matter 371 Ricci tensor 263
+Open model 366 Riemann tensor 260
+Optic axis 137 Rotation 254
+Optical path length 135 Rutherford formula 96

@@ -1,0 +1,56 @@
+240 PARTICLE IN A GRAVITATIONAL FIFLD § 85
+while the covariant derivatives themselves are:
+. 6Ai
+A’, = >i +Ti,A*% (85.9)
+0A;
+Ain =a —THAg (85.10)
+Cx
+In galilean coordinates, Fi, = 0, and covariant differentiation reduces to ordinary cifferen-
+tiation.
+
+It is also easy to calculate the covariant dcrivative of a tensor. To do this we must deter-
+mine the change in the tensor under an infinitesimal parallel displacement. For example, let
+us consider any contravariant tensor, expressible as a product of two contravariant vectors
+A‘B*. Under parallel displacement.
+
+6(A'B*) = A‘ B+ BYSA' = — A'T*, Bldx™ — BIT! Aldx™.
+By virtue of the linearity of this transformation we must also have, for an arbitrary tensor
+Ak,
+bA* = —(A™TE, + A™Ti)) dx! (85.11)
+Substituting this in
+DA* = dA*—6A* = A*., dx',
+we get the covariant derivative of the tensor 4‘* in the form
+. oA® .
+A® = -— + Ti A™+ DSA im (85.12)
+éx'
+
+In completely similar fashion we obtain the covariant derivative of the mixed tensor Aj
+
+and the covariant tensor A;, in the form
+; _ GA;
+Ai.) = a -TRA+T A," (85.13)
+0A;
+Aint =p — TM Am — TA im: (85.14)
+Gx
+
+One can similarly determine the covariant derivative of a tensor of arbitrary rank. In
+doing this one finds the following rule of covariant differentiation. To obtain the covariant
+derivative of the tensor A::: with respect to x', we add to the ordinary derivative 04°: :/¢x!
+for each covariant index i(A:;:) a term —T'i,A °;°, and for each contravariant index i(A‘‘:)
+aterm +Ti,A-*:.
+
+One can easily verify that the covariant derivative of a product is found by the same rule as
+for ordinary differentiation of products. In doing this we must consider the covariant
+derivative of a scalar @ as an ordinary derivative, that is, as the covariant vector $, = C@/dx*,
+in accordance with the fact that for a scalar 6¢ = 0, and therefore Dé = dd. For example,
+the covariant derivative of the product A; B, is
+
+(A; By), = Aig By + Aj Bas.
+
+If in a covariant derivative we raise the index signifying the differentiation, we obtain the
+so-called contravariant derivative. Thus,
+
+Aj* = 9 Aint, Aik = g Ai.
+
+We now derive formulas for the transformation of the Christoffel symbols from one
+coordinate system to another.

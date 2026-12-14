@@ -1,0 +1,15 @@
+% Shared palette and line weights for the numbered illustrations.
+\usetikzlibrary{intersections,decorations.markings,arrows.meta,calc,patterns,angles,quotes}
+\tikzset{
+ mechanics/.style={>=Stealth,semithick,font=\small,line cap=round,line join=round},
+ axisline/.style={->,Guide,thin},
+ track/.style={BodyBlue,thick},
+ vec/.style={->,ForceRed,thick},
+ alt/.style={->,FieldTeal,thick},
+ guide/.style={Guide,densely dashed,thin},
+ dim/.style={Stealth-Stealth,Guide,thin},
+ pt/.style={circle,fill=BodyBlue,inner sep=1.7pt},
+ ang/.style={AngleInk,thin,->},
+ motion/.style={postaction={decorate},decoration={markings,mark=at position #1 with {\arrow{Stealth}}}},
+ motion/.default=.55
+}

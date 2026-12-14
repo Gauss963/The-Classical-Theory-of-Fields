@@ -1,0 +1,53 @@
+268 THE GRAVITATIONAL FIELD EQUATIONS § 93
+§ 93. The action function for the gravitational field
+
+To arrive at the equations determining the gravitational ficld, it is neccessary first to
+determine the action S, for this field. The required equations can then be obtained by varying
+the sum of the actions of field plus material particles.
+
+Just as for the electromagnetic field, the action S, must be expressed in terms of a scalar
+integral fav-g dQ, taken over all space and over the time coordinate x° between two
+given values. To determine this scalar we shall start from the fact that the equations of the
+gravitational field must contain derivatives of the “potentials” no higher than the second
+(just as is the case for the electromagnetic field). Since the field equations are obtained by
+varying the action, it is necessary that the integrand G contain derivatives of g;, no higher
+than first order; thus G must contain only the tensor g;, and the quantities Ti).
+
+However, it is impossible to construct an invariant from the quantities g,, and Tj, alone.
+This is immediately clear from the fact that by a suitable choice of coordinate system we can
+always make all the quantities Ti, zero at a given point. There is, however, the scalar R
+(the curvature of the four-space), which though it contains in addition to the g, and its
+first derivatives also the second derivatives of g;,, is linear in the second derivatives. Because
+of this linearity, the invariant integral | RJ! =g dQ can be transformed by means of Gauss’
+theorem to the integral of an expression not containing the second derivatives. Namely,
+fRV-9 dQ can be presented in the form
+
+a a
+[ RV=a dQ= | Gy dQ+ [Rao
+where G contains only the tensor g;, and its first derivatives, and the integrand of the second
+integral has the form of a divergence of a certain quantity w‘ (the detailed calculation is
+given at the end of this section). According to Gauss’ theorem, this second integral can be
+transformed into an integral over a hypersurface surrounding the four-volume over which
+the integration is carried out in the other two integrals. When we vary the action, the
+variation of the second term on the right vanishes, since in the principle of least action, the
+variations of the field at the limits of the region of integration are zero. Consequently, we
+may write
+5 f RV=g dQ =6 | Gyi=g dQ.
+
+The left side is a scalar; therefore the expression on the right is also a scalar (the quantity G
+itself is, of course, not a scalar).
+
+The quantity G satisfies the condition imposed above, since it contains only the g,, and
+its derivatives. Thus we may write
+
+3 — ec. J-9
+88, = ~ 5558 | GV—9dn= - 778 | R —g dQ, (93.1)
+where k is a new universal constant. Just as was done for the action of the clectromagnetic
+field in § 27, we can see that the constant A must be positive (see the end of this section).
+
+The constant k is called the gravitational constant. The dimensions of k follow from (93.1).
+The action has dimensions gm-cm?-sec”!; all the coordinates have the dimensions cm,
+the g,, are dimensionless, and so R has dimensions cm~?. As a result, we find that k has
+the dimensions cm?-gm7!-sec~?. Its numerical value is
+
+k = 6.67 x 107® cm?-gm7 !-sec™*. (93.2)

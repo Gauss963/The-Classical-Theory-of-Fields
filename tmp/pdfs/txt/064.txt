@@ -1,0 +1,45 @@
+52 CHARGES IN ELECTROMAGNETIC FIELDS $ 20
+§ 20. Motion in a constant uniform electric field
+Let us consider the motion of a charge e in a uniform constant electric field E. We take
+the direction of the field as the X axis. The motion will obviously proceed in a plane, which
+we choose as the XY plane. Then the equations of motion (17.5) become
+Px = eE, Py = 0
+(where the dot denotes differentiation with respect to f), so that
+px = eEt, Py = Po- (20.1)
+The time reference point has been chosen at the moment when p, = 0; po is the momentum
+of the particle at that moment.
+The kinetic energy of the particle (the energy omitting the potential energy in the field) is
+rin = eV mc? +p’. Substituting (20.1), we find in our case
+Ein = Vm2c* +02 p2 +(ceEt)? = 62 + (ceEt)*, (20.2)
+where @, is the energy at t = 0.
+According to (9.8) the velocity of the particle is v = pc/@,;,. For the velocity v, = x
+we have therefore
+dx p,c? ceEt
+dt &yin 82 +(ceEt)?
+Integrating, we find
+x = — J6?4(ceEN)?. (20.3)
+eE
+The constant of integration we set equal to zero.t
+For determining y, we have
+dy _ Pot? __Pot?
+dt 6yin V2 4(ceEt)?
+from which
+Poc . ,_, (ceEt
+= —— sinh —_}. 20.4
+Yor ( So (20.4)
+We obtain the equation of the trajectory by expressing ¢ in terms of y from (20.4) and sub-
+stituting in (20.3). This gives:
+6 eE
+x = —2 cosh —2. (20.5)
+eE Poe
+Thus in a uniform electric field a charge moves along a catenary curve.
+If the velocity of the particle is v <c, then we can set po = mvp, &y = mc’, and expand
+(20.5) in series in powers of 1/c. Then we get, to within terms of higher order,
+cE y +const
+x= ;
+2mv2 y
+that is, the charge moves along a parabola, a result well known from classical mechanics.
++ This result (for po = 0) coincides with the solution of the problem of relativistic motion with constant
+“‘proper acceleration” wo = eE/m (see the problem in § 7). For the present case, the constancy of the accelera-
+tion is related to the fact that the electric field does not change for Lorentz transformations having velocities
+V along the direction of the field (see § 24).

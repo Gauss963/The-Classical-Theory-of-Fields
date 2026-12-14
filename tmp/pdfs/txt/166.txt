@@ -1,0 +1,43 @@
+154 THE PROPAGATION OF LIGHT § 61
+
+We now consider positive values of w, that is, the region above the X Y plane. We write
+
+2 +o -w a
+[emtdn= fet dn— f eM dy=a+i Ji- [eran
+—w —-o ~~ oO w
+For sufficiently large w, we can use an asymptotic representation for the integral standing
+on the right side of the equation, and we have
+in? . n 1 ww?
+e" dn = (1 +i) Jt+ --e™. (60.8)
+2 2iw
+Substituting this expression in (60.5). we obtain
+T
+7 sin (v2 4)
+Il=I, 1+ [pa . (60.9)
+Tt w
+Thus in the illuminated region, far from the edge of the shadow, the intensity has an infinite
+sequence of maxima and minima. so that the ratio //Jy oscillates on both sides of unity.
+With increasing w, the amplitude of these oscillations decreases inversely with the distance
+from the edge of the geometric shadow, and the positions of the maxima and minima steadily
+approach one another.
+
+For small w. the function /(1) has qualitatively this same character (Fig. 12). In the region
+of the geometric shadow, the intensity decreases monotonically as we move away from the
+boundary of the shadow. (On the boundary itself, //J) = }.) For positive w, the intensity has
+alternating maxima and minima. At the first (largest) maximum, J/J) = 1.37.
+
+§ 61. Fraunhofer diffraction
+
+Of special interest for physical applications are those diffraction phenomena which occur
+when a plane parallel bundle of rays is incident on a screen. As a result of the diffraction,
+the beam ceases to be parallel. and there is light propagation along directions other than the
+initial one. Let us consider the problem of determining the distribution over direction of the
+intensity of the diffracted light at large distances beyond the screen (this formulation of the
+problem corresponds to Fraunhofer diffraction). Here we shall again restrict ourselves to the
+case of small deviations from geometrical optics, i.e. we shall assume that the angles of
+deviation of the rays from the initial direction (the diffraction angles) arc small.
+
+d
+1,
+shadow region
+Fic. 12.

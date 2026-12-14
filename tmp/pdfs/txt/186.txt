@@ -1,0 +1,44 @@
+174 RADIATION OF ELECTROMAGNETIC WAVES § 67
+the period T of the motion (see § 49). For the Fourier component of the magnetic field with
+frequency w = no) = n(2n/T), we have
+1
+2mine*Ro ,
+H, = e s=3—— | ellnoot"k 0p x w(t) dt
+n C2 T?Ro | ( )
+0
+2ninei*®o ¢
+=e = - elie Fn x dry. 66.14
+e?T*Ro $ ° (66.14)
+In the second integral, the integration goes over the closed orbit of the particle.
+PROBLEM
+Find the four-dimensional expression for the spectral resolution of the four-momentum radiated
+by a charge moving along a given trajectory.
+Solution: Substituting (66.8) in (66.9), and using the fact that, because of the condition (62.1),
+ko., =k-A,,, we find:
+c do
+dé, = (k?|A,,|? —|k -A,|?) R2 do on
+__ ck? 2 12) p27, 42 ck? t. p27, 42
+= 57 (Aul? —|4!?) Rado = — 5 Awdis Redo 5.
+Representing the four-potential A,,, in a form analogous to (66.12), we get:
+ke? ;
+dbnw = — ae tt z'* do dk,
+where z' denotes the four-vector
+z= | exp (—ik, x!) dx!
+and the integration is performed along the world line of the trajectory of the particle. Finally,
+changing to four-dimensional notation [including the four-dimensional ‘“‘volume element’’ in
+k-space, as in (10.1a)], we find for the radiated four-momentum:
+2h
+dP! = * tt kmk™) dk,
+§ 67. Dipole radiation
+The time r-(n/c) in the integrands of the expressions (66.1) and (66.2) for the retarded
+potentials can be neglected in cases where the distribution of charges changes little during
+this time. It is easy to find the conditions for satisfying this requirement. Let T denote the
+order of magnitude of the time during which the distribution of the charges in the system
+changes significantly. The radiation of the system will obviously contain periods of order
+T (i.e. frequencies of order 1/7). We further denote by a the order of magnitude of the
+dimensions of the system. Then the time r - (n/c) ~ a/c. In order that the distribution of the
+charges in the system shall not undergo a significant change during this time, it is necessary
+that a/c < T. But cT is just the wavelength 7 of the radiation. Thus the condition a < cT
+can be written in the form
+aA, (67.1)
+that is, the dimensions of the system must be small compared with the radiated wavelength.

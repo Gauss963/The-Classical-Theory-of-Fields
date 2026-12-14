@@ -1,0 +1,59 @@
+§ 51 THE FOURIER RESOLUTION OF THE ELECTROSTATIC FIELD 125
+for the first by n2* and for the second by !, taking the difference of the results and using the
+hermiticity of p,,, we get:
+(A, — Ag) On@* = 0.
+It then follows that n™ -n‘* = 0, i.e. the unit vectors n and n‘” are mutually orthogonal.
+The expansion of the wave is provided by the formula
+pap = Ay nOnD* + Ag n@n?*,
+
+One can always choose the complex amplitude so that, of the two mutually perpendicular com-
+ponents, one is real and the other imaginary (compare § 48). Setting
+
+n?P=b,, nD =ibz
+(where now b, and b, are understood to be normalized by the condition b?+-62= 1), we get from
+the equation n\ - n'* = 0:
+
+n°?) = ibe, nD = by.
+We then see that the ellipses of the two elliptically polarized vibrations are similar (have equal axis
+ratio), and one of them is turned through 90° relative to the other.
+
+3. Find the law of transformation of the Stokes parameters for a rotation of the y, z axes through
+an angle ¢.
+
+Solution: The law is determined by the connection of the Stokes parameters to the components of
+the two-dimensional tensor in the yz plane, and is given by the formulas
+
+€, =¢1 cos 2¢—€3sin2¢, € = ¢,sin2¢+é3cos2¢, &)= 2.
+§ 51. The Fourier resolution of the electrostatic field
+
+The field produced by charges can also be formally expanded in plane waves (in a Fourier
+integral). This expansion, however, is essentially different from the expansion of electro-
+magnetic waves in vacuum, for the field produced by charges does not satisfy the homo-
+geneous wave equation, and therefore each term of this expansion does not satisfy the
+equation. From this it follows that for the plane waves into which the field of charges can be
+expanded, the relation k? = w*/c?, which holds for plane monochromatic electromagnetic
+waves, is not fulfilled.
+
+In particular, if we formally represent the electrostatic field as a superposition of plane
+waves, then the “‘frequency”’ of these waves is clearly zero, since the field under consideration
+does not depend on the time. The wave vectors themselves arc, of course, different from zero.
+
+We consider the field produced by a point charge e, located at the origin of coordinates.
+The potential @ of this field is determined by the equation (see § 36)
+
+Ad = —4ned(r). (51.1)
+
+We expand ¢ in a Fourier integral, i.e., we represent it in the form
+
++o 3
+, d°k
+= ekg, —— 51.2
+(i) | oy (22) ( )
+=o
+where d*k denotes dk, dk,dk,. In this formula ¢, = J O(r)e"* "dV. Applying the Laplace
+operator to both sides of (51.2), we obtain
++0 3
+. d°*k
+Agd=- keik ——,
+on | Rao
+- 0

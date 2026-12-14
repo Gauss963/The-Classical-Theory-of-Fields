@@ -1,0 +1,53 @@
+§ 102 GRAVITATIONAL COLLAPSE OF A SPHERICAL BODY 311
+light cone, it follows that in the region r < r, no particles can be at rest. Here all interactions
+and signals propagate in the direction toward the center, reaching it after a finite interval
+of time t.
+
+Similarly, choosing the lower signs in (102.1) we would obtain an “expanding” reference
+system with a metric differing from (102.3) by a change of the sign of t. It corresponds to a
+space-time in which (in the region r < r,) again rest is impossible, but all signals propagate
+outward from the center.
+
+The results described here can be applied to the problem of the behavior of massive
+bodies in the general theory of relativity.
+
+The investigation of the relativistic conditions for equilibrium of a spherical body shows
+that for a body of sufficiently large mass, states of static equilibrium cannot exist.f It is
+clear that such a body must contract without limit (i.e. it must undergo “gravitational
+collapse’’).+
+
+In a reference system not attached to the body and galilean at infinity [metric (100.14)],
+the radius of the central body cannot be less than r,. This means that according to the clocks
+t of a distant observer the radius of the contracting body only approaches the gravitational
+radius asymptotically as t > oo. It is easy to find the limiting form of this dependence.
+
+A particle on the surface of the contracting body is at all times in the field of attraction of
+a constant mass m, the total mass of the body. As r— r, the gravitational force becomes very
+large; but the density of the body (and with it, the pressure) remains finite. Neglecting the
+pressure forces for this reason, we reduce the determination of the time dependence r = r(t)
+of the radius of the body to a consideration of the free fall of a test particle in the field of
+the mass m.
+
+The function r(t) for fall in a Schwarzschild field is given by the integral (101.4), where
+for purely radial motion M = 0. Thus, if the fall starts at a “‘distance” ro from the center
+with zero velocity at some time fo, the energy of the particle is 69 = me? 4/1 —r,/ro, and
+for the time ¢ for it to reach the “distance” r we have:
+
+¢—" 102.5
+(tty) = 1-Z[ ils [it un)
+This integral diverges like r, In(r—r,) for r+r,. Thus we find the asymptotic formula for
+the approach of r to r,:
+r—r, = const e7 (/"s), (102.6)
+Thus the final stage of approach of the collapsing body to the gravitational radius occurs
+according to an exponential law with a very small characteristic time ~r,/c.
+
+Although the rate of contraction as observed from outside goes to zero asymptotically,
+the velocity v of fall of the particles, as measured in their proper time, increases and appro-
+aches the velocity of light. In fact, according to the definition (88.10):
+
+Joo \ at
+
+t See Statistical Physics, § 111.
+
+( + The essential properties of this phenomenon were first explained by J. R. Oppenheimer and H. Snyder
+1939).

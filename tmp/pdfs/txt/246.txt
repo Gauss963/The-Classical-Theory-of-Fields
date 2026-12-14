@@ -1,0 +1,54 @@
+234 PARTICLE IN A GRAVITATIONAL FIELD § 84
+§ 84. Distances and time intervals
+
+We have already said that in the general theory of relativity the choice of a coordinate
+system is not limited in any way; the triplet of space coordinates x', x”, x°, can be any
+quantities defining the position of bodies in space, and the time coordinate x° can be
+defined by an arbitrarily running clock. The question arises of how, in terms of the values
+of the quantities x', x”, x3, x°, we can determine actual distances and time intervals.
+
+First we find the relation of the proper time, which from now on we shall denote by t.
+to the coordinate x°. To do this we consider two infinitesimally separated events. occurring
+at one and the same point in space. Then the interval ds between the two events is, as we
+know, just cdt. where dt is the (proper) time interval between the two events. Setting
+dx! = dx? = dx? = 0 in the general expression ds? = g, dx‘ dx*, we consequently find
+
+ds? = c7 dt? = goo(dx°)’,
+from which
+dt = ; Vgoodx®, (84.1)
+or else, for the time between any two events occurring at the same point in space,
+t= : | Vg oodx°. (84.2)
+
+This relation determines the actual time interval (or as it is also called, the proper time
+for the given point in space) for a change of the coordinate x°. We note in passing that the
+quantity goo, as we see from these formulas, is positive:
+
+Joo > 0. (84.3)
+
+It is necessary to emphasize the difference between the meaning of (84.3) and the meaning
+of the signature [the signs of three principal values of the tensor g, (§ 82)]. A tensor gi
+which does not satisfy the second of these conditions cannot correspond to any real gravita-
+tional field, i.e. cannot be the metric of a real space-time. Nonfulfilment of the condition
+(84.3) would mean only that the corresponding system of reference cannot be realized with
+real bodies; if the condition on the principal values is fulfilled, then a suitable transforma-
+tion of the coordinates can make goo positive (an-example of such a system is given by the
+rotating system of coordinates, see § 89).
+
+We now determine the element d/ of spatial distance. In the special theory of relativity
+we can define d/ as the interval between two infinitesimally separated events occurring at
+one and the same time. In the general theory of relativity, it is usually impossible to do this,
+i.e. it is impossible to determine d/ by simply setting dx° = 0 in ds. This is related to the fact
+that in a gravitational field the proper time at different points in space has a different
+dependence on the coordinate x°.
+
+To find d/, we now proceed as follows.
+
+Suppose a light signal is directed from some point B in space (with coordinates x7 + dx’)
+to a point A infinitely near to it (and having coordinates x*) and then back over the same
+path. Obviously, the time (as observed from the one point B) required for this, when
+
+multiplied by c, is twice the distance between the two points.
+
+Let us write the interval, separating the space and time coordinates:
+
+ds? = gyydx7 dx" + 2gyzdx° dx? + guo (dx°)? (84.4)

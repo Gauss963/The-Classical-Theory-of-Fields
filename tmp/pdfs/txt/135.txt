@@ -1,0 +1,57 @@
+§ 50 PARTIALLY POLARIZED LIGHT 123
+
+Suppose that A = 0, so that p,, = S,,. Each of the two terms in (50.10) has the form of
+a product of two components of a constant vector (JA, or V2,n). In other words,
+each of the terms corresponds to linearly polarized light. Furthermore, we see that there
+is no term in (50.10) containing products of components of the two waves. This means that
+the two parts can be regarded as physically independent of one another, or, as one says, they
+are incoherent. In fact, if two waves are independent, the average value of the product
+EME?) is equal to the product of the averages of each of the factors, and since each of them
+is zero,
+
+Thus we arrive at the result that in this case (A = 0) the partially polarized light can be
+represented as a superposition of two incoherent waves (with intensities proportional to
+A, and 2,), linearly polarized along mutually perpendicular directions. (In the general case
+of a complex tensor p,, One can show that the light can be represented as a superposition of
+two incoherent elliptically polarized waves, whose polarization ellipses are similar and
+mutually perpendicular (see problem 2).)
+
+Let @ be the angle between the axis | (the y axis) and the unit vector n"); then
+
+n”) = (cos g, sing), _n'?? = (—sin ¢, cos ¢).
+
+Introducing the quantity /=/,—A, (assume 4, > ,), we write the components of the
+tensor (50.10) in the following form:
+
+Sa=5( Ton an Isin 2¢ ) (50.11)
+
+2\ Isin2@ 1-1 cos 2¢
+
+Thus, for an arbitrary choice of the axes » and z, the polarization properties of the wave can
+be characterized by the following three real parameters: A—the degree of circular polariza-
+tion, /—the degree of maximum linear polarization, and ¢—the angle between the direction
+n“) of maximum polarization and the y axis.
+
+In place of these parameters one can choose another set of three parameters:
+
+&, =I sin 2¢, €,=A, &€, =! cos 2¢ (50.12)
+(the Stokes parameters). The polarization tensor is expressed in terms of them as
+bus = 5( I+6s o1 ?). (50.13)
+Gitig, 1-5
+All three parameters run through values from —1 to +1. The parameter €, characterizes
+the linear polarization along the y and z axes: the value €, = 1 corresponds to complete
+linear polarization along the y axis, and €, = —1 to complete polarization along the z axis.
+The parameter €, characterizes the linear polarization along directions making an angle of
+45° with the y axis: the value ¢,= 1 means complete polarization at an angle ¢ = 7/4,
+while €, = —1 means complete polarization at @¢ = —7/4.}
+
+t The determinant [Sa] = 4,42; suppose that 4, > 2; then the degree of polarization, as defined in
+(50.8), is P = 1-—2A9. In the present case (A = 0) one frequently characterizes the degree of polarization by
+using the depolarization coefficient, defined as the ratio A2/A,.
+
+t For a completely elliptically polarized wave with axes of the ellipse b, and bz (see § 48), the Stokes
+parameters are:
+
+a1 =0, €2 = £2b, bo, &3 = b?—53.
+Here the y axis is along b,, while the two signs in € correspond to directions of bz along and opposite to the
+direction of the z axis.

@@ -1,0 +1,59 @@
+264 THE GRAVITATIONAL FIELD EQUATIONS § 92
+the curvature tensor coincide or differ in sign. Thus in this case there is only one independent
+component, for example P, 2,2. It is easily found that the scalar curvature is
+
+p= ists 7= |yaol = 911 %22—-(112)?- (92.11)
+
+The quantity P/2 coincides with the Gaussian curvature K of the surface:
+
+PoKet (92.12)
+2 0102
+where the g,, @2 are the principal radii of curvature of the surface at the particular point
+(remember that 9, and g, are assumed to have the same sign if the corresponding centers
+of curvature are on one side of the surface, and opposite signs if the centers of curvature
+lie on opposite sides of the surface; in the first case K > 0, while in the second K < 0.
+
+Next we consider the curvature tensor in three-dimensional space; we denote it by P,»,,5
+and the metric tensor by y,,, where the indices «, # run through values 1, 2, 3. The index
+pairs «8 and yé run through three essentially different sets of values: 23, 31, and 12 (per-
+mutation of indices in a pair merely changes the sign of the tensor component). Since the
+tensor P,,,3 is symmetric under interchange of these pairs, there are all together 3-2/2
+independent components with different pairs of indices, and three components with
+identical pairs. The identity (92.4) adds no new restrictions. Thus, in three-dimensional
+space the curvature tensor has six independent components. The symmetric tensor Py,
+has the same number. Thus, from the linear relations P,, = g”* P,.sg all the components
+of the tensor P,,,5 can be expressed in terms of P,, and the metric tensor ya, (see problem
+1). If we choose a system of coordinates that is cartesian at the particular point, then by a
+suitable rotation we can bring the tensor P,, to principal axes.} Thus the curvature tensor
+of a threc-dimensional space at a given point is determined by three quantities.§
+
+Finally we go to four-dimensional space. The pairs of indices ik and /m in this case run
+through six different sets of values: 01, 02, 03. 23, 31, 12. Thus there are six components
+Of Rikim With identical, and 6-5/2 with different, pairs of indices. The latter, however, are
+still not independent of one another; the three components for which all four indices are
+different are related, because of (92.4), by the identity:
+
+Ro123+ Ro312 + Ro231 = O- (92.13)
+Thus, in four-space the curvature tensor has a total of twenty independent components.
+
++ Formula (92.12) is easy to get by writing the equation of the surface in the vicinity of the given point
+(x = y =0) in the form z = (x?/29,) + (y?/2¢,).
+
+Then the square of the line element on it is
+
+2 12 .
+dl? = (1 + =) dx? |. (1 5) dy? +2 At ae dy.
+Calculation of Pj2:2 at the point x = y = 0 using formula (92.1) (in which only terms with second derivatives
+of the yas are needed) leads to (92.12).
+
+t For the actual determination of the principal values of the tensor P., there is no need to transform to a
+coordinate system that is cartesian at the given point. These values can be found by determining the roots 4
+of the equation |Pas— Ayas| = 0.
+
+§ Knowledge of the tensor Pass enables us to determine the Gaussian curvature K of an arbitrary surface
+in the space. Here we note only that if the x1, x?, x° are an orthogonal coordinate system, then
+
+Priore
+K= 711 ¥22— (712)?
+is the Gaussian curvature for the ‘plane’ perpendicular (at the given point) to the 1° axis; by a “plane”
+we mean a surface formed by geodesic lines.

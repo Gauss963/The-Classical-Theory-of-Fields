@@ -1,0 +1,42 @@
+354 GRAVITATIONAL WAVES § 110
+where Rp is the distance from the origin, chosen anywhere in the interior of the system.
+From now on we shall, for brevity, omit the index t—(Rp/c) in the integrand.
+For the evaluation of these integrals we use equation (110.2). Dropping the index on the
+tk and separating space and time components, we write (110.2) in the form
+Otay OT. OT OT oo
+~7 -— =0, —-—~ > =0.
+ax’ @x° ax’ ax (110.5)
+Multiplying the first equation by x*, we integrate over all space,
+a Otay pf A(T x*)
+sop | twxt dv = [ Sz av = [Ca av— [rar
+Since at infinity t,, = 0, the first integral on the right, after transformation by Gauss’
+theorem, vanishes. Taking half the sum of the remaining equation and the same equation
+with transposed indices, we find
+14 F «
+Tap AV = ~ 5 9x0 (Tz9 X +Tg9x") dV.
+Next, we multiply the second equation of (110.5) by xx’, and again integrate over all
+space. An analogous transformation leads to
+0
+3,0 | Too x*x? dV = — | (ea03? +5502") dV.
+Comparing the two results, we find
+1 a? af
+tp dV = 553 Too X X dV. (110.6)
+Thus the integrals of all the t,, appear as expressions in terms of integrals containing only
+the component Ty. But this component, as was shown earlier, is simply equal to the corres-
+ponding component 7o of the energy-momentum tensor and can be written to sufficient
+accuracy [see (99.1)] as:
+Too = Hc?. (110.7)
+Substituting this in (110.6) and introducing the time t = x°/c, we find for (110.4)
+2k 6?
+Yap = — c*Ry ar | pxtx? dV, (110.8)
+At large distances from the bodies, we can consider the waves as plane (over not too large
+regions of space). Therefore we can calculate the flux of energy radiated by the system, say
+along the direction of the x! axis, by using formula (107.12). In this formula there enter the
+components /1,,; = W23 and hA2.—h33 = W22—33. From (110.8), we find for them the
+expressionst
+2k . 2k
+hos = —=z— Da3, hyp —hg3 = — -q > (D2. -D 110.9
+23 30°R, 2? 22733 3e°R, (D22—D33) ( )
++ The tensor (110.8) does not satisfy the conditions under which formula (107.12) was derived. However,
+the transformation of reference frame that brings the f,, to the required gauge does not affect the values
+of the components of (110.9) that are used here.

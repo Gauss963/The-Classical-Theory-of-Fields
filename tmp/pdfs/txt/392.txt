@@ -1,0 +1,53 @@
+380 RELATIVISTIC COSMOLOGY § 115
+he = Cc (P28 —20F)einn!¥3, ée =— Cc Qeinn!V3
+«nn? * * é 9
+: 1 (115.20)
+for p=-, - <1,
+P 3 n <1<
+where C is a complex constant satisfying the condition |C| <1. The presence of a periodic
+factor in these expressions is entirely natural. For large n we are dealing with a perturbation
+whose spatial periodicity is determined by the large wave vector k = n/a. Such perturbations
+must propagate like sound waves with velocity
+u=,./——> =-—.
+d(e/e*) /3
+Correspondingly the time part of the phase is determined, as in geometrical acoustics, by
+the large integral | ku dt = nn/V3. As we see, the amplitude of the relative change of
+density remains constant, while the amplitude of the perturbations of the metric itself
+decreases like a~* in the expanding universe. ¢
+
+Now we consider later stages of the expansion, when the matter is already so rarefied
+that we can neglect its pressure (p = 0). We shall limit ourselves to the case of small n,
+corresponding to that stage of the expansion when the radius a was still small compared to
+its present value, but the matter was already quite rarefied.
+
+For p = 0 and n «1, we have a & agn?/2, and (115.15) takes the form:
+
+“ 4 , n?
+AY +-N- = (A+p) =0,
+n 3
+4 n?
+B+ net 3 At) =0.
+The solution of these equations is
+C,n? 2C
+A+p=2C,, A—p= 2n?( —— + —?).
+L 1 BL 15 ?
+Also calculating 6e/e by using (115.14) and (112.12), we find:
+2n?C 1
+he = Ci(P2+Q2)+ 3 (Pa-O8) for 1 <>,
+Cc 2n?C 1
+hb = gt Pt Ot) + = (PE OD) for <n <I, (115.21)
+6 C,n*n? — C3n?
+“a(t + = Ja.
+& 30 Nn
+
+We see that de/e contains terms that increase proportionally with a.¢ But if my < 1,then
+
++ It is easy to verify that (for p = ¢/3) ny ~L/A, where L~ul/Vke/c?. It is natural that the characteristic
+length L, which determines the behavior of perturbations with wave length 4<a, contains only hydro-
+dynamic quantities—the matter density ¢/c? and the sound velocity u (and the gravitational constant k).
+We note that there is a growth of the perturbations when A> L [in (115.19)].
+
+t A more detailed analysis taking into account the small pressure p(e) shows that the possibility of neglect-
+ing the pressure requires that one satisfy the condition ugn/c <1 (where u = cV dp/de is the small sound
+velocity); it is easy to show that in this case also it coincides with the condition 4/L > 1. Thus, growth of the
+perturbation always occurs if 4/L> 1.

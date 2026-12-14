@@ -1,0 +1,52 @@
+§ 108 GRAVITATIONAL WAVES IN CURVED SPACE-TIME 349
+
+The pseudotensor r* contains, in addition to the unperturbed part r'*‘”), terms of various
+orders in the /;,. We arrive at an expression analogous to (107.11) if we consider the quanti-
+ties r* averaged over regions of four-space with dimensions large compared to 4 but small
+compared to L. Such an averaging (which we denote by the angular brackets ¢ . . . >) does
+not affect the g‘?’ and annihilates all quantities that are linear in the rapidly oscillating
+quantities /,,. Of the quadratic terms, we preserve only the terms of higher (second) order
+in 1/2; these are the terms quadratic in the derivatives h;,,=0h;,/0x'.
+
+To this accuracy, all terms in ¢’* that are expressed as four-divergences can be dropped.
+In fact, the integrals of such quantities over a region of four-space (the region of averaging)
+are transformed by Gauss’ theorem, as a result of which their order of magnitude in 1/A
+is reduced by unity. In addition, those terms drop out which vanish because of (108.7)
+and (108.8) after integration by parts. Thus, integrating by parts and dropping integrals
+of four-divergences, we find:
+
+chi" hP,> = —Ch"hP a> = 0,
+Chi Ae") = —Ch'hit> = 0.
+As a result the only second-order terms that remain are
+ik(2 c* i pak
+pike ) = Ari ht . 108.
+we”) Jonk <a 7? (108.9)
+We note that to this same accuracy, <r/?)y° = 0.
+
+Since it has a definite energy, the gravitational wave is itself the source of some additional
+gravitational field. Like the energy producing it, this field is a second-order effect in the h;,.
+But in the case of high-frequency gravitational waves the effect is significantly strengthened :
+the fact that the pseudotensor r* is quadratic in the derivatives of the A;, introduces
+the large factor 1~?. In such a case we may say that the wave itself produces the background
+field on which it propagates. This field is conveniently treated by carrying out the averaging
+described above over regions of four-space with dimensions large compared to A. Such
+an averaging smooths out the short-wave “ripple” and leaves the slowly varying back-
+ground metric (R. A. Isaacson, 1968).
+
+To derive the equation determining this metric, we must, in expanding the R;,, keep
+not only linear terms but also quadratic terms in A,,: Rj, = Rip’ + Ril) + RP. As already
+pointed out, the averaging does not affect the zero-order terms. Thus, the averaged field
+equations <R;,> = 0 take the form
+
+Rip’ = —<Re>, (108.10)
+where we should keep only terms of second-order in 1/A in R‘?). They are easily found from
+the identity (96.7). The terms quadratic in A, that arise on the right side of this identity,
+and have the form of a four-divergence, vanish (to the accuracy considered) when the
+averaging is done, and there remains
+
+; , 8xk ,.
+«(Rik —4g'*R)> = “a Ci) |
+or, since <1*?)) = 0, to this same accuracy:
+82k
+(RY = — > KH.
+c

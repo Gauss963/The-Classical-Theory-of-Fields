@@ -1,0 +1,48 @@
+§ 65 THE LAGRANGIAN TO TERMS OF SECOND ORDER 167
+remark is related to the fact that the radiation of electromagnetic waves by moving charges
+(and consequently, the appearance of a “‘self”’-field) occurs only in the third approximation
+in v/c (see later, in § 67).f
+As a preliminary, we note that in zero’th approximation, that is, when we completely
+neglect the retardation of the potentials, the Lagrangian for a system of charges has the form
+L = 4mv2— y <8 (65.1)
+a a>b Rap
+(the summation extends over the charges which make up the system). The second term is the
+potential energy of interaction as it would be for charges at rest.
+To get the next approximation, we proceed in the following fashion. The Lagrangian for a
+charge e, in an external field is
+[,_v ea
+L,=—mgc? Toy ah + ~ A Yo. (65.2)
+Choosing any one of the charges of the system, we determine the potentials of the field
+produced by all the other charges at the position of the first, and express them in terms of the
+coordinates and velocities of the charges which produce this field (this can be done only
+approximately—for ¢, to terms of order v?/c?, and for A, to terms in v/c). Substituting the
+expressions for the potentials obtained in this way in (65.2), we get the Lagrangian for one of
+the charges of the system (for a given motion of the other charges). From this, one can then
+easily find the Lagrangian for the whole system.
+We start from the expressions for the retarded potentials
+Qr-Ryc fs
+=| dv, A=- | ——“dv.
+4 i) R c R
+If the velocities of all the charges are small compared with the velocity of light, then the
+charge distribution does not change significantly during the time R/c. Therefore we can
+expand @,- gj- and j,_p,, in series of powers of R/c. For the scalar potential we thus find, to
+terms of second order:
+edV 10 i 1 3?
+= | —-—-— | edV+>-.— | RodV
+$ | RcétJ ~ 2c? at? e
+(@ without indices is the value of g at time ¢; the time differentiations can clearly be taken
+out from under the integral sign). But {@dV is the constant total charge of the system.
+Therefore the second term in our expression is zero, so that
+odV 1 2 |
+=] —+ 35 ~3 | RedvV. .
+We can proceed similarly with A. But the expression for the vector potential in terms of
+the current density already contains 1/c, and when substituted in the Lagrangian is multiplied
+once more by 1/c. Since we are looking for a Lagrangian which is correct only to terms of
+second order, we can limit ourselves to the first term in the expansion of A, that is,
+1 f ev
+A=- | —dV 4
+c I R (65.4)
+(we have substituted j = ov).
++ For systems consisting of particles with the same charge-to-mass ratio, the appearance of radiation is put off
+to the fifth approximation in v/c; in such a case there is a Lagrangian to terms of fourth order in v/c. [See B. M.
+Barker and R. F. O’Connel, Can. J. Phys. 58, 1659 (1980).]

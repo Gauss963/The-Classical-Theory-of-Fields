@@ -1,0 +1,54 @@
+364 RELATIVISTIC COSMOLOGY § 112
+equation. For this is convenient to choose (in place of the spatial components of the field
+equations) the equation T,; = 0, which is one of the four equations (94.7) contained, as
+we know, in the equations of gravitation. This equation can also be derived directly with
+the help of thermodynamic relations, in the following fashion.
+
+When in the field equations we use the expression (94.9) for the energy-momentum
+tensor, we are neglecting all those processes which involve energy dissipation and lead to an
+increase in entropy. This neglect is here completely justified, since the auxiliary terms which
+should be added to T* in connection with such processes of energy dissipation are negligibly
+small compared with the energy density ¢, which contains the rest energy of the material
+bodies.
+
+Thus in deriving the field equations we may consider the total entropy as constant. We
+now use the well-known thermodynamic relation dé = TdS—p dV, where &, S, V, are
+the energy, entropy, and volume of the system, and p, 7, its pressure and temperature. At
+constant entropy, we have simply d& = —p dV. Introducing the energy density c = ¢/V
+we easily find
+
+dv
+de= —(e+p)-—.
+(e+P) >
+The volume V of the space is, according to (111.9), proportional to the cube of the radius of
+curvature a. Therefore dV/V = 3da/a =3d(In a), and we can write
+de
+— — =3d(In a),
+é+p
+or, integrating,
+de
+3Ina= -[= +const (112.6)
+pte
+(the lower limit in the integral is constant).
+
+If the relation between ¢ and p (the “equation of state” of the matter) is known, then
+equation (112.6) determines ¢ as a function of a. Then from (112.5) we can determine n
+in the form
+
+d
+n= +| a (112.7)
+87
+a /— 7 ea*—1
+J 3c*
+Equations (112.6-7) solve, in general form, the problem of determining the metric in the
+closed isotropic model. ‘
+
+If the material is distributed in space in the form of discrete macroscopic bodies, then to
+calculate the gravitational field produced by it, we may treat these bodies as material particles
+having definite masses, and take no account at all of their internal structure. Considering
+the velocities of the bodies as relatively small (compared with c), we can set ¢ = uc”, where
+His the sum of the masses of the bodies contained in unit volume. For the same reason
+the pressure of the “gas” made up of these bodies is extremely small compared with ¢,
+and can be neglected (from what we have said, the pressure in the interior of the bodies has
+nothing to do with the question under consideration). As for the radiation present in space,
+its amount is relatively small, and its energy and pressure can also be neglected.

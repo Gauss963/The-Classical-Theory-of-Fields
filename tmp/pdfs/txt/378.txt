@@ -1,0 +1,43 @@
+366 RELATIVISTIC COSMOLOGY § 113
+(where a, is a new constant), after which equations (112.7) and (112.3) give the relations
+: a,
+a=a, sinn, t= ~~ (1—cos 1).
+Since it makes sense to consider this solution only for very large values of ¢ (i.e. small a),
+we assume 7 <1. Then a © a, n, t © a,n7/2c, so that
+a=V2a, ct. (112.14)
+Then
+ee 3 __ 4.5.x 108 112.15
+c? 32nk2 (112.15)
+(which again contains no parameters).
+
+Thus, here too a— 0 for t-0, so that the value f = 0 is actually a singular point of the
+space-time metric of the isotropic model (and the same remark applies in the closed model
+also to the second point at which a = 0). We also see from (112.14) that if the sign of f is
+changed, the quantity a(t) would become imaginary, and its square negative. All four
+components g,, in (112.2) would then be positive, and the determinant g would be positive.
+But such a metric is physically meaningless. This means that it makes no sense physically
+to continue the metric analytically beyond the singularity.
+
+§ 113. The open isotropic model
+
+The solution corresponding to an isotropic space of negative curvature (‘‘open model”’)
+is obtained by a method completely analogous to the preceding. In place of (112.2), we now
+have
+
+ds? = c? dt?—a*(1){dy? + sinh? y(d6* + sin? 6 do”)}. (113.1)
+
+Again we introduce in place of ¢ the variable 1, according to c dt = a dn; then we get
+
+ds? = a(n){dn? — dy? —sinh? y(d6? + sin? 6-d@?)}. (113.2)
+This expression can be obtained formally from (112.4) by changing n, x, a respectively to
+in, ix, ia. Therefore the equations of the field can also be gotten directly by this same sub-
+situation in equations (112.5) and (112.6). Equation (112.6) retains its previous form:
+3Ina= -(4 +const, (113.3)
+é+p
+while in place of (112.5), we have
+k 3
+see =a (a?— 0"), (113.4)
+Corresponding to this we find, instead of (112.7)
+n= +{ an (113.5)
+a J 8nk 64? +1
+3c*

@@ -1,0 +1,54 @@
+120 ELECTROMAGNETIC WAVES § 50
+of the function / by the integrals
+T/2
+1 .
+
+i= 7 | f(nerordt. (49.2)
+
+-T/2
+
+Because /(t) must be real,
+
+fon=Se (49.3)
+
+In more complicated cases, the expansion may contain integral multiples (and sums of
+integral multiples) of several different incommensurable fundamental frequencies.
+
+When the sum (49.1) is squared and averaged over the time, the products of terms with
+different frequencies give zero because they contain oscillating factors. Only terms of the
+form f, f_, =|f,|? remain. Thus the average of the square of the field, i.e. the average
+intensity of the wave, is the sum of the intensities of its monochromatic components:
+
+Pa S [nha2F inp. (49.4)
+(where it is assumed that the average of the function f over a period is zero, i.e. fp = f = 0).
+
+Another category consists of fields which are expandable in a Fourier integral containing
+a continuous distribution of different frequencies. For this to be possible, the function f(t )
+must satisfy certain definite conditions; usually we consider functions which vanish for
+t— + oo. Such an expansion has the form
+
+ud
+f= | fae it =, (49.5)
+2n
+where the Fourier components are given in terms of the function f(t) by the integrals
+fo= [ Mneldt. (49.6)
+Analogously to (49.3),
+foo = Sb: (49.7)
+Let us express the total intensity of the wave, i.e. the integral of f? over all time, in terms
+of the intensity of the Fourier components. Using (49.5) and (49.6), we have:
+o oO co} © ao o
+op AW i dw dw
+2 t= Ttor t= [ [ “dt j= -wra_?
+fra= [fr frem Blam ffi frewul Pe | rod
+—-—oO 2 =o —o —-2 —-2D
+or, using (49.7),
+foo} ao oe
+15 dw dw
+2dt= a2 [ i. 49.8
+[ra [wir 22 [nr S (49.8)
+-« -« oO
+§ 50. Partially polarized light
+
+Every monochromatic wave is, by definition, necessarily polarized. However we usually
+have to deal with waves which are only approximately monochromatic, and which contain
+frequencies in a small interval Aw. We consider such a wave, and let w be some average

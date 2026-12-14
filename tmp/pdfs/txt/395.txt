@@ -1,0 +1,48 @@
+§ 116 HOMOGENEOUS SPACES 383
+These equations are a system of differential equations that determine the functions x’? (x)
+for a given frame.f In order to be integrable, the equations (116.8) must satisfy identically
+the conditions
+G?x'® = g?x’8
+Ox"0x” — Ax¥Ax*”
+Calculating the derivatives, we find
+deb, (x’) » Oeb(x’) , nn [OeE%(x) dex)
+[ae Co ( \~ ay Cay’) | ey (ex) = efa(X’) ax ~ ax? ’
+Multiplying both sides of the equations by e(4)(x)e?.)(x)ey’ (x’) and shifting the differentia-
+tion from one factor to the other by using (116.4), we get for the left side:
+de? )(x’) e?..(x') OP (x') Bex’
+ry | CalX) 5 ((X) 5 , , es. (x')
+ef (x’) |e Ce (X )\~ eax’) | = ef(x Jeta(x’) a ~S
+and for the right, the same expression in the variable x. Since x and x’ are arbitrary, these
+expressions must reduce to constants:
+BE = de” =F
+& — 5 ) terete) = Coan (116.9)
+The constants C“,, are called the structure constants of the group. Multiplying by et.) we can
+rewrite (116.9) in the form
+ey dex
+ea) 2 - els) 7 = Cele): (116.10)
+Ox Ox
+These are the required conditions for homogeneity of the space. The expression on the
+left side of (116.9) coincides with the definition of the quantities 4°,, (98.10), which are
+therefore constants.
+As we see from their definition, the structure constants are antisymmetric in their lower
+indices:
+Con = — Cobar (116.11)
+We can obtain still another condition on them by noting that (116.10) can be written in the
+form of commutation relations
+[X,, X,] = XX, — X,X, = Ca, X, (116.12)
+for the linear differential operators}
+2 0
+X,= Ca) 55a" (116.13)
++ For a transformation of the form x’? = x*+£*, where the £° are small quantities, we obtain from
+(116.8) the equations
+ag? » 2€,) (4)
+at By? & . (116.8a)
+The three linearly independent solutions of these equations, gb = 1, 2,3), determine the infinitesimal
+transformations of the group of motions of the space. The vectors 6) are called the Killing vectors. (Cf.
+the footnote on p. 271).
+¢ In the mathematical theory of continuous groups (Lie groups) the operators X, satisfying conditions
+of the form (116.12) are called the generators of the group. We mention, however (to avoid confusion when
+comparing with other presentations), that the systematic theory usually starts from operators defined using
+the Killing vectors:
+é
+X, = Sa) ox

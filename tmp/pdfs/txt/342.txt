@@ -1,0 +1,49 @@
+330 THE FIELD OF GRAVITATING BODIES § 105
+We call attention to the fact that r,,,, "nor remains greater than | throughout, i.e. the orbit does
+not go outside the horizon. This is as it should be: the horizon is a null hypersurface, and no time-
+like world lines of moving particles can lie on it.
+
+§ 105. Gravitational fields at large distances from bodies
+
+Let us consider a stationary gravitational field at large distances from the body producing
+it, and determine the first terms in its expansion in powers of I/r.
+
+Far from the body, the field is weak. This means that there the space-time metric is almost
+galilean, i.e. we can choose a reference system in which the components of the metric tensor
+are almost equal to their galilean values:
+
+goo = 1. gor) = 0. ghh’ = —d,y. (105.1)
+We accordingly write the g;, in the form
+Jin = Gin’ thx. (105.2)
+where the /,, are small corrections determined by the gravitational field.
+
+In operating with the tensor A;,, we shall agree to raise and lower its indices using the
+“unperturbed” metric: 4* = g'°h,,, etc. Here we must distinguish the A‘ from the correc-
+tions to the contravariant components of the metric tensor g*. The latter are determined
+by solving the equations:
+
+gag" = (gir + hg = di.
+so that, to terms of second order, we find:
+gh = gh O_ nha pint, (105.3)
+To this same accuracy, the determinant of the metric tensor is
+g = g' UL Fht sh? —shihk, (105.4)
+where BHI.
+
+We emphasize immediately that the condition that the A;, be small in no way fixes a
+unique choice of reference frame. If this condition is satisfied in any one system, it will
+also be satisfied after any transformation x'' = x'+é', where the ¢' are small quantities.
+According to (94.3), the tensor /;, then goes over into
+
+; cg; Ge,
+hy = hy a - he (105.5)
+Cx CX
+where ¢' = g‘* [because of the constancy of the g‘?’ the covariant derivatives in (94.3)
+reduce to ordinary derivatives in the present case].7
+
+In first approximation, to terms of order I;r, the small corrections to the galilean values
+are given by the corresponding terms in the expansion of the centrally symmetric Schwarzs-
+child metric. Because of the indeterminacy in the choice of reference frame (galilean at
+infinity) mentioned above, the specific form of the /;, depends on the way the radial coordi-
+
++ For a stationary field it is natural to admit only those transformations that preserve the time-indepen-
+dence of the g,,, i.e. the é' must be functions only of the space coordinates.

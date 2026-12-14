@@ -1,0 +1,41 @@
+§ 118 OSCILLATING REGIME OF APPROACH TO A SINGULAR POINT 39]
+4 + b + co 0 (118.4
+abc. 4)
+[Equations (118.3) are the equation set Ri,, = Ra, = R?s, = 0; equation (118.4) is the
+equation R° = 0.
+The time derivatives in the system (118.3-4) take on a simpler form if we introduce in
+place of the functions a, b, c, their logarithms «, B, y:
+a=e', b=e, c=e’, (118.5)
+and in place of 1, the variable t:
+dt = abc dt. (118.6)
+Then:
+2a,, = (b?—c*)?-a4,
+Bee = (a? 0?) —Bt, (118.7)
+yee = (a? —b*)?-¢*4;
+HI+B+V cc = ABe tLe +B Mes (118.8)
+where the subscript, t denotes differentiation with respect to t. Adding equations (118.7)
+and replacing the sum of second derivatives on the left by (118.8). we obtain:
+% Bet Oe et Bade = Hatt b*+c4—2a7b?—2a7c? — 2b*c?), (118.9)
+This relation contains only first derivatives, and is a first integral of the equations (118.7).
+Equations (118.3-4) cannot be solved exactly in analytic form, but permit a detailed
+qualitative study in the neighborhood of the singular point.
+We note first that if the right sides of equations (118.3) or (118.7) were absent, the system
+would have an exact solution, in which
+a~t, ba gPm ow gPn, (118.10)
+where p,, P,, and p, are numbers connected by the relations
+Pit Pm+ Pn = Pit Pat Pa = 1 (118.11)
+[the analog of the Kasner solution (117.8) for a homogeneaus flat space]. We have denoted
+the exponents by p,, Pm: P,, Without assuming any order of their size; we shall retain the
+notation p,, P2, p3 of § 117 for the triple of numbers arranged in the order p; <p, <p;
+and taking on values in the intervals (117.10) respectively. These numbers can be written
+in parametric form as
+—u l+u u(1+u)
+= — = ——_—_,, = ——. 118.12
+p\(u) isuau2 P2(u) Ituau2 p3(u) louaue ( )
+All the different values of the p,, p2, 3 (preserving the assumed order) are obtained if the
+parameter u runs through values in the range w>1. The values u<! are reduced to this
+same region as follows:
+1 1 1
+Pi(—} = Pilu), — P2{—) = Psu). P3(—} = Pau). (118.13)
+u u u
+Figure 25 shows graphs of p,, p, and p; as functions of 1/uw.

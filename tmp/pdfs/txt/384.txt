@@ -1,0 +1,58 @@
+372 RELATIVISTIC COSMOLOGY § 114
+toward us, all of its lines must appear to be shifted toward the red compared with the spec-
+trum of the same matter observed under ordinary conditions. The ‘‘red shift” phenomenon
+is essentially the Doppler effect of the galaxies’ “running away” from each other.
+
+The magnitude of the red shift measured, for example, as the ratio w/w, of the displaced
+to the undisplaced frequency, depends (for a given time of observation) on the distance at
+which the observed source is located [in relation (114.6) there enters the coordinate y of
+the light source]. For not too large distances, we can expand a(n — x) in a power series in x,
+limiting ourselves to the first two terms:
+
+@ 4 a'(n)
+
+—=1-y—~
+
+Wo a(n)
+(the prime denotes differentiation with respect to n). Further, we note that the product
+za(n) is here just the distance / from the observed source. Namely, the “‘radial” line element
+is equal to d/ = a dy; in integrating this relation the question arises of how the distance is to
+be determined by physical observation. In determining this distance we must take the values
+of a at different points along the path of integration at different moments of time (integration
+for n = const would correspond to simultaneous observation of all the points along the
+path, which is physically not feasible). But for ‘‘small’” distances we can neglect the change
+in a along the path of integration and write simply / = ay, with the value of a taken for the
+moment of observation.
+
+As a result, we find for the percentage change z in the frequency the following formula:
+
+- H
+za Mo _ FY) (114.7)
+@o c
+where we have introduced the notation
+a'(n) 1 da
+H=c—e=— 114.8
+c a*(n) adt ( )
+for the so-called ‘“‘Hubble constant’. For a given instant of observation, this quantity is
+independent of /. Thus the relative shift in spectral lines must be proportional to the distance
+to the observed light source.
+
+Considering the red shift as a result of a Doppler effect, one can determine the corres-
+ponding velocity v of recession of the galaxy from the observer. Writing z = v/c, and
+comparing with (114.7), we have
+
+v = HI (114.9)
+(this formula can also be obtained directly by calculating the derivative v = d(ay)/dt.
+
+Astronomical data confirm the law (114.7), but the determination of the value of the
+Hubble constant is hampered by the uncertainty in the establishment of a scale of cosmic
+distances suitable for distant galaxies. The latest determinations give the value
+
+H = 0.8x107!°yr7! = 0.25x 107!" sec™', (114.10)
+1/H 4x 1017 sec = 1.3x 10'°yr.
+
+It corresponds to an increase in the ‘“‘velocity of recession” by 75 km/sec for each mega-
+parsec distance.t
+
++ There also exist estimates leading to a smaller value of H, corresponding to an increase of the velocity
+of recession by 55 km/sec in each megaparsec; then 1/H~18 x 10° yr.

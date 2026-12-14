@@ -1,0 +1,48 @@
+§ 84 DISTANCES AND TIME INTERVALS 235
+where it is understood that we sum over repeated Greek indices from 1 to 3. The interval
+between the events corresponding to the departure and arrival of the signal from one point
+to the other is equal to zero. Solving the equation ds? = 0 with respect to dx°, we find two
+roots:
+1 loo TF TP
+dx) = Jou {-9o.dx"—-\ (GoaIop —Jap Joo) dx* dx},
+00
+i (84.5)
+dx?) = Joo {-Goadx*+ Vv (GoaI og —Gap9oo) dx* dx*},
+00
+corresponding to the propagation of the signal in the two directions between A and B. If x°
+is the moment of arrival of the signal at A, the times when it left B and when it will return
+to B are, respectively, x°+-dx§!) and x°+dx‘?). In the schematic diagram of Fig. 18 the
+solid lines are the world lines corresponding to the given coordinates x* and x*+ dx’, while
+the dashed lines are the world lines of the signals.t It is clear that the total interval of “‘time”’
+between the departure of the signal and its return to the original point is equal to
+20
+dx?) x0) = —. VG 0290p —9ap Joo) dx* dx',
+Joo
+(2)
+x? dx,
+7
+a
+ve
+xe)
+~N
+~
+a (1)
+“[xo- dx,
+A B
+Fic. 18
+The corresponding interval of proper time is obtained, according to (84.1), by multiplying
+by V goo/c, and the distance d/ between the two points by multiplying once more by c/2. As
+a result, we obtain
+dP? = ( = Gay + 202908 ) dx*dx?,
+Joo
+This is the required expression, defining the distance in terms of the space coordinate
+elements. We rewrite it in the form
+dl? = yg dx" dx?, (84.6)
+where
+GJoaIo,
+Yap = (-2+ tnfoe| (84.7)
+Joo
+t In Fig. 18, it is assumed that dx? > 0, dx‘? <0, but this is not necessary: dx° and dx° may have
+the same sign. The fact that in this case the value x°(A) at the moment of arrival of the signal at A might
+be less than the value x°(B) at the moment of its departure from B contains no contradiction, since the
+rates of clocks at different points in space are not assumed to be synchronized in any way.

@@ -1,0 +1,55 @@
+§ 64 SPECTRAL RESOLUTION OF THE RETARDED POTENTIALS 165
+
+We note that formula (64.1) represents a generalization of the solution of the Poisson
+equation to a more general equation of the form
+
+Adatk?b, = —420, (64.3)
+(obtained from equations (62.4) for g, ¢ depending on the time through the factor e~*“*),
+If we were dealing with expansion into a Fourier integral, then the Fourier components
+of the charge density would be
++0
+lo = | gel dt.
+I
+Substituting this expression in (64.1), we get
++00
+bo = fe A" t®) AV dt. (64.4)
+=o
+We must still go over from the continuous distribution of charge density to the point charges
+whose motion we are actually considering. Thus, if there is just one point charge, we set
+o = eo[r—r,(1)],
+where ro(t) is the radius vector of the charge, and is a given function of the time. Substituting
+this expression in (64.4) and carrying out the space integration [which reduces to replacing
+r by ro(t)], we get:
+oo
+i.
+=e | — ell t+ Rel gr 64.5
+to=e [ aa (64.5)
+- ©
+where now R(t) is the distance from the moving particle to the point of observation.
+Similarly we find for the vector potential:
+e v(t) ,
+An = - | sy eel ROM gy, 64.6
+o=i {Roe (64.6)
+-—@
+where v = f(r) is the velocity of the particle.
+
+Formulas analogous to (64.5), (64.6) can also be written for the case where the spectral
+resolution of the charge and current densities contains a discrete series of frequencies. Thus,
+for a periodic motion of a point charge (with period T = 27/wo) the spectral resolution of the
+field contains only frequencies of the form nwo, and the corresponding components of the
+vector potential are
+
+T
+e v(t) ,
+A, = | a eimoolt + RIC] gy 64.7
+"eT | R(t) (64.7)
+0
+(and similarly for @,). In both (64.6) and (64.7) the Fourier components are defined in
+accordance with § 49.
+PROBLEM
+
+Find the expansion in plane waves of the field of a charge in uniform rectilinear motion.
+
+Solution: We proceed in similar fashion to that used in § 51. We write the charge density in the
+form 9 =e d(r—vt), where v is the velocity of the particle. Taking Fourier components of the
+equation O¢ = —4ze o(r—vt), we find (Od), = —4ne e~ "Wt,

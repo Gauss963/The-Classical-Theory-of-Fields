@@ -1,0 +1,56 @@
+§ 115 GRAVITATIONAL STABILITY OF AN ISOTROPIC UNIVERSE 379
+changes of metric that can be eliminated by transforming the reference system:
+A=—p= const, (115.16)
+dn dyn 3a’
+a= -n [4 = [2-5 115,
+n - yw=n a aw (115.17)
+[the first of these is gotten from (115.8) by choosing fy = 0, f, = P,; the second by ghoosing
+fo= 0, f.= 0) .
+
+In the early stages of expansion of the universe, when the matter is described by the
+equation of state p = ¢/3, we have a © a,n, n <1 (in both the open and closed models).
+Equations (115.15) take the form:
+
+2 n? 3 2n?
+A"+-N-——(Atp) =0, e+ - p+ = Atp) =0. (115.18)
+n 3 n 3
+These equations are conveniently investigated separately for the two limiting cases depend-
+ing on the ratio of the large quantities n and 1/n.
+
+Let us assume first that n is not too large (or that 7 is sufficiently small), so that nn <1.
+To the order of accuracy for which the equations (115.18) are valid, we find from them for
+this case:
+
+3C n? 2n? n?
+A4=—+4+C, (1450), w= —-— > Cynt+C, (1- 5M).
+n 9 3 6
+where C,, C; are constants; solutions of the form (115.16) and (115.17) are excluded (in the
+present case these are the solution with 4 = —u = const and the one with A + pw ~ 1/n?).
+Calculating 5e/e from (115.14) and (112.15), we get the following expressions for the per-
+turbations of the metric and the density:
+3C
+hg = as P£+C2(Q5+P2),
+den? ; g 1
+Fy (Cant Con )0 for P=3 n<-. (115.19)
+
+The constants C, and C, must satisfy conditions expressing the smallness of the perturba-
+tion at the time no of its start: we must have h® < 1 (so that A < 1 and p <1) and 6e/e <1.
+As applied to (115.19) these conditions give the inequalities C, < no, C, <1.
+
+In (115.19) there are various terms that increase in the expanding universe like different
+powers of the radius a = a, n. But this growth does not cause the perturbation to become
+large: if we apply formula (115.19) for an order of magnitude to 7 ~ 1/n, we see that
+(because of the inequalities found above for C, and C,) the perturbations remain small
+even at the upper limit of application of these formulas.
+
+Now suppose that n is so large that my > 1. Solving (115.18) for this condition, we find
+that the leading terms in A and yp are:
+
+LB 1 V3
+A= -—> =Cconst:- elnnv3
+2 i) ne e :
+We then find for the perturbations of the metric and the density:
+
+t The factor 1/n? in front of the exponential is the first term in the expansion in powers of 1/ny. To find
+it we must consider the first two terms in the expansion simultaneously [which is justified within the limits
+of accuracy of (115.18)).

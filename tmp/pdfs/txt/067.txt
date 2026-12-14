@@ -1,0 +1,53 @@
+§ 22 MOTION OF A CHARGE IN CONSTANT UNIFORM ELECTRIC AND MAGNETIC FIELDS 55
+field appears to change in time but remain uniform. One can then state that the component
+of the momentum transverse to the direction of the field varies according to the law:
+P= VCH, where C is a constant and H is a given function of the coordinates. On the other
+hand, just as for the motion in any constant magnetic field, the energy of the particle (and
+consequently the square of its momentum p?) remains constant. Therefore the longitudinal
+component of the momentum varies according to the formula:
+
+pi = p’— p; = p?—CH(x, y, 2). (21.10)
+
+Since we should always have p? > 0, we see that penetration of the particle into regions of
+sufficiently high field (CH > p) is impossible. During motion in the direction of increasing
+field, the radius of the helical trajectory decreases proportionally to p,/H (i.e. proportionally
+to 1//H), and the step proportionally to p,. On reaching the boundary where p, vanishes,
+the particle is reflected: while continuing to rotate in the same direction it begins to move
+opposite to the gradient of the field.
+
+Inhomogeneity of the field also leads to another phenomenon—a slow transverse shift
+(drift) of the guiding center of the helical trajectory of the particle (the name given to the
+center of the circular orbit); problem 3 of the next section deals with this question.
+
+PROBLEM
+
+Determine the frequency of vibration of a charged spatial oscillator, placed in a constant,
+uniform magnetic field; the proper frequency of vibration of the oscillator (in the absence of the
+field) is wo.
+
+Solution: The equations of forced vibration of the oscillator in a magnetic field (directed along
+the z axis) are:
+
+02 eH. ae eH, 8
+X+Wx=—), Ytwoy=——x, I+H5z=0.
+mc me
+
+Multiplying the second equation by / and combining with the first, we find
+
+. eH
+C+ asl = -i—f,
+mc
+where (= x-+iy. From this we find that the frequency of vibration of the oscillator in a plane
+perpendicular to the field is
+1/eH\?. eH
+= 24 0 f Sy) 4
+° A/ wot 4 (=) ~ me
+If the field H is weak, this formula goes over into
+® = woteH/2mc.
+The vibration along the direction of the field remains unchanged.
+§ 22. Motion of a charge in constant uniform electric and magnetic fields
+
+Finally we consider the motion of a charge in the case where there are present both
+electric and magnetic fields, constant and uniform. We limit ourselves to the case where the
+velocity of the charge v < c, so that its momentum p = mv; as we shall sec later, it is necessary
+for this that the electric field be small compared to the magnetic.

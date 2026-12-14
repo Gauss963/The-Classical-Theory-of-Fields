@@ -1,0 +1,57 @@
+§ 95 THE EINSTEIN EQUATIONS 279
+physical arguments it is easy to see that this number is eight: the initial conditions must
+assign the distribution of the matter density and of its three velocity components, and also
+of four other quantities characterizing the free gravitational field in the absence of matter
+(see later in § 107); for the free gravitational field in vacuum only the last four quantities
+should be fixed by the initial conditions.
+
+PROBLEM
+
+Write the equations for a constant gravitational field, expressing all the operations of differentia-
+tion with respect to the space coordinates as covariant derivatives in a space with the metric yes
+
+(84.7).
+
+Solution: We introduce the notation goo =A, goa = —hga (88.11) and the three-dimensional
+velocity v* (88.10). In the following all operations of raising and lowering indices and of covariant
+differentiation are carried out in the three-dimensional space with the metric yes, on the three-
+dimensional vectors ga, v* and the three-dimensional scalar /.
+
+The desired equations must be invariant with respect to the transformation
+
+Xe—>xe, XO» xt f(x"), (1)
+which does not change the stationary character of the field. But under such a transformation, as is
+easily shown (see the footnote on p. 248), ga—>ga—@f/@x*, while the scalar A and the tensor
+Yas = —Qanathgags are unchanged. It is therefore clear that the required equations, when expressed
+in terms of yas, 4 and ga, Can contain g. only in the form of combinations of derivatives that con-
+stitute a three-dimensional antisymmetric tensor:
+
+&gs Ga
+fos = 96:0 Ge:8 = 5 5p (2)
+which is invariant under such transformations. Taking this fact into account, we can drastically
+simplify the computations by setting (after computing all the derivatives appearing in Rx) ga =O
+and gz; 5+9s;2=0.F
+The Christoffel symbols are:
+1
+To = 3 gh; a
+1...
+To = 2 hi *,
+1 h
+r= ay hat 58" Sas + ey
+h. 1 a
+Mos = 5fs"— 4 gah ?
+1/29. | Oye 1
+Oe — (Pgh. . 7
+Mee 3(z + aye) ~ pj Bahio + Belin) + B,Aap+ +
+h ;
+Vy = Mgr 59h SoS e+ sees
+The terms omitted (indicated by the dots) are quadratic in the components of g.; these terms do
+drop out when we set g. = 0 after performing the differentiations in Ry, (92.10). In the calculations
+one uses formulas (84.9), (84.12-13); the 43, are three-dimensional Christoffel symbols constructed
+from the metric yas.
+
++ To avoid any misunderstanding we emphasize that this simplified method for making the computations,
+which gives the correct field equations, would not be applicable to the calculation of arbitrary components
+of the Ry, itself, since they are not invariant under the transformation (1). In equations (3)-(5) on the left
+are given those components of the Ricci tensor which are actually equal to the expressions given. These
+components are invariant under (1).

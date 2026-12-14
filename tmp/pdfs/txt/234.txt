@@ -1,0 +1,55 @@
+222 RADIATION OF ELECTROMAGNETIC WAVES § 78
+
+Assuming that the field of the incident wave is weak, we can represent the current density
+in the form j = jy+j’, where jy is the current density in the absence of the external field, and
+j’ is the change in the current under the action of the incident wave. Correspondingly, the
+vector potential (and other quantities) of the field of the system also has the form A =Ay+A’,
+where A, and A’ are determined by the currents jy and j’. Clearly, A’ describes the wave
+scattered by the system.
+
+Let us consider the scattering of a wave whose frequency w is small compared with all the
+internal frequencies of the system. The scattering will consist of an incoherent as well as a
+coherent part, but we shall here consider only the coherent scattering.
+
+In calculating the field of the scattered wave, for sufficiently low frequency w, we can use
+the expansion of the retarded potentials which was presented in §§ 67 and 71, even if the
+velocities of the particles of the system are not small compared with the velocity of light.
+Namely, for the validity of the expansion of the integral
+
+A’ = x fi Ro + radV,
+it is necessary only that the time r-n’'/c~a/c be small compared with the time 1/w; for
+sufficiently low frequencies (w < c/a), this condition is fulfilled independently of the velocities
+of the particles of the system.
+
+The first terms in the expansion give
+
+H’ = _ {d' xn’ +(i’ xn’) xn},
+c*Ro
+where d’, nv’ are the parts of the dipole and magnetic moments of the system which are
+produced by the radiation falling on the system. The succeeding terms contain higher time
+derivatives than the second, and we drop them.
+
+The component Hi, of the spectral resolution of the field of the scattered wave, with
+frequency equal to that of the incident wave, is given by this same formula, when we sub-
+stitute for all quantities their Fourier components: di, = —w7di,, tiv, = —w7nv,. Then we
+obtain 3
+
+Hi, = Tage in xan x (mi, x). (79.1)
+The later terms in the expansion of the field would give quantities proportional to higher
+powers of the small frequency. If the velocities of all the particles of the system are small
+(v <c), then in (79.1) we can neglect the second term in comparison to the first, since the
+Magnetic moment contains the ratio v/c. Then
+I
+Hi, = ZR, wn’ xd’. (79.2)
+
+If the total charge of the system is zero, then for w > 0, dj, and nti, approach constant
+limits (if the sum of the charges were different from zero, then for w = 0, i.e. for a constant
+field, the system would begin to move as a whole). Therefore for low frequencies (w <v/a)
+we can consider d’, and nt‘, as independent of frequency, so that the field of the scattered
+wave is proportional to the square of the frequency. Its intensity is consequently propor-
+tional to w*. Thus for the scattering of a low-frequency wave, the effective cross-section for
+(coherent) scattering is proportional to the fourth power of the frequency of the incident
+radiation.t
+
++ This also applies to the scattering of light by ions as well as by neutral atoms. Because of the large mass
+of the nucleus, the scattering resulting from the motion of the ion as a whole can be neglected.

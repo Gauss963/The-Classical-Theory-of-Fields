@@ -1,0 +1,45 @@
+100 CONSTANT ELECTROMAGNETIC FIELDS § 41
+where x is the angle between Ry and r. We introduce the spherical angles O, ® and 0, ¢,
+formed by the vectors Ry and r, respectively, with the fixed coordinate axes, and use the
+addition theorem for the spherical harmonics:
+1 (l—|m))! .
+P,(cos x) = 1 pl"l(cos ©) P!™(cos Oe im(O-#), 41.10
+if » nm ml)! fim ( )Pi"( ) ¢ )
+where the P/" are the associated Legendre polynomials.
+We also introduce the spherical functionst
+21+1(l—m)!
+Yg(®, 6) = (— 19% [ATE prvcos open, m > 0,
+_4n (l+m)! 41.11)
+¥,, -im(O, 8) = (— DY: (@I
+Then the expansion (41.9) takes the form:
+1 o ro oda
+—— =a a CY, X(O,~ ®)Y, (9, 0).
+Roce) 7 wkes REE Brg Ym Yin, #)
+Carrying out this expansion in each term of (40.1), we finally get the following expression
+for the /’th term of the expansion of the potential:
+1 I Qi 4n
+® —— QMy*(, 0), 41.12
+d Ry? i, I14+1 Qn im ( ) ( )
+where
+0? = ear | AE Yin(On 0) (41.13)
+rs 21+1 °
+The set of 2/+1 quantities Q“ form the 2'-pole moment of the system of charges
+The quantities Q°) defined in this way are related to the components of the dipole
+moment vector d by the formulas
+. — i .
+QO = id, Q%, = Fo + id,). (41.14)
+The quantities Q°) are related to the tensor components Dag by the relations
+1 1
+Qy” = 2 Dy, Q?} =t V6 (D,.+ iD,,),
+; 6 (41.15)
+o¢} = ~W6 (D,x— Dy, +2iD,,).
+PROBLEM
+Determine the quadrupole moment of a uniformly charged ellipsoid with respect to its center.
+Solution: Replacing the summation in (41.3) by an integration over the volume of the ellipsoid,
+we have:
+D;: = p i} J f (2x?—y?—z7)dx dydz, etc.
+Let us choose the coordinate axes along the axes of the ellipsoid with the origin at its center; from
+symmetry considerations it is obvious that these axes are the principal axes of the tensor Das. By
+means of the transformation
+x=x’a, yoy’, z=2'c
+t In accordance with the definition used in quantum mechanics.

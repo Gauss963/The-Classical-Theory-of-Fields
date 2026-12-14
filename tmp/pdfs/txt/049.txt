@@ -1,0 +1,54 @@
+§ 13 ELASTIC COLLISIONS OF PARTICLES 37
+Let us consider the collision in a reference system (the L-system) in which one of the
+particles (m ) was at rest before the collision. Then p, = 0, &, = m,, and the scalar products
+appearing in (13.2) are:
+PiiP2 = 61m,
+P2iP, = m26%, (13.4)
+PuPy = 618, —p, “pi = &, &,— Py} Cos 8,,
+where 6, is the angle of scattering of the incident particle m,. Substituting these expressions
+in (13.2) we get:
+6\(6,;+m,)—&,m,—m?
+cos 6, = Eu(6 1 + m2)— Ey ma— mM (13.5)
+PiPi
+Similarly, we find from (13.3):
+(E,+m,)(6,;—m
+cos 6, = (Ei + m)(Ea— m2) (13.6)
+Pi P2
+where 0, is the angle between the transferred momentum p; and the momentum of the
+incident particle p,.
+
+The formulas (13.5-6) relate the angles of scattering of the two particles in the L-system
+to the changes in their energy in the collision. Inverting these formulas, we can express the
+energies &;, & in terms of the angles 6, or 0,. Thus, substituting in (13.6) p, = ./&? — m3,
+Ps=./(6;)" — m3 and squaring both sides, we find after a simple computation:
+
+(€, +m)? +(€2—m?) cos? 6,
+6, =n, —————_ > 13.7
+=m (6, +m )?—(6?—m?) cos? 6, (13.7)
+Inversion of formula (13.5) leads in the general case to a very complicated formula for &;
+in terms of 6,.
+
+We note that if m, > my, i.e. if the incident particle is heavier than the target particle, the
+scattering angle 6, cannot exceed a certain maximum value. It is easy to find by elementary
+computations that this value is given by the equation
+
+. mM,
+sin 8) max =~ "> 13.8
+tm = in (13.8)
+which coincides with the familiar classical result.
+
+Formulas (13.5-6) simplify in the case when the incident particle has zero mass: m, = 0,
+and correspondingly p, = &,, p, = &;. For this case let us write the formula for the energy
+of the incident particle after the collision, expressed in terms of its angle of deflection:
+
+m
+i= ——.. (13.9)
+1 —cos 6,+—
+it é,
+
+Let us now turn once again to the general case of collision of particles of arbitrary mass.
+The collision is most simply treated in the C-system. Designating quantities in this system
+by the additional subscript 0, we have p,;o = —P20= Po. From the conservation of momen-
+tum, during the collision the momenta of the two particles merely rotate, remaining equal in
+magnitude and opposite in direction. From the conservation of energy, the value of each of
+the momenta remains unchanged.

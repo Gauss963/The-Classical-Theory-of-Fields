@@ -1,0 +1,58 @@
+§ 35 THE ENERGY-MOMENTUM TENSOR FOR MACROSCOPIC BODIES 87
+expressions for the energy density W, energy flow vector S and stress tensor oy, are:
++ v
+é+p 3
+c +é)v
+i i-2
+c? c? (35.3)
+(p + £)v,v
+O43 = ay aa — Pbzg.
+2
+cl l—-—;
+( =)
+If the velocity v of the macroscopic motion is small compared with the velocity of light, then
+we have approximately:
+S =(p+e)v.
+Since S/c? is the momentum density, we see that in this case the sum (p+é)/c? plays the
+role of the mass density of the body.
+
+The expression for 7 simplifies in the case where the velocities of all the particles making
+up the body are small compared with the velocity of light (the velocity of the macroscopic
+motion itself can be arbitrary). In this case we can neglect, in the energy density ¢, all terms
+small compared with the rest energy, that is, we can write Uo c? in place of &, where jp is
+the sum of the masses of the particles present in unit (proper) volume of the body (we
+emphasize that in the general case, 9 must differ from the actual mass density e/c? of the
+body, which includes also the mass corresponding to the energy of microscopic motion of
+the particles in the body and the energy of their interactions). As for the pressure determined
+by the energy of microscopic motion of the molecules, in the case under consideration it is
+also clearly small compared with the rest energy Hc”. Thus we find
+
+T = poc?utut. (35.4)
+
+From the expression (35.2), we get
+
+Ti = e—3p. (35.5)
+The general property (34.2) of the energy-momentum tensor of an arbitrary system now
+shows that the following inequality is always valid for the pressure and density of a macro-
+scopic body:
+&
+p< 3 (35.6)
+
+Let us compare the relation (35.5) with the general formula (34.1) which we saw was valid
+for an arbitrary system. Since we are at present considering a macroscopic body, the expres-
+sion (34.1) must be averaged over all the values of r in unit volume. We obtain the result
+
+2 vs
+e—3p =) m,c 1-3 (35.7)
+a
+(the summation extends over all particles in unit volume).
+
+The right side of this equation tends to zero in the ultrarelativistic limit, so in this limit
+
+the equation of state of matter is:t
+_é
+P= 3: (35.8)
+
++ This limiting equation of state is obtained here assuming an electromagnetic interaction between the
+particles. We shall assume (when this is needed in Chapter 14) that it remains valid for the other possible
+interactions between particles, though there is at present no proof of this assumption.

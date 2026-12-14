@@ -1,0 +1,49 @@
+308 THE FIELD OF GRAVITATING BODIES § 101
+The second term is the required angular displacement 6¢ of the Newtonian ellipse during
+one revolution, i.e. the shift in the perihelion of the orbit. Expressing it in terms of the length
+a of the semimajor axis and the eccentricity e of the ellipse by means of the formula
+M2
+— = a(|—e”),
+km'm? a(l—e')
+we obtain:t
+6xkm’
+6¢ = =——— 101.7
+¢ c?a(1—e?) ( )
+Next we consider the path of a light ray in a centrally symmetric gravitational field. This
+path is determined by the eikonal equation (87.9)
+4, OW OW
+ik ~~ 0,
+9 ax! ax"
+which differs from the Hamilton-Jacobi equation only in having m set equal to zero. There-
+fore the trajectory of the ray can be obtained immediately from (101.5) by setting m = 0; at
+the same time, in place of the energy &) = —(0@S/dt) of the particle we must write the
+frequency of the light, w) = —(dp/dt). Also introducing in place of the constant Ma
+constant @ defined by @ = cM/wo, we get:
+d
+ti) = | er (101.8)
+r? J4 _ 4(1- rg
+Q? r2 r
+If we neglect the relativistic corrections (r,— 0), this equation gives r = Q/cos @, 1.e. a
+straight line passing at a distance g from the origin. To study the relativistic corrections,
+we proceed in the same way as in the previous case.
+For the radial part of the eikonal we have [see (101.3)]:
+—_——-———
+heer
+=— 5 - -——: dr.
+Yel?) c | (r—r,)? r(r—r,) "
+Making the same transformations as were used to go from (101.3) to (101.6), we find:
+Wo J 2r, 0°
+= 1+ —2- =; dr.
+vin 20 fie eS ar
+Expanding the integrand in powers of r,/r, we have:
+Wy, = yor + “229 | ar yi0).4 790 ggh= 1 =,
+e J Vr?—9? c e
+where w{°) corresponds to the classical straight ray.
+The total change in , during the propagation of the light from some very large distance R
+to the point r = g nearest to the center and then back to the distance R is equal to
+-1R
+Ay, = Ay) +2 10 cosh7 1 =,
+c Q
+The corresponding change in the polar angle ¢ along the ray is obtained by differentiation
++ Numerical values of the shifts determined from formula (101.7) for Mercury and Earth are equal,
+respectively, to 43.0” and 3.8” per century.

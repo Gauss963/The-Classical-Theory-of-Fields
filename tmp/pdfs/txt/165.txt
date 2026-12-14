@@ -1,0 +1,51 @@
+§ 60 FRESNEL DIFFRACTION 153
+The light intensity is determined by the square of the field, that is, by the square modulus
+|u,|?. Therefore, when calculating the intensity, the factor standing in front of the integral
+is irrelevant, since when multiplied by the complex conjugate expression it gives unity. An
+obvious substitution reduces the integral to
+oa
+u,~ { edn, (60.3)
+where
+Ep
+w=d swe =. 60.4
+2D,(D,+D,) (60.4)
+Thus, the intensity J at the point P is:
+-~ @© 2 2
+Ig 2 a2, 12 Io > 1 1
+— _° a in — 2 _ 2 i
+l= 9 Re i e a 9 {(cw +5) + (si y+ ;) \ (60.5)
+where
+- vz - vz
+2 2 2f.. i,
+C(z) = ,/ - | cos n* dn, S(z) = ,/ - | sinn’ dyn
+TY Tl
+° 0
+are called the Fresnel integrals. Formula (60.5) solves our problem of determining the light
+intensity as a function of d. The quantity J) is the intensity in the illuminated region at
+points not too near the edge of the shadow; more precisely, at those points with w > |
+(C(co) = S(oo) = } in the limit w — 00).
+
+The region of geometrical shadow corresponds to negative w. It is easy to find the
+asymptotic form of the function /(w) for large negative values of w. To do this we proceed
+as follows. Integrating by parts, we have
+
+. 1 , 1 .. dN
+in? = ——_ piwy 2 ei” —
+fe 4 2i|w| et 2i | n?
+Iw] Iw]
+Integrating by parts once more on the right side of the equation and repeating this process,
+we obtain an expansion in powers of 1/|w:
+foo}
+[era ae | ot (60.6)
+7 2ilw|  4fwih ‘
+Iw]
+Although an infinite series of this type does not converge, nevertheless, because the suc-
+cessive terms decrease very rapidly for large values of |w|, the first term already gives a good
+representation of the function on the left for sufficiently large |w| (such a series is said to be
+asymptotic). Thus, for the intensity /(w), (60.5), we obtain the following asymptotic formula,
+valid for large negative values of w’:
+To
+l=—s. 60.7
+4nw? (60.7)
+We see that in the region of geometric shadow, far from its edge, the intensity goes to zero
+as the inverse square of the distance from the edge of the shadow.

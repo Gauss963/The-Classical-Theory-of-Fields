@@ -1,0 +1,50 @@
+§ 16 FOUR-POTENTIAL OF A FIELD 45
+by a four-vector A,, the four-potential, whose components are functions of the coordinates
+and time. These quantities appear in the action function in the term
+bh
+- =| A,dx',
+Cc
+where the functions A; are taken at points on the world line of the particle. The factor 1/c
+has been introduced for convenience. It should be pointed out that, so long as we have no
+formulas relating the charge or the potentials with already known quantities, the units for
+measuring these new quantities can be chosen arbitrarily.t
+Thus the action function for a charge in an electromagnetic field has the form
+b
+e :
+S= | (-meds—<A,ds'), (16.1)
+Cc
+The three space components of the four-vector A‘ form a three-dimensional vector A
+called the vector potential of the field. The time component is called the scalar potential; we
+denote it by A° = ¢. Thus
+A‘ =(¢, A). (16.2)
+Therefore the action integral can be written in the form
+b
+e
+S= | (—meds+£A-dr—eddh),
+c
+Introducing dr/dt = y, and changing to an integration over 1,
+tr ————.
+3 ve
+S= —nc |---—+-—A:v—ed } dt. (16.3)
+. coe
+m
+The integrand is just the Lagrangian for a charge in an electromagnetic field:
+ve
+L= —me? I~ apt (Avy—eg. (16.4)
+This function differs from the Lagrangian for a free particle (8.2) by the terms (e/c) A: v—e@,
+which describe the interaction of the charge with the field.
+The derivative 6L /dv is the generalized momentum of the particle; we denote it by P.
+Carrying out the differentiation, we find
+my e e
+P= ———_+-A=p+-A. (16.5)
+J yp? ¢ c
+l--
+c2
+Here we have denoted by p the ordinary momentum of the particle, which we shall refer to
+simply as its momentum.
+From the Lagrangian we can find the Hamiltonian function for a particle in a field from
+the general formula
+oL
+H =v —-L.
+ov
+t Concerning the establishment of these units, see § 27.

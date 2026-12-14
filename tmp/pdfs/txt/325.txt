@@ -1,0 +1,50 @@
+§ 102 GRAVITATIONAL COLLAPSE OF A SPHERICAL BODY 313
+The frequency of a spectral line emitted by the body and received by a distant observer
+is reduced, but this is not only an effect of the gravitational red shift, but also the effect of
+the Doppler shift due to the motion of the source, which is falling toward the center along
+with the surface of the sphere. When the radius of the sphere is already close to r, (so that
+the velocity of fall is already close to the light velocity) this effect reduces the frequency
+by a factor
+Ji v? , es v?
+c? | ( * “| ~2 c
+Under the influence of both effects, the observed frequency consequently goes to zero as
+r—r, according to the law
+r
+o= const (1-"2) (102.10)
+
+Thus, from the point of view of a distant observer, the gravitational collapse leads to the
+appearance of a “‘congealed” body which sends no signals into the surrounding space
+and interacts with the external world only through its static gravitational field. Such a
+structure is called a black hole or a collapsar.
+
+In conclusion we make one further remark of a methodological nature. We have seen
+that for the central field in vacuum the ‘‘system of the outside observer’ that is inertial at
+infinity is not complete: there is no place in it for the world lines of particles moving inside
+the Schwarzschild sphere. The metric (102.3) is still applicable inside the Schwarzschild
+sphere, but this system too is not complete in a certain sense. Consider, in this system, a
+particle carrying out a radial motion in the direction away from the center. As t— 00 its
+world line goes out to infinity, while for t+ — oo it must approach asymptotically tor = r,,
+since, in this metric, within the Schwarzschild sphere motion can occur only along the direc-
+tion to the center. On the other hand, emergence of the particle from r = r, to any given
+point r>r, occurs within a finite interval of proper time. In terms of proper time the
+particle must approach the Schwarzschild sphere from inside before it can begin to move
+outside it; but this part of the history of the particle is not kept by the particular reference
+system.t
+
+We emphasize that this incompleteness arises only in a formal treatment of the metric
+of the field, where it is regarded as produced by a point mass. In a real physical problem,
+say the collapse of an extended body, this incompleteness does not occur: the solution
+obtained by matching the metric (102.3) with the solution inside of the matter, will, of course,
+be complete, and will describe the whole history of all possible motions of the particles.
+(The world lines of particles moving in the region r>r, in the direction toward the center
+necessarily begin from the surface of the sphere, even before its contraction to within the
+Schwarzschild sphere.)
+
+PROBLEMS
+
+1. Find the radii of circular orbits for a particle in the field of a black hole (S. A. Kaplan, 1949).
+
+Solution: The dependence r = r(r) for a particle moving in the Schwarzschild field is given by
+
++t The construction of a reference system that is not incomplete in this way is considered in problem 5
+of this section. .

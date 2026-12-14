@@ -1,0 +1,46 @@
+40 RELATIVISTIC MECHANICS § 14
+angle corresponds to the situation where point C is at the end of the minor axis (Fig. 5). From the
+construction it is clear that tan (Omin/2) is the ratio of the lengths of the semiaxes, and we find:
+tan Ome 2m
+2 é,4-m
+or
+é;—m
+cos =>.
+Onin é,+3m
+C- “4 Oimin
+1
+vr V7
+A hy _L (-), B
+Fic. 5.
+
+3. For the collision of two particles of equal mass mm, express ¢’,, &’2, x in terms of the angle 0,
+of scattering in the L-system.
+
+Solution: Inversion of formula (13.5) in this case gives:
+
+b:+m)4+(Q,— 29 &,2—m?)sin? 0
+8) =m Ett (Er— mn) cos" by gs, yy 4 EP sin®
+(€,+m)—(6,;—m) cos? 0; 2m+(€,—:) sin? 6,
+Comparing with the expression for &’; in terms of x:
+é;—m
+8’, = 6: ——5— (1-c0s 2),
+we find the angle of scattering in the C-system:
+gy amit 3m) sin? 6,
+co! => TS OTT
+«Im + (6, —m) sin’ 6,
+§ 14. Angular momentum
+
+As is well known from classical mechanics, for a closed system, in addition to conserva-
+tion of energy and momentum, there is conservation of angular momentum, that is, of the
+vector
+
+M=)rxp
+where r and p are the radius vector and momentum of the particle; the summation runs over
+all the particles making up the system. The conservation of angular momentum is a con-
+sequence of the fact that because of the isotropy of space, the Lagrangian of a closed system
+does not change under a rotation of the system as a whole.
+
+By carrying through a similar derivation in four-dimensional form, we obtain the
+relativistic expression for the angular momentum. Let x! be the coordinates of one of the
+particles of the system. We make an infinitesimal rotation in the four-dimensional space.
+Under such a transformation, the coordinates x’ take on new values x" such that the

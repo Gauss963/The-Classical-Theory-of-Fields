@@ -1,0 +1,52 @@
+§ Ill ISOTROPIC SPACE 359
+of matter into stars and star systems. Thus, by the mass density we should understand the
+density averaged over regions of space whose dimensions are large compared to the distances
+between galaxies.
+
+The solutions of the Einstein equations considered later (in §§ 111-114), the so-called
+isotropic cosmological model (first discovered by A. A. Friedmann in 1922), are based on
+the assumption of homogeneity and isotropy of the distribution of matter in space. Existing
+astronomical data do not contradict such an assumption,t and at present there is every
+reason to believe that in general terms the isotropic model gives an adequate description
+not only of the present state of the universe but also of a significant part of its evolution
+in the past. We shall see below that the main feature of this model is its nonstationarity.
+There is no doubt that this property (‘the expanding universe’) gives a correct explanation
+of the phenomenon of the red shift, which is fundamental for the cosmological problem
+(§ 114).
+
+At the same time it is clear that, by its very nature, the assumption of homogeneity and
+isotropy of the universe can have only an approximate character, since these properties
+surely are not valid if we go to a smaller scale. We shall turn to the question of the possible
+role of inhomogeneities of the universe in various aspects of the cosmological problem
+in §§ 115-119.
+
+The homogeneity and isotropy of space mean that we can choose a world time so that
+at each moment the metric of the space is the same at all points and in all directions.
+
+First we take up the study of the metric of the isotropic space as such, disregarding for
+the moment any possible time dependence. As we did previously, we denote the three-
+dimensional metric tensor by y,g, i.e. we write the element of spatial distance in the form
+
+dl? = 5 dx" dx? (IH1.1)
+
+The curvature of the space is completely determined by its three-dimensional curvature
+tensor, which we shall denote by Pj., in distinction to the four-dimensional tensor Rjim-
+In the case of complete isotropy, the tensor Pj,, must clearly be expressible in terms of
+the thetric tensor y,, alone. It is easy to see from the symmetry properties of P;,, that it
+must have the form:
+
+P.gy3 = A(Yx;V 95 — Yas) yp)s (111.2)
+where 2 is some constant. The Ricci tensor P,, = Pj. is accordingly equal to
+Pag = 2Ayap (111.3)
+and the scalar curvature
+P= 6. (111.4)
+
+Thus the curvature properties of an isotropic space are determined by just one constant.
+Corresponding to this there are altogether three different possible cases for the spatial
+metric: (1) the so-called space of constant positive curvature (corresponding to a positive
+value of A), (2) space of constant negative curvature (corresponding to values of 4<0),
+and (3) space with zero curvature (A = 0). Of these, the last will be a flat, i.e. euclidean,
+space.
+
+t We have in mind data on the distribution of galaxies in space and on the isotropy of the so-called
+background radio radiation.

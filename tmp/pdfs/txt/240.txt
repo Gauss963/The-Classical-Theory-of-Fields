@@ -1,0 +1,55 @@
+228 PARTICLE IN A GRAVITATIONAL FIELD § 82
+form
+
+ds? = [c? -Q?(x'? + y'*) dt? — dx’? — dy’? — dz’? + 20y’ dx’ dt—2Qx’ dy’ dt.
+No matter what the law of transformation of the time coordinate, this expression cannot be
+represented as a sum of squares of the coordinate differentials.
+
+Thus in a noninertial system of reference the square of an interval appears as a quadratic
+form of general type in the coordinate differentials, that is, it has the form
+
+ds? = g,dx'dx*, (82.1)
+where the g;, are certain functions of the space coordinates x', x?, x and the time co-
+ordinate x°. Thus, when we use a noninertial system, the four-dimensional coordinate
+system x°, x', x”, x? is curvilinear. The quantities g,,, determining all the geometric properties
+in each curvilinear system of coordinates, represent, we say, the space-time metric.
+
+The quantities g,;, can clearly always be considered symmetric in the indices i and k
+(Gui = Giz), Since they are determined from the symmetric form (82.1), where g;, and g,; enter
+as factors of one and the same product dx! dx*. In the general case, there are ten different
+quantities g;,—four with equal, and 4-3/2 = 6 with different indices. In an inertial reference
+system, when we use cartesian space coordinates x!'?*3 = x, y, z, and the time, x° = cr,
+the quantities g;, are
+
+Joo = 1, 911 = 922 = 933 = —1, 9x =90 for i#k. (82.2)
+We call a four-dimensional system of coordinates with these values of g;,, galilean.
+
+In the previous section it was shown that a noninertial system of reference is equivalent
+to a certain field of force. We now see that in relativistic mechanics, these fields are deter-
+mined by the quantities g;,.
+
+The same applies also to “actual” gravitational fields. Any gravitational field is just a
+change in the metric of space-time, as determined by the quantities g;,. This important fact
+means that the geometrical properties of space-time (its metric) are determined by physical
+phenomena, and are not fixed properties of space and time.
+
+The theory of gravitational fields, constructed on the basis of the theory of relativity, is
+called the general theory of relativity. It was established by Einstein (and finally formulated
+by him in 1915), and represents probably the most beautiful of all existing physical theories.
+It is remarkable that it was developed by Einstein in a purely deductive manner and only
+later was substantiated by astronomical observations.
+
+As in nonrelativistic mechanics, there is a fundamental difference between ‘actual’
+gravitational fields and fields to which noninertial reference systems are equivalent. Upon
+transforming to a noninertial reference system, the quadratic form (82.1), i.e. the quantities
+Giz, are obtained from their galilean values (82.2) by a simple transformation of coordinates,
+and can be reduced over all space to their galilean values by the inverse coordinate trans-
+formation. That such forms for g;, are very special is clear from the fact that it is impossible
+by a mere transformation of the four coordinates to bring the ten quantities g,, to a pre-
+assigned form.
+
+An “actual” gravitational field cannot be eliminated by any transformation of co-
+ordinates. In other words, in the presence of a gravitational field space-time is such that the
+quantities g,, determining its metric cannot, by any coordinate transformation, be brought
+to their galilean values over all space. Such a space-time is said to be curved, in contrast to
+flat space-time, where such a reduction is possible.

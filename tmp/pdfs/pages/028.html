@@ -1,0 +1,51 @@
+<div data-bbox="42 15 72 32" data-label="Page-Header">16</div>
+<div data-bbox="339 17 675 32" data-label="Page-Header">THE PRINCIPLE OF RELATIVITY</div>
+<div data-bbox="936 16 977 34" data-label="Page-Header">§ 6</div>
+<div data-bbox="38 45 977 166" data-label="Text">
+<p>The components of a second-rank tensor can be written in three forms: covariant, <math>A_{ik}</math>, contravariant, <math>A^{ik}</math>, and mixed, <math>A_k^i</math> (where, in the last case, one should distinguish between <math>A_i^i</math> and <math>A_k^i</math>, i.e. one should be careful about which of the two is superscript and which a subscript). The connection between the different types of components is determined from the general rule: raising or lowering a space index (1, 2, 3) changes the sign of the component, while raising or lowering the time index (0) does not. Thus:</p>
+</div>
+<div data-bbox="156 171 857 219" data-label="Equation-Block">
+<math display="block">\begin{aligned} A_{00} &amp;= A^{00}, &amp; A_{01} &amp;= -A^{01}, &amp; A_{11} &amp;= A^{11}, \dots, \\ A_{0^0} &amp;= A^{00}, &amp; A_{0^1}^{\bullet} &amp;= A^{01}, &amp; A_1^0 &amp;= -A^{01}, &amp; A_1^1 &amp;= -A^{11}, \dots. \end{aligned}</math>
+</div>
+<div data-bbox="38 224 977 303" data-label="Text">
+<p>Under purely spatial transformations, the nine quantities <math>A^{11}, A^{12}, \dots</math> form a three-tensor. The three components <math>A^{01}, A^{02}, A^{03}</math> and the three components <math>A^{10}, A^{20}, A^{30}</math> constitute three-dimensional vectors. while the component <math>A^{00}</math> is a three-dimensional scalar.</p>
+</div>
+<div data-bbox="38 304 977 405" data-label="Text">
+<p>A tensor <math>A^{ik}</math> is said to be <i>symmetric</i> if <math>A^{ik} = A^{ki}</math>, and <i>antisymmetric</i> if <math>A^{ik} = -A^{ki}</math>. In an antisymmetric tensor, all the diagonal components (i.e. the components <math>A^{00}, A^{11}, \dots</math>) are zero, since, for example, we must have <math>A^{00} = -A^{00}</math>. For a symmetric tensor <math>A^{ik}</math>, the mixed components <math>A_k^i</math> and <math>A_k^i</math> obviously coincide; in such cases we shall simply write <math>A_k^i</math>, putting the indices one above the other.</p>
+</div>
+<div data-bbox="38 405 977 525" data-label="Text">
+<p>In every tensor equation, the two sides must contain identical and identically placed (i.e. above or below) free indices (as distinguished from dummy indices). The free indices in tensor equations can be shifted up or down, but this must be done simultaneously in all terms in the equation. Equating covariant and contravariant components of different tensors is “illegal”; such an equation, even if it happened by chance to be valid in a particular reference system, would be violated on going to another frame.</p>
+</div>
+<div data-bbox="61 525 829 546" data-label="Text">
+<p>From the tensor components <math>A^{ik}</math> one can form a scalar by taking the sum</p>
+</div>
+<div data-bbox="342 552 630 573" data-label="Equation-Block">
+<math display="block">A_i^i = A^0_0 + A^1_1 + A^2_2 + A^3_3</math>
+</div>
+<div data-bbox="36 578 973 619" data-label="Text">
+<p>(where, of course, <math>A_i^i = A_i^i</math>). This sum is called the <i>trace</i> of the tensor, and the operation for obtaining it is called <i>contraction</i>.</p>
+</div>
+<div data-bbox="36 619 974 701" data-label="Text">
+<p>The formation of the scalar product of two vectors, considered earlier, is a contraction operation: it is the formation of the scalar <math>A^i B_i</math> from the tensor <math>A^i B_k</math>. In general, contracting on any pair of indices reduces the rank of the tensor by 2. For example, <math>A_{kli}^i</math> is a tensor of second rank <math>A_k^i B^k</math> is a four-vector, <math>A_{ik}^{ik}</math> is a scalar, etc.</p>
+</div>
+<div data-bbox="61 700 823 721" data-label="Text">
+<p>The unit four-tensor <math>\delta_k^i</math> satisfies the condition that for any four-vector <math>A^i</math>,</p>
+</div>
+<div data-bbox="436 727 972 747" data-label="Equation-Block">
+<math display="block">\delta_i^k A^i = A^k. \quad (6.3)</math>
+</div>
+<div data-bbox="36 755 542 774" data-label="Text">
+<p>It is clear that the components of this tensor are</p>
+</div>
+<div data-bbox="386 780 972 821" data-label="Equation-Block">
+<math display="block">\delta_i^k = \begin{cases} 1, &amp; \text{if } i = k \\ 0, &amp; \text{if } i \neq k \end{cases} \quad (6.4)</math>
+</div>
+<div data-bbox="36 822 223 843" data-label="Text">
+<p>Its trace is <math>\delta_i^i = 4</math>.</p>
+</div>
+<div data-bbox="36 843 971 902" data-label="Text">
+<p>By raising the one index or lowering the other in <math>\delta_i^k</math>, we can obtain the contra- or covariant tensor <math>g^{ik}</math> or <math>g_{ik}</math>, which is called the <i>metric tensor</i>. The tensors <math>g^{ik}</math> and <math>g_{ik}</math> have identical components, which can be written as a matrix:</p>
+</div>
+<div data-bbox="289 907 970 987" data-label="Equation-Block">
+<math display="block">(g^{ik}) = (g_{ik}) = \begin{pmatrix} 1 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; -1 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -1 \end{pmatrix} \quad (6.5)</math>
+</div>

@@ -1,0 +1,57 @@
+176 RADIATION OF ELECTROMAGNETIC WAVES § 67
+
+Substituting (67.5) in (66.6), we get the intensity of the dipole radiation:
+
+dl (dxn)?d d° in? Od (67.7)
+= —, (dxn)? do =—5 si 0 .
+4nc3 4nc? ,
+where 6 is the angle between d and n. This is the amount of energy radiated by the system
+in unit time into the element of solid angle do. We note that the angular distribution of
+the radiation is given by the factor sin? 0.
+
+Substituting do = 27 sin 0 d0 and integrating over 0 from 0 to z, we find for the total
+
+radiation
+I 2 & (67.8)
+300 ‘
+
+If we have just one charge moving in the external field, then d = er and d = ew, where w
+
+is the acceleration of the charge. Thus the total radiation of the moving charge is
+207 Ww?
+[= We (67.9)
+
+We note that a closed system of particles. for all of which the ratio of charge to mass is
+the same, cannot radiate (by dipole radiation). In fact, for such a system, the dipole moment
+
+e
+d=) er =) — mr =const } mr,
+m
+where const is the charge-to-mass ratio common to all the charges. But 2 mr = RZ m,
+where R is the radius vector of the center of inertia of the system (remember that all of the
+velocities are smal!, v <c, so that non-relativistic mechanics is applicable). Therefore d is
+Proportional to the acceleration of the center of inertia, which is zero, since the center of
+inertia moves uniformly.
+
+Finally, we give the formula for the spectral resolution of the intensity of dipole radiation.
+For radiation accompanying a collision, we introduce the quantity d&,, of energy radiated
+throughout the time of the collision in the form of waves with frequencies in the interval
+dw/2n (sce § 66). It is obtained by replacing the vector d in (67.8) by its Fourier component
+d., and multiplying by 2:
+
+4 . ,dw
+dé, =— (d,’ —.
+33 ( ) 2n
+For determining the Fourier components, we have
+. ; d? . .
+die“ = ae (d,,e7 i”) = —w'7d,e™,
+from which d,, = —w7d,. Thus, we get
+4q* dw
+dé, =~; |d,)? —. 67.10
+° 3¢3 4. 2n ( )
+
+For periodic motion of the particles, we obtain in similar fashion the intensity of radiation
+
+with frequency w = no, in the form
+4m n*
+1, = So lap. (67.11)

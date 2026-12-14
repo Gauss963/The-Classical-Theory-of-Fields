@@ -1,0 +1,57 @@
+§ 52 CHARACTERISTIC VIBRATIONS OF THE FIELD 129
+that the equations of the field take on a form similar to the canonical equations (Hamilton
+equations) of mechanics.
+
+We introduce the real “canonical variables’’ Q, and P, according to the relations
+
+Tr
+Qa = J% (a, +a), (52.13)
+. 4 *
+P, = —ia, ane? (a,—ay) = Q.
+
+The Hamiltonian of the field is obtained by substituting these expressions in the energy
+
+(52.11): 5
+
+H=Y Hy => HPE+ @{Q)). (52.14)
+
+k k
+Then the Hamilton equations 67/éP, = Q, coincide with P, = Q,, which is thus a con-
+sequence of the equations of motion. (This was achieved by an appropriate choice of the
+coefficient in (52.13).) The equations of motion, 6//@Q, = —P,, become the equations
+Q, 4+ iQ, = 0, (52.15)
+
+that is, they are identical with the equations of the field.
+
+Each of the vectors Q, and P, is perpendicular to the wave vector k, i.e. has two in-
+dependent components. The direction of these vectors determines the direction of polariza-
+tion of the corresponding travelling wave. Denoting the two components of the vector Q,
+(in the plane perpendicular to k) by Q,;, 7 = 1, 2, we have
+
+Q = > Q2,,
+and similarly for P,. Then ;
+H =) Fi H yj = $(Pkj + @7Q3;). (52.16)
+J
+
+We see that the Hamiltonian splits into a sum of independent terms #%,,;, each of which
+contains only one pair of the quantities Q,;, P,;. Each such term corresponds to a traveling
+wave with a definite wave vector and polarization. The quantity #%,; has the form of the
+Hamiltonian of a one-dimensional “oscillator”, performing a simple harmonic vibration.
+For this reason, one sometimes refers to this result as the expansion of the field in terms of
+oscillators.
+
+We give the formulas which express the field explicitly in terms of the variables P,, Qy.
+From (52.13), we have
+
+i fx i [n .
+a = k Jz (Py, — i@,Q,), ay = — k Jt (P,, + i@,Q,). (52.17)
+Substituting these expressions in (52.1), we obtain for the vector potential of the field:
+nt |
+A=2,/ 25 1 (chQ, cosk-r—P, sin k-1) (52.18)
+k
+For the electric and magnetic fields, we find
+E=-2 Jtx (ckQ, sin k-r+P, cos k-r),
+k
+7 4 (52.19)
+H= -2 Jz Y i {ck(k x Q,) sin k-r+(k x P,) cos k-r}.
+k

@@ -1,0 +1,59 @@
+§ 25 INVARIANTS OF THE FIELD 63
+
+The formulas for the inverse transformation from K’ to K are obtained directly from
+(24.2)-(24.4) by changing the sign of V and shifting the prime.
+
+If the magnetic field H’ = 0 in the K’ system, then, as we easily verify on the basis of
+(24.2) and (24.3), the following relation exists between the electric and magnetic fields in
+the K system:
+
+1
+H= al xE. (24.5)
+If in the K’ system, E’ = 0, then in the K system
+1
+E= —7VxH. (24.6)
+Consequently, in both cases, in the K system the magnetic and electric fields are mutually
+perpendicular.
+
+These formulas also have a significance when used in the reverse direction: if the fields E
+and H are mutually perpendicular (but not equal in magnitude) in some reference system K,
+then there exists a reference system K’ in which the field is pure electric or pure magnetic.
+The velocity V of this system (relative to K) is perpendicular to E and H and equal in
+magnitude to cH/E in the first case (where we must have H < E) and to cE/H in the second
+case (where E < H).
+
+§ 25. Invariants of the field
+
+From the electric and magnetic field intensities we can form invariant quantities, which
+remain unchanged in the transition from one inertial reference system to another.
+
+The form of these invariants is easily found starting from the four-dimensional representa-
+tion of the field using the antisymmetric four-tensor F'*. It is obvious that we can form the
+following invariant quantities from the components of this tensor:
+
+F,,F* = inv, (25.1)
+
+et" F Fim = inv, (25.2)
+
+where e!*!™ is the completely antisymmetric unit tensor of the fourth rank (cf. § 6). The first
+
+quantity is a scalar, while the second is a pseudoscalar (the product of the tensor F** with its
+dual tensor.f
+
+Expressing F* in terms of the components of E and H using (23.5), it is easily shown that,
+in three-dimensional form, these invariants have the form:
+
+H?—E? = inv, (25.3)
+
+E-H = inv. (25.4)
+
+The pseudoscalar character of the second of these is here apparent from the fact that it is the
+
+product of the polar vector E with the axial vector H (whereas its square (EH)? is a true
+scalar).
+
+t+ We also note that the pseudoscalar (25.2) can also be expressed as a four-divergence:
+
+r) r)
+kin F. Fim =4 xt (cA, ox An)
+as can be easily verified by using the antisymmetry of e*!™,

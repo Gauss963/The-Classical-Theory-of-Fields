@@ -1,0 +1,42 @@
+126 ELECTROMAGNETIC WAVES § 52
+so that the Fourier component of the expression Ad is
+(Ad), = —k? dy.
+On the other hand, we can find (Ad), by taking Fourier components of both sides of
+equation (51.1),
+(Ad), = — f 4ned(r)e~*'"dV = —4ne.
+Equating the two expressions obtained for (Ad¢),, we find
+4ne
+y= ee (51.3)
+This formula solves our problem.
+Just as for the potential ¢, we can expand the field
++a
+nee ak
+E= iker 51.4
+[ Bem (51.4)
+With the aid of (51.2), we have
++a
+ik-r d*k . iker d*k
+E = —grad | o, eX Gays 7 ~ | ibe Qn)"
+Comparing with (51.4), we obtain
+; _ 4nek
+E, = —ikd, = Thar: (51.5)
+From this we see that the field of the waves, into which we have resolved the Coulomb field,
+is directed along the wave vector. Therefore these waves can be said to be /ongitudinal.
+§ 52. Characteristic vibrations of the field
+We consider an electromagnetic field (in the absence of charges) in some finite volume of
+space. To simplify further calculations we assume that this volume has the form of a rect-
+angular parallelepiped with sides A, B, C, respectively. Then we can expand all quantities
+characterizing the field in this parallelepiped in a triple Fourier series (for the three co-
+ordinates). This expansion can be written (e.g. for the vector potential) in the form:
+A=YAe*r (52.1)
+k
+explicitly indicating that A is real. The summation extends here over all possible values of
+the vector k whose components run through the values
+2an 2nn 2nn,
+k,=—, k, = —, k,=- >, 2.
+rey Ke bere (52.2)
+where n,.,, NM, are positive or negative integers. Since A is real, the coefficients in the expan-
+sion (52.1) are related by the equations A_, = Aj. From the equation div A = 0 it follows
+that for each k,
+k-A, = 0, (52.3)
+i.e., the complex vectors A, are ‘perpendicular’ to the corresponding wave vectors k. The

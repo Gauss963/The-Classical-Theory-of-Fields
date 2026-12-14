@@ -1,0 +1,40 @@
+§ 110 RADIATION OF GRAVITATIONAL WAVES 357
+and gives the result:
+dé 32k*m?2 mC, -+ m2) ! (: 73, #37,
+“See Se TS += er + — e* ).
+dt Seea* (1 -e?)} 24 96 )
+We note the rapid increase in intensity of radiation with increasing eccentricity of the orbit.
+
+3. Determine the time-averaged rate of loss of angular momentum from a system of bodies in
+stationary motion and emitting gravitational waves.
+
+Solution: For convenience of writing formulas, we temporarily regard the body as consisting
+of discrete particles. We represent the average rate of loss of energy of the system as the work of
+the “frictional forces’ f acting on the particles:
+
+dé —
+— =X f-
+dt y (1)
+(we omit the index labeling the particles). Then the average rate of loss of angular momentum is
+given by
+dM. os h]oOl oo
+a = L(r xf), = Le,, x, f, (2)
+(cf. the derivation of formula (75.7)). To determine f, we write
+— = —D =-— D.pD”
+dt 45c5 8? Pus 45c* PP
+(where we have used the fact that the average values of total time derivatives vanish). Substituting
+D,, = <m(3x,v, +3x,v, -- 2r-vo,,) and comparing with (1), we find:
+2k :
+f=- ics DYjmx,.
+Substitution of this expression in (2) gives the result:
+a _- Fc Cnty 93D = — Fes oxby Dps Ds5,. (3)
+
+4. Fora system of two bodies moving in elliptical orbits, find the average loss of angular momen-
+tum per unit time.
+
+Solution: A calculation with formula (3) of the preceding problem, analogous to that done
+in problem 2, gives the result:
+
+dM, _ 32k2m?m?V m, +m 1 ¢ al e
+dr Sc8a* (1—e?)? 8 ).
+For circular motion (e = 0) the values of and M are, as they should be, related by € = Mo.

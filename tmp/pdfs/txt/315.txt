@@ -1,0 +1,57 @@
+§ 100 THE CENTRALLY SYMMETRIC GRAVITATIONAL FIELD 303
+Equating the two expressions, we get the formula
+a
+4n
+m= | Tor? dr, (100.23)
+0
+expressing the total mass of a body in terms of its energy-momentum tensor.
+In particular, for a static distribution of matter in the body we have 7@ = e, so that
+a
+4n
+m= = | ert. (100.24)
+c
+0
+We call attention to the fact that the integration is taken with respect to 4nr?dr, whereas
+the element of spatial volume for the metric (100.2) is dV = 4nre*/2dr, where, according
+to (100.20), e* ?>1. This difference indicates the gravitational mass defect of the body.
+PROBLEMS
+
+1. Find the invariants of the curvature tensor for the Schwarzschild metric (100.14).
+
+Solution: A calculation with (92.1) and the Ty, from (100.3) (or using the formulas found in
+problem 2 of $92) leads to the following values for the nonzero components of the curvature
+tensor:
+
+r Ro303 rJr—r,)
+Roioi = ao Ro202 = ‘Sin? 0 = -“y
+Risziz r .
+Ri2a12 = Sin? 8 = 2r—F,)" R2323 = —rr, sin? 6.
+For the invariants /, and /, of (92.20) we find:
+r 2 r 2
+=(_4 = —_(/4
+h (3s) is (3)
+(products including the dual tensor R,,,,, are identically zero). The curvature tensor belongs to
+type D of the Petrov classification (with real invariants /''? = 4?) = —r,/2r?), We note that the
+curvature invariants have a singularity only at the point r = 0, and not atr =r,.
+
+2. Determine the spatial curvature for this metric.
+
+Solution: The components of the spatial curvature tensor P.s,s Can be expressed in terms of the
+components of the tensor Pas (and the tensor yas) so that we need only calculate Pas (see problem 1
+in § 92). The tensor Pas is expressed in terms Of yun just as Ry, is expressed in terms of g,,. Using
+the values of yus from (100.15), we find from the calculations:
+
+= —_ ls ri "s
+Pa=Pe=ae Pr=— >
+and P4 =0 for a # f. We note that P’, P$ >0, P* < 0, while P= P* =0.
+From the formula given in problem 1 of § 92, we find:
+Prove = (P!+P 5) yr Yoo = —P$ Yrr Yoos
+Prore = —P 8 yer Yoos
+Posoo = —P} 00 Yoo.
+It then follows (see the footnote on p. 264) that for a “plane” perpendicular to the radius, the
+Gaussian curvature is
+P
+K=—** = —p'>0,
+Yee Yoo
+(which means that, in a small triangle drawn on the “plane” in the neighborhood of its intersection
+with the radius perpendicular to it, the sum of the angles of the triangle is greater than 7). As to

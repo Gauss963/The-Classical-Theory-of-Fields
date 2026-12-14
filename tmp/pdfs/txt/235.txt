@@ -1,0 +1,52 @@
+§ 80 SCATTERING OF HIGH-FREQUENCY WAVES 223
+§ 80. Scattering of high-frequency waves
+
+We consider the scattering of a wave by a system of charges in the opposite limit, when the
+frequency w of the wave is large compared with the fundamental internal frequencies of the
+system. The latter have the order of magnitude w, ~ v/a, so that w must satisfy the condition
+
+Vv
+o> Wo ~~. (80.1)
+In addition, we assume that the velocities of the charges of the system are small (v < c).
+
+According to condition (80.1), the periods of the motion of the charges of the system are
+large compared with the period of the wave. Therefore during a time interval of the order
+of the period of the wave, the motion of the charges of the system can be considered uniform.
+This means that in considering the scattering of short waves, we need not take into account
+the interaction of the charges of the system with each other, that is, we can consider them as
+free.
+
+Thus in calculating the velocity v’, acquired by a charge in the field of the incident wave,
+we can consider each of the charges in the system separately, and write for it an equation of
+motion of the form
+
+m w= eE = eE,e rm)
+dt ,
+where k = (w/c)n is the wave vector of the incident wave. The radius vector of the charge
+is, of course, a function of the time. In the exponent on the right side of this equation the
+time rate of change of the first term is large compared with that of the second (the first
+is w, while the second is of order kv ~ v(w/c) <@). Therefore in integrating the equation
+of motion, we can consider the term r on the right side as constant. Then
+e .
+Vv = — — Ege irr), (80.2)
+loom
+For the vector potential of the scattered wave (at large distances from the system), we have
+from (79.1):
+1
+A’= —) (ev’),-Ro rn
+cRy y ( )t c + c?
+where the sum goes over all the charges of the system. Substituting (80.2), we find
+1 : Ro e? ;
+A’ =--— e ie t-- \E __ e iar
+icRow ( ¢/Eo) m , (80.3)
+where q = k’—k is the difference between the wave vector k = (w/c)n of the incident wave,
+and the wave vector k’ = (w/c)n’ of the scattered wave.t The value of the sum in (80.3)
+must be taken at the time t’ = t—(R,/c) (for brevity as usual, we omit the index t’ on r);
+the change ofr in the time r -n’/c can be neglected in view of our assumption that the velocities
+of the particles are small. The absolute value of the vector q is
+o.@
+=2—sin -,
+q 7 2 (80.4)
+where @ is the scattering angle.
+t Strictly speaking, the wave vector k’ = c'n’/c, where the frequency c»’ of the scattered wave may differ
+from ww. However, in the present case of high frequencies the difference cv’ —c ~ wo can be neglected.

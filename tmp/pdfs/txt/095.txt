@@ -1,0 +1,48 @@
+§ 33 ENERGY-MOMENTUM TENSOR OF THE ELECTROMAGNETIC FIELD 83
+Differentiating (33.1), we write
+oT" a € Fim OF im _ Fy Fee or" F,
+ox* ~~ 4n\2 éx' Ax axt UY
+Substituting from the Maxwell equations (26.5) and (30.2),
+oF" _ 4x, OFim OF gi OF i
+xk 7? Gx! Gx! xm”
+we have:
+eT 1 OF ni 1 OF; OF; 4n
+a - im pln awe Fine eeu FRE —F. ‘l .
+ox* 4n ( 2 dx! 2 0x™ ax* ci
+By permuting the indices, we easily show that the first three terms on the right cancel one
+another, and we arrive at the result:
+6T WN 1
+Os = Fy jt. (33.7)
+OX, c
+Differentiating the expression (33.5) for the energy-momentum tensor of the particles gives
+oT cu é ( dx* ‘tue dx* du;
+axe a ae) TE ae ax
+The first term in this expression is zero because of the conservation of mass for non-
+interacting particles. In fact, the quantities y(dx*/dr) constitute the “mass current” four-
+vector, analogous to the charge current four-vector (28.2); the conservation of mass is
+expressed by equating to zero the divergence of this four-vector:
+é ( dx") <0 (33.8)
+axt\" ar) ~~
+just as the conservation of charge is expressed by equation (29.4).
+Thus we have:
+aT = ue dx* du; = ue du;
+axe MS ae xk MS at
+Next we use the equation of motion of the charges in the field, expressed in the four-
+dimensional form (23.4).
+du; e
+me a= oF nu”.
+Changing to continuous distributions of charge and mass, we have, from the definitions of
+the densities » and 9: y/m = o/e. We can therefore write the equation of motion in the form
+du; @
+—=-F.,y*
+uc ds c ix
+or
+du; 1 ,as_ |
+— =- Py _-=>- F. pk
+pe = Fug w= 2 Fad
+Thus,
+OTR |
+f= F,, jk, 33.9
+ax* c ik ( )
+Combining this with (33.7), we find that we actually get zero, i.e. we arrive at equation
+(33.6).

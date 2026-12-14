@@ -1,0 +1,40 @@
+46 CHARGES IN ELECTROMAGNETIC FIELDS § 17
+Substituting (16.4), we get
+2
+# = +04. (16.6)
+v
+J 3
+However, the Hamiltonian must be expressed not in terms of the velocity, but rather in terms
+of the generalized momentum of the particle.
+From (16.5) and (16.6) it is clear that the relation between # —e@ and P—(e/c)A is the
+same as the relation between # and p in the absence of the field, i.e.
+_ 2 2
+(=) = mc? + (P- =A) , (16.7)
+c c
+or else
+2
+H= | mrctoe? (P- ; A) +e¢. (16.8)
+For low velocities, i.e. for classical mechanics, the Lagrangian (16.4) goes over into
+2
+b=" +2 A-v—eg. (16.9)
+In this approximation
+e
+p = my = P— A,
+and we find the following expression for the Hamiltonian:
+va (P <A) +06 (16.10)
+~ me c , ,
+Finally we write the Hamilton-Jacobi equation for a particle in an electromagnetic field.
+It is obtained by replacing, in the equation for the Hamiltonian, P by @S/ér, and # by
+—(0S/dt). Thus we get from (16.7)
+e.\? 1 /éS > 42
+(vs-£a) +3 ($F +68) +m*c* =0. (16.11)
+§ 17. Equations of motion of a charge in a field
+A charge located in a field not only is subjected to a force exerted by the field, but also in
+turn acts on the field, changing it. However, if the charge e is not large, the action of the
+charge on the field can be neglected. In this case, when considering the motion of the charge
+in a given field, we may assume that the field itself does not depend on the coordinates or the
+velocity of the charge. The precise conditions which the charge must fulfil in order to be
+considered as small in the present sense, will be clarified later on (see § 75). In what follows
+we Shall assume that this condition is fulfilled.
+So we must find the equations of motion of a charge in a given electromagnetic field.
+These equations are obtained by varying the action, i.e. they are given by the Lagrange

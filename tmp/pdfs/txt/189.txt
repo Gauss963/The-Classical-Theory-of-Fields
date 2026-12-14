@@ -1,0 +1,60 @@
+§ 67 DIPOLE RADIATION 177
+PROBLEMS
+1. Find the radiation from a dipole d, rotating in a plane with constant angular velocity Q.+
+Solution: Choosing the plane of the rotation as the x, y plane, we have:
+d, = dg cos Qt, d, = do sin Qt.
+Since these functions are monochromatic, the radiation is also monochromatic, with frequency
+@ = Q. From formula (67.7) we find for the angular distribution of the radiation (averaged over
+the period of the rotation):
+> 4s, i,
+dI = ~~, (1+cos? 6) do,
+82c'
+where @ is the angle between the direction n of the radiation and the z axis. The total radiation is
+7 2d 3a
+~ a8 *
+
+The polarization of the radiation is along the vector dxn = w?nxd. Resolving it into com-
+ponents in the n, z plane and perpendicular to it, we find that the radiation is elliptically polarized,
+and that the ratio of the axes of the ellipse is equal to , =cos 9; in particular, the radiation
+along the z axis is circularly polarized.
+
+2. Determine the angular distribution of the radiation from a system of charges, moving as a
+whole (with velocity v), if the distribution of the radiation is known in the reference system in which
+the system is at rest as a whole.
+
+Solution: Let
+
+dl’ == f(cos 6’, ¢’) do’, do’ = d(cos 0’)d¢’
+be the intensity of the radiation in the K’ frame which is attached to the moving charge system
+(8’, ¢’ are the polar coordinates; the polar axis is along the direction of motion of the system). The
+energy dé radiated during a time interval dr in the fixed (laboratory) reference frame K, is related
+to the energy dé” radiated in the K’ system by the transformation formula
+V
+1——cos 0
+E—V-
+dg! =~ 4 -N AP Lg
+v2 v2
+lina Jira
+c c
+(the momentum of radiation propagating in a given direction is related to its energy by the equation
+|dP| = dé/c). The polar angles, 6, 6’ of the direction of the radiation in the K and K’ frames are
+related by formulas (5.6), and the azimuths ¢ and ¢’ are equal. Finally, the time interval dr‘ in the
+K’ system corresponds to the time
+dr’
+di = —f
+ye
+J!
+in the K system.
+As a result, we find for the intensity d/ = (dé/dr) do in the K system:
+yv2\2 V
+(1 - =) cos 0— --
+c c
+dl = 7, vo 3 Sf ly ¢ do.
+(1-4 cos 0) 1--— cos 6
+c c
+
+Thus, for a dipole moving along the direction of its own axis, f = const : sin? 6’, and by using the
+
+t The radiation from a rotator or a symmetric top which has a dipole moment is of this type. In the first
+case, d is the total dipole moment of the rotator; in the second case d is the projection of the dipole moment
+of the top on a plane perpendicular to its axis of precession (i.e. the direction of the total angular momentum).

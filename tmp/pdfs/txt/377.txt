@@ -1,0 +1,56 @@
+§ 112 THE CLOSED ISOTROPIC MODEL 365
+
+Thus, to describe the present state of the Universe in terms of this model, we should use
+the equation of state for “‘dustlike” matter,
+
+e=ypc?, p=0.
+
+The integration in (112.6) then gives pa* = const. This equation could have been written
+immediately, since it merely expresses the constancy of the sum M of the masses of the bodies
+in all of space, which should be so for the case of dustlike matter.f Since the volume of space
+in the closed model is V = 22a, const = M/2n?. Thus
+
+M
+pa® = const = —. (112.8)
+2a
+
+Substituting (112.8) in equation (112.7) and performing the integration, we get:
+
+a = a,(1—cos n), (112.9)
+where the constant
+a. = 2kM
+0 3c?"
+Finally, for the relation between ¢ and n we find from (112.3):
+ao .
+i=— (n—sin n). (112.10)
+The equations (112.9-10) determine the function a(t) in parametric form. The function
+a(t) grows from zero at t= 0 (n =0) to a maximum value of a = 2a , which is reached
+when t = 7a,/c (n = 2), and then decreases once more to zero when tf = 27ag/c (n = 27).
+For n < 1 we have approximately a = agn?/2, t = agn*/6c, so that |
+2\ 1/3
+a
+a af) 127, (112.11)
+2
+The matter density is
+1 8x 105
+= = 112.12
+Be onkt? ?? ( )
+(where the numerical value is given for density in gm-cm™° and tin sec). We call attention
+to the fact that in this limit the function y(t) has a universal character in the sense that it
+does not depend on the parameter apo.
+
+When a — 0 the density y goes to infinity. But as 1 > 00 the pressure also becomes large,
+so that in investigating the metric in this region we must consider the opposite case of
+maximum possible pressure (for a given energy density ¢), i.e. we must describe the matter
+by the equation of state
+
+g
+p= 3
+(see the footnote on p. 87). From formula (112.6) we then get:
+3c*a?
+4 1
+€ a” = const = —— 112.13)
+8xk (
+t To avoid misunderstandings (that might arise if one considers the remark in § 111 that the total four-
+momentum of a closed universe is zero), we emphasize that M is the sum of the masses of the bodies taken
+one by one, without taking account of their gravitational interaction.

@@ -1,0 +1,43 @@
+§ 102 GRAVITATIONAL COLLAPSE OF A SPHERICAL BODY 315
+20;
+5
+r/ty 1Oh-
+be)
+'
+° Ve 2 3
+M/merg
+Fic. 22.
+
+Solution: (a) For a nonrelativistic velocity v. (at infinity) the energy of the particle is 6,~ mc.
+From Fig. 21 we see that the line 65>= mc? lies above all the potential curves with angular momenta
+M < 2mcr,, i.e. all those with impact parameters @ < 2cr,/v... All particles with such values of ¢
+undergo gravitational capture: they reach the Schwarzschild sphere (asymptotically, as t--»0<)
+and do not emerge again to infinity. The capture cross-section is
+
+c 2
+o = 4nr2 ( 2) .
+vo
+
+(b) In equation (1) of problem 1 the transition to the ultrarelativistic particle (or to a light ray)
+is achieved by the substitution m—>0. Also introducing the impact parameter g@= cM/6&o, we get:
+
+1 adr oer,
+ae fae
+r
+The limits of the radial motion (the turning points) are determined by the roots of the expression
+under the square root. They are plotted as functions of v in Fig. 23; the regions of possible motions
+YY
+5 YY Y Yy YY
+Y,
+T WG
+Plt, Yy
+3V3/2+ - -—4-
+2
+i]
+i}
+' '
+'
+I
+E372 3 4 5 6 7
+Wt,
+Fic. 23 .

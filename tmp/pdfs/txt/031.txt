@@ -1,0 +1,58 @@
+§ 6 FOUR-VECTORS 19
+
+The four-gradient of a scalar @ is the four-vector
+
+ox c Ot
+We must remember that these derivatives are to be regarded as the covariant components
+of the four-vector. In fact, the differential of the scalar
+0
+dp = *, dx!
+is also a scalar; from its form (scalar product of two four-vectors) our assertion is obvious.
+
+In general, the operators of differentiation with respect to the coordinates x', 4/dx',
+should be regarded as the covariant components of the operator four-vector. Thus, for
+example, the divergence of a four-vector, the expression @A‘/0x', in which we differentiate
+the contravariant components A’, is a scalar.t
+
+In three-dimensional space one can extend integrals over a volume, a surface or a curve.
+In four-dimensional space there are four types of integrations:
+
+(1) Integral over a curve in four-space. The element of integration is the iine element, i.e.
+the four-vector dx’.
+
+(2) Integral over a (two-dimensional) surface in four-space. As we know, in three-
+space the projections of the area of the parallelogram formed from the vectors dr
+and dr’ on the coordinate planes x,x, are dx,dx,—dx,dx,. Analogously, in four-
+space the infinitesimal element of surface is given by the antisymmetric tensor of
+second rank df = dx'dx'*—dx*dx''; its components are the projections of the element of
+area on the coordinate planes. In three-dimensional space, as we know, one uses as surface
+element in place of the tensor df, the vector df, dual to the tensor df,,: df, = tag, Upy-
+Geometrically this is a vector normal to the surface element and equal in absolute mag-
+nitude to the area of the element. In four-space we cannot construct such a vector, but we
+can construct the tensor df*‘* dual to the tensor df*,
+
+af ** = tel df,,,. (6.11)
+Geometrically it describes an element of surface equal to and “normal” to the element of
+surface df‘; all segments lying in it are orthogonal to all segments in the element df.
+It is obvious that dfdf* = 0.
+
+(3) Integral over a hypersurface, i.e. over a three-dimensional manifold. In three-
+dimensional space the volume of the parallelepiped spanned by three vectors is equal to the
+
+t If we differentiate with respect to the ‘‘covariant coordinates” x,, then the derivatives
+
+¢ 10¢
+
+oe (ear 7%)
+form the contravariant components of a four-vector. We shall use this form only in exceptional cases [for
+example, for writing the square of the four-gradient (9¢/dx')/(0¢/dx,)].
+
+We note that in the literature partial derivatives with respect to the coordinates are often abbreviated
+using the symbols } 5
+
+v= ox w=
+In this form of writing of the differentiation operators, the co- or contravariant char acter of quantities formed
+with them is explicit. This same advantage exists for another abbreviated form for writing derivatives,
+using the index preceded by a comma:
+o¢ . . oF
+PB P= FP

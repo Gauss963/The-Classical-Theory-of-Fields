@@ -1,0 +1,38 @@
+180 RADIATION OF ELECTROMAGNETIC WAVES § 69
+3cos?@—1] do dw
+In, =A B(w) ————--- | —, —
+digo = [A(w) + Blu) ==] (68.5)
+where
+2 4 “ 4 “
+A(w) = > | d22nodg, B(w) = > | (d2 —3d2,)2n0 do. (68.6)
+0 0
+§ 69. Radiation of low frequency in collisions
+Let us consider the low-frequency “tail” of the spectral distribution of the bremsstrahlung:
+the range of frequencies that is low compared to the frequency w, around which the main
+part of the radiation is concentrated:
+W<Wo. (69.1)
+We shall not assume that the velocities of the colliding particles are small compared to the
+light velocity, as was done in the preceding paragraph; the following formulas are valid
+for arbitrary velocities. In the nonrelativistic case, wo~1/t, where t is the order of magni-
+tude of the duration of the collision; in the ultrarelativistic case, wo is proportional to the
+square of the energy of the radiating particle (cf. § 77).
+In the integral
+H, = i} He’ dt,
+the field H of the radiation is significantly different from zero only during a time interval of
+the order of |/wo. Therefore, in accord with condition (69.1), we can assume that wr<1 in
+the integral, so that we can replace e’’ by unity; then
+H, = | Hdt.
+Substituting H = A xn/c and carrying out the time integration, we get:
+1
+H, = c (A, —A,) Xn, (69.2),
+where A, —A, is the change in the vector potential produced by the colliding particles during
+the time of the collision.
+The total radiation (with frequency w) during the time of the collision is found by sub-
+stituting (69.2) in (66.9):
+R2
+dé, = ie [(A2—A,) xn]? do dw. (69.3)
+We can use the Lienard—Wiechert expression (66.4) for the vector potential, and obtain:
+i v, xn v, xn 2
+dé. = —~ st do dw, 69.4
+no 4n*c3 batteaaces ioe ° ( )
+where v, and vy, are the velocities of the particle before and after the collision, and the sum is

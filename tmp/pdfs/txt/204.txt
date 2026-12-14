@@ -1,0 +1,49 @@
+192 RADIATION OF ELECTROMAGNETIC WAVES § 72
+The formula (67.4) for the vector potential
+1
+A=--d 72.1
+CR, (72.1)
+is still valid, since in deriving it we used only the fact that Ro was large compared with the
+dimensions of the system. However, now the field cannot be considered to be a plane wave
+even over small regions. Therefore the formulas (67.5) and (67.6) for the electric and mag-
+netic fields are no longer applicable, so that to calculate them, we must first determine both
+A and @.
+The formula for the scalar potential can be derived directly from that for the vector
+potential, using the general condition (62.1),
+10
+div A+ - ab = 0,
+c Ot
+imposed on the potentials. Substituting (72.1) in this, and integrating over the time, we get
+d
+= —div--. 72.2
+$ Ro (72.2)
+The integration constant (an arbitrary function of the coordinates) is omitted, since we are
+interested only in the variable part of the potential. We recall that in the formula (72.2) as
+well as in (72.1) the value of d must be taken at the time f’ = t—(Ro/c).t
+Now it is no longer difficult to calculate the electric and magnetic field. From the usual
+formulas, relating E and H to the potentials,
+! d
+H=-curl , (72.3)
+c Ry
+d id
+E = grad div—- ,—. 72.4
+8 Ry ¢? Ro (72.4)
+The expression for E can be rewritten in another form, noting that d,./Ro [ius as any
+. . . - 1. Ro . .
+function of coordinates and time of the form x J ( t———}] satisfies the wave equation:
+0 c
+1 é? /d d
+azai\e)=o (e
+c* ot" \Ro Ro
+Also using the formula
+curl curl a = grad div a— Aa,
+we find that
+d
+E=curlcurl-. (72.5)
+Ro
+The results obtained determine the ficld at distances of the order of the wavelength. It is
++ Sometimes one introduces the so-called Hertz vector, defined by
+=-la(,-%
+Z=- pa (: 5 ).
+Then
+A= -+2, ¢ = div Z.

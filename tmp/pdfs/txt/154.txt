@@ -1,0 +1,57 @@
+142 THE PROPAGATION OF LIGHT § 57
+for the free motion of a particle with a momentum p in a direction out from the point x = x, is
+2
+So =pVP4(x- a)? & plex) +$
+op ( ) PC 1) 2x—x1)
+Similarly, in region 2 behind the lens we write:
+oa =?
+xx,’
+where the constant x. is the coordinate of the image of the point x.
+In region 3 inside the lens, the solution of equation (3) is obtained by separation of variables,
+and gives:
+,  @H eH
+a = — cot { —x+C ],
+2c (= + )
+Where C is an arbitrary constant.
+
+The constant C and x, (for given .x,) are determined by the requirements of continuity of o(x}
+
+for x = Oand x - /:
+p eH Pp eH eH
+—— = >—corc, — = —cot {| ——/+C)].
+xX, 2¢ l-x2  2¢ . 2cp +
+Eliminating the constant C from these equations, we find:
+(x1 —8) (x2 $A) = —f?,
+wheret
+2cp eHl
+=- —cot—, h= fi
+g eH 2cp gti
+2cp
+f= — >,
+._ eHl
+eH sin ——
+2cp
+§ 57. Image formation with broad bundles of rays
+
+The formation of images with the aid of narrow bundles of rays, which was considered
+in the previous section, és approximate; it is the more exact (i.e. the sharper) the narrower
+the bundles. We now go over to the question of image formation with bundles of rays of
+arbitrary breadth.
+
+In contrast to the formation of an image of an object by narrow beams, which can be
+achieved for any optical system having axial symmetry, image formation with broad beams
+is possible only for specially constituted optical systems. Even with this limitation, as already
+pointed out in § 56, image formation is not possible for all points in space.
+
+The later derivations are based on the following essential remark. Suppose that all rays,
+starting from a certain point O and traveling through the optical system, intersect again at
+some other point O’. It is easy to see that the optical path length is the same for all these
+rays. In the neighborhood of each of the points O, O’, the wave surfaces for the rays inter-
+secting in them are spheres with centers at O and O’, respectively, and, in the limit as we
+approach O and O’, degenerate to these points. But the wave surfaces are the surfaces of
+constant phase, and therefore the change in phase along different rays, between their points
+of intersection with two given wave surfaces, is the same. From what has been said, it follows
+that the total change in phase between the points O and O’ is the same (for the different
+rays).
+
+t The value of / is yiven with the correct sign. However, to show this requires additional investigation.

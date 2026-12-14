@@ -1,0 +1,53 @@
+§ 35 THE ENERGY-MOMENTUM TENSOR FOR MACROSCOPIC BODIES 85
+
+We average the equation
+
+16T° 97%
+-—— +37 =09
+c 3t ax?
+[see (32.11)] with respect to the time. The average of the derivative 07/01, like the average
+of the derivative of any bounded quantity, is zero.t Therefore we get
+o—
+—; T?=0.
+ax? “*
+We multiply this equation by x* and integrate over all space. We transform the integral by
+Gauss’ theorem, keeping in mind that at infinity T? = 0, and so the surface integral vanishes:
+aT? ox* — =
+x*—$dV=— | — TodvV = — | 1 TodV =
+J ax? [3 * | arta 0,
+or finally,
+i} TdV =0. (34.3)
+On the basis of this equality we can write for the integral of Ti = Ti+ Te:
+[ Tiav = | Toav =e,
+where & is the total energy of the system.
+Finally, substituting (34.1) we get:
+v2
+€=>) mc? ./1- a (34.4)
+a
+This relation is the relativistic generalization of the virial theorem of classical mechanics.
+(See Mechanics, §10.) For low velocities, it becomes
+2
+m,v;
+é-Ymc? = - YS,
+a a 2
+that is, the total energy (minus the rest energy) is equal to the negative of the average value
+of the kinetic energy—in agreement with the result given by the classical virial theorem for a
+system of charged particles (interacting according to the Coulomb law).
+
+We must point out that our formulas have a quite formal character and need to be made
+more precise. The point is that the electromagnetic field energy contains terms that give an
+infinite contribution to the electromagnetic self-energy of point charges (see §37). To give
+meaning to the corresponding expressions we should omit these terms, considering that the
+intrinsic electromagnetic energy is already included in the kinetic energy of the particle (9.4).
+This means that we should “‘renormalize”’ the energy making the replacement
+
+F2 + H
+6 E- —__— dv
+7 ry | 8x
++ Let f(t) be such a quantity. Then the average value of the derivative df /dt over a certain time interval T is
+— T
+of ld 5, §-IO)
+aT) ta T
+0
+Since f(t) varies only within finite limits, then as 7 increases without limit, the average value of df/dt clearly
+goes to zero.

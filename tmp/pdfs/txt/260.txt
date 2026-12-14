@@ -1,0 +1,56 @@
+248 PARTICLE IN A GRAVITATIONAL FIELD § 88
+§ 88. The constant gravitational field
+
+A gravitational field is said to be constant if one can choose a system of reference in which
+all the components of the metric tensor are independent of the time coordinate x°; the
+latter is then called the world time.
+
+The choice of a world time is not completely unique. Thus, if we add to x° an arbitrary
+function of the space coordinates, the g;, will still not contain x°; this transformation
+corresponds to the arbitrariness in the choice of the time origin at each point in space.t
+In addition, of course, the world time can be multiplied by an arbitrary constant, i.e. the
+units for measuring it are arbitrary.
+
+Strictly speaking, only the field produced by a single body can be constant. In a system of
+several bodies, their mutual gravitational attraction will give rise to motion, as a result of
+which the field produced by them cannot be constant.
+
+If the body producing the field is fixed (in the reference system in which the g;, do not
+depend on x°), then both directions of time are equivalent. For a suitable choice of the time
+origin at all the points in space, the interval cds should in this case not be changed when we
+change the sign of x°, and therefore all the components go, of the metric tensor must be
+identically equal to zero. Such constant gravitational fields are said to be static.
+
+However, for the field produced by a body to be constant, it is not necessary for the body
+to be at rest. Thus the field of an axially symmetric body rotating uniformly about its axis
+will also be constant. However in this case the two time directions are no longer equivalent
+by any means—f the sign of the time is changed, the sign of the angular velocity is changed.
+Therefore in such constant gravitational fields (we shall call them stationary fields) the
+components go, of the metric tensor are in general different from zero.
+
+The meaning of the world time in a constant gravitational field is that an interval of world
+time between events at a certain point in space coincides with the interval of world time
+between any other two events at any other point in space, if these events are respectively
+simultaneous (in the sense explained in § 84) with the first pair of events. But to the same
+interval of world time x° there correspond, at different points of space, different intervals
+of proper time t.
+
+The relation between world time and proper time, formula (84.1), can now be written in
+the form
+
+t= ! J 80°, (88.1)
+applicable to any finite time interval.
+
+If the gravitational field is weak, then we may use the approximate expression (87.12),
+and (88.1) gives
+
+0
+t= (: + $y (88.2)
+c co
+t It is easy to see that under such a transformation the spatial metric, as expected, does not change. In
+fact, under the substitution
+x0 > x94 f(x}, x2, x3)
+with an arbitrary function f(x’, x?, x°), the components g,;, change to
+Gas > Gast Gok af.6+ Goal + Gosh. as
+GJou > Jou Goof. as Joo > Joo,
+where f. 4 = af/@x*. This obviously does not change the tensor (84.7).

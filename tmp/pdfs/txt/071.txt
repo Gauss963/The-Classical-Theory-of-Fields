@@ -1,0 +1,54 @@
+§ 22 MOTION OF A CHARGE IN CONSTANT UNIFORM ELECTRIC AND MAGNETIC FIELDS 59
+Furthermore, we write
+d Evin Dz
+xin s = eE (4.0 Sante) = eE( xin — cps) = eEa,
+from which
+e ce,
+2eEt -(1+5) Put 37 Py (1)
+To determine the trajectory, we make a transformation of variables in the equations
+dx _ ep,
+dt Svan “
+to the variable p, by using the relation dt = ¢1, dp,/eE«, after which integration gives the formulas:
+== (145) p49 (2)
+* cE a) PY Ga2eE PY
+_ c2 2 _ Pz c?
+*FaeEP” 7 oF
+Formulas (1) and (2) completely determine the motion of the particle in parametric form (parameter
+py). We call attention to the fact that the velocity increases most rapidly in the direction per-
+pendicular to E and H (the x axis).
+
+3. Determine the velocity of drift of the guiding center of the orbit of a nonrelativistic charged
+particle in a quasihomogeneous magnetic field (H. Alfven, 1940).
+
+Solution: We assume first that the particle is moving in a circular orbit, i.e. its velocity has no
+longitudinal component (along the field). We write the equation of the trajectory in the form
+r=R(t)+-(t), where R(r) is the radius vector of the guiding center (a slowly varying function of
+the time), while ¢(r) is a rapidly oscillating quantity describing the rotational motion about the
+guiding center. We average the force (e/c)t x H(r) acting on the particle over a period of the oscil-
+latory (circular) motion (compare Mechanics, § 30). We expand the function H(r) in this expression
+in powers of ¢:
+
+H(r) = H(R)+(C: V )H(R).
+On averaging, the terms of first order in ((t) vanish, while the second-degree terms give rise to
+an additional force
+e.
+f=—¢x@: V)H.
+For a circular orbit
+DL
+= x =
+G=ohxn ==,
+where n is a unit vector along H; the frequency w = eH/mc; v, is the velocity of the particle in its
+circular motion. The average values of products of components of the vector ¢. rotating in a plane
+(the plane perpendicular to n), are:
+Cals = 307508,
+where 6.9 is the unit tensor in this plane. As a result we find:
+2
+f= ~ ar (nx 7) XH.
+Because of the equations div H =0 and curl H =0 which the constant field H(R) satisfies, we
+have:
+mx V) x H= —-ndivH+(-VY)H+nx (V7 x =: V)H=HQ@- V)n+ n(n- VA).
+We are interested in the force transverse to n, giving rise to a shift of the orbit; it is equal to
+—_™i ag), = md
+f= 5 (n-V7)n Zp v,
+where p is the radius of curvature of the force line of the field at the given point, and v is a unit
+vector directed from the center of curvature to this point.

@@ -1,0 +1,54 @@
+26 RELATIVISTIC MECHANICS § 9
+
+The energy & of the particle is defined as the quantityt
+
+&=p'y-L.
+Substituting the expressions (8.2) and (9.1) for L and p, we find
+me?
+é=———. (9.4)
+pv?
+J a
+This very important formula shows, in particular, that in relativistic mechanics the energy
+of a free particle does not go to zero for v = 0, but rather takes on a finite value
+& = me’. (9.5)
+This quantity is called the rest energy of the particle.
+For small velocities (v/c < 1), we have, expanding (9.4) in series in powers of v/c,
+2
+mv
+& = me? + >
+which, except for the rest energy, is the classical expression for the kinetic energy of a
+particle.
+
+We emphasize that, although we speak of a “‘particle”’, we have nowhere made use of the
+fact that it is “elementary”. Thus the formulas are equally applicable to any composite body
+consisting of many particles, where by m we mean the total mass of the body and by v the
+velocity of its motion as a whole. In particular, formula (9.5) is valid for any body which is at
+rest as a whole. Wecall attention to the fact that in relativistic mechanics the energy of a free
+body (i.e. the energy of any closed system) is a completely definite quantity which is always
+positive and is directly related to the mass of the body. In this connection we recall that in
+classical mechanics the energy of a body is defined only to within an arbitrary constant, and
+can be either positive or negative.
+
+The energy of a body at rest contains, in addition to the rest energies of its constituent
+particles, the kinetic energy of the particles and the energy of their interactions with one
+another. In other words, mc? is not equal to £m, c? (where m, are the masses of the particles),
+and so m is not equal to Z m,. Thus in relativistic mechanics the law of conservation of mass
+does not hold: the mass of a composite body is not equal to the sum of the masses of its
+parts. Instead only the law of conservation of energy, in which the rest energies of the particles
+are included, is valid.
+
+Squaring (9.1) and (9.4) and comparing the results, we get the following relation between
+the energy and momentum of a particle:
+
+é2
+
+2 p?+m’c?. (9.6)
+The energy expressed in terms of the momentum is called the Hamiltonian function #:
+
+H = cN p*+m'c?. (9.7)
+For low velocities, p < mc, and we have approximately
+2
+#xzme+l,
+2m
+ie., except for the rest energy we get the familiar classical expression for the Hamiltonian.
+t See Mechanics, § 6.

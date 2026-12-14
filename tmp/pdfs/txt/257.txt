@@ -1,0 +1,56 @@
+§ 87 MOTION OF A PARTICLE IN A GRAVITATIONAL FIELD 245
+according to which the particle moves so that its world line is an extremal between a given
+pair of world points, in our case a straight line (in ordinary three-dimensional space this
+corresponds to uniform rectilinear motion).
+
+The motion of a particle in a gravitational field is determined by the principle of least
+action in this same form (87.1), since the gravitational field is nothing but a change in the
+metric of space-time, manifesting itself only in a change in the expression for ds in terms of
+the dx’. Thus, in a gravitational field the particle moves so that its world point moves along
+an extremal or, as it is called, a geodesic line in the four-space x°, x', x?, x3; however, since
+in the presence of the gravitational field space-time is not galilean, this line is not a ‘‘straight
+line’, and the real spatial motion of the particle is neither uniform nor rectilinear.
+
+Instead of starting once again directly from the principle of least action (sec the problem
+at the end of this section), it is simpler to obtain the equations of motion of a particle in a
+gravitational field by an appropriate generalization of the differential equations for the free
+motion of a particle in the special theory of relativity, ie. in a galilean four-dimensional
+coordinate system. These equations are du'/ds = 0 or dui = 0, where u' = dx'/ds is the four-
+velocity. Clearly, in curvilinear coordinates this equation is generalized to thé equation
+
+Du' = 0. (87.2)
+From the expression (85.6) for the covariant differential of a vector. we have
+dui 4-Tiu* dx! = 0.
+Dividing this equation by ds, we have
+d*xi _ dx* dx!
+as +Ta aay = 0. (87.3)
+
+This is the required equation of motion. We see that the motion of a particle in a gravita-
+tional field is determined by the quantities Fi. The derivative d?x'/ds? is the four-accelera-
+tion of the particle. Therefore we may call the quantity —mIi,u*u! the “four-force”’,
+acting on the particle in the gravitational field. Here, the tensor g, plays the role of the
+“potential” of the gravitational field—its derivatives determine the field “intensity” Ti,.t
+
+In § 85 it was shown that by a suitable choice of the coordinate system one can always
+make all the Ij, zero at an arbitrary point of space-time. We now see that the choice of such
+a locally-inertial system of reference means the elimination of the gravitational field in the
+given infinitesimal element of space-time, and the possibility of making such a choice is an
+expression of the principle of equivalence in the relativistic theory of gravitation. }
+
+As before, we define the four-momentum of a particle in a gravitational field as
+
+pi = meui, (87.4)
+Its square is
+Dp; pi = m?c?, (87.5)
+
++ We also give the form of the equations of motion expressed in terms of covariant components of the
+
+four-acceleration. From the condition Du, = 0, we find
+“ —Ty. guéu' = 0.
+
+Substituting for I... from (86.2), two of the terms cancel and we are Icft with
+a - , oan uu = 0,
+
+} In the footnote on p. 241 we also noted the possibility of choosing a reference system which is “‘inertial
+along a given world line.” In particular, if this line is the time axis (along which x', x?, x? = const), then
+the gravitational field will be eliminated for all times in the given spatial element.

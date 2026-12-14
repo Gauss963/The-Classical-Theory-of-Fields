@@ -1,0 +1,60 @@
+§ 39 MOTION IN THE COULOMB FIELD 95
+We discuss the question whether the particle during its motion can approach arbitrarily
+close to the center. First of all, it is clear that this is never possible if the charges e and e’
+repel each other, that is, if e and e’ have the same sign. Furthermore, in the case of attraction
+(e and e’ of opposite sign), arbitrarily close approach to the center is not possible if Mc > |a|,
+for in this case the first term in (39.1) is always larger than the second, and for r—> 0 the
+right side of the equation would approach infinity. On the other hand, if Mc < |a|, then
+as r — 0, this expression can remain finite (here it is understood that p, approaches infinity).
+Thus, if
+
+cM < |a|, (39.2)
+the particle during its motion “falls in” toward the charge attracting it, in contrast to non-
+relativistic mechanics, where for the Coulomb field such a collapse is generally impossible
+(with the exception of the one case M = 0, where the particle e moves on a line toward the
+particle e’).
+
+A complete determination of the motion of a charge in a Coulomb field starts most
+conveniently from the Hamilton-Jacobi equation. We choose polar coordinates r, ¢, in
+the plane of the motion. The Hamilton-Jacobi equation (16.11) has the form
+
+a(5 5 "+(E a 1 é | 22 20
+
+c?\at r) °\Or r? \ao moe”
+We seek an S of the form
+
+S= -ét+M@¢+/(r),
+where & and M are the constant energy and angular momentum of the moving particle. The
+result is
+1 a\? M?
+S= -evsmgs f /5 (e- ") — ay —micdr. (39.3)
+
+The trajectory is determined by the equation 0S/0M = const. Integration of (39.3) leads to
+the following results for the trajectory:
+
+(a) If Mc > lal,
+
+2M?—92) | = e/(Mé) amie oad a?
+(c°M*—a") == (Mé&)* — m*c*(M*c* —a*) cos ( d 1— M2 —€a. (39.4)
+
+(b) If Mc < |e],
+
+1 a a
+(a? — Mc?) = t+cV/(Mé)? + m2c2(a? — M2?) cosh (6 Ja - 1) +&a. (39.5)
+(c) If Mc = |al,
+
+2a €a\?
+ala = 6?—m? 4 (= .
+
+; c*—¢o 7 (39.6)
+
+The integration constant is contained in the arbitrary choice of the reference line for
+
+measurement of the angle ¢.
+
+In (39.4) the ambiguity of sign in front of the square root is unimportant, since it already
+contains the arbitrary reference origin of the angle ¢ under the cos. In the case of attraction
+(a <0) the trajectory corresponding to this equation lies entirely at finite values of r (finite
+motion), if & < mc’. If & > mc’, then r can go to infinity (infinite motion). The finite motion
+corresponds to motion in a closed orbit (ellipse) in nonrelativistic mechanics. From (39.4)
+it is clear that in relativistic mechanics the trajectory can never be closed; when the angle

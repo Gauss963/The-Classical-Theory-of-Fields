@@ -1,0 +1,52 @@
+48 CHARGES IN ELECTROMAGNETIC FIELDS § 17
+
+The equation of motion of a charge in an electromagnetic field can now be written as
+
+a _ e+ ey xH. (17.5)
+dt c
+The expression on the right is called the Lorentz force. The first term (the force which the
+electric field exerts on the charge) does not depend on the velocity of the charge, and is
+along the direction of E. The second part (the force exerted by the magnetic field on the
+charge) is proportional to the velocity of the charge and is directed perpendicular to the
+velocity and to the magnetic field H.
+
+For velocities small compared with the velocity of light, the momentum p is approximately
+
+equal to its classical expression mv, and the equation of motion (17.5) becomes
+mw = eg+ ovxH, (17.6)
+dt c
+Next we derive the equation for the rate of change of the kinetic energy of the particlet
+with time, i.e. the derivative
+dé xin me?
+dt dt ye? |
+J I 3
+It is easy to check that
+db rin _ OP
+dt — dt"
+Substituting dp/dt from (17.5) and noting that vx H-v = 0, we have
+dé yin
+a eE-v. (17.7)
+
+The rate of change of the kinetic energy is the work done by the field on the particle per
+unit time. From (17.7) we see that this work is equal to the product of the velocity by the
+force which the electric field exerts on the charge. The work done by the field during a time
+dt, i.e. during a displacement of the charge by dr, is clearly equal to eE- dr.
+
+We emphasize the fact that work is done on the charge only by the electric field; the mag-
+netic field does no work on a charge moving in it. This is connected with the fact that the
+force which the magnetic field exerts on a charge is always perpendicular to the velocity of
+the charge.
+¥ The equations of mechanics are invariant with respect to a change in sign of the time, that
+is, with respect to interchange of future and past. In other words, in mechanics the two time
+directions are equivalent. This means that if a certain motion is possible according to the
+equations of mechanics, then the reverse motion is also possible, in which the system passes
+through the same states in reverse order.
+
+It is easy to see that this is also valid for the electromagnetic field in the theory of relativity.
+In this case, however, in addition to changing ¢ into — 1, we must reverse the sign of the mag-
+netic field. In fact it is easy to see that the equations of motion (17.5) are not altered if we
+make the changes
+
+t>-t, E-E, H- -H. (17.8)
+
++ By “kinetic” we mean the energy (9.4), which includes the rest energy.

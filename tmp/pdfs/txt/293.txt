@@ -1,0 +1,51 @@
+§ 96 THE ENERGY-MOMENTUM PSEUDOTENSOR 281
+first derivatives of the g,, vanish (the g;, need not, for this, necessarily have their galilean
+values). Then at this point the second term in equation (96.1) vanishes, and in the first
+term we can take ./—g out from under the derivative sign, so that there remains
+6
+— T‘=0,
+oxk
+or, in contravariant components,
+Ca
+— T* =0.
+Ox*
+Quantities T*, identically satisfying this equation, can be written in the form
+. oi,
+ik ikl
+m= axl?
+where the n*! are quantities antisymmetric in the indices k, /;
+nit = = ill,
+
+Actually it is not difficult to bring T* to this form. To do this we start from the field
+
+equation
+Tik — c# (R" 1 ik p
+~ 8k 29“)
+
+and for R* we have, according to (92.1)
+
+Rik = 1 gimgkogin 291» + 2G mn _ 2 91n _ 9 mp
+
+2 Ox™ Ax" — Ax! Ax? = Ax™ Ax? — Ax! Ax"
+(we recall that at the point under consideration, all the Fi, = 0). After simple transforma-
+tions the tensor 7 can be put in the form
+, 0 ct 1 @ :
+Tk = — {—_ ——  __ [(~— ikgim _ gilgkmy\
+5x! arteries [(—g)(gitg'"—g"g'")]
+
+The expression in the curly brackets is antisymmetric in k and /, and is the quantity
+which we designated above as n*'. Since the first derivatives of g, are zero at the point
+under consideration, the factor 1/(—g) can be taken out from under the sign of differentia-
+tion 0/0x'. We introduce the notation
+
+. 0.
+hikt = —— jiklm (96.2)
+ox™
+c*
+Jikin = _ ik Jim _ il km 96.3
+Teak | g(g"°9"-9"9"") (96.3)
+The quantities A’ are antisymmetric in k and /:
+hit = — pitt, (96.4)
+Then we can write
+ohik! ;
+at =(- MT -

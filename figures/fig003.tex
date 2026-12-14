@@ -1,0 +1,23 @@
+\begin{tikzpicture}[mechanics]
+\foreach \x/\d/\l in {0/1.4/a,7.93/4.13/b}{
+\begin{scope}[xshift=\x cm]
+\coordinate (P) at ({2.85*cos(72)},{1.425*sin(72)});
+\coordinate (A) at (-\d,0);
+\draw[track](0,0)ellipse(2.85 and 1.425);
+\draw[guide](-2.85,0)--(2.85,0);
+\draw[Guide](0,-1.425)--(0,1.425) (0,0)--(P);
+\node[below right]at(0,0){$O$};
+\node[below]at(A){$A$};
+\draw[vec,motion=.64,-](A)--(P)node[pos=.49,above,sloped]{$\mathbf p$};
+\ifdim\d pt<2.85pt
+ \node at(-1.96,2){(a)\quad $V<v_0$};
+ \draw[ang]($(A)+(.78,0)$)arc(0:30.74:.78)node[midway,right]{$\theta$};
+\else
+ \node at(-3.25,2){(b)\quad $V>v_0$};
+ \draw[Guide](A)--(0,0);
+ \pgfmathsetmacro{\tx}{-2.85*2.85/\d}
+ \draw[FieldTeal,dashed](A)--(\tx,{1.425*sqrt(1-(2.85/\d)^2)})node[pos=.6,above,sloped]{$\theta_{\max}$};
+ \draw[ang]($(A)+(.81,0)$)arc(0:25.49:.81);
+\fi
+\end{scope}}
+\end{tikzpicture}

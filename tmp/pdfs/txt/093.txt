@@ -1,0 +1,52 @@
+§ 33 ENERGY-MOMENTUM TENSOR OF THE ELECTROMAGNETIC FIELD 81
+
+To calculate the derivatives of A which appear here, we find the variation 6A. We have
+
+1 1 0A 0A
+6A = — — FY 6F, = — — FY (§ 2! 5
+anf Fu 8x éxk Gx!
+or, interchanging indices and making use of the fact that F,, = — Fy,
+1 6A
+dA = — — FHl§
+4n ox*
+From this we see that
+_ oA == i F*!
+3 & 4n
+Ox*
+and therefore
+1 @A 1
+Th = — —} FY 4 — 5'F,, F'™,
+1 Gr oxt 16 Om
+or, for the contravariant components:
+. 1 dA! 1
+TK = —~ — — Fk __ ike F'™.,
+an ox, '* lon? ™
+But this tensor is not syrnmetric. To symmetrize it we add the quantity
+1 6A!
+= A pe.
+4n dx, '
+According to the field equation (30.2) in the absence of charges, GF*,/@x, = 0, and therefore
+1 6A! 10,
+— —— Fk = —— (Ai kl)
+4x dx, ' an xt § »)
+so that the change made in 7 is of the form (32.7) and is admissible. Since 04'/0x;—dA‘/éx,
+= F", we get finally the following expression for the energy-momentum tensor of the
+electromagnetic field:
+. 1 ;
+Tik = ac rit4 oF, F'”). (33.1)
+
+This tensor is obviously symmetric. In addition it has the property that
+
+Ti=0, (33.2)
+i.e. the sum of its diagonal terms is zero.
+
+Let us express the components of the tensor 7 in terms of the electric and magnetic field
+intensities. By using the values (23.5) for the components F'*, we easily verify that the
+quantity T°° coincides with the energy density (31.5), while the components c7™ are the
+same as the components of the Poynting vector (31.2). The space components 7° form
+a three-dimensional tensor with components
+
+1
+— On = 5 (Ey + Ez — EZ + Hy + Hi — Hi),
+1
+—Gxy = tn (EE, + H,H,),

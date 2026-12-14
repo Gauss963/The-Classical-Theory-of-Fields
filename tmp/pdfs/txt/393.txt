@@ -1,0 +1,52 @@
+§ 116 HOMOGENEOUS SPACES 381
+de/e does not become large even for 7 ~ I/n because of the condition C, <1. If, however,
+nn> 1, then for 7 ~ 1 the relative change of density becomes of order C,n?, while the
+smallness of the initial perturbation requires only that C, 772 <1. Thus, although the
+growth of the perturbation occurs slowly, nevertheless its total growth may be considerable,
+so that it becomes quite large.
+
+One can similarly treat perturbations of the second and third types listed above. But the
+laws for the damping of these perturbations can also be found without detailed calculations
+by starting from the following simple arguments.
+
+If over a small region of the matter (with linear dimensions /) there is a rotational per-
+turbation with velocity dv, the angular momentum of this region is ~ (e/c?)/3-]-v. During
+the expansion of the universe / increases proportionally with a, while « decreases like a~*
+(in the case of p = 0) or like a” * (for p = ¢/3). From the conservation of angular momentum,
+we have
+
+dv = const for p = &/3,6v ~ for p = 0. (115.22)
+
+Finally, the energy density of gravitational waves must decrease during the expansion
+of the universe like a~*. On the other hand, this density is expressed in terms of the pertur-
+bation of the metric by ~ k?(h*)?, where k = n/a is the wave vector of the perturbation.
+It then follows that the amplitude of perturbations of the type of gravitational waves
+decreases with time like 1/a.
+
+§ 116. Homogeneous spaces
+
+The assumption of homogeneity and isotropy of space determines the metric completely
+(leaving free only the sign of the curvature). Considerably more freedom is left if one assumes
+only homogeneity of space, with no additional symmetry. Let us see what metric properties
+a homogeneous space can have.
+
+We shall be discussing the metric of a space at a given instant of time t. We assume that
+the space-time reference system is chosen to be synchronous, so that ¢ is the same synchro-
+nized time for the whole space.
+
+Homogeneity implies identical metric properties at all points of the space. An exact
+definition of this concept involves considering sets of coordinate transformations that trans-
+form the space into itself, i.e. leave its metric unchanged: if the line element before trans-
+formation is
+
+dl? = yy4(x', x7, x°) dx* dx?,
+then after transformation the same line element is
+dl? = yag(x’!, x'?, x’3) dx’ dx,
+with the same functional dependence of the y,, on the new coordinates. A space is homo-
+geneous if it admits a set of transformations (a group of motions) that enables us to bring
+any given point to the position of any other point. Since space is three-dimensional the
+different transformations of the group are labelled by three independent parameters.
+
+Thus, in euclidean space the homogeneity of space is expressed by the invariance of the
+
+metric under parallel displacements (translations) of the cartesian coordinate system. Each

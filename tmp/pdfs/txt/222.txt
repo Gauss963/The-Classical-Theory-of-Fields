@@ -1,0 +1,54 @@
+210 RADIATION OF ELECTROMAGNETIC WAVES § 76
+average loss of angular momentum per unit time the following expression:
+dM | _ 2a(2y| 6|)9/? / e, _ e2 2 Q2)
+dt 3c3M 2 m mM ~
+{as in equation (1), we omit the average sign]. Dividing (1) by (2), we get the differential equation
+dé] _ _ at (,_ 4 |eiM*)
+dM 2M? hoe
+which, on integration, gives:
+px M® |o!
+é| =—— [| 1-—- —~) + ——. 3
+l¢' fa ( Mi) ° Mo (3)
+The constant of integration is chosen so that for Af = Mo. we have 6 ~-- &, where Af) and &o are
+the initial angular momentum and energy of the particles.
+
+The “‘falling in’* of the particles toward one another corresponds to \/->0. From (3) we see
+that then &—» — oo,
+
+We note that the product |¢|/? tends toward y2?/2, and from formula (70.3) it is clear that the
+eccentricity e—»>0, i.e. as the particles approach one another, the orbit approaches a circle. Sub-
+stituting (3) in (2), we determine the derivative dt/d\/ expressed as a function of M, after which
+integration with respect to M between the limits Mo and 0 gives the time of fall:
+
+OM > eC e2\7 , Beye
+t =o _ [{ — - — \ ZT VIMFzEdI)~*.
+fall a Vela (2 mo ( MX al ol)
+§ 76. Radiation damping in the relativistic case
+
+We derive the relativistic expression for the radiation damping (for a single charge), which
+is applicable also to motion with velocity comparable to that of light. This force is now a
+four-vector g', which must be included in the equation of motion of the charge, written in
+four-dimensional form:
+
+dul e
+me — = ~ Fku,+g'. (76.1)
+ds c¢
+
+To determine g! we note that for r <c, its three space components must go over into the
+components of the vector f/c (75.8). It is easy to see that the vector (2e?/3c)/(d?u'/ds?)
+has this property. However, it does not satisfy the identity g'v; = 0, which is valid for any
+force four-vector. In order to satisfy this condition, we must add to the expression given, a
+certain auxiliary four-vector, made up from the four-velocity wu‘ and its derivatives. The
+three space components of this vector must become zero in the limiting case v = 0, in order
+not to change the correct values of f which are already given by (2e?/3c)/(d?u'/ds?). The
+four-vector u‘ has this property, and therefore the required auxiliary term has the form au’.
+The scalar « must be chosen so that we satisfy the auxiliary relation giv; = 0. As a result we
+find
+
+.  2e? (S |, uy
+‘=— —, —u'u' — . 76.2)
+g 3c \ ds* ds* ) (
+
+In accordance with the equations of motion, this expression can be written in another form,
+
+by expressing du!/ds? directly in terms of the field tensor of the external field acting on the

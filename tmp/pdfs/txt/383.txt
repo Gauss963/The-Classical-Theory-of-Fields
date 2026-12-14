@@ -1,0 +1,53 @@
+§ 114 THE RED SHIFT 371
+finite but also closed. It is as if it closed at the point “conjugate” to the observer; it can be
+seen by observing along any direction in space. At this point ¢— oo, so that matter in all
+stages of its evolution is, in principle, accessible to observation.
+
+The total amount of observed matter is equal in the open model to
+
+"
+Mops = 400 J ya? sinh? y- dy.
+0
+Substituting ua* from (113.7), we get
+3c*ay
+Mops = Ta (sinh n cosh n—n). (114.3)
+This quantity increases without limit as n — oo. In the closed model, the increase of Mj.
+is limited by the total mass M; in similar fashion, we find for this case:
+M .
+Mo; = i (n—sin n Cos n). (114.4)
+As n increases from 0 to z, this quantity increases from 0 to M; the further increase of M,,,
+according to this formula is fictitious, and corresponds simply to the fact that in a “‘con-
+tracting” universe distant bodies would be observed twice (by means of the light “‘circling
+the space” in the two directions).
+
+Let us now consider the change in the frequency of light during its propagation in an
+isotropic space. For this we first point out the following fact. Let there occur at a certain
+point in space two events, separated by a time interval dt = (1/c)a (n) dn. If at the moments
+of these events light signals are sent out, which are observed at another point in space, then
+between the moments of their observation there elapses a time interval corresponding to the
+same change dn in the quantity 7 as for the starting point. This follows immediately from
+equation (114.1), according to which the change in the quantity » during the time of propaga-
+tion of a light ray from one point to another depends only on the difference in the co-
+ordinates x for these points. But since during the time of propagation the radius of curvature
+a changes, the time interval ¢ between the moments of sending out of the two signals and the
+moments of their observation are different; the ratio of these intervals is equal to the ratio of
+the corresponding values of a.
+
+From this it follows, in particular, that the periods of light vibrations, measured in terms
+of the world time ¢, also change along the ray, proportionally to a. Thus, during the propaga-
+tion of a light ray, along its path,
+
+@a = const. (114.5)
+
+Let us suppose that at the time f(y) we observe light emitted by a source located at a
+distance corresponding to a definite value of the coordinate x. According to (114.1), the
+moment of emission of this light is (7 —x). If wo is the frequency of the light at the time of
+emission, then from (114.5), the frequency w observed by us is
+
+a(n—x)
+@ = Wy ——. (114.6)
+° a(n)
+
+Because of the monotonic increase of the function a(n), we have w < qo, that is, a decrease
+
+in the light frequency occurs. This means that when we observe the spectrum of light coming

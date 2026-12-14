@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\draw[track](0,0)ellipse(3.9 and 1.95);
+\draw[guide](0,0)--(0,1.95)--(2.26,3.08);
+\draw[Guide,motion=.71](-3.9,0)node[left]{$A$}--(3.9,0)node[right]{$B$};
+\draw[ForceRed,thick,motion=.59](-3.9,0)--(0,1.95)node[above left]{$C$};
+\draw[FieldTeal,thick,motion=.56](0,1.95)--(3.9,0);
+\draw[ang](-2.62,0)arc(0:26.565:1.28)node[midway,right]{$\Theta_1$};
+\draw[ang](2.62,0)arc(180:153.435:1.28)node[midway,left]{$\Theta_2$};
+\draw[angle arc,arrows={Stealth-Stealth}]($(0,1.95)+(-26.565:1.5)$)arc(-26.565:26.565:1.5)node[midway,right]{$\Theta_{\min}$};
+\end{tikzpicture}

@@ -1,0 +1,77 @@
+CONTENTS
+
+EXCERPTS FROM THE PREFACES TO THE FIRST AND SECOND EDITIONS ix
+PREFACE TO THE FOURTH ENGLISH EDITION x
+EpiTor’s PREFACE TO THE SEVENTH RUSSIAN EDITION xi
+NOTATION xiii
+CHAPTER 1. THE PRINCIPLE OF RELATIVITY 1
+1 Velocity of propagation of interaction 1
+
+2 Intervals 3
+
+3 Proper time 7
+
+4 The Lorentz transformation 9
+
+5 Transformation of velocities 12
+
+6 Four-vectors 14
+
+7 Four-dimensional velocity 22
+CHAPTER 2. RELATIVISTIC MECHANICS 24
+8 The principle of least action 24
+
+9 Energy and momentum 25
+
+10 Transformation of distribution functions 29
+
+11 Decay of particles 31
+
+12 Invariant cross-section 34
+
+13 Elastic collisions of particles 36
+
+14 Angular momentum 40
+CHAPTER 3. CHARGES IN ELECTROMAGNETIC FIELDS 43
+15 Elementary particles in the theory of relativity 43
+
+16 Four-potential of a field 44
+
+17 Equations of motion of a charge in a field 46
+
+18 Gauge invariance 49
+
+19 Constant electromagnetic field 50
+
+20 Motion in a constant uniform electric field 52
+
+21 Motion in a constant uniform magnetic field 53
+
+22 Motion of a charge in constant uniform electric and magnetic fields 55
+
+23 The electromagnetic field tensor 60
+
+24 Lorentz transformation of the field 62
+
+25 Invariants of the field 63
+CHAPTER 4. THE ELECTROMAGNETIC FIELD EQUATIONS 66
+26 The first pair of Maxwell's equations 66
+
+27 The action function of the electromagnetic field 67
+
+28 The four-dimensional current vector 69
+29 The equation of continuity 71
+
+30 The second pair of Maxwell equations 73
+
+31 Energy density and energy flux 75
+
+32 The energy-momentum tensor 77
+
+33 Energy-momentum tensor of the electromagnetic field 80
+
+34 The virial theorem 84
+
+35 The energy-momentum tensor for macroscopic bodies 86
+
+v

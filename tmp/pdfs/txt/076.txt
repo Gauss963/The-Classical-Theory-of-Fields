@@ -1,0 +1,56 @@
+64 CHARGES IN ELECTROMAGNETIC FIELDS § 25
+
+From the invariance of the two expressions presented, we get the following theorems. If
+the electric and magnetic fields are mutually perpendicular in any reference system, that is,
+E-H =0, then they are also perpendicular in every other inertial reference system. If the
+absolute values of E and H are equal to each other in any reference system, then they are the
+same in any other system.
+
+The following inequalities are also clearly valid. If in any reference system E> H (or
+H> E), then in every other system we will have E> H (or H > E£). If in any system of
+reference the vectors E and H make an acute (or obtuse) angle, then they will make an acute
+(or obtuse) angle in every other reference system. «
+
+By means of a Lorentz transformation we can always give E and H any arbitrary values,
+subject only to the condition that E?— H? and E-H have fixed values. In particular, we
+can always find an inertial system in which the electric and magnetic fields are parallel to
+each other at a given point. In this system E-H = EH, and from the two equations
+
+E?—H? = E}— #2, EH =E):Hp.
+we can find the values of E and H in this system of reference (Ey and Hp are the electric and
+magnetic fields in the original system of reference).
+
+The case where both invariants are zero is excluded. In this case, E and H are equal and
+mutually perpendicular in all reference systems.
+
+If E-H = 0, then we can always find a reference system in which E = 0 or H = 0 (accord-
+ing as E7—H? < or > 0), that is, the field is purely magnetic or purely electric. Con-
+versely, if in any reference system E = 0 or H = 0, then they are mutually perpendicular in
+every other system, in accordance with the statement at the end of the preceding section.
+
+We shall give still another approach to the problem of finding the invariants of an anti-
+symmetric four-tensor. From this method we shall, in particular, see that (25.3-4) are
+actually the only two independent invariants and at the same time we will explain some
+instructive mathematical properties of the Lorentz transformations when applied to such
+a four-tensor.
+
+Let us consider the complex vector
+
+F = E+iH. (25.5)
+Using formulas (24.2-3), it is easy to see that a Lorentz transformation (along the x axis)
+for this vector has the form
+F, = F,, F, = F, cosh ¢—iF; sinh ¢ = F, cos ip —F; sin ig.
+
+F, = F, cos if + F, sin id, tanh @ = r (25.6)
+
+We see that a rotation in the x, ¢ plane in four-space (which is what this Lorentz transforma-
+tion is) for the vector F is equivalent to a rotation in the y, z plane through an imaginary
+angle in three-dimensional space. The set of all possible rotations in four-space (including
+also the simple rotations around the x, y, and z axes) is equivalent to the set of all possible
+rotations, through complex angles in three-dimensional space (where the six angles of
+rotation in four-space correspond to the three complex angles of rotation of the three-
+dimensional system). ~
+
+The only invariant of a vector with respect to rotation is its square: F? = E7>—H?+
++2i E-H; thus the real quantities E7—H? and E-H are the only two independent
+invariants of the tensor Fy.

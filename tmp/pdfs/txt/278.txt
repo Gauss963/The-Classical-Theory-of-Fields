@@ -1,0 +1,49 @@
+266 THE GRAVITATIONAL FIELD EQUATIONS § 92
+corresponds to the relation between F and the four-tensor F;,. It then follows that four-
+dimensional transformations of the tensor R,,;, are equivalent to three-dimensional
+complex rotations carried out on the tensor D,,.
+
+With respect to these rotations one can define eigenvalues 4 = 4’+i4" and eigenvectors
+n, (complex, in general) as solutions of the system of equations
+
+D,gig = Any. (92.18)
+The quantities 4 are the invariants of the curvature tensor. Since the trace D,, = 0, the
+sum of the roots of equation (4) is zero:
+AD EZDEA® = 0.
+
+Depending on the number of independent eigenvectors n,, we arrive at the following
+classification of possible cases of reduction of the curvature tensor to the canonical Petrov
+types I-III.
+
+(I) There are three independent eigenvectors. Then their squares n,n" are different from
+zero and by a suitable rotation we can bring the tensor D,,, and with it A,, and B,,, to
+diagonal form:
+
+7 oan |) 0 AO” 0 0
+Ag ={ 0 A?” 0 , Bay = QO Aen 0 . (92.19)
+0 0 — 472 0 0 — fiir _ ian
+In this case the curvature tensor has four independent invariants. t
+The complex invariants 4"), 2) are expressed algebraically in terms of the complex
+scalars
+1 iklm ; pikim
+I, = gg (Rim —t RitimR™),
+(92.20)
+| eo. han
+1,5 96 (RitamRi” R ppt + i RitimR'"™ R pr"),
+where the asterisk over a symbol denotes the dual tensor:
+*
+Ritam = SE i prR” im:
+Calculating 7, and /, using (92.19), we obtain:
+By = HAMPER FIO), Ty = FAVA 42), (92.21)
+These formulas enable us to calculate 2, 2°) starting from the values of Rixm in any
+reference system.
+
+(II) There are two independent eigenvectors. The square of one of them is then equal
+to zero, so that it cannot be chosen as the direction of one of the coordinate axes. One can,
+however, take it to lie in the x', x? plane; then m, = in,, n; = 0. The corresponding
+equations (92.18) give:
+
+D,,+iD,, =4, D,,—iD,, = 4,
+so that
+Dy, = 4-ip, D2. = A+in, Dy. = b.
++ The degenerate case when 4%” = 42”, 4” = 2” is called type D in the literature.

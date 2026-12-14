@@ -1,0 +1,51 @@
+§ 97 THE SYNCHRONOUS REFERENCE SYSTEM 289
+for any distribution of the matter. In fact, in a synchronous reference system we have for
+the energy-momentum tensor (94.9):
+\ p52
+
+T3437 = Ho43p)4 OA
+[the components of the four-velocity are given by (88.14)]; this quantity is clearly positive.
+The same statement is also true for the energy-momentum tensor of the electromagnetic
+field (T = 0, T@ is the positive energy density of the field). Thus we have from (97.11):
+
+-RE= 55 it exp <0 (97.14)
+(where the equality sign applies in empty space).
+
+Using the algebraic inequalityt
+gx > \O8)?
+we can rewrite (97.14) in the form
+iy Zp 14,42
+ay et 4(%5) <0
+or
+ofl > 1
+ar (5) 7 & (97.15)
+
+Suppose, for example, that at a certain time x{ > 0. Then as ¢ decreases the quantity 1/x%
+decreases, with a finite (nonzero) derivative, so that it must go to zero (from positive values)
+in the course of a finite time. In other words, x§ goes to +00, but since x2 = 0 In y/dt, this
+means that the determinant y goes to zero [no faster than 1°, according to the inequality
+(97.15)]. If on the other hand x{ < 0 at the initial time, we get the same result for increasing
+times.
+
+This result does not, however, by any means prove that there must be a real physical
+singularity of the metric. A physical singularity is one that is characteristic of the space-
+time itself, and is not related to the character of the reference frame chosen (such a singularity
+should be characterized by the tending to infinity of various scalar quantitiés—the matter
+density, or the invariants of the curvature tensor). The singularity in the synchronous
+reference system, which we have proven to be inevitable, is in general actually fictitious,
+and disappears when we change to another (nonsynchronous) reference frame. Its origin
+is evident from simple geometrical arguments.
+
+We saw earlier that setting up a synchronous system reduces to the construction of a
+family of geodesic lines orthogonal to any space-like hypersurface. But the geodesic lines
+of an arbitrary family will, in general, intersect one another on certain enveloping hyper-
+surfaces—the four-dimensional analogues of the caustic surfaces of geometrical optics.
+We know that intersection of the coordinate lines gives rise to a singularity of the metric in
+the particular coordinate system. Thus there is a geometrical reason for the appearance of a
+singularity, associated with the specific properties of the synchronous system and therefore
+not physical in character. In general an arbitrary metric of four-space also permits the
+existence of nonintersecting families of geodesic lines. The unavoidable vanishing of the
+determinant in the synchronous system means that the curvature properties of a real (non-
+flat) space-time (which are expressed by the inequality R$ > 0) that are permitted by the
+
++ Its validity can easily be seen by bringing the tensor x* to diagonal form (at a given instant of time).

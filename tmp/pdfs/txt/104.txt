@@ -1,0 +1,45 @@
+92 CONSTANT ELECTROMAGNETIC FIELDS § 38
+is the potential at the point of location of e,, produced by all the charges other than e,. In
+other words, we can write
+1 Cae,
+U' == —s 37.7
+2 py Ro ( )
+In particular, the energy of interaction of two charges is
+e1e2
+U' = ——, (37.8)
+Rip
+§ 38. The field of a uniformly moving charge
+We determine the field produced by a charge e, moving uniformly with velocity V. We
+call the laboratory frame the system K; the system of reference moving with the charge is the
+K' system. Let the charge be located at the origin of coordinates of the K’ system. The
+system K’' moves relative to K along the X axis; the axes Y and Z are parallel to Y’ and Z’.
+At the time t = 0 the origins of the two systems coincide. The coordinates of the charge in
+the K system are consequently x = Vt, y=z=0. In the K’ system, we have a constant
+electric field with vector potential A’ = 0, and scalar potential equal to ¢’ = e/R’, where
+R? = x'?4y'242'?, In the K system, according to (24.1) for A’ = 0,
+' e
+tH) = tes = fpr (38.1)
+1-— _ R’ J l--
+J c? c?
+We must now express R’ in terms of the coordinates x, y, z, in the K system. According to
+the formulas for the Lorentz transformation
+/_ x7 Vt h 1
+x= Ty y=y,; z=2,
+J "3
+from which
+v2
+(x—Vt)?+ (1- =) (y? +27)
+R?s_ NY (38.2)
+v2
+1 -_-—
+c2
+Substituting this in (38.1) we find
+e
+p= R (38.3)
+where we have introduced the notation
+y2
+R*? = (x—Vt)? + (1- =) (y? +27). (38.4)
+The vector potential in the K system is equal to
+Vi eev
+A=¢—-=—. 38.5
+? == TR (38.5)

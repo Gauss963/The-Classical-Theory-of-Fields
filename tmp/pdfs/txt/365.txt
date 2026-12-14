@@ -1,0 +1,60 @@
+§ 110 RADIATION OF GRAVITATIONAL WAVES 353
+§ 110. Radiation of gravitational waves
+
+Let us consider next a weak gravitational field, produced by arbitrary bodies, moving with
+velocities small compared with the velocity of light.
+
+Because of the presence of matter, the equations of the gravitational field will differ from
+the simple wave equation of the form DA = 0 (107.8) by having, on the right side of the
+equality, terms coming from the energy-momentum tensor of the matter. We write these
+equations in the form
+
+1 8xk
+
+5 OW = a th (110.1)
+where we have introduced in place of the h‘ the more convenient quantities
+
+yi = hi — 4th,
+and where t‘ denotes the auxiliary quantities which are obtained upon going over from the
+exact equations of gravitation to the case of a weak field in the approximation we are con-
+sidering. It is easy to verify that the components t@ and t° are obtained directly from the
+corresponding components T“ by taking out from them the terms of the order of magnitude
+in which we are interested ; as for the components 1, they contain along with terms obtained
+from the T§, also terms of second order from R¥—465;R. t
+
+The quantities y* satisfy the condition (107.5) dy*/dx* = 0. From (110.1) it follows that
+
+this same equation holds for the ti:
+ork
+Si = 9, 110.2)
+ox
+
+This equation here replaces the general relation Ti,, = 0.
+
+Using the equations which we have obtained, let us consider the problem of the energy
+radiated: by moving bodies in the form of gravitational waves. The solution of this problem
+requires the determination of the gravitational field in the “‘wave zone”, i.e. at distances
+large compared with the wavelength of the radiated waves.
+
+In principle, all the calculations are completely analogous to those which we carried out
+for electromagnetic waves. Equation (110.1) for a weak gravitational field coincides in
+form with the equation of the retarded potentials (§ 62). Therefore we can immediately
+write its general solution in the form
+
+4k dV
+k k
+yk = — = | (rk) rk —. 110.3
+Wa - Sf obeg (11033
+Since the velocities of all the bodies in the system are small, we can write, for the field
+at large distances from the system (see §§ 66 and 67),
+4k
+k k
+i= —-—=— | (t),-Re dV. 110.4
+Ula ~ ae | GDB av, (110.4)
+
+t From eqs. (110.1) we can again obtain the formulas (106.1-2) that were used in § 106 for the weak
+constant field far from bodies. In the first approximation we neglect terms with second time derivatives
+(containing 1/¢?). and of all the components of we only 7? = uc? remains. The solution of the equations
+Avé = 0. AYg = 0. Ay? = 167k u/c? that vanishes at infinity is ¥2 = 0. ¥2 = 0, ¥° = 4¢/c, where ¢ is the
+Newtonian gravitational potential; cf. (99.2). One then finds for the tensor h* = ¢“—4/0" the values
+(106.1-2).

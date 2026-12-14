@@ -1,0 +1,51 @@
+148 THE PROPAGATION OF LIGHT § 59
+in a screen, but also to diffraction by a screen around which the light passes freely. In that
+case the surface of integration in (59.1) extends on all sides from the edge of the screen.
+
+To determine the constant a, we consider a plane wave propagating along the X axis;
+the wave surfaces are parallel to the plane YZ. Let wu be the value of the field in the YZ plane.
+Then at the point P, which we choose on the ¥X axis, the field is equal to u, = ue'**, On the
+other hand, the field at the point P can be determined starting from formula (59.1), choosing
+as surface of integration, for example, the YZ plane. In doing this, because of the smallness
+of the angle of diffraction, only those points of the YZ plane are important in the integral
+which lie close to the origin, i.e. the points for which y, z < x (x is the coordinate of the
+point P). Then
+
+2 2
+R=Vx?4y? 422 2x4 yr?
+2x
+and (59.1) gives
++0 +o
+elkx i? je
+up = au — | e * dy | e * dz,
+-2 -2
+where w is a constant (the field in the YZ plane); in the factor 1/R, we can put R ~ x = const.
+By the substitution » = &/2x/k these two integrals can be transformed to the integral
++o +0 +0 _
+| ede = | cos €*dé+i | sin €? dé = Jra+o,
+20 -—2v —@
+and we get
+u,= aue'** a
+On the other hand, u, = ue"**, and consequently
+k
+a=—.
+Qui
+Substituting in (59.1), we obtain the solution to our problem in the form
+ku,
+u= | aniR elkR df. (59.2)
+
+In deriving formula (59.2), the light source was assumed to be essentially a point, and the
+light was assumed to be strictly monochromatic. The case of a real, extended source, which
+emits non-monochromatic light, does not, however, require special treatment. Because of the
+complete independence (incoherence) of the light emitted by different points of the source,
+and the incoherence of the different spectral components of the emitted light, the total
+diffraction pattern is simply the sum of the intensity distributions obtained from the diffrac-
+tion of the independent components of the light.
+
+Let us apply formula (59.2) to the solution of the problem of the change in phase of a ray
+on passing through its point of tangency to the caustic (see the end of § 54). We choose as
+our surface of integration in (59.2) any wave surface, and determine the field u, at a point P,
+lying on some given ray at a distance x from its point of intersection with the wave surface
+we have chosen (we choose this point as coordinate origin O, and as YZ plane the plane
+tangent to the wave surface at the point QO). In the integration of (59.2) only a small area of
+the wave surface in the neighborhood of O is important. If the XY Y and XZplanesare chosen

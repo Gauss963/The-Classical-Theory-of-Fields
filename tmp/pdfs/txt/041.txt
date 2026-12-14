@@ -1,0 +1,48 @@
+§ 10 TRANSFORMATION OF DISTRIBUTION FUNCTIONS 29
+The transition to the limiting case of classical mechanics in equation (9.19) is made as
+follows. First of all we must notice that just as in the corresponding transition with (9.7),
+the energy of a particle in relativistic mechanics contains the term mc?, which it does not in
+classical mechanics. Inasmuch as the action S is related to the energy by & = —(0S/dt), in
+making the transition to classical mechanics we must in place of S substitute a new action
+S‘ according to the relation:
+S = S’—mc’t.
+Substituting this in (9.20), we find
+1 (FS) + (> mn (F 2 1 /6éS' mn os’ 0
+2m |\ ax éy dz 2mc? \ at a
+In the limit as c + 00, this equation goes over into the classical Hamilton-Jacobi equation.
+§ 10. Transformation of distribution functions
+
+In various physical problems we have to deal with distribution functions for the momenta
+of particles: {(p) dp, dp,dp, is the number of particles having momenta with components
+in given intervals dp,, dp,, dp. (or, as we say for brevity, the number of particles in a given
+volume element d*p = dp,dp,dp, in “momentum space”’). We are then faced with the problem
+of finding the law of transformation of the distribution function /(p) when we transform
+from one reference system to another.
+
+To solve this problem, we first determine the properties of the “‘volume element”
+dp, dp,dp, with respect to Lorentz transformations. If we introduce a four-dimensional
+coordinate system, on whose axes are marked the components of the four-momentum of a
+particle, then dp,dp,dp. can be considered as the zeroth component of an element of the
+hypersurface defined by the equation pip; = m?c?. The element of hypersurface is a four-
+vector directed along the normal to the hypersurface; in our case the direction of the normal
+obviously coincides with the direction of the four-vector p;. From this it follows that the
+ratio
+
+dp,dp,d
+Px4PyaP, (10.1)
+é
+is an invariant quantity, since it is the ratio of corresponding components of two parallel
+four-vectors.f
+
+The number of particles, fdp,dp,dp,, is also obviously an invariant, since it does not
+
+t The integration with respect to the element (10.1) can be expressed in four-dimensional form by means
+of the 6-function (cf. the footnote on p. 70) as an integration with respect to
+
+2 sipp' —mc?)d‘p, dp = dp°dp'dp*dp’. (10.14)
+c
+The four components p‘ are treated as independent variables (with p°® taking on only positive values). Formula
+(10.1a) is obvious from the following representation of the delta function appearing in it:
+e c 6 é
+5(p'p; - m?c?) = 6? - §) = al (m + *) + a(o - *)I (10.16)
+where & = cV p?+m?c?, This formula in turn follows from formula (v) of the footnote on p. 70.

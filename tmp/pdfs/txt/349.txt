@@ -1,0 +1,54 @@
+§ 106 EQUATIONS OF MOTION, SECOND APPROXIMATION 337
+(n and n’ are unit vectors along the directions of M and M’), i.e. the vector A rotates with angular
+velocity Q, remaining fixed in magnitude; this last point shows that the eccentricity of the orbit
+does not undergo any secular change.
+
+Formula (3) can be written in the form
+
+dM
+
+a QxM,
+with the same Q as in (4); in other words, Q is the angular velocity of rotation of the ellipse ‘‘as
+a whole”’. This rotation includes both the additional (compared to that considered in § 101) shift
+of the perihelion of the orbit, and the secular rotation of its plane about the direction of the axis of
+the body (where the latter effect is absent if the plane of the orbit coincides with the equatorial
+plane of the body).
+
+For comparison we note that to the effect considered in § 101 there corresponds
+
+6nkm’
+= a0 —4T™
+§ 106. The equations of motion of a system of bodies in the second approximation
+
+As we shall see later (§ 110), a system of moving bodies radiates gravitational waves
+and thus loses energy. This loss appears only in the fifth approximation in 1/c. In the first
+four approximations, the energy of the system remains constant. From this it follows
+that a system of gravitating bodies can be described by a Lagrangian correctly to terms
+of order I/c* in the absence of an electromagnetic field, for which a Lagrangian exists in
+general only to terms of second order (§ 65). Here we shall give the derivation of the Lagran-
+gian of a system of bodies to terms of second order. We thus find the equations of motion
+of the system in the next approximation after the Newtonian.
+
+We shall neglect the dimensions and internal structure of the bodies, regarding them as
+“pointlike”; in other words, we shall restrict ourselves to the zero’th approximation in the
+expansion in powers of the ratios of the dimensions a of the bodies to their mutual separa-
+tions /.
+
+To solve our problem we must start with the determination, in this same approximation,
+of the weak gravitational field produced by the bodies at distances large compared to their
+dimensions, but at the same time small compared to the wavelength 2 of the gravitational
+waves radiated by the system (a<r<A~ Ic/v).
+
+To terms of order 1/c? the field far from the body is given by the expressions obtained
+in the preceding section and denoted there by A{}); here we use these expressions in the
+form’(105.6a). In § 105 it was tacitly assumed that the field was produced by just one body,
+located at the coordinate origin. But since the field A‘! is a solution of the linearized Einstein
+equations, the principle of superposition holds for it. Thus the field far from a system of
+bodies is obtained by simply summing the fields of each of them; we write the field in the
+form
+
+hf = - 56%, (106.1)
+0 2
+Wg=0, ho= 34, (106.2)
+where “a
+o(r) = ‘ir

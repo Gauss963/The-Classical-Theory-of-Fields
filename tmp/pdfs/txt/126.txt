@@ -1,0 +1,54 @@
+114 ELECTROMAGNETIC WAVES § 47
+The fact that the field is a plane wave means that the A‘ are functions of one independent variable,
+which can be written in the form € = k, x', where k‘ is aconstant four-vector with its square equal
+to zero, k,k' = 0 (see the following section). We subject the potentials to the Lorentz condition
+dA‘ dA
+ax ag = 9
+for the variables field this is equivalent to the condition A'k, = 0.
+We seek a solution of equation (1) in the form
+S=—fix'+F(é),
+where f'=(/°,f) is a constant vector satisfying the condition f, f= mc? (S = —f,x' is the
+solution of the Hamilton-Jacobi equation for a free particle with four-momentum p! = f'). Sub-
+stitution in (1) gives the equation
+e? ' dF 2e.,,
+al 2-5 =0
+atid 27 ~fA ,
+where the constant y = k, f'. Having determined F from this equation, we get
+s=—px—£ [ paaes &. [ Aaa (2)
+tt cy | 7 2yc? ‘ ,
+
+Changing to three-dimensional notation with a fixed reference frame, we choose the direction of
+propagation of the wave as the x axis. Then € = ct—x, while the constant y = f°—f?. Denoting
+the two-dimensional vector f,, f by x, we find from the condition f, f! = (f°)?—(/1)?—x? = m’c?,
+
+mc? + x?
+Sofia Tee,
+Y
+We choose the potentials in the gauge in which ¢ = 0, while A(€) lies in the yz plane. Then equation
+(2) takes the form:
+m2 2 + K 2
+Sawer—Zer tx) — eg E ic ade — S| are.
+2 2y cy 2yc
+
+According to the general rules (Mechanics, § 47), to determine the motion we must equate the
+derivatives 8S/8x, 2S/8y to certain new constants, which can be made to vanish by a suitable choice
+of the coordinate and time origins. We thus obtain the parametric equations in ¢:
+
+1 e 1 e
+=- —-—|A =- —— | A,dé,
+y pus </ yd, Zz y te =| 26.
+1 [m?c? + x? e e?
+vn5 (™ —1) e-& [ wade 55 [ata ct =€+x.
+The generalized momentum P = p+(e/c)A and the energy & are found by differentiating the
+action with respect to the coordinates and the time; this gives:
+e e
+Py =Ky— 7 Ay Pe=Ke— 7 An
+y  mct+xn? e e?
+=—-L4 ik: — A’,
+Ps 2 + 2y cy * A+ 2yc?
+& =(y+pz)c.
+If we average these over the time, the terms of first degree in the periodic function A(é) vanish.
+We assume that the reference system has been chosen so that the particle is at rest in it on the average,
+i.e. so that its averaged momentum is zero. Then
+2
+k= 0, Pame+ Sa.

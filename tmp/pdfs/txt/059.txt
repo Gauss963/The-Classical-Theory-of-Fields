@@ -1,0 +1,47 @@
+§ 17 EQUATIONS OF MOTION OF A CHARGE IN A FIELD 47
+equations
+d /oL\ OL
+(3%) = or’ (17.1)
+where L is given by formula (16.4).
+The derivative OL /dv is the generalized momentum of the particle (16.5). Further, we
+write
+éL
+5 = VL= “ grad A-v—e grad ¢.
+But from a formula of vector analysis.
+grad (a-b) = (a- V)b+(b-V)a+bx curl a+ax curl h,
+where a and b are two arbitrary vectors. Applying this formula to A-v, and remembering
+that differentiation with respect to r is carried out for constant v, we find
+OL e e
+—_ = - . A - _— .
+ra Au V) + vxeurl A e grad d
+So the Lagrange equation has the form:
+d e e e
+ai (p+ - A) = (v-V)A+ : vxcurl A—e grad @.
+But the total differential (dA/dt)dt consists of two parts: the change (@A/0t)dt of the vector
+potential with time at a fixed point in space, and the change due to motion from one point
+in space to another at distance dr. This second part is equal to (dr: V)A. Thus
+dA OA
+— = +(v-V)A.
+dt at +(W-¥)
+Substituting this in the previous equation, we find
+dp e dA e
+— = —-— -—egrad -vxcurl A. 17.2
+ai ca ee ot-y cur (17.2)
+This is the equation of motion of a particle in an electromagnetic field. On the left side
+stands the derivative of the particle’s momentum with respect to the time. Therefore the
+expression on the right of (17.2) is the force exerted on the charge in an electromagnetic
+field. We see that this force consists of two parts. The first part (first and second terms on the
+right side of 17.2) does not depend on the velocity of the particle. The second part (third
+term) depends on the velocity, being proportional to the velocity and perpendicular to it.
+The force of the first type, per unit charge, is called the electric field intensity; we denote
+it by E. So by definition,
+10A
+E=--—- . 17.3
+oop Brad (17.3)
+The factor of v/c in the force of the second type, per unit charge, is called the magnetic
+field intensity. We designate it by H. So by definition,
+H = curl A. (17.4)
+If in an electromagnetic field, E #0 but H = 0, then we speak of an electric field; if
+E = 0 but H # 0, then the field is said to be magnetic. In general, the electromagnetic field is
+a superposition of electric and magnetic fields.
+We note that E is a polar vector while H is an axial vector.

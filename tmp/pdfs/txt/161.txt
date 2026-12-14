@@ -1,0 +1,52 @@
+§ 59 DIFFRACTION 149
+to coincide with the principal planes of curvature of the wave surface at the point O, then
+near this point the equation of the surface is
+2 2
+y Zz
+X=—+-,
+2R, 2R,
+where R, and R, are the radii of curvature. The distance R from the point on the wave
+surface with coordinates X, y, z, to the point P with coordinates x, 0, 0, is
+2 2
++ y fi 1 z* ft 1
+R=\V(x-X)4y?+2 2x45 (--¢ +>(---=-}.
+(<x) +y 2\x RJ 7 2\x R;
+On the wave surface, the field u can be considered constant; the same applies to the factor
+1/R. Since we are interested only in changes in the phase of the wave, we drop coefficients
+and write simply
+_ to ayi(l_l\ ta yw i_ it
+1 ir e** * ( a) nS (5 aa)
+Up~s en’ df, = 7 dye | dze . (59.3)
+— oe — oo
+
+The centers of curvature of the wave surface lie on the ray we are considering, at the
+points x = R, and x = R,; these are the points where the ray is tangent to the caustic.
+Suppose R, < R,. For x < Ry, the coefficients of i in the exponentials appearing in the two
+integrands are positive, and each of these integrals is proportional to (1+/). Therefore on
+the part of the ray before its first tangency to the caustic, we have uw, ~ e*. For Ry <x < R,,
+that is, on the segment of the ray between its two points of tangency, the integral over } is
+proportional to 1 +/, but the integral over z is proportional to 1 —i, so that their product does
+not contain i. Thus we have here u, ~ —iei** = e'(**~(*/2)), that is, as the ray passes in the
+neighborhood of the first caustic, its phase undergoes an additional change of —7/2.
+Finally, for x > R,, we have vu, ~ —e"* = e**-™, that is, on passing in the neighborhood
+of the second caustic, the phase once more changes by —2/2.
+
+PROBLEM
+
+Determine the distribution of the light intensity in the neighborhood of the point where the ray
+is tangent to the caustic.
+
+Solution: To solve the problem, we use formula (59.2), taking the integral in it over any wave
+surface which is sufficiently far from the point of tangency of the ray to the caustic. In Fig. 10, ab
+is a section of this wave surface, and a’b’ is a section of the caustic; a’b’ is the evolute of the curve
+
+LY
+b \.
+a a i6\
+' yp
+oO’ x "4
+4
+D
+Q
+a
+Fic. 10.

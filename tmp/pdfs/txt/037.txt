@@ -1,0 +1,54 @@
+§ 9 ENERGY AND MOMENTUM 25
+where v is the velocity of the material particle. Consequently the Lagrangian for the particle
+is
+
+L = —acV1—v?/c?.
+
+The quantity a, as already mentioned, characterizes the particle. In classical mechanics
+each particle is characterized by its mass m. Let us find the relation between a and m. It can
+be determined from the fact that in the limit as c > oo, our expression for L must go over
+into the classical expression L = mv?/2. To carry out this transition we expand L in powers
+of u/c. Then, neglecting terms of higher order, we find
+
+L 1 v" c+ av"
+=-ac,/1—--5 = -ac+ =-.
+c? 2c
+
+Constant terms in the Lagrangian do not affect the equation of motion and can be
+omitted. Omitting the constant ac in L and comparing with the classical expression
+L = mv?/2, we find that « = mc.
+
+Thus the action for a free material point is
+
+b
+S = —me | ds (8.1)
+a
+and the Lagrangian is
+2
+v
+L=-—mce? ./1- es (8.2)
+§ 9. Energy and momentum
+
+By the momentum of a particle we can mean the vector p = OL /dv (dL /dv is the symbolic
+representation of the vector whose components are the derivatives of ZL with respect to the
+
+corresponding components of v). Using (8.2), we find:
+mv
+p= TF (9.1)
+N'-3
+For small velocities (v <c) or, in the limit as c— oo, this expression goes over into the
+classical p = mv. For v = c, the momentum becomes infinite.
+
+The time derivative of the momentum is the force acting on the particle. Suppose the
+velocity of the particle changes only in direction, that is, suppose the force is directed
+perpendicular to the velocity. Then
+
+dp m dv
+a (9.2)
+t 1-2 dt
+~
+If the velocity changes only in magnitude, that is, if the force is parallel to the velocity, then
+dp m dy 9.3)
+dt v?\? dt 0.
+I->
+We see that the ratio of force to acceleration is different in the two cases.

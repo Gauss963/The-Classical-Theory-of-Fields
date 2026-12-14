@@ -1,0 +1,51 @@
+352 GRAVITATIONAL WAVES § 109
+reference frame, “‘spoiled” by the passing gravitational wave, and can be eliminated by a
+suitable transformation; after passage of the gravitational wave, the space-time does
+actually become flat again.
+
+This can be shown directly. If we measure the variable 7 from its value corresponding to
+the singular point, y = n, so that
+
+ds? = 2dn dx' —n?[(dx?)? +(dx?)*].
+After the transformation
+2, 22
++2
+neay meas, xi = et?
+2n
+we get
+ds? = 2dn dé —dy? —dz?,
+and the substitution 7 = (t+.x)/ v2, f= (t—x)/s/2 finally brings the metric to galilean
+form.
+
+This property of the gravitational wave—the creation of a fictitious singularity, is, of
+course, not related to the fact that the wave is weak; it also applies to the general solution
+of (109.7); just as in the example considered, near the singularity y~n, i.e. —g~n*.t
+
+PROBLEM
+Find the condition for a metric of the form
+ds? = dt? —dx? —dy* —dz? +f(t—x, y, z)(dt —dx)?
+to be an exact solution of the Einstein equations for a field in vacuum (A. Peres, 1960).
+Solution: The Ricci tensor is calculated most simply in the coordinates u = (t—x)'./2, v =
+= (t+x)/+/2, y, Z, in which
+ds? = —dy? —dz? +2dudv +2flu, y, z)du.
+Aside from g22 = g33 = —1, the only nonzero components of the metric tensor are g,, = 2f,
+9., = 1; then g” = —2f, g** = 1, while the determinant g = —1. A direct calculation with
+(92.1) gives for the nonzero components of the curvature tensor:
+o? or o2
+ah oy wey Oz ym Oyéez
+The only nonzero component of the Ricci tensor is R,, = Af, where A is the Laplacian in the
+coordinates y, z. Thus the Einstein equation is Af = 0, i.e. the function f(t—x, y, z) must be harmo-
+nic in the variables y, z.
+
+If f is independent of y and z, or linear in them, there is no field—the space time is flat (the
+curvature tensor vanishes). The function f(u, y, z) = yzfilu) + 4y? —2?)f2(u), which is quadratic
+in y and z, corresponds to a plane wave propagating in the positive x direction; the curvature
+tensor in such a field depends only on 1-x:
+
+Ryueu = ~All), Ryu = — Rewew = — 2).
+Corresponding to the two possible polarizat‘ons of the wave, the metric contains two arbitrary
+functions fi(u) and f2(u).
+
++ This can be shown using (109.7) in precisely the same way as in § 97 for the analogous three-dimensional
+equation in the synchronous reference frame. Just as there, the appearance of a fictitious singularity is
+reiated to the crossing of coordinate curves.

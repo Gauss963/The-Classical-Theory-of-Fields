@@ -1,0 +1,54 @@
+284 THE GRAVITATIONAL FIELD EQUATIONS § 96
+meaning and are independent of the choice of reference system to just the extent that is
+necessary on the basis of physical considerations.
+
+Let us draw around the masses under consideration a region of space sufficiently large
+so that outside of it we may say that there is no gravitational field. In the course of time, this
+region cuts out a “channel” in four-dimensional space-time. Outside of this channel there
+is no field, so that four-space is flat. Because of this we must, when calculating the energy
+and momentum of the field, choose a four-dimensional reference system such that outside
+the channel it goes over into a galilean system and all the ¢* vanish.
+
+By this requirement the reference system is, of course, not at all uniquely determined—
+it can still be chosen arbitrarily in the interior of the channel. However the P’, in full accord
+with their physical meaning, turn out to be completely independent of the choice of co-
+ordinate system in the interior of the channel. Consider two coordinate systems, different in
+the interior of the channel, but reducing outside of it to one and the same galilean system,
+and compare the values of the four-momentum P! and P’'' in these two systems at definite
+moments of “time” x° and x’°. Let us introduce a third coordinate system, coinciding in
+the interior of the channel at the moment x° with the first system, and at the moment x’°
+with the second, while outside of the channel it is galilean. But by virtue of the law of con-
+servation of energy and momentum the quantities P' are constant (dP‘/dx® = 0). This is
+the case for the third coordinate system as well as for the first two, and from this it follows
+that P' = Pp”,
+
+Earlier it was mentioned that the quantities ¢“ behave like a tensor with respect to linear
+transformations of the coordinates. Therefore the quantities P‘ form a four-vector with
+respect to such transformations, in particular with respect to Lorentz transformations
+which, at infinity, take one galilean reference frame into another.t The four-momentum P'
+can also be expressed as an integral over a distant three-dimensional surface surrounding
+“all space’. Substituting (96.5) in (96.11), we find
+
+pal [2 as,
+This integral can be transformed into an integral over an ordinary surface by means of
+(6.17):
+
+Ping h df 96.15)
+
+— 2c kl ( .
+If for the surface of integration in (96.11) we choose the hypersurface x° = const., then
+in (96.15) the surface of integration turns out to be a surface in ordinary space.+
+i 1 ida
+
+P= c $ hiv? df,. (96.16)
+
++ Strictly speaking. in the definition (96.11) P' is a four-vector only with respect to linear transformations
+with determinant equal to unity; among these are the Lorentz transformations, which alone are of physical
+interest. If we also admit transformations with determinant not equal to unity, then we must introduce into
+the definition of P' the value of g at infinity by writing \/—g,, P' in place of P' on the left side of (96.11).
+
+} The quantity df is the “normal” to the surface element, related to the “tangential”? element df by
+(6.11): dit = tenimaf'”. On the surface bounding the hypersurface which is perpendicular to the x° axis
+the only nonzero components of df'”' are those with /, m = 1, 2, 3, and so df,%. has only those components,
+in which one of i and k is 0. The components d/,* are just the components of the three-dimensional element
+of ordinary surface, which we denote by df,.

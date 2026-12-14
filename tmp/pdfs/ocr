@@ -1,0 +1,15 @@
+#!/bin/zsh
+set -e
+Q=tmp/pdfs
+P=/opt/homebrew/Caskroom/miniconda/base/envs/General/bin/python
+model=(~/.cache/huggingface/hub/models--datalab-to--surya-ocr-2-gguf/snapshots/*)
+llama-server -m $model[1]/surya-2.gguf --mmproj $model[1]/surya-2-mmproj.gguf -c 49152 -np 6 -ctk q8_0 -ctv q8_0 -fa on --port 58694 --host 127.0.0.1 --image-max-tokens 2100 >$Q/server.log 2>&1 &
+pid=$!
+trap 'kill $pid 2>/dev/null || true' EXIT
+echo $pid >$Q/pid
+for i in {1..30}; do
+ if curl -fs http://127.0.0.1:58694/health >/dev/null; then break; fi
+ sleep 1
+done
+curl -fs http://127.0.0.1:58694/health
+$P -u $Q/scan.py >>$Q/progress 2>&1

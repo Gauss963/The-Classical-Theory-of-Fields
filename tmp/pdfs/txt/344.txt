@@ -1,0 +1,44 @@
+332 THE FIELD OF GRAVITATING BODIES § 105
+Then the last three terms in (105.9) cancel one another, and we are left with
+7h;
+Ry = —4gim a i” (105.11)
+Ox OX
+In the stationary case that we are considering here, when the A;, do not depend on the
+time, the expression (105.11) reduces to R;, = 4AA;,, where A is the Laplace operator in
+the three spatial coordinates. The Einstein equations for the field in vacuum thus reduce
+to the Laplace equation
+Ahy, = 0, (105.12)
+with the supplementary conditions (105.10), which take the form
+() .
+axe (hé --4hd8) = 0, (105.13)
+ois
+axe hh = 0. (105.14)
+We call attention to the fact that these conditions still do not completely fix a unique choice
+of reference frame. It is easy to see that if the h,, satisfy eqs. (105.13-14), then the same
+conditions will be satisfied by the A,, of (105.5) so long as the €' satisfy the equations
+Ag’ = 0. (105.15)
+The component /, must be given by a scalar solution of the three-dimensional Laplace
+equation. We know that such a solution, proportional to 1/r?, has the form a:V(1/r),
+where a is a constant vector. But a term of this type in Ag) can always be eliminated by
+simply shifting the coordinate origin in the term of first order in I/r. Thus the presence of
+such a term would indicate only a poor choice of the coordinate origin, and is therefore
+not of interest.
+The components Ay, are given by a vector solution of the Laplace equation, i.e. they
+must have the form F
+1
+Noe = Ja0 53
+where 4,, is a constant tensor. The condition (105.14) gives
+a |
+hag was = (8,
+“98 Axx
+from which it follows that the 2,, must have the form a,,+Ad,,, where agg is an anti-
+. él _.
+symmetric tensor. But a solution of the form A axis can be eliminated by the transforma-
+xr
+tion (105.5) with €° = A/r, &* = 0 [satisfying the condition (105.15)]. Thus the only solution
+that has real meaning is
+61
+Now = ag ax! ,
+Finally, by similar but more complicated arguments one can show that by a suitable
+transformation of the spatial coordinates one can always eliminate the quantities 4,, given
+by a tensor solution (symmetric in x and f) of the Laplace equation.

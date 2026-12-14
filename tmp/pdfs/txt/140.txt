@@ -1,0 +1,58 @@
+128 ELECTROMAGNETIC WAVES § 52
+From (52.3). we have
+(kK x A,)-(k x At) = K7A,- AS,
+so that
+6 = Fah tA AF PAC AS, (52.8)
+Each term of this sum corresponds to one of the terms of the expansion (52.1).
+
+Because of (52.4). the vectors A, are harmonic functions of the time with frequencies
+w@, = ck, depending only on the absolute value of the wave vector. Depending on the
+choice of these functions, the terms in the expansion (52.1) can represent standing or running
+plane waves. We shall write the expansion so that its terms describe running waves. To do
+this we write it in the form
+
+A = JY (aye*" + afe'*) (52.9)
+rN
+which explicitly exhibits that A is real, and each of the vectors a, depends on the time
+according to the law
+awe a = ck. (52.10)
+Then each individual term in the sum (52.9) will be a function only of the difference
+k-r—w,t. which corresponds to a wave propagating in the k direction.
+
+Comparing the expansions (52.9) and (52.1), we find that their coefficients are related
+
+by the formulas
+A, = a,t+a*,,
+and from (52.10) the time derivatives are related by
+A, = —ick(a,—a*,).
+
+Substituting in (52.8), we express the field energy in terms of the coefficients of the expansion
+(52.9). Terms with products of the form a,:a_, or af-a*, cancel one another; also noting
+that the sums )'a,-a, and )a_,a_{ differ only in the labeling of the summation index.
+and therefore coincide, we finally obtain:
+
+. kV
+
+E=>D4&, é, = —— aay. (52.11)
+
+k 2n
+
+Thus the total energy of the field is expressed as a sum of the energies 6,, associated with
+each of the plane waves individually.
+
+In a completely analogous fashion, we can calculate the total momentum of the field,
+
+1 1
+= | SdV =-— | ExHads,
+c 4nc
+for which we obtain
+k é,
+-—. 52.12
+ar (52.12)
+This result could have been anticipated in view of the relation between the energy and
+momentum of a plane wave (see § 47).
+
+The expansion (52.9) succeeds in expressing the field in terms of a series of discrete
+parameters (the vectors a,), in place of the description in terms of a continuous series of
+parameters, which is essentially what is done when we give the potential A(x, ¥, z, /) at all
+points of space. We now make a transformation of the variables a,, which has the result

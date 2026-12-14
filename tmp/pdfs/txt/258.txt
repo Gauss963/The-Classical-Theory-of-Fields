@@ -1,0 +1,50 @@
+246 PARTICLE IN A GRAVITATIONAL FIELD § 87
+Substituting —0S/dx' for p;, we find the Hamilton-Jacobi equation for a particle in a
+gravitational field:
+, OS OS
+ik 2,2
+—— - mc’ = 0. 87.6
+Tx! ax* (87.6)
+The equation of a geodesic in the form (87.3) is not applicable to the propagation of a
+light signal, since along the world line of the propagation of a light ray the interval ds, as
+we know, is zero, so that all the terms in equation (87.3) become infinite. To get the equa-
+tions of motion in the form needed for this case, we use the fact that the direction of pro-
+pagation of a light ray in geometrical optics is determined by the wave vector tangent to the
+ray. We can therefore write the four-dimensional wave vector in the form k! = dx'/dA,
+where A is some parameter varying along the ray. In the special theory of relativity, in the
+propagation of light in vacuum the wave vector does not vary along the path, that is,
+dk‘ = 0 (see § 53). In a gravitational field this equation clearly goes over into Dk‘ = 0 or
+di
+a +i kkk’ =0 (87.7)
+(these equations also determine the parameter A). t
+The absolute square of the wave four-vector (see § 48) is zero, that is,
+k,ki =0. (87.8)
+Substituting dy/dx' in place of k; (y is the eikonal), we find the eikonal equation in a gravita-
+tional field
+gik oy oy =0 (87.9)
+ox! axk ‘
+In the limiting case of small velocities, the relativistic equations of motion of a particle
+in a gravitational field must go over into the corresponding non-relativistic equations. In
+this we must keep in mind that the assumption of small velocity implies the requirement that
+the gravitational field itself be weak; if this were not so a particle located in it would acquire
+a high velocity.
+Let us examine how, in this limiting case, the metric tensor g,, determining the field is
+related to the nonrelativistic potential @ of the gravitational field.
+In nonrelativistic mechanics the motion of a particle in a gravitational field is determined
+by the Lagrangian (81.1). We now write it in the form
+2
+mv
+L= —me? + — —m®¢, (87.10)
+adding the constant —mc?.+ This must be done so that the nonrelativistic Lagrangian in the
+absence of the field, L = —mc?+mv?/2, shall be the same exactly as that to which the
+corresponding relativistic function L = —mc?/1—v?/c? reduces in the limit as v/c = 0.
+Consequently, the nonrelativistic action function S for a particle in a gravitational field
+has the form
+2
+v
+s= | Lar= =me f (e- 5 +2) at
+2c ¢
+t Geodesics, along which ds=0, are said to be null or isotropic.
++ The potential ¢ is, of course, defined only to within an arbitrary additive constant. We assume through-
+out that one makes the natural choice of this constant so that the potential vanishes far from the bodies
+producing the field.

@@ -1,0 +1,56 @@
+§ 50 PARTIALLY POLARIZED LIGHT 121
+frequency for it. Then its field (to be specific we shall consider the electric field E) at a fixed
+point in space can be written in the form ,
+E,(t)e"'*",
+
+where the complex amplitude E,(t) is some slowly varying function of the time (for a strictly
+monochromatic wave Ey would be constant). Since Ey determines the polarization of the
+wave, this means that at each point of the wave, its polarization changes with time; such a
+wave is said to be partially polarized.
+
+The polarization properties of electromagnetic waves, and of light in particular, are
+observed experimentally by passing the light to be investigated through various bodiest
+and then observing the intensity of the transmitted light. From the mathematical point of
+view this means that we draw conclusions concerning the polarization properties of the light
+from the values of certain quadratic functions of its field. Here of course we are considering
+the time averages of such functions.
+
+Quadratic functions of the field are made up of terms proportional to the products E, Ey.
+EZE; or E,E;. Products of the form
+
+E,E, = Eox Egge 7", ETE} = Eb, Et e7'",
+which contain the rapidly oscillating factors e*?'" give zero when the time average is taken.
+The products E,E3 = Ey,E}, do not contain such factors, and so their averages are nct
+zero. Thus we see that the polarization properties of the light are completely characterized
+by the tensor
+Jap = EoaE dp. (50.1)
+
+Since the vector Ep always lies in a plane perpendicular to the direction of the wave, the
+tensor J,, has altogether four components (in this section the indices x, 8 are understood
+to take on only two values: a, 8 = 1, 2, corresponding to the y and z axes; the x axis is
+along the direction of propagation of the wave).
+
+The sum of the diagonal elements of the tensor J,, (we denote it by /) is a real quantity—
+the average value of the square modulus of the vector E, (or E):
+
+J = Jy, = Ey: EX. (50.2)
+This quantity determines the intensity of the wave, as measured by the energy flux density.
+To eliminate this quantity which is not directly related to the polarization properties, we
+introduce in place of J,, the tensor
+Jap
+Pap = *, (50.3)
+for which p,, = 1; we call it the polarization tensor.
+
+From the definition (50.1) we see that the components of the tensor J,,, and consequently
+also pg, are related by
+
+Pon = Pha (50.4)
+(i.e. the tensor is hermitian). Consequently the diagonal components p,, and p, are real
+(with p,;;+22 = 1) while p,, = pf,. Thus the polarization is characterized by three real
+parameters.
+
+Let us study the conditions that the tensor p,, must satisfy for completely polarized light.
+In this case Ey = const, and so we have simply
+
+Jap = J Pap = Eon Eds (50.5)
+t For example, through a Nicol prism.

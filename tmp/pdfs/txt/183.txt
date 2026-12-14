@@ -1,0 +1,42 @@
+CHAPTER 9
+RADIATION OF ELECTROMAGNETIC WAVES
+§ 66. The field of a system of charges at large distances
+
+We consider the field produced by a system of moving charges at distances large compared
+with the dimensions of the system.
+
+We choose the origin of coordinates O anywhere in the interior of the system of charges.
+The radius vector from O to the point P, where we determine the field, we denote by Ro,
+and the unit vector in this direction by n. Let the radius vector of the charge element
+de = gdV ber, and the radius vector from de to the point P be R. Obviously R = Ry—r.
+
+At large distances from the system of charges, Ry > r, and we have approximately,
+
+R = |Ro—1| = Ro—r-n.
+We substitute this in formulas (62.9), (62.10) for the retarded potentials. In the denominator
+of the integrands we can neglect r:m compared with Ro. In t—(R/c), however, this is
+generally not possible; whether it is possible to neglect these terms is determined not by the
+relative values of Ro/c and r-(n/c), but by how much the quantities @ and j change during
+the time r : (n/c). Since Ro is constant in the integration and can be taken out from under the
+integral sign, we get for the potentials of the field at large distances from the system of
+charges the expressions:
+1
+b=] teed” (66.1)
+1
+A=" jp-Rog, n AV (66.2)
+
+At sufficiently large distances from the system of charges, the field over small regions of
+space can be considered to be a plane wave. For this it is necessary that the distance be large
+compared not only with the dimensions of the system, but also with the wavelength of the
+electromagnetic waves radiated by the system. We refer to this region of space as the wave
+zone of the radiation.
+
+In a plane wave, the fields E and H are related to each other by (47.4), E = H xn. Since
+H = curl A, it is sufficient for a complete determination of the field in the wave zone to
+calculate only the vector potential. In a plane wave we have H = (1/c)A xn [see (47.3)],
+where the dot indicates differentiation with respect to time.f Thus, knowing a, we find H
+
+t In the present case, this formula is easily verified also by direct computation of the curl of the expression
+(66.2), and dropping terms in 1/R3 in comparison with terms ~ 1/Ro.
+
+171

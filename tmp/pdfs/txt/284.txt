@@ -1,0 +1,44 @@
+272 THE GRAVITATIONAL FIELD EQUATIONS § 94
+tp (av-gA_, av—gA 36")
+6S =- ——— dgi* + ——— 6 = [| dQ
+c | | dgik gt dgi* éx!
+a4, j
+Ox’
+1 6V-gA 0 dV-gA),. x
+= - sik Bk og dQ.
+c og ex 3 eg
+ox!
+Here we introduce the notation
+lmyr aevagh_ 6 ey ag (94.4)
+) N79 fix = ag ax! 5 ag
+ox!
+Then 6S takes the formt
+! ; I . <
+5S = 5” | Tydy*\'—g dQ = —5- | T*5gy\/—g dQ (94.5)
+(note that g'* dg, = —g, dgi*, and therefore 7" 5g, = —T,, dgi*). Substituting for dg’
+the expression (94.2), we have, making use of the symmetry of the tensor 7;,,
+1 . . 1 .
+oS = a Ty(**+ 8) J—g dO = - i} Tyg *—g dQ.
+Furthermore, we transform this expression in the following way:
+is=2{ TeV an—~{ Th giv —g dQ. (94.6)
+Using (86.9), the first integral can be written in the form
+J 0 .
+~{gaW=o Tie!) dQ,
+and transformed into an integral over a hypersurface. Since the €' vanish at the limits of
+integration, this integral drops out.
+Thus, equating 5S to zero, we find
+1 _ |
+dS = —— | Tt gi —g dQ =0.
+Because of the arbitrariness of the ¢' it then follows that
+Ti, =0. (94.7)
+Comparing this with equation (32.4) @7;,/8x* = 0, valid in galilean coordinates, we see that
+the tensor Ty, defined by formula (94.4), must be identical with the energy-momentum
+tensor—at least to within a constant factor. It is easy to verify, carrying out, for example,
+the calculation from formula (94.4) for the electromagnetic field
+1 . 1 .
+= ——F, F*¥ = ~ —- FF il gkm \ |
+(a 167 ik 167 ik! im9 9 )
+that this factor is equal to unity.
+t In the case we are considering, the ten quantities dg, are not independent, since they are the result of a
+transformation of the coordinates, of which there are only four. Therefore from the vanishing of dS it does
+not follow that 7, = 0!

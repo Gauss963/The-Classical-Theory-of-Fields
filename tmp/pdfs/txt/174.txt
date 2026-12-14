@@ -1,0 +1,48 @@
+162 THE FIELD OF MOVING CHARGES § 63
+time. Then the time ¢’ is determined by the equation
+/, RW)
+v+—e=t. (63.1)
+c
+For each value of r this equation has just one root r’.f
+In the system of reference in which the particle is at rest at time r’, the potential at the
+point of observation at time ¢ is just the Coulomb potential,
+o=— A=0 (63.2)
+~ R(’y 7 ‘
+The expressions for the potentials in an arbitrary reference system can be found directly
+by finding a four-vector which for v = 0 coincides with the expressions just given for ¢ and
+A. Noting that, according to (63.1), @ in (63.2) can also be written in the form
+e
+¢=—,
+c(t-t’)
+we find that the required four-vector is:
+ui
+Ai =e —, 63.3
+R,u* ( )
+where u* is the four-velocity of the charge, R* =[c(t—t'), r—r'], where x’, y’, 2’, t’ are
+related by the equation (63.1), which in four-dimensional form is
+R,R*=0. (63.4)
+Now once more transforming to three-dimensional notation, we obtain, for the potentials
+of the field produced by an arbitrarily moving point charge, the following expressions:
+¢ £ A=—— __ (63.5)
+~ [ye RY 7 vR\’
+¢ 7 =) ‘ ¢ 7 )
+c c
+where R is the radius vector, taken from the point where the charge is located to the point
+of observation P, and all the quantities on the right sides of the equations must be evaluated
+at the time ¢’, determined from (63.1). The potentials of the field, in the form (63.5), are
+called the Lienard—Wiechert potentials.
+To calculate the intensities of the electric and magnetic fields from the formulas
+10A
+E = — - -— ~grad @¢, H = curl A,
+c ot
+we must differentiate ¢ and A with respect to the coordinates x, y, z of the point, and the
+time ¢ of observation. But the formulas (63.5) express the potentials as functions of t’, and
+only through the relation (63.1) as implicit functions of x, y, z, t. Therefore to calculate the
++ This point is obvious but it can be verified directly. To do this we choose the field point P and the time
+of observation # as the origin O of the four-dimensional coordinate system and construct the light cone (§ 2)
+with its vertex at O. The lower half of the cone, containing the absolute past (with respect to the event O), is
+the geometrical locus of world points such that signals sent from them reach O. The points in which this
+hypersurface intersects the world line of the charge are preciscly the roots of (63.1). But since the velocity of a
+particle is always less than the velocity of light, the inclination of its world line relative to the time axis is
+everywhere less than the slope of the light cone. It then follows that the world line of the particle can inter-
+sect the lower half of the light cone in only one point.

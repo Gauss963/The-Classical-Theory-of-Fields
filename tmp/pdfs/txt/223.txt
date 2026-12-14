@@ -1,0 +1,57 @@
+§ 76 RADIATION DAMPING IN THE RELATIVISTIC CASE 211
+particle:
+dui ee
+— = —,; Fu,
+ds me? k
+dui e OF 14 e? FYE a!
+pS TT t+ ae u.
+ds? mc? ax! * m?ct ae
+In making substitutions, we must keep in iid that the product of the tensor @F"*/éx',
+which is antisymmetric in the indices i, k, and the symmetric tensor u;u, gives identically
+zero. So,
+__ 2e° OF* | 2e* 2e*
+| —_ ____ Fil k tl ki i
+9 = 3me% ox! MM Imre Fig + Stes Fut POU, )U'. (76.3)
+
+The integral of the four-force g' over the world line of the motion of a charge, passing
+through a given field, must coincide (except for opposite sign) with the total four-momentum
+AP’ of the radiation from the charge [just as the average value of the work of the force f in
+the nonrelativistic case coincides with the intensity of dipole radiation; see (75.6)]. It is
+easy to check that this is actually so. The first term in (76.2) goes to zero on performing the
+integration, since at infinity the particle has no acceleration, i.e. (du'/ds) = 0. We integrate
+the second term by parts and get:
+
+2e? au, 2e? (du, du‘
+— | gids = — | u’u' — ds = —— | ——dx'
+[o 3c | ds? 3c | ds ds
+which coincides exactly with (73.4).
+
+When the velocity of the particle approaches the velocity of light, those terms in the space
+components of the four-vector (76.3) increase most rapidly which contain the components
+of the four-velocity in the third degree. Therefore, keeping only these terms in (76.3) and
+using the relation (9.18) between the space components of the four-vector gi and the
+three-dimensional force f, we find for the latter:
+
+2e*
+
+f= 3m2e8 (Fyu')\(F*"u,,) 0,
+
+where n is a unit vector in the direction of v. Consequently. in this case the force f is opposite
+to the velocity of the particle; choosing the latter as the X axis, and writing out the four-
+dimensional expressions, we obtain:
+
+2e* (E,—H,)?+(E,+H,)”
+
+f= Im2ct rr (76.4)
+c
+
+(where we have set v = c everywhere except in the denominator).
+
+We see that for an ultrarelativistic particle, the radiation damping is proportional to the
+square of its energy.
+
+Let us call attention to the following interesting situation. Earlier we pointed out that the
+expression obtained for the radiation damping is applicable only to fields which (in the
+reference system Ko, in which the particle is at rest) are small compared with m?c*/e?. Let
+F be the order of magnitude of the external field in the reference system K, in which the
+particle moves with velocity vr. Then in the Ky frame, the field has the order of magnitude

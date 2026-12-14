@@ -1,0 +1,48 @@
+§ 104. GRAVITATIONAL COLLAPSE OF NONSPHERICAL AND ROTATING BODIES 321
+and, for a given 7. is independent of R, so the sphere is homogeneous. We can represent the metric
+(103.1) with + from (1) in the form
+ds? = dr? -a?(r)[dR? ~sin? R(d0? ~sin? 6 dp?), (3)
+a =a)(1 -cos »).
+We call attention to the fact that it coincides with the Friedmann solution for the metric of a
+universe completely filled with uniform dustlike matter ($ 112)—a co~>letely natural result,
+since a sphere cut out of a uniform distribution of matter has central symmetry.t
+The condition originally posed can be satisfied by (1) for definite choices of the constants ao, To.
+Making a change of parameter for convenience (1;-~7 —1), we write the solution in the form
+ro sinR ro .
+ro =———— (l+cosy), 1 =———(7/—Sin 9), 4
+2 sin Ro ”) 2 sin Rot! ” (4)
+where [according to (103.12)] the gravitational radius of the sphere is r, = ro sin? Ro At the
+initial time (7 = 0, = 0) the matter is at rest (* = 0), and 2779 = 27r(0, Ro) is the initial circum-
+ference of the sphere. The collapse of this matter into the center occurs at the time t = zro’2 sin Ro.
+The time ¢ in the reference frame of a distant observer (the Schwarzschild frame) is related to the
+proper time 7 on the sphere by the equation
+. dr?
+dr? = () dr a— .
+r l-rr
+where by + we mean the value (7, Ro) corresponding to the surface of the sphere. Integration of
+this equation leads to the following expression for ¢ as a function of the same parameter 7:
+7]
+' cot Ro +tan 5 \
+7 In —_————, ~cot Ro E - Tsin? Ro (1, ~sin »| (5)
+cot Ro -tan 5
+(where the time ¢ = 0 corresponds to r = 0). The passage of the surface of the sphere through
+the Schwarzschild sphere (r(7, Ro) = ,) corresponds to the value of the parameter » determined
+by the equation
+, .
+cos?) = '* = sin? Ro.
+2 ro
+As we approach this value, the time / goes to infinity, in accordance with the remarks in § 102.¢
+§ 104. Gravitational collapse of nonspherical and rotating bodies
+All the results of the preceding two sections were applicable strictly to bodies that are
+rigorously spherically symmetric. Simple arguments show, however, that the qualitative
+picture of gravitational collapse remains the same for bodies with small deviations from
+spherical symmetry (A. G. Doroshkevich, Ya. B. Zel‘dovich and I. D. Novikov, 1965).
+We shall consider, first, bodies whose deviation from central symmetry is related to the
+matter distribution and not to a rotation of the body as a whole.
+It is obvious that if a massive centrally symmetric body is gravitationally unstable, this
++ The metric (3) corresponds to a space of constant positive curvature. In analogous fashion, setting
+f = sinh? R, F = 2a, sinh® R, we obtain the solution corresponding to a space of constant negative curva-
+ture (§ 113).
++ The function r(r, Ro) determined from formula (4) coincides, of course, with the function calculated
+from the external metric and given by the integral (102.8). The same remark applies to the function f(r)
+defined by formulas (4) and (5); it coincides with that given by the integral (102.5).

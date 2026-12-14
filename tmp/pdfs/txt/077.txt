@@ -1,0 +1,25 @@
+§ 25 INVARIANTS OF THE FIELD 65
+If F? #4 0, the vector F can be written as F = an, where nis a complex unit vector (n? = 1).
+By a suitable complex rotation we can point n along one of the coordinate axes; it is clear
+that then nm becomes real and determines the dircctions of the two vectors E and H:
+F = (E+if7)n; in other words we get the result that E and H become parallel to one
+another.
+PROBLEM
+
+Determine the velocity of the system of reference in which the electric and magnetic fields are
+parallel.
+
+Solution: Systems of reference K’, satisfying the required condition, exist in infinite numbers. If
+we have found one such, then the same property will be had by any other system moving relative
+to the first with its velocity directed along the common direction of E and H. Therefore it is sufficient
+to find one of these systems which has a velocity perpendicular to both fields. Choosing the
+direction ‘of the velocity as the x axis, and making use of the fact that in K’: E,= H{=0,
+Ey H,—E,H{, =0, we obtain with the aid of formulas (24.2) and (24.3) for the velocity V of the
+K’ system relative to the original system the following equation:
+
+Vv
+c _ ExH
+Vv? E?+H?
+1+ --
++a
+(we must choose that root of the quadratic equation for which V <c).

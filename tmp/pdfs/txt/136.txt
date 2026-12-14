@@ -1,0 +1,55 @@
+124 ELECTROMAGNETIC WAVES § 50
+
+The determinant of (50.13) is equal to
+
+|Pas| = (1-7 -€3-€3). (50.14)
+Comparing with (50.8), we see that
+PHVGi+EE+ 3. (50.15)
+Thus, for a given overall degree of polarization P, different types of polarization are
+possible, characterized by the values of the three quantities €2, €,, €3, the sum of whose
+squares is fixed; they form a sort of vector of fixed length.
+
+We note that the quantities €, = A and /&?+€2 =/ are invariant under Lorentz trans-
+formations. This remark is already almost obvious from the very meaning of these quantities
+as degrees of circular and linear polarization. f
+
+PROBLEMS
+1. Resolve an arbitrary partially polarized light wave into its ‘‘natural” and ‘“‘polarized”’ parts.
+Solution: This resolution means the representation of the tensor Jzg in the form
+Jog = 3I Sant EER.
+The first term corresponds to the natural, and the second to the polarized parts of the light. To
+determine the intensities of the parts we note that the determinant
+[Jas —4ISae| = |EDER*| = 0.
+Writing Jeg =Jpas in the form (50.13) and solving the equation, we get
+JM =J(1—P).
+The intensity of the polarized part is J = |E® 2 =J—J™ = JP,
+
+The polarized part of the light is in general an elliptically polarized wave, where the directions
+of the axes of the ellipse coincide with the principal axes of the tensor Sys. The lengths 5; and 52 of
+the axes of the ellipse and the angle ¢ formed by the axis b; and the y axis are given
+by the equations:
+
+62462=JP,  2b,b,=JPE,, tan 2p ==.
+3
+
+2. Represent an arbitrary partially polarized wave as a superposition of two incoherent ellip-
+tically polarized waves.
+
+Solution: For the hermitian tensor pag the “‘principal axes” are determined by two unit complex
+vectors n (n-n* = 1), satisfying the equations
+
+: Paps = Ang. (1)
+The principal values 4, and A, are the roots of the equation
+pep —ASap| =0.
+Multiplying (1) on both sides by n*, we have:
+1——.
+A= pap Nd Ng = 7 | Boas”,
+from which we see that 4;, 42 are real and positive. Multiplying the equations
+Pent =A, phy AP* = dan
+} Fora direct proof, we note that since the field of the wave is transverse in any reference frame, it is clear
+from the start that the tensor p1s remains two-dimensional in any new frame. The transformation of pag into
+Pas leaves unchanged the sum of absolute squares pas pts (in fact, the form of the transformation does not
+depend on the specific polarization properties of the light, while for a completely polarized wave this sum
+is 1 in any reference system). Because this transformation is real, the real and imaginary parts of the tensor
+Pas (50.9) transform independently, so that the sums of the squares of the components of each separately
+remain constant, and are expressed in terms of / and A.

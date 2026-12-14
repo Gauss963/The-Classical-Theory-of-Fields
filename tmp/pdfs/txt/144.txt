@@ -1,0 +1,56 @@
+132 THE PROPAGATION OF LIGHT § 53
+magnitude k of the wave vector is related to the frequency by the formula k = w/c. This
+relation is analogous to the relation p = &/c between the momentum and energy of a particle
+with zero mass and velocity equal to the velocity of light.
+
+For a particle, we have the Hamilton equations
+
+. CH . 0
+Pp=-—z v=r=-—.
+cr cp
+In view of the analogy we have pointed out, we can immediately write the corresponding
+equations for rays:
+Ow Ow
+k=-—, t= >. 53.7
+or ck (33.7)
+In vacuum, w = ck, so that k = 0, v = cn (nis a unit vector along the direction of propaga-
+tion); in other words, as it must be, in vacuum the rays are straight lines, along which the
+light travels with velocity c.
+
+The analogy between the wave vector of a wave and the momentum of a particle is made
+especially clear by the following consideration. Let us consider a wave which is a super-
+position of monochromatic waves with frequencies in a certain small interval and occupying
+some finite region in space (this is called a wave packet). We calculate the four-momentum of
+the field of this wave, using formula (32.6) with the energy-momentum tensor (48.15) (for
+each monochromatic component). Replacing k' in this formula by some average value,
+we obtain an expression of the form
+
+Pi = Aki, (53.8)
+where the coefficient of proportionality A between the two four-vectors P! and k! is some
+scalar. In three-dimensional form this relation gives:
+
+P = Ak, € = Aw. (53.9)
+Thus we see that the momentum and energy of a wave packet transform, when we go from
+one reference system to another, like the wave vector and the frequency
+
+Pursuing the analogy, we can establish for geometrical optics a principle analogous to the
+principle of least action in mechanics. However, it cannot be written in Hamiltonian form as
+5 J Ldt = 0, since it turns out to be impossible to introduce, for rays, a function analogous
+to the Lagrangian of a particle. Since the Lagrangian of a particle is related to the Hamil-
+tonian # by the equation L= p-0#/dp—#, replacing the Hamiltonian # by the
+frequency w and the momentum by the wave vector k, we should have to write for the
+Lagrangian in optics k -€w/Ck—w. But this expression is equal to zero, since w = ck. The
+impossibility of introducing a Lagrangian for rays is also clear directly from the considera-
+tion mentioned earlier that the propagation of rays is analogous to the motion of particles
+with zero mass.
+
+If the wave has a definite constant frequency w, then the time dependence of its field is
+given by a factor of the form e~'. Therefore for the cikonal of such a wave we can write
+
+W = —wt+wWo(x, y, Z), (53.10)
+where Wo is a function only of the coordinates. The eikonal equation (53.5) now takes the
+form
+
+w?
+(grad Wo)? = oe (53.11)
+The wave surfaces are the surfaces of constant eikonal, i.e. the family of surfaces of the form

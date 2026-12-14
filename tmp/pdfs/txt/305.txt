@@ -1,0 +1,42 @@
+§ 98 THE TETRAD REPRESENTATION OF THE EINSTEIN EQUATIONS 293
+In this same way we define the operation of “‘differentiation along the a direction’:
+-- ¢
+Pay = a) oxt
+We introduce quantities needed in the sequel:t
+i k
+Yach = Ccarizk&(oyetey> (98.9)
+and their linear combinations
+Aabe = Yabe— Vacb =
+— i ko i k
+= (Ccayisk — CcarksC(o Etc) = (Caria — Sark DErbyecey* (98.10)
+The last equation in (98.10) follows from (86.12); we note that the quantities A,,. are
+calculated by a simple differentiation of the frame vectors. The converse expression for the
+Yabe in terms of the 2,,, is:
+Yabe = HAabe + Avca — Acab)- (98.1 1)
+These quantities have symmetry properties:
+Yabo = —YVoacs Zabe = face: (98.12)
+Our aim is to determine the tetrad components of the curvature tensor. To do this we
+must start from the definition (91.6) as applied to the covariant derivatives of the frame
+vectors:
+CCayizkit ~ C(ayizhsk = Clay Rmikt>
+or
+i k ol
+Rianonendy = (Ccariskst ~ CraristikIelby(eytay-
+This expression is easily written in terms of the quantities y,,.. We write
+b
+C(arizk = abel ei”,
+and after further covariant differentiation the derivatives of the frame vectors are again
+expressed in this same way; here the covariant derivative of the scalar quantity y,,- coincides
+with its ordinary derivative.t As a result we get
+Raye) = Yabed — Yadae +
++ Yao s (1 ca - YW ac) + YareY” ba - Yara” bes (98.13)
+where, in accordance with the general rule, y*,, = n“y4,-. etc.
+Contraction of this tensor on a pair of indices a, c gives the required tetrad components
+of the Ricci tensor; we present them as expressed in terms of the quantities 4,,,:
+Rays) = MMos ct Ava eth cab +4 cb,at
+tM cag tA ghaca— Say *haca + A cahan’ +4 cata’): (98.14)
++ The quantities y,,,. are called the Ricci rotation coefficients.
++ We give for reference the transformation in similar fashion of arbitrary four-vectors and four-tensors:
+Ais Ca) en = Aun -AY Yaar?
+Aina Sar oy Cer = Alanoner TA 5) Yaar T Ata)” Yaves
+etc.

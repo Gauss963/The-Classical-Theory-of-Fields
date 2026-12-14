@@ -1,0 +1,57 @@
+166 THE FIELD OF MOVING CHARGES § 65
+
+On the other hand, from
+
+po d®k
+= iker -_—
+¢=le bO53
+we have
+1 679,
+. (Ob)n = —k? Oy aay
+Thus,
+I On . k*dby = 4nee Mkewt
+c? tr?
+from which, finally
+e7 Kk vt
+y = 4ne ——_—.,.
+yo (Key
+c
+From this it follows that the wave with wave vector k has the frequency « = k-vy. Similarly, we
+obtain for the vector potential,
+ve- Uke wt
+Ay = 4ne - ——~3.
+y2— (KY
+c
+Finally, we have for the fields,
+‘ _ (k-y)
+—k+—v
+. wK+y . ce? -
+Ey = —ik¢y ~i—— Ay = 4aei ———,,, ete,
+c kev
+Ke (——
+c
+kx ;
+Hy = ik x Ay = 2 7 SAY pice wr,
+C ye (key
+c
+§ 65. The Lagrangian to terms of second order
+
+In ordinary classical mechanics, we can describe a system of particles interacting with
+each other with the aid of a Lagrangian which depends cnly on the coordinates and velocities
+of these particles (at one and the same time). The possibility of doing this is, in the last
+analysis, dependent on the fact that in mechanics the velocity of propagation of interactions
+is assumed to be infinite.
+
+We already know that because of the finite velocity of propagation, the field must be
+considered as an independent system with its own ‘degrees of freedom’. From this it follows
+that if we have a system of interacting particles (charges), then to describe it we must consider
+the system consisting of these particles and the field. Therefore, when we take into account
+the finite velocity of propagation of interactions, it is impossible to describe the system of
+interacting particles rigorously with the aid of a Lagrangian, depending only on the co-
+ordinates and velocities of the particles and containing no quantities related to the internal
+“degrees of freedom” of the field.
+
+However, if the velocity v of all the particles is small compared with the velocity of light,
+then the system can be described by a certain approximate Lagrangian. It turns out to be
+possible to introduce a Lagrangian describing the system, not only when all powers of v/c
+are neglected (classical Lagrangian), but also to terms of second order, v?/c?. This last

@@ -1,0 +1,49 @@
+§ 90 EQUATIONS OF ELECTRODYNAMICS IN A GRAVITATIONAL FIELD 255
+(88.5))
+1 1 Ord
+CJ Joo c OQ*r
+I
+c
+or, assuming that Qr/c < | (i.e. that the velocity of the rotation is small compared with the
+velocity of light),
+Q 22
+At= =f dp = + a Ss (89.3)
+where S is the projected area of the contour on a plane perpendicular to the axis of rotation
+(the sign + or — holding according as we traverse the contour in, or opposite to, the direc-
+tion of rotation).
+
+Let us assume that a ray of light propagates along a certain closed contour. Let us cal-
+culate to terms of order v/c the time f that elapses between the starting out of the light ray
+and its return to the initial point. The velocity of light, by definition, is always equal to c,
+if the times are synchronized along the given closed curve and if at each point we use the
+proper time. Since the difference between proper and world time is of order v?/c, then
+in calculating the required time interval t to terms of order v/c this difference can be neglected.
+Therefore we have
+
+L 2Q
+1=—+-—,S,
+cc
+where L is the length of the contour. Corresponding to this, the velocity of light, measured
+as the ratio L/t, appears equal to
+RY
+c+2Q-. 89.4
++207 (89.4)
+This formula, like the first approximation for the Doppler effect, can also be easily derived
+in a purely classical manner.
+PROBLEM
+Calculate the element of spatial distance in a rotating coordinate system.
+Solution: With the help of (84.6) and (84.7), we find
+2 r?dg?
+dl? = dr? --dz?+ —
+—~9?2
+1-Q a
+which determines the spatial geometry in the rotating reference system. We note that the ratio of
+the circumference of a circle in the plane z = constant (with center on the axis of rotation) to its
+radius r is
+22/V 1 —?r?/c?,
+i.e. larger than 2z.
+§ 90. The equations of electrodynamics in the presence of a gravitational field
+
+The electromagnetic field equations of the special theory of relativity can be easily
+generalized so that they are applicable in an arbitrary four-dimensional curvilinear system
+of coordinates, i.e., in the presence of a gravitational field.

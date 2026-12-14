@@ -1,0 +1,56 @@
+§ 101 MOTION IN A CENTRALLY SYMMETRIC GRAVITATIONAL FIELD 307
+Madr
+o= i a a ann 0 eae (101.5)
+r
+Cc r r
+This integral reduces to an elliptic integral.
+
+For the motion of a planet in the field of attraction of the Sun, the relativistic theory
+leads to only an insignificant correction compared to Newton’s theory, since the velocities
+of the planets are very small compared to the velocity of light. Jn the integrand in the equation
+(101.5) for the trajectory, this corresponds to a small value for the ratio r,/r, where r, is the
+gravitational radius of the Sun.t
+
+To calculate the relativistic corrections to the trajectory, it is convenient to start from
+the expression (101.3) for the radial part of the action, before differentiation with respect
+to M.
+
+We make a transformation of the integration variable, writing
+
+. r
+rr—rj)=r?, ie r— 3 r’,
+as a result of which the term with M? under the square root takes the form M?/r’?. In the
+other terms we make an expansion in powers of r,/r’, and obtain to the required accuracy:
+— €r 1 1 3m2c?r2\] 1/2
+S,= | (24 m+ a) + - (2m?m'k +46'mr,)— a(w- 7 E)) dr, (101.6)
+r r .
+where for brevity we have dropped the prime on r’ and introduced the non-relativistic
+energy &’ (without the rest energy).
+
+The correction terms in the coefficients of the first two terms under the square root have
+only the not particularly interesting effect of changing the relation between the energy and
+momentum of the particle and changing the parameters of its Newtonian orbit (ellipse). But
+the change in the coefficient of 1/r? leads to a more fundamental effect—to a systematic
+(secular) shift in the perihelion of the orbit.
+
+Since the trajectory is defined by the equation @+(0S,/0M) = const, the change of
+the angle ¢ after one revolution of the planet in its orbit is
+
+0
+Ad = — --. AS,,
+$ OM
+where AS, is the corresponding change in S,. Expanding S, in powers of the small correction
+to the coefficient of 1/r?, we get:
+3m?2c?r? VASO
+AS, = AS‘) — —_—_¥ —_,
+4M 0M
+where AS! corresponds to the motion in the closed ellipse which is unshifted. Differentiating
+this relation with respect to M, and using the fact that
+fs)
+— =— ASO = Ag!” = 22,
+OM ¢
+we find:
+3nm?c?r? 6nk?m?m’?
+Ad = 2n+ ——;4 = 224+ —>—5—.
+$ + 7M? + 2M
++ For the Sun, r, = 3 km; for Earth, r, = 0.9 cm.

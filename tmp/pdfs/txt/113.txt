@@ -1,0 +1,50 @@
+§ 42 SYSTEM OF CHARGES IN AN EXTERNAL FIELD 101
+the integration over the volume of the ellipsoid
+x? y? z
+at pt an!
+is reduced to integration over the volume of the unit sphere
+x2+y24+7'2=1,
+As a result we obtain:
+Diz = = (Qa?—b?—c%), Dy = 5 (26?—a?—c’,
+Daz = § (2c?—a?—"),
+where e = (4z/3)abcg is the total charge of the ellipsoid.
+§ 42. System of charges in an external field
+
+We now consider a system of charges located in an external electric field. We designate
+the potential of this external field by (r). The potential energy of each of the charges is
+e, P(r), and the total potential energy of the system is
+
+U =) e.P(t,). (42.1)
+We introduce another coordinate system with its origin anywhere within the system of
+charges; r, is the radius vector of the charge e, in these coordinates.
+
+Let us assume that the external field changes slowly over the region of the system of
+charges, i.e. is quasiuniform with respect to the system. Then we can expand the energy U
+in powers of r,:
+
+VU =U! UYEUM4 5 (42.2)
+
+in this expansion the first term is
+U® = go be, (42.3)
+where ¢o is the value of the potential at the origin. In this approximation, the energy of the
+system is the same as it would be if all the charges were located at one point (the origin).
+
+The second term in the expansion is
+
+um = (grad d)o . » CAL
+Introducing the field intensity E, at the origin and the dipole moment d of the system, we
+have
+U) = —d-Ep. (42.4)
+
+The total force acting on the system in the external quasiuniform field is, to the order we
+
+are considering,
+F=E,> e,+[V(d-E)].
+If the total charge is zero, the first term vanishes, and
+F=(a-ViE, (42.8)
+
+Le. the force is determined by the derivatives of the field intensity (taken at the origin). The
+total moment of the forces acting on the system is
+
+K =) (rx e,Eo) = dx Eo, (42.6)
+i.e. To lowest order it is determined by the field intensity itself

@@ -1,0 +1,39 @@
+CHAPTER 2
+RELATIVISTIC MECHANICS
+§ 8. The principle of least action
+In studying the motion of material particles, we shall start from the Principle of Least
+Action. The principle of least action is defined, as we know, by the statement that for each
+mechanical system there exists a certain integral S, called the action, which has a minimum
+value for the actual motion, so that its variation 6S is zero.f
+To determine the action integral for a free material particle (a particle not under the
+influence of any external force), we note that this integral must not depend on our choice of
+reference system, that is, it must be invariant under Lorentz transformations. Then it follows
+that it must depend on a scalar. Furthermore, it is clear that the integrand must be a dif-
+ferential of the first order. But the only scalar of this kind that one can construct for a free
+particle is the interval ds, or «ds, where « is some constant. So for a free particle the action
+must have the form
+b
+S=-a | ds,
+a
+where ,f° is an integral along the world line of the particle between the two particular events
+of the arrival of the particle at the initial position and at the final position at definite times
+t, and f, i.e. between two given world points; and @ is some constant characterizing the
+particle. It is easy to see that a must be a positive quantity for all particles. In fact, as we
+saw in § 3, ,J°ds has its maximum value along a straight world line; by integrating along
+a curved world line we can make the integral arbitrarily small. Thus the integral ,{° ds with
+the positive sign cannot have a minimum; with the opposite sign it clearly has a minimum,
+along the straight world line.
+The action integral can be represented as an integral with respect to the time
+2
+S= | Ldt.
+is]
+The coefficient L of dt represents the Lagrange function of the mechanical system. With the
+aid of (3.1), we find:
+t2 z
+S= = f ac /1->, dt,
+c
+Ls
+t Strictly speaking, the principle of least action asserts that the integral § must be a minimum only for
+infinitesimal lengths of the path of integration. For paths of arbitrary length we can say only that S must be
+an extremum, not necessarily a minimum. (See Mechanics, § 2.)
+24

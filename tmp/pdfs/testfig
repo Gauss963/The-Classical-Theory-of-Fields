@@ -1,0 +1,5 @@
+set -e
+P=/opt/homebrew/Caskroom/miniconda/base/envs/General/bin/python
+$P tmp/pdfs/testfig.py "$@"
+tectonic -Z search-path="$(pwd)" tmp/pdfs/test.tex >tmp/pdfs/testlog 2>&1 || { tail -15 tmp/pdfs/testlog; exit 1; }
+tail -6 tmp/pdfs/testlog

@@ -1,0 +1,14 @@
+344 THE FIELD OF GRAVITATING BODIES § 106
+and performing the integration, we get:
+ol = _ {M-M’—3(n-M)(n-M’)}.
+c?RS
+Thus the total corréction to the Lagrangian is
+3km’ k
+=-M:2Q, 2= —. -M’)—M’}.
+oL M:Q, Deipi DX Vor cape (n(n M’)—M’}
+To this function there corresponds the equation of motion
+dM
+— =2x
+dt M
+[see equation (2) of the problem in § 105]. This means that the angular momentum M of the top
+precesses with angular velocity 2, remaining constant in magnitude.

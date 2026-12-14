@@ -1,0 +1,58 @@
+230 PARTICLE IN A GRAVITATIONAL FIELD § 83
+by a reference system a set of bodies at rest relative to one another in unchanging relative
+positions. Such systems of bodies do not exist in the presence of a variable gravitational field,
+and for the exact determination of the position of a particle in space we must, strictly speak-
+ing, have an infinite number of bodies which fill all the space like some sort of ‘tmedium’’.
+Such a system of bodies with arbitrarily running clocks fixed on them constitutes a reference
+system in the general theory of relativity.
+
+In connection with the arbitrariness of the choice of a reference system, the laws of nature
+must be written in the general theory of relativity in a form which is appropriate to any four-
+dimensional system of coordinates (or, as one says, in ‘‘covariant’”’ form). This, of course,
+does not imply the physical equivalence of all these reference systems (like the physical
+equivalence of all inertial reference systems in the special theory). On the contrary, the
+specific appearances of physical phenomena, including the properties of the motion of
+bodies, become different in all systems of reference.
+
+§ 83. Curvilinear coordinates
+
+Since, in studying gravitational fields we are confronted with the necessity of considering
+phenomena in an arbitrary reference frame, it is necessary to develop four-dimensional
+geometry in arbitrary curvilinear coordinates. Sections 83, 85 and 86 are devoted to this.
+
+Let us consider the transformation from one coordinate system, x°, x', x?, x3, to another
+x’? x x’? x’3:
+
+> > ’ .
+
+x! = fi(x’®, x"), x'?, x3),
+where the f! are certain functions. When we transform the coordinates, their differentials
+transform according to the relation
+Oxi
+dx! = —= dx’*, 83.1)
+Ox’* (
+Every aggregate of four quantities A‘ (i = 0, 1, 2, 3), which under a transformation of
+coordinates transform like the coordinate differentials, is called a contrarariant four-vector:
+. Oxi
+A=, A". 83.2)
+ox’* (
+
+Let @ be some scalar. Under a coordinate transformation, the four quantities 0¢/2x'
+transform according to the formula
+
+0 ad dx’*
+
+0b _ Ob Ox" (83.3)
+
+ox' ax’ dx
+which is different from formula (83.2). Every aggregate of four quantities A; which, under a
+coordinate transformation, transform like the derivatives of a scalar, is called a covariant
+four-vector:
+
+ax’*
+
+A; = “3yi A,- (83.4)
+
+Because two types of vectors appear in curvilinear coordinates, there are three types of
+tensors of the second rank. We call a contravariant tensor of the second rank, A'*, an aggregate
+of sixteen quantities which transform like the products of the components of two contra-

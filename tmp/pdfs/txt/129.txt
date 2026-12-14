@@ -1,0 +1,59 @@
+§ 48 MONOCHROMATIC PLANE WAVES 117
+the ratio of the y and z components of the complex amplitude E, is
+E
+<%= +i (48.11)
+Evy
+for rotation in the same (opposite) direction as that of a right-hand screw (right and left
+polarizations). t
+
+Finally, if b; or b, equals zero, the field of the wave is everywhere and always parallel
+(or antiparallel) to one and the same direction. In this case the wave is said to be /inearly
+polarized, or plane polarized. An elliptically polarized wave can clearly be treated as the
+superposition of two plane polarized waves.
+
+Now let us turn to the definition of the wave vector and introduce the four-dimensional
+wave vector with components
+
+ki = (2. k). (48.12)
+
+c
+
+That these quantities actually form a four-vector is obvious from the fact that we get a
+scalar (the phase of the wave) when we multiply by x’:
+
+k,x! = wt—k-r. (48.13)
+From the definitions (48.4) and (48.12) we see that the square of the wave four-vector is
+zero:
+
+kk; = 0. (48.14)
+
+This relation also follows directly from the fact that the expression
+
+A = Aye
+must be a solution of the wave equation (46.10).
+
+As is the case for every plane wave, in a monochromatic wave propagating along the x
+axis only the following components of the energy-momentum tensor are different from zero
+(see § 47):
+
+T°? = y = qT} =W.
+By means of the wave four-vector, these equations can be written in tensor form as
+. We? ,
+T* = —> Kk’. (48.15)
+A)
+
+Finally, by using the law of transformation of the wave four-vector we can easily treat the
+so-called Doppler effect—the change in frequency w of the wave emitted by a source moving
+with respect to the observer, as compared to the “‘true” frequency wa of the same source in
+the reference system (Ko) in which it is at rest.
+
+Let V be the velocity of the source, i.e. the velocity of the Ky system relative to K. Accord-
+ing to the general formula for transformation of four-vectors, we have:
+
+woo ey
+peo
+v2
+J "a
+(the velocity of the K system relative to Ky is —V). Substituting k° =a/c,
+k! =k cosa =w/c cos a, where « is the angle (in the K system) between the direction of
++ We assume that the coordinate axes form a right-handed system.

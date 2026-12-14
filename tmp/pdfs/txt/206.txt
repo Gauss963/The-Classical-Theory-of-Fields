@@ -1,0 +1,63 @@
+194 : RADIATION OF ELECTROMAGNETIC WAVES § 72
+out of the integral and rewrite the integral in tensor notation:
+1 2 Xpla
+
+Aq=—-~s | 2 av
+
+* c x, | Ro
+(Xz are the components of the radius vector Ro). Transforming from the integral to a sum over the
+charges, we find
+
+= 12 (Levexa)e
+
+® c aXe Ro ,
+In the same way as in § 71, this expression breaks up into a quadrupole part and a magnetic dipole
+part. The corresponding scalar potentials are calculated from the vector potentials in the same way
+as in the text. As a result, we obtain for the quadrupole radiation:
+
+z4--i Dap s-! a Dag
+"6c 2X Ro’ ~ 6 aX,6X_ Ro’
+and for the magnetic dipole radiation:
+ut
+A=curl —, =0
+ul R ¢
+{all quantities on the right sides of the equations refer as usual to the time t’ = t—(Ro/c)].
+The field intensities for magnetic dipole radiation are:
+1 mn m
+E=-— -curl —, H = curl curl —.
+
+c Ro Ro
+Comparing with (72.3), (72.5), we see that in the magnetic dipole case, E and H are expressed in
+terms of m in the same way as—H and E are expressed in terms of d for the electric dipole case.
+
+The spectral components of the potentials of the quadrupole radiation are:
+
+A® = ik D™ <a elkRo eo = 1 yw a2 ery
+* 6% 8X, Ro’ 6 aX,3X% Ro
+Because of their complexity, we shall not give the expressions for the field.
+
+2. Find the rate of loss of angular momentum of a system of charges through dipole radiation
+of electromagnetic waves.
+
+Solution: According to (32.9) the density of flux of angular momentum of the electromagnetic
+field is given by the spatial components of the four-tensor x‘T*' -- x*T"'. Changing to three-dimen-
+sional notation, we introduce the three-dimensional angular momentum vector with components
+deagyM*: the flux density is given by the three-dimensional tensor
+
+2€ap AX p75 -X;%p5) = CapXp%y5>
+where Gag =T* is the three-dimensional Maxwell stress tensor (and we write all indices as subscripts
+in accordance with the usual three-dimensional notation). The total angular momentum lost by
+the system per unit time is equal to the flux of angular momentum of the radiation field through
+a spherical surface of radius Ro:
+dM,
+- a = gh concert df,
+where df = R? do, and n is a unit vector in the direction of Ro. Using the tensor 9, from (33.3),
+we find:
+dM R3
+a ze] {(n < E)(n- E) +(n « H)(n H)} do. qd)
+
+In applying this formula to the radiation field at large distances from the system, we must not,
+however, stop at terms ~I! Ro; in this approximation n-E = n-H =0, so that the integrand
+vanishes. These terms [given by (67.5-6)] are sufficient only for calculating the factors n x E and
+nH; the longitudinal field components n-E and n-H arise from terms ~1! R? (as a result, the
+integrand in (1) becomes ~! R3, and the distance Ro drops out of the answer, as it should). In

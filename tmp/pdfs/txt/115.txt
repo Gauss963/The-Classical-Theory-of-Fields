@@ -1,0 +1,51 @@
+§ 43 CONSTANT MAGNETIC FIELD 103
+the time average magnetic field H, produced by the charges; this field will now be a function
+only of the coordinates and not of the time, that is, it will be constant.
+In order to find equations for the average magnetic field H, we take the time average of the
+Maxwell equations
+. 1dE 4
+div H = 0, curl H = - — + jhe
+c Ot c
+The first of these gives simply
+divH =0. (43.1)
+In the second equation the average value of the derivative 0E/dr, like the derivative of any
+quantity which varies over a finite range, is zero (cf. the footnote on p. 84). Therefore the
+second Maxwell equation becomes
+4x
+curl H = 7 j. (43.2)
+These two equations determine the constant field H.
+We introduce the average vector potential A in accordance with
+curl A = H.
+We substitute this in equation (43.2). We find
+— ,- 4
+grad div A—AA = = j.
+c
+But we know that the vector potential of a field is not uniquely defined, and we can impose
+an arbitrary auxiliary condition on it. On this basis, we choose the potential A so that
+div A = 0. (43.3)
+Then the equation defining the vector potential of the constant magnetic field becomes
+— 4
+AK = - ~ j. (43.4)
+
+It is easy to find the solution of this equation by noting that (43.4) is completely analogous
+to the Poisson equation (36.4) for the scalar potential of a constant electric field, where in
+place of the charge density @ we here have the current density j/c. By analogy with the solution
+(36.8) of the Poisson equation, we can write
+
+- I.fj
+A=- | =dV .
+c | Ro” (43.5)
+where R is the distance from the field point to the volume element dV.
+
+In formula (43.5) we can go over from the integral to a sum over the charges, by sub-
+stituting in place of j the product ov, and recalling that all the charges are pointlike. In this
+we must keep in mind that in the integral (43.5), R is simply an integration variable, and is
+therefore not subject to the averaging process. If we write in place of the integral
+
+| <ay, thesum > Re
+then R, here are the radius vectors of the various particles, which change during the motion
+of the charges. Therefore we must write _
+1 wey,
+A=-y .
+ol R,” (43.6)
+where we average the whole expression under the summation sign.

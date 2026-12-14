@@ -1,0 +1,48 @@
+§ 112 THE CLOSED ISOTROPIC MODEL 363
+The function a(t) is determined by the equations of the gravitational field. For the solu-
+tion of these equations it is convenient to use, in place of the time, the quantity 7 defined by
+the relation
+cdt=adn. (112.3)
+Then ds? can be written as
+ds? = a?(n){dn? —dy? —sin? y(d6? + sin? 0-dg?)}. (112.4)
+
+To set up the field equations we must begin with the calculation of the components of
+the tensor R,, (the coordinates x°, x', x”, x* are , y, 0, ¢). Using the values of the com-
+ponents of the metric tensor,
+
+Joo =97, 911 = —-47, gag = —a? Sin? xy, ~— 33 = —a? Sin? y sin? 0,
+we calculate the quantities Ii,:
+a’ a’ a’
+To =", Te = —73Iap> Top =—_ OF, 1 wey =T%o = 9,
+a a a
+where the prime denotes differentiation with respect to 7. (There is no need to compute the
+components Ij, explicitly.) Using these values, we find from the general formula (92.7):
+3
+R§ = — (a? —aa").
+a
+I'rom the same symmetry arguments as we used earlier for the go,, it is clear from the start
+that Ro, = 0. For the calculation of the components Ré we note that if we separate in them
+the terms containing only g,¢ (i.e. only the I'3,), these terms must constitute the compo-
+nents of a three-dimensional tensor —P3, whose values are already known from (111.3)
+and (111.6):
+2
+R§=—Ph+ = — bat any
+where the dots represent terms containing goo in addition to the g,g. From the computation
+of these latter terms we find:
+1
+Ri=-—S (2a? +a’? +.aa")658,
+a
+so that
+6
+R=Rj+Ri=— 3 (a+a").
+
+Since the matter is at rest in the frame of reference we are using, u* = 0, u° = 1/a, and
+we have from (94.9) T$ = e, where « is the energy density of the matter. Substituting these
+expressions in the equation
+
+1 82k
+Ro-5R=-4 To,
+we obtain:
+82k 3
+a b= (a? +a"). (112.5)
+Here there enter two unknown functions ¢ and a; therefore we must obtain still another

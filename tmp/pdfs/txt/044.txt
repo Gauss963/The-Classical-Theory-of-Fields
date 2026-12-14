@@ -1,0 +1,50 @@
+32 RELATIVISTIC MECHANICS § 1]
+frame to the other. Instead we can make direct use of formula (9.6), which is applicable to
+the composite system just as it is to each particle individually. We thus have
+M? = &?—p? = (6,+m,)?—(6}— mj),
+from-which
+M? = m?4+m2?4+2m,6,. (11.5)
+PROBLEMS
+
+1. A particle moving with velocity V dissociates “‘in flight” into two particles. Determine the
+relation between the angles of emergence of these particles and their energies.
+
+Solution: Let &o be the energy of one of the decay particles in the C-system [i.e. 15 or 29 in
+(11.3)], & the energy of this same particle in the L-system, and 0 its angle of emergence in the L-
+system (with respect to the direction of V). By using the transformation formulas we find:
+
+&—Vp cos 6
+&o aay
+vVi-v?
+so that
+é—é,.V1—V?
+cos 6 = ——__———_-, 1
+VV &2— m2 a)
+For the determination of & from cos 0 we then get the quadratic equation
+(1 —V?2 cos? 0)—266)V 1 —V?2+63(1— V2) + V2m? cos? 0 =0, (2)
+which has one positive root (if the velocity vo of the decay particle in the C-system satisfies vp > V)
+or two positive roots (if vo < V).
+
+The source of this ambiguity is clear from the following graphical construction. According to
+(9.15), the momentum components in the L-system are expressed in terms of quantities referring to
+the C-system by the formulas
+
+__ Po COS Oo + Eo V ae
+Pi = ~ Vjaop , Py = Po Sin Oo.
+Eliminating 69, we get :
+p3+(p:V1—V?—6,V)? = pi.
+(a) V<vo (b) V>vy
+7 =,
+Onty_L /
+so 7 sor
+i |
+Fic. 3.
+With respect to the variables p,, py, this is the equation of an ellipse with semiaxes po/V 1 — V2, po,
+whose center (the point O in Fig. 3) has been shifted a distance ¢) V/\/1— V7? from the point
+p = 0 (point A in Fig. 3).f
+
+If V > po/&o = vo, the point A lies outside the ellipse (Fig. 3b), so that for a fixed angle 6 the
+vector p (and consequently the energy ¢) can have two different values. It is also clear from the
+construction that in this case the angle 6 cannot exceed a definite value Omax (Corresponding to
+the position of the vector p in which it is tangent to the ellipse). The value of @mnax is most easily
+ft In the classical limit, the ellipse reduces to a circie. (See Mechanics, § 16.)

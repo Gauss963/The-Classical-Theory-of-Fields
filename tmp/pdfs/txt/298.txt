@@ -1,0 +1,56 @@
+286 THE GRAVITATIONAL FIELD EQUATIONS § 97
+§ 97. The synchronous reference system
+
+As we know from § 84, the condition for it to be possible to synchronize clocks at dif-
+ferent points in space is that the components go, of the metric tensor be equal to zero. If,
+in addition, goo = 1, the time coordinate x° = f is the proper time at each point in space.t
+A reference system satisfying the conditions
+
+Joa = 9, Joo =1 (97.1)
+
+is said to be synchronous. The interval element in such a system is given by the expression
+ds? = dt? — yx, dx* dx’, (97.2)
+
+where the components of the spatial metric tensor are the same (except for sign) as the g,g:
+Yap = — Jap: (97.3)
+
+In the synchronous reference system the time lines are geodesics in the four-space. The
+four-vector u' = dx'/ds, which is tangent to the world line x', x?, x? = const, has com-
+ponents u* = 0, u° = 1, and automatically satisfies the geodesic equations:
+
+dub .
+— +Tiutu' =Ti, =0,
+ds
+since, from the conditions (99.1), the Christoffel symbols I'%, and I$, vanish identically.
+
+It is also easy to see that these lines are normal to the hypersurfaces t = const. In fact,
+the four-vector normal to such a hypersurface, n; = dt/@x', has covariant components
+No = 1, n, = 0. With the conditions (97.1), the corresponding contravariant components
+are also n° = 1, n* = 0, i.e., they coincide with the components of the four-vector u! which is
+tangent to the time lines.
+
+Conversely, these properties can be used for the geometrical construction of a syn-
+chronous reference system in any space-time. For this purpose we choose as our starting
+surface any spacelike hypersurface, i.e., a hypersurface whose normals at each point have a
+time-like direction (they lie inside the light cone with its vertex at this point); all elements of
+interval on such a hypersurface are spacelike. Next we construct the family of geodesic lines
+normal to this hypersurface. If we now choose these lines as the time coordinate lines and
+determine the time coordinate ¢ as the length s of the geodesic line measured from the
+initial hypersurface, we obtain a synchronous reference system.
+
+It is clear that such a construction, and the selection of a synchronous reference system, is
+always possible in principle. Furthermore, this choice is still not unique. A metric of the
+form (97.2) allows any transformation of the space coordinates which does not affect the
+time, and also transformations corresponding to the arbitrariness in the choice of the
+initial hypersurface for the geometrical construction.
+
+The transformation to the synchronous reference system can, in principle, be done
+analytically by using the Hamilton-Jacobi equation; the basis of this method is the fact that
+the trajectories of a particle in a gravitational field are just the geodesic lines.
+
+The Hamilton-Jacobi equation for a particle (whose mass we set equal to unity) in a
+gravitational field is
+
+OT OT =1 (97.4)
+Fax! axk ‘
+t In this section we set c = 1.

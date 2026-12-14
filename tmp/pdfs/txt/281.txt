@@ -1,0 +1,40 @@
+§ 93 THE ACTION FUNCTION FOR THE GRAVITATIONAL FIELD 269
+We note that we could have set k equal to unity (or any other dimensionless constant).
+However, this would fix the unit of mass.f
+Finally, let us calculate the quantity G of (93.1). From the expression (92.10) for Ry, we
+have
+— rc. —/f,_e@ a ky ik
+\-gR=\v-9 g’* Rix = \ -g {a ar 79" art ol 1. TWP AT hn
+In the first two terms on the right, we have
+aril a
+ry gin Chie 8 ity pe 8
+N 799 ox! ~ ax! (Vv 99° Tin)—Tin éx! (v-99"),
+ari a >
+rn nln i ier ne eee
+N 7-99 oxt  Gxk (V-g 9 Ti Ti axk (v 99°).
+Dropping the total derivatives, we find
+Pr m © 7 Tm 1 Oo rma mr er ae
+v-9G=Ti,, cxh (V-g 9g" )-Tiz ax! (V-9 9) — (TT em — Tig dg V 9
+With the aid of formulas (86.5)-(86.8), we find that the first two terms on the right are
+equal to \'-g multiplied by
+Ting — CPG Thing = gh 0 mel T il Ph Pim)
+= 2g" (C8 em — Vix Pin):
+Finally, we have
+G = g (TAT Pia I (93.3)
+The components of the metric tensor are the quantities which determine the gravitational
+field. Therefore in the principle of least action for the gravitational field it is the quantities
+Ji, Which are subjected to variation. However, it is necessary here to make the following
+fundamental reservation. Namely, we cannot claim now that in an actually realizable field
+the action integral has a minimum (and not just an extremum) with respect to all possible
+variations of the g;,. This is related to the fact that not every change in the gj, is associated
+with a change in the space-time metric, i.e. with a real change in the gravitational field.
+The components g;, also change under a simple transformation of coordinates connected
+merely with the shift from one system to another in one and the same space-time. Each such
+coordinate transformation is generally an aggregate of four independent transformations.
+In order to exclude such changes in g, which are not associated with a change in the metric,
+we can impose four auxiliary conditions and require the fulfillment of these conditions under
+the variation. Thus, when the principle of least action is applied to a gravitational field, we
++ If one sets k = c?, the mass is measured in cm, where | cm = 1.35 x 10? gm. Sometimes one uses in
+place of A the quantity
+x a. 1.86 x 10-27 cm gm~?,
+which is called the Einstein gravitational constant.

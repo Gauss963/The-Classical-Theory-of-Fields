@@ -1,0 +1,51 @@
+336 THE FIELD OF GRAVITATING BODIES § 105
+so in calculating the effects resulting from the rotation of the central body we can neglect the in-
+fluence of the non-Newtonian centrally symmetric force field which we considered in § 101; in other
+words, we can make the computations assuming that of all the Ay, only the Ao. are different from
+zero.
+The orientation of the classical orbit of the particle is determined by two conserved quantities:
+the angular momentum of the particle. M =r xp, and the vector
+A= P xM— kmm’r,
+m r
+whose conservation is peculiar to the Newtonian field g = —km’/r (where m’ is the mass of the
+central body). The vector M is perpendicular to the plane of the orbit, while the vector A is directed
+along the major axis of the ellipse toward the perihelion (and is equal in magnitude to kmm’e,
+where e is the eccentricity of the orbit). The required secular shift of the orbit can be described in
+terms of the change in direction of these vectors.
+The Lagrangian for a particle moving in the field (105.19) is
+d. 2k
+L=—me & = Lot 6L,6L = meg -v =a, Mv xt (1)
+(where we denote the angular momentum of the central body by M’ to distinguish it from the angular
+momentum M of the particle). Then the Hamiltonian is [cf. Mechanics (40.7)):
+2k
+H =H +5, 6% =—,M’'rxp
+cr
+Computing the derivative M=rxp+rxp using the Hamilton equations ¢ = 0%/ép,
+p = —(0#/ér), we get: 2k
+M = 33 M’xM. (2)
+Since we are interested in the secular variation of M, we should average this expression over the
+period of rotation of the particle. The averaging is conveniently done using the parametric represen-
+tation of the dependence of r on the time for motion in an elliptical orbit, in the form
+T .
+r=a(l—ecos @), t= — (€—esin é)
+2n
+(a and e are the semimajor axis and eccentricity of the ellipse; cf. Mechanics, § 15):
+T Qn
+oa_l (a_i dé
+T}] r® 2na® | (1—ecos €)? a3(1—e?)3/?"
+0 0
+Thus the secular change of M is given by the formula
+aM _ _2kM’xM (3)
+dt c*a*(1—e?)3/””
+i.e. the vector M rotates around the axis of rotation of the central body, remaining fixed in mag-
+nitude.
+An analogous calculation for the vector A gives:
+2k. 6k ,
+A = aM x A+ mr? (M *M )(r x M).
+The averaging of this expression is carried out in the same way as before; from symmetry considera-
+tions it is clear beforehand that the averaged vector r/r® will be along the major axis of the ellipse,
+i.e. along the direction of the vector A. The computation leads to the following expression for the
+secular change of the vector A:
+dA 2kM’ , ,
+GW 2X = Rape —3n(n -n’)} (4)
+t See Mechanics, § 15.

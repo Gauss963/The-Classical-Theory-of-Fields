@@ -1,0 +1,53 @@
+156 THE PROPAGATION OF LIGHT § 61
+[compare (49.8)]. From this we see that the relative intensity diffracted into the solid angle
+do = d0,d0, is given by
+Hal” 49,445 _ (2) [Sy a. (61.4)
+ug (272) 2nc/] |uo
+
+Let us consider the Fraunhofer diffraction from two screens which are “complementary”:
+the first screen has holes where the second is opaque and conversely. We denote by wu“) and
+u'?) the field of the light diffracted by these screens (when the same light is incident in both
+cases). Since u,‘’ and u,'?) are expressed by integrals (61.1) taken over the surfaces of the
+apertures in the screens, and since the apertures in the two screens complement one another
+to give the whole plane, the sum u,‘'’ +1,‘ is the Fourier component of the field obtained
+in the absence of the screens, i.e. it is simply the incident light. But the incident light is a
+rigorously plane wave with definite direction of prepagation, so that u,‘')+u,"7) = 0 for all
+nonzero values of q. Thus we have u,‘!? = —u,°?, or for the corresponding intensities,
+
+Jug’? |? = |u,'|? for q # 0. (61.5)
+
+This means that complementary screens give the same distribution of intensity of the
+diffracted light (this is called Babinet’s principle).
+
+We call attention here to one interesting consequence of the Babinet principle. Let us
+consider a blackbody, i.e. one which absorbs completely all the light falling on it. According
+to geometrical optics, when such a body is illuminated, there is produced behind it a region
+of geometrical shadow, whose cross-sectional area is equal to the area of the body in the
+direction perpendicular to the direction of incidence of the light. However, the presence of
+diffraction causes the light passing by the body to be partially deflected from its initial
+direction. As a result, at large distances behind the body there will not be complete shadow
+but, in addition to the light propagating in the original direction, there will also be a certain
+amount of light propagating at small angles to the original direction. It is easy to determine
+the intensity of this scattered light. To do this, we point out that according to Babinet’s
+principle, the amount of light deviated because of diffraction by the body under considera-
+tion is equal to the amount of light which would be deviated by diffraction from an aperture
+cut in an opaque screen, the shape and size of the aperture being the same as that of the
+transverse section of the body. But in Fraunhofer diffraction from an aperture a// the light
+passing through the aperture is deflected. From this it follows that the total amount of light
+scattered by a blackbody is equal to the amount of light falling on its surface and absorbed
+by it.
+
+PROBLEMS
+
+1. Calculate the Fraunhofer diffraction of a plane wave normally incident on an infinite slit
+(of width 2a) with parallel sides cut in an opaque screen.
+
+Solution: We choose the plane of the slit as the yz plane, with the z axis along the slit (Fig. 13
+shows a section of the screen). For normally incident light, the plane of the slit is one of the wave
+surfaces, and we choose it as the surface of integration in (61.1). Since the slit is infinitely long, the
+light is deflected only in the xy plane [since the integral (61.1) becomes zero for q- +4 0].
+
+Therefore the field should be expanded only in the y coordinate:
+
+Ug = Uo i} e7" dy a sin ga.
+-a@

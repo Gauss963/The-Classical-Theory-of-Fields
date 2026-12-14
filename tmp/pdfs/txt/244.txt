@@ -1,0 +1,55 @@
+232 PARTICLE IN A GRAVITATIONAL FILLD § 83
+forms are the components of the metric tensor. This connection is given by the formulas:
+Ai=gité,, A; =9,A* (83.11)
+
+In a galilean coordinate system the metric tensor has components:
+
+I 0 oO 0
+. 0 -!1 0 0
+£9) — gik(O) . 83.12
+Gik g 0 0 -1 0 ( )
+0 0 oO -1I
+Then formula (83.11) gives the familiar relation A° = Ap, A’)? = —A,_ 9 3, etc.t
+
+These remarks also apply to tensors. The transition between the different forms of a given
+
+physical tensor is accomplished by using the metric tensor according to the formulas:
+Ai, = 9! Ans Aik = gi gk" Aims
+etc.
+
+In § 6 we defined (in galilean coordinates) the completely antisymmetric unit pseudo-
+tensor e“’", Let us transform it to an arbitrary system of coordinates, and now denote it by
+E‘*"™, We keep the notation e“'" for the quantities defined as before by e°!23 = 1 (or
+€0123 = — 1). ; ;
+
+Let the x’ be galilean, and the x’ be arbitrary curvilinear coordinates. According to the
+general rules for transformation of tensors, we have:
+
+i k t
+6x’? Ax" Ox'S Ax"?
+or
+Ekim = J eikim
+’
+where J is the determinant formed from the derivatives 0x'/x’?, i.e. it is just the Jacobian
+of the transformation from the galilean to the curvilinear coordinates:
+J a(x°, x1, x, x?)
+~ A(x', x", x2, x3)’
+This Jacobian can be expressed in terms of the determinant of the metric tensor g,, (in the
+system x'). To do this we write the formula for the transformation of the metric tensor:
+i k
+git = Ox! Ox" gin
+ox’! éx'™
+and equate the determinants of the two sides of this equation. The determinant of the re-
+ciprocal tensor |g'*| = 1/g. The determinant |g'"‘| = —1. Thus we have 1/g = —J?, and
+soJ = 1//—g.
+
+Thus, in curvilinear coordinates the antisymmetric unit tensor of rank four must be
+
+defined as
+Em — a eiktm (83.13)
+V=9
+
+t Whenever, in giving analogies, we use galilean coordinate systems, one should realize that such a
+system can be selected only in a flat space. In the case of a curved four-space, one should speak of a co-
+ordinate system that is galilean over a given infinitesimal element of four-volume, which can always be
+found. None of the derivations are affected by this change.

@@ -1,0 +1,39 @@
+CHAPTER 5
+CONSTANT ELECTROMAGNETIC FIELDS
+§ 36. Coulomb’s law
+
+For a constant electric, or as it is usually called, electrostatic field, the Maxwell equations
+
+have the form:
+div E = 4zp, (36.1)
+curl E = 0. (36.2)
+The electric field E is expressed in terms of the scalar potential alone by the relation
+E = —grad ¢. (36.3)
+Substituting (36.3) in (36.1), we get the equation which is satisfied by the potential of a
+constant electric field:
+Ad = —4np. (36.4)
+This equation is called the Poisson equation. In particular, in vacuum, i.e., for @ = 0, the
+potential satisfies the Laplace equation
+Ad = 0. (36.5)
+
+From the last equation it follows, in particular, that the potential of the electric field can
+nowhere have a maximum or a minimum. For in order that @ have an extreme value, it
+would be necessary that the first derivatives of ¢ with respect to the coordinates be zero,
+and that the second derivatives 07/0x, 07@/@y”, 07/dz? all have the same sign. The last
+is impossible, since in that case (36.5) could not be satisfied.
+
+We now determine the field produced by a point charge. From symmetry considerations,
+it is clear that it is directed along the radius-vector from the point at which the charge e is
+located. From the same consideration it is clear that the value E of the field depends only on
+the distance R from the charge. To find this absolute value, we apply equation (36.1) in the
+integral form (30.5). The flux of the electric field through a spherical surface of radius R
+circumscribed around the charge e is equal to 4 R7E; this flux must equal 4ze. From this we
+get
+
+e
+E= R
+In vector notation:
+eR
+E= RS (36.6)
+Thus the field produced by a point charge is inversely proportional to the square of the
+89

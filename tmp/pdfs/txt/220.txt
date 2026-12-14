@@ -1,0 +1,53 @@
+208 RADIATION OF ELECTROMAGNETIC WAVES § 75
+
+For a single charge, we can always choose such a system of reference that the charge at the
+given moment is at rest in it. If, in this reference frame, we calculate the higher terms in the
+expansion of the fizld produced by the charge, it turns out that they have the following
+property. As the radius vector R from the charge to the field point approaches zero, all these
+terms become zero. Thus in the case of a single charge, formula (75.8) is an exact formula for
+the reaction of the radiation, in the system of reference in which the charge is at rest.
+
+Nevertheless, we must keep in mind that the description of the action of the charge ‘“‘on
+itself” with the aid of the damping force is unsatisfactory in general, and contains contradic-
+tions. The equation of motion of a charge, in the absence of an external field, on which only
+the force (75.8) acts, has the form
+
+__2e
+mv =s3V.
+This equation has, in addition to the trivial solution y = const, another solution in which the
+acceleration ¥ is proportional to exp(3mc?1/2e?), that is, increases indefinitely with the time.
+This means, for example, that a charge passing through any field, upon emergence from the
+field, would have to be infinitely “‘self-accelerated”’. The absurdity of this result is evidence for
+the limited applicability of formula (75.8).
+
+One can raise the question of how electrodynamics, which satisfies the law of conservation
+of energy, can lead to the absurd result that a free charge increases its energy without limit.
+Actually the root of this difficulty lies in the earlier remarks (§ 37) concerning the infinite
+electromagnetic “intrinsic mass” of elementary particles. When in the equation of motion
+we write a finite mass for the charge, then in doing this we essentially assign to it formally an
+infinite negative “intrinsic mass” of nonelectromagnetic origin, which together with the
+electromagnetic mass should result in a finite mass for the particle. Since, however, the sub-
+traction of one infinity from another is not an entirely correct mathematical operation,this
+leads to a series of further difficulties, among which is the one mentioned here.
+
+In a system of coordinates in which the velocity of the particle is small, the equation of
+motion when we include the radiation damping has the form
+
+e 2e?
+my = eE+ <x H+ 303 ¥. (75.9)
+From our discussion, this equation is applicable only to the extent that the damping force
+is small compared with the force exerted on the charge by the external field.
+
+To clarify the physical meaning of this condition, we proceed as follows. In the system of
+reference in which the charge is at rest at a given moment, the second time derivative of the
+velocity is equal, neglecting the damping force, to
+
+= by xn.
+m me
+In the second term we substitute (to the same order of accuracy) ¥ = (e/m)E, and obtain
+2
+v= 584+ Exh.
+m m*c
+Corresponding to this, the damping force consists of two terms:
+28 2e*
+f= sme} E+ 57a EXH. (75.10)

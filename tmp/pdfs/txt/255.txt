@@ -1,0 +1,47 @@
+§ 86 THE RELATION OF THE CHRISTOFFEL SYMBOLS TO THE METRIC TENSOR 243
+Therefore the minors of the determinant g are equal to gg'*. Thus,
+dg = 99"dgy = — 99.49" (86.4)
+(since gx.g™ = 6} = 4, 9” dg. = — gi dg").
+From (86.3), we have
+i Vin (E9m& , CGmi — CDi
+ri.=- im | “J mk ami)
+59 (Ss Fak Bx
+Changing the positions of the indices and iin the third and first terms in parentheses, we
+see that these two terms cancel each other, so that
+i | im CF im
+Thi = 9 9 a
+or, according to (86.4),
+ri =! 6g _¢lnv-g (86.5)
+"2g ext exk ‘
+It is useful to note also the expression for the quantity g“Ti,; we have
+~ Ll yp a (OGme  €G eg . (2 1 0g
+kipi =— gh!gim mk 4+ im _ okt = gh!qgim mk Sk .
+geue go 9 ( ax!” exh ot) 9 Vx 73 sn)
+With the help of (86.4) this can be transformed to
+ri 1 &y'-gg")
+g"'Ti, = —————— (86.6)
+\-g9 ex
+For various calculations it is important to remember that the derivatives of the contra-
+variant tensor g'* are related to the derivatives of g;, by the relations
+a lk Ca;
+Gu som = — 9 (86.7)
+x ex
+(which are obtained by differentiating the equality g,,g'* = 54). Finally we point out that the
+derivatives of g* can also be expressed in terms of the quantities Tj,. Namely, from the
+identity g"*,, = 0 it follows directly that
+dg" i omk __ Pk im
+ax! = —T9 —Tg . (86.8)
+With the aid of the formulas which we have obtained we can put the expression for
+Ai. ,, the generalized divergence of a vector in curvilinear coordinates, in convenient form.
+Using (86.5), we have
+. CA! . eAi éln /=9
+A= +A’ =— +A
+rr x! ex!
+or, finally, _
+; 1 a/—g Ai
+Ai, = a9 A) (86.9)
+V- 9 ex'
+We can derive an analogous expression for the divergence of an antisymmetric tensor
+A'*, From (85.12), we have
+LL eAk ;
+A® = oak +Ti,A™ +k, Aim,

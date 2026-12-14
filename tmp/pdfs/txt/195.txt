@@ -1,0 +1,53 @@
+§ 70 RADIATION IN THE CASE OF COULOMB INTERACTION 183
+parametric equations
+x=a(cosé—e), y=aVl—e'siné,
+. (70.5)
+Wot = €—esin€.
+Here we have introduced the frequency
+— 2|6|)?
+Wo = 2n/T = va/pae = als!) .
+Ope
+Instead of the Fourier components of the coordinates, it is more convenient to calculate
+the Fourier components of the velocities, using the fact that x, = —iwonx,; }, = —iWon);,-
+We have
+T
+X_ = = ON dt.
+"  =iwon rel
+0
+But xdt = dx = —asin ¢dé; transforming from an integral over ¢ to one over &, we have
+2n
+ia im 2683 eg ae
+X,=- at [ eims—e8in 8) gin Ede,
+2nn
+0
+Similarly, we find
+7 2n —>3 2n
+Va = 1an l—e ein(S—esin§) cos édé = lan l—e | eins —esing) ge
+2nn 2nne
+0 0
+(in going from the first to the second integral, we write the integrand as cosé=
+(cos € — 1/e) + 1/e; then the integral with cos €—1/e can be done, and gives identically
+zero). Finally, we use a formula of the theory of Bessel functions,
+2n n
+1 ; wae 1 . . :
+~ | ein) de a © | cos (nE—x sin €)dé = J,(x), (70.6)
+2n n
+0 0
+where J,(x) is the Bessel function of integral order n. As a final result, we obtain the follow-
+ing expression for the required Fourier components:
+a, ia/1—e?
+x, =~ Ji(ne), ), = ——— _J,(ne) (70.7)
+n né
+(the prime on the Bessel function means differentiation with respect to its argument).
+The expression for the intensity of the monochromatic components of the radiation is
+obtained by substituting x, and y, into the formula
+4w6 n* é e,\?
+T= —-py?(t -—— 2 » 2
+= Be (SY y+ LP)
+[see (67.11)]. Expressing a and wy in terms of the characteristics of the particles, we obtain
+finally:
+64n?°6* /e, e,\? 1-¢?
+I, =-a-7 (— —- —) J ne +S ne). 70.8
+n= 30342 (<: a) (ng) 2 (ne) (70.8)
+In particular, we shall give the asymptotic formula for the intensity of very high harmonics
+(large ») for motion in an orbit which is close to a parabola (¢ close to 1). For this purpose,

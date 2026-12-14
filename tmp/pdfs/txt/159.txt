@@ -1,0 +1,51 @@
+§ 59 DIFFRACTION 147
+| P
+N R
+\
+a
+I
+!
+/
+(
+Fic. 9.
+optics. At all points immediately behind the screen, the field can be set equal to zero. In this
+the properties of the screen (i.e. of the screen material) obviously play no part. It is also
+obvious that in the cases we are considering, what is important for the diffraction is only the
+shape of the edge of the aperture, while the shape of the opaque screen is unimportant.
+
+We introduce some surface which covers the aperture in the screen and is bounded by its
+edges (a profile of such a surface is shown in Fig. 9 as a dashed line). We break up this surface
+into sections with area df, whose dimensions are small compared with the size of the aperture,
+but large compared with the wavelength of the light. We can then consider each of these
+sections through which the light passes as if it were itself a source of light waves spreading
+out on all sides from this section. We shall consider the field at the point P to be the result of
+superposition of the fields produced by all the sections dfof the surfacc covering the aperture.
+(This is called Huygens’ principle.)
+
+The field produced at the point P by the section dfis obviously proportional to the value w
+of the field at the section df itself (we recall that the field at df'is assumed to be the same as it
+would have been in the absence of the screen). In addition, it is proportional to the projection
+df, of the area dfon the plane perpendicular to the direction of the ray coming from the
+light source to df. This follows from the fact that no matter what shape the element df
+has, the same rays will pass through it provided its projection df, remain fixed, and
+therefore its effect on the field at P will be the same.
+
+Thus the field produced at the point P by the section df is proportional to udf,. Further-
+more, we must still take into account the change in the amplitude and phase of the wave
+during its propagation from df to P. The law of this change is determined by formula
+(54.3). Therefore wdf, must be multiplied by (1/R)e** (where R is the distance from df to P.
+and k is the absolute value of the wave vector of the light). and we find that the required
+field is
+
+eik R
+
+au z af
+
+where a is an as yet unknown constant. The field at the point P, being the result of the
+addition of the fields produced by all the elements df, is consequently equal to
+
+eikR
+u,=a | ue dfn, (59.1)
+where the integral extends over the surface bounded by the edge of the aperture. In the
+approximation we are considering, this integral cannot, of course, depend on the form of this
+surface. Formula (59.1) is, obviously, applicable not only to diffraction by an aperture

@@ -1,0 +1,40 @@
+36 RELATIVISTIC MECHANICS § 13
+Substituting (12.5) or (12.6) in (12.4) and then in (12.1), we get the final formulas for
+solving our problem:
+i)2 m2 m2
+dy =o V(Pua)— mimi n,n,dVat (12.7)
+6,8,
+or
+dv = oV(v,—v,)°—(¥, X V2)? n,n, dVat (12.8)
+(W. Pauli, 1933).
+If the velocities vy, and v, are collinear, then v, xv, = 0, so that formula (12.8) takes the
+form:
+dv = o|v;—v,|n,n, dV dt. (12.9)
+PROBLEM
+Find the “element of length” in relativistic ‘“‘velocity space’’.
+Solution: The required line element di, is the relative velocity of two points with velocities v and
+v+dv. We therefore find from (12.6)
+(dy)? —(v x dv)? dv? v? .
+2 = oe, 2 29.
+dl? Ga? a a (d6? + sin? 6- d¢),
+where 0, ¢ are the polar angle and azimuth of the direction of v. If in place of v we introduce the
+new variable x through the equation v = tanh x, the line element is expressed as:
+dl2 = dy?+sinh? x(d0?+sin? 0- d¢?).
+From the geometrical point of view this is the line element in three-dimensional Lobachevskii
+space—the space of constant negative curvature (see (111.12)).
+§ 13. Elastic collisions of particles
+Let us consider, from the point of view of relativistic mechanics, the elastic collision of
+particles. We denote the momenta and energies of the two colliding particles (with masses
+m, and m,.) by p;, &; and p,, &,; we use primes for the corresponding quantities after
+collision. The laws of conservation of momentum and energy in the collision can be written
+together as the equation for conservation of the four-momentum:
+Pit P2 = Pi+P?- (13.1)
+From this four-vector equation we construct invariant relations which will be helpful in
+further computations. To do this we rewrite (13.1) in the form:
+Pit p2—Pit = Pi-
+and square both sides (i.e. we write the scalar product of each side with itself). Noting that
+the squares of the four-momenta p; and p{j are equal to m?, and the squares of p/ and p3
+are equal to m3, we get:
+mi + PiiPi— PuiPt— PrP = 0. (13.2)
+Similarly, squaring the equation pj +pj— pi = pj, we get:
+m) + Py:P2— P2P2— PiiP2 = 0. (13.3)

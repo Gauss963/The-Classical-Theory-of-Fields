@@ -1,0 +1,61 @@
+4 THE PRINCIPLE OF RELATIVITY § 2
+events are represented by points, called world points. In this fictitious four-dimensional space
+there corresponds to each particle a certain line, called a world line. The points of this line
+determine the coordinates of the particle at all moments of time. It is easy to show that to a
+particle in uniform rectilinear motion there corresponds a straight world line.
+
+We now express the principle of the invariance of the velocity of light in mathematical
+form. For this purpose we consider two reference systems K and K’ moving relative to each
+other with constant velocity. We choose the coordinate axes so that the axes X and X’
+coincide, while the Y and Z axes are parallel to Y’ and Z’; we designate the time in the
+systems K and K’ by t and f’.
+
+Let the first event consist of sending out a signal, propagating with light velocity, from a
+point having coordinates x, y, z, in the K system, at time f, in this system. We observe the
+propagation of this signal in the K system. Let the second event consist of the arrival of the
+signal at point x, y2Z, at the moment of time f,. The signal propagates with velocity c;
+the distance covered by it is therefore c(t,;—f,). On the other hand, this same distance
+equals [(x.—x,)?+()'2—))?+(z2—2;)7]#. Thus we can write the following relation
+between the coordinates of the two events in the K system:
+
+(x2 —%4)? +(¥2- 1)? + (22-21)? —C7°(t2— 1)? = 0. (2.1)
+
+The same two events, i.e. the propagation of the signal, can be observed from the K’
+system:
+
+Let the coordinates of the first event in the K’ system be x} }";2}t,, and of the second:
+X5 Y22t>. Since the velocity of light is the same in the K and K’ systems, we have, similarly
+to (2.1):
+
+(x24)? + (2-1)? + (22-21)? 071) — 4)? = 0. (2.2)
+
+If x; 1 2, t, and x2 y22Z2¢, are the coordinates of any two events, then the quantity
+
+Sy2 = [67(t2 ty)? —(%2— 1)? — (2-1)? — (22-21)? ]* (2.3)
+is called the interval between these two events.
+
+Thus it follows from the principle of invariance of the velocity of light that if the interval
+between two events is zero in one coordinate system, then it is equal to zero in all other
+systems.
+
+If two events are infinitely close to each other, then the interval ds between them is
+
+ds? = c?dt? —dx? —dy? —dz?. (2.4)
+
+The form of expressions (2.3) and (2.4) permits us to regard the interval, from the formal
+point of view, as the distance between two points in a fictitious four-dimensional space
+(whose axes are labelled by x, y, z, and the product cf). But there is a basic difference
+between the rule for forming this quantity and the rule in ordinary geometry: in forming the
+square of the interval, the squares of the coordinate differences along the different axes are
+summed, not with the same sign, but rather with varying signs.
+
+As already shown, if ds = 0 in one inertial system, then ds’ = 0 in any other system. On
+the other hand, ds and ds’ are infinitesimals of the same order. From these two conditions
+it follows that ds? and ds’? must be proportional to each other:
+
+ds? = ads’?
+where the coefficient a can depend only on the absolute value of the relative velocity of the
+
+} The four-dimensional geometry described by the quadratic form (2.4) was introduced by H. Minkowski,
+in connection with the theory of relativity. This geometry is called pseudo-euclidean, in contrast to ordinary
+euclidean geometry.

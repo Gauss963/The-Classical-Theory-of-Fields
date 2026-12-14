@@ -1,0 +1,55 @@
+§ 56 NARROW BUNDLES OF RAYS 139
+
+The points x = gand x’ = —hon the optical axis are called the principal foci of the optical
+system. Let us consider bundles of rays parallel to the optical axis. The source point of such
+rays is, clearly, located at infinity on the optical axis, that is, x = oo. From (56.3) we see that
+in this case, x’ = —h. Thus a parallel bundle of rays, after passage through the optical
+system, intersects at the principal focus. Conversely, a bundle of rays emerging from the
+principal focus becomes parallel after passage through the system.
+
+In the equation (56.3) the coordinates x and x’ are measured from the same origin of co-
+ordinates, lying on the optical axis. It is, however, more convenient to measure the co-
+ordinates of object and image from different origins, choosing them at the corresponding
+principal foci. As positive direction of the coordinates we choose the direction from the
+corresponding focus toward the side to which the light travels. Designating the new co-
+ordinates of object and image by capital letters, we have
+
+X=x-4g, X'=x'+h, Y=y, Y=y’, Z=z, Z=2'.
+The equations of image formation (56.3) and (56.4) in the new coordinates take the form
+XX’ = -f?, (56.5)
+y z f Xx’
+Y7"Z7x77 7 (56.6)
+The quantity fis called the principal focal length of the system.
+
+The ratio Y'/Y is called the lateral magnification. As for the longitudinal magnification,
+since the coordinates are not simply proportional to each other, it must be written in dif-
+ferential form, comparing the length of an element of the object (along the direction of the
+axis) with the length of the corresponding element in the image. From (56.5) we get for the
+“longitudinal magnification”
+
+dx'| f? Y’\?
+el-e-(F)- (56.7)
+
+We see from this that even for an infinitely small object, it is impossible to obtain a
+geometrically similar image. The longitudinal magnification is never equal to the transverse
+(except in the trivial case of identical imaging).
+
+A bundle passing through the point X¥ = f on the optical axis intersects once more at the
+point X’ = —f on the axis; these two points are called principal points. From equation
+(56.2) (n,X —fn, = Y, n,X —fn, = Z) it is clear that in this case (Y¥=f, Y= Z=0), we
+have the equations n, = nj, n, = nj. Thus every ray starting from a principal point crosses
+the optical axis again at the other principal point in a direction parallel to its original
+direction.
+
+If the coordinates of object and image are measured from the principal points (and not
+from the principal foci), then for these coordinates € and ¢’, we have
+
+G=Xtf, b=X-f
+Substituting in (56.5) it is easy to obtain the equations of image formation in the form
+1 1 1
+ZF 7 (56.8)
+
+One can show that for an optical system with small thickness (for example, a mirror or a
+thin lens), the two principal points almost coincide. In this case the equation (56.8) is
+particularly convenient, since in it € and €’ are then measured practically from one and the
+same point.

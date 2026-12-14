@@ -1,0 +1,27 @@
+§ 7 FOUR-DIMENSIONAL VELOCITY 23
+In the “fixed” frame, with respect to which the motion is observed, writing out the expression for
+w'w, gives the equation
+d v v
+=> = WY, OF — == = w+ Const.
+dt \ v2 1 v2
+~ 62 ~ ¢3
+Setting v = 0 for t = 0, we find that const = 0, so that
+wt
+v= TS
+wt
+1+—_
+J iu ce
+Integrating once more and setting x = 0 for t = 0, we find:
+2 12 42
+c / wet
+x=-— ( 1 + —_— !)
+w c
+For wt<c, these formulas go over the classical expressions v = wf, x = wt?/2. For wt—»oo, the
+velocity tends toward the constant value c.
+The proper time of a uniformly accelerated particle is given by the integral
+. ' —_
+: v2 cc. wt
+| Je = at = — sinh? (*).
+c w c
+oO
+As t-—>0o, it increases much more slowly than ¢, according to the law c/w In (2wi/c).

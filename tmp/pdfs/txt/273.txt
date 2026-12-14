@@ -1,0 +1,53 @@
+§ 91 THE CURVATURE TENSOR 261
+If we twice differentiate a vector A; covariantly with respect to x* and x', then the result
+generally depends on the order of differentiation, contrary to the situation for ordinary
+differentiation. It turns out that the difference Aj, ,,:—Ai;1,% is given by the same curvature
+tensor which we introduced above. Namely, one finds the formula
+Aiea — Aitn = AnR inn (91.6)
+which is easily verified by direct calculation in the locally-geodesic coordinate system
+Similarly, for a contravariant vector,t
+Alt ~ Abi = AR kt: (91.7)
+
+Finally, it is easy to obtain similar formulas for the second derivatives of tensors [this is
+done most easily by considering, for example, a tensor of the form A; B,, and using formulas
+(91.6) and (91.7); because of the linearity, the formulas thus obtained must be valid for an
+arbitrary tensor A;,]. Thus
+
+A ikstsm —~ Aikemst = AinR im + AR" iim (91.8)
+
+Clearly, in a flat space the curvature tensor is zero, for, in a flat space, we can choose
+
+coordinates such that over all the space all the i, = 0, and therefore also R'm = 0. Because
+of the tensor character of R’,,,, it is then equal to zero also in any other coordinate system.
+This is related to the fact that in a flat space parallel displacement is a single-valued operation,
+so that in making a circuit of a closed contour a vector does not change.
+' The converse theorem is also valid: if R',,, = 0, then the space is flat. Namely, in any
+space we can choose a coordinate system which is galilean over a given infinitesimal region.
+If R'u, = 0, then parallel displacement is a unique operation, and then by a parallel
+displacement of the galilean system from the given infinitesimal region to all the rest of the
+space, we can construct a galilean system over the whole space, which proves that the space
+is Euclidean.
+
+Thus the vanishing or nonvanishing of the curvature tensor is a criterion which enables
+us to determine whether a space is flat or curved.
+
+We note that although in a curved space we can also choose a coordinate system which
+will be locally geodesic at a given point, at the same time the curvature tensor at this same
+point does not go to zero (since the derivatives of the Ij, do not become zero along with
+the Fi,).
+
+PROBLEMS
+
+1. Determine the relative four-acceleration of two particles moving along infinitely close geodesic
+world lines. .
+
+Solution: Consider a family of geodesics differing in the value of some parameter v; in other
+words, the coordinates of the world point are expressed as functions x' = x' (s, v), so that for each
+v -= const, this is the equation of a geodesic (where s is the length of interval measured along the
+line from its point of intersection with some given hypersurface). We introduce the four-vector
+
+ex ;
+yo ap Ov Sv'dv,
+
+t Formula (91.7) can also be obtained directly from (91.6) by raising the index i and using the symmetry
+properties of the tensor Risim (§ 92).

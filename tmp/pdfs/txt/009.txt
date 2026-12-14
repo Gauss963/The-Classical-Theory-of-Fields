@@ -1,0 +1,22 @@
+EXCERPTS FROM THE PREFACES
+TO THE FIRST AND SECOND EDITIONS
+THIS book is devoted to the presentation of the theory of the electromagnetic and gravita-
+tional fields. i.e. electrodynamics and general relativity. A complete, logically connecied
+theory of the electromagnetic field includes the special theory of relativity, so the latter
+has been taken as the basis of the presentation. As the starting point of the derivation of
+the fundamental relations we take the variational principles, which make possible the
+attainment of maximum generality, unity and simplicity of presentation.
+
+In accordance with the overall plan of our Course of Theoretical Physics (of which this
+book is a part), we have not considered questions concerning the electrodynamics of con-
+tinuous media, but restricted the discussion to ‘‘microscopic electrodynamics”—the
+electrodynamics of point charges in vacuo.
+
+The reader is assumed to be familiar with electromagnetic phenomena as discussed in
+general physics courses. A knowledge of vectoi analysis is also necessary. The reader is
+not assumed to have any previous knowledge of tensor analysis, which is presented in
+parallel with the development of the theory of gravitational fields.
+
+Moscow. December 1939
+Moscow, June 1947 L. LANDAU, E. LiFSHITZ
+ix

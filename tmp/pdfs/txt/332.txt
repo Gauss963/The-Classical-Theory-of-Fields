@@ -1,0 +1,47 @@
+320 THE FIELD OF GRAVITATING BODIES § 103
+from the center is possible, while between ACB and AOB there is the region in which
+motion occurs only toward the center.
+A T B
+S/e
+cl “9
+ic
+R
+0 |
+!
+b
+CT Na
+B’ A
+Fic. 24,
+
+The world line of a particle that is at rest relative to this reference system is a vertical line
+(R = const). It starts from r = 0 (point a), cuts the Schwarzschild sphere at the point 5,
+reaches its farthest distance E = u(B + ‘) at time t = 0, after which the particle again
+
+r
+9g
+begins to fall in toward the Schwarzschild sphere, passes through it at point c, and arrives
+once more at r = 0 (point d) at the time
+n [R? i
+T=Prgx(-~t+1).
+*2 (7 )
+
+This reference system is complete: both ends of the world line of any particle moving
+in the field are either at the true singularity r = 0, or go off to infinity. The incomplete metric
+(102.3) covers only the region to the right of the curve AOA’ (or to the left of BOB’), while
+the “expanding” reference system covers the region to the right of BOB’ (or to the left
+of AOA’). The Schwarzschild reference frame with the metric (100.14) covers only the
+region to the right of BOA’ (or to the left of AOB’).
+
+PROBLEM
+
+Find the solution of the interior problem for the gravitational collapse of a dustlike homogeneous
+sphere whose material is at rest initially.
+
+Solution: Setting
+
+T =const, f= —sin? R, F = 2aosin* R,
+we find
+r = ap sin R(1 —cos 7), t—To = ao(7/—Sin 1) (1)
+(the radial coordinate R is dimensionless and runs through values from 0 to 2x). Then the density is
+6
+82ke = a(1 —cos 1)?” (2)

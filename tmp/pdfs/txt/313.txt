@@ -1,0 +1,48 @@
+§ 100 THE CENTRALLY SYMMETRIC GRAVITATIONAL FIELD 301
+the time. and with its aid we can always make f(r) in (100.11) vanish. And so, without any
+loss in generality, we can set A+v = 0. Note that the centrally symmetric gravitational
+field in vacuum is automatically static.
+The equation (100.9) is easily integrated and gives:
+_ const
+e t= eh = 14+——, (100.12)
+Thus, at infinity (r+ 00), e7* =e" = |, that is, far from the gravitating bodies the metric
+automatically becomes galilean. The constant is easily expressed in terms of the mass of the
+body by requiring that at large distances, where the field is weak, Newton’s law should
+hold.t In other words, we should have goo = 1+(2¢/c*), where the potential ¢ has its
+Newtonian value (99.4) @ = —(kmi/r) (mis the total mass of the bodies producing the field).
+From this it is clear that const = —(2km/c?). This quantity has the dimensions of length;
+it is called the gravitational radius r, of the body:
+2km
+= (100.13)
+c
+Thus we finally obtain the space-time metric in the form:
+r 4 ; dr?
+ds? = ( I -*2) c? dt? —r*(sin? 6 dg? +.d02)— —. (100.14)
+r j~ 7s
+r
+This solution of the Einstein equations was found by K. Schwarzschild (1916). It completely
+determines the gravitational field in vacuum produced by any centrally-symmetric distribu-
+tion of masses. We emphasize that this solution is valid not only for masses at rest, but also
+when they are moving, so long as the motion has the required symmetry (for example, a
+centrally-symmetric pulsation). We note that the metric (100.14) depends only on the total
+mass of the gravitating body, just as in the analogous problem in Newtonian theory. ,
+The spatial metric is determined by the expression for the element of spatial distance:
+dr? .
+dl? = —— +r°(sin? 0 dp? + d6’). (100.15)
+j- "9
+r
+The geometrical meaning of the coordinate r is determined by the fact that in the metric
+(100.15) the circumference of a circle with its center at the center of the field is 2zr. But the
+distance between two points r,; and r, along the same radius is given by the integral
+r2
+dr
+[ae onmn. (100.16)
+a J 1-7
+r
+Furthermore, we see that goo < 1. Combining with the formula (84.1) dr = VG00 dt,
+defining the proper time, it follows that
+dt < dt. (100.17)
++ For the field in the interior of a spherical cavity in a centrally symmetric distribution, we must have
+const = 0, since otherwise the metric would have a singularity at r = 0. Thus the metric inside such acavity
+is automatically galilean, i.e., there is no gravitational field in the interior of the cavity (just as in Newtonian
+theory).

@@ -1,0 +1,46 @@
+168 — THE FIELD OF MOVING CHARGES § 65
+Let us first assume that there is only a single point charge e. Then we obtain from (65.3)
+and (65.4),
+e e@R ev
+b=R_+53 GF A= (65.5)
+where R is the distance from the charge.
+We choose in place of ¢ and A other potentials ¢’ and A’, making the transformation (see
+§ 18):
+1 of
+‘= g---=, A’=A df,
+b= o- 25 + grad f
+in which we choose for f the function
+e oR
+I 363
+Then we gett
+e ev e _GR
+‘== Se -V-—.
+PR MARTY
+To calculate A’ we note first of all that V(@R/0r) = (@/ét)VR. The grad operator here
+means differentiation with respect to the coordinates of the field point at which we seek the
+value of A’. Therefore VR is the unit vector n, directed from the charge e to the field point,
+so that
+eve
+A’=—+ nh.
+cR + 2c "
+We also write:
+a2 (8) aR _RR
+~ O\R/ RR?
+But the derivative — R fora given field point is the velocity v of the charge, and the derivative
+R is easily determined by differentiating R? = R’, that is, by writing
+RR=R-R=-—R-v.
+Thus,
+b= —v+n(n-v)
+oa R .
+Substituting this in the expression for A’, we get finally:
+e e[v+(v-n)n]
+roe ts 65.6
+$ R’ A 2cR (65.6)
+If there are several charges then we must, clearly, sum these expressions over all the charges.
+Substituting these expressions in (65.2), we obtain the Lagrangian L, for the charge e,
+(for a fixed motion of the other charges). In doing this we must also expand the first term in
+(65.2) in powers of v,/c, retaining terms up to the second order. Thus we find:
+mM, ve 1 m, ve 1& ea ’ ep
+L, = “7 + 8 “oz — ea py Rep + 22 » Rep [Va V5 + (Vo *Mas)(Vp* Map) ]
+(the summation goes over all the charges except e,; n,, is the unit vector from e, to e,).
+t These potentials no longer satisfy the Lorentz condition (62.1), nor the equations (62.3-4).

@@ -1,0 +1,53 @@
+§ 95 THE EINSTEIN EQUATIONS 275
+
+Calculating the variation 6S,, we have
+
+5 i} RV 9 d= 5 g*Ry/—9 dQ
+= | (RuV—9 69+ Rug" 9 +9" 9 Ry }dO.
+From formula (86.4), we have
+3 /a7 1 ‘TS ik
+6V-g = —-—— 59=- _ \/-g g;,5g'*;
+N g 2/=9 g 2 N 9 9x99
+substituting this, we find
+5 [ RV=g d= | (Ru—49uR)59"V—9 dQ+ f g*6RyV—g dQ. (95.1)
+
+For the calculation of 5R; we note that although the quantities Ti, do not constitute a
+tensor, their variations di, do form a tensor, for 'A,dx' is the change in a vector under
+parallel displacement [see (85.5)] from some point P to an infinitesimally separated point
+P’. Therefore 5I°j,A,dx' is the difference between the two vectors, obtained as the result of
+two parallel displacements (one with the unvaried, the other with the varied Ti,) from the
+point P to one and the same point P ’. The difference between two vectors at the same point
+is a vector, and therefore Ij, is a tensor.
+
+Let us use a locally geodesic system of coordinates. Then at that point all the i, = 0.
+With the help of expression (92.10) for the R;,, we have (remembering that the first derivatives
+of the g’* are now equal to zero)
+
+i 0 0 x 0 a @ éw!
+g "OR = gi* {2 i axt ori} =9 7 ax! in-9 ' ax! ork = ax?
+where
+w' = gsr — gid rk.
+Since w!' is a vector, we may write the relation we have obtained, in an arbitrary coordinate
+system, in the form ia
+ik a
+g OR; == — fu
+k V-9 ax! / gw )
+{replacing dw'/dx' by w',, and using (86.9)]. Consequently the second integral on the right
+side of (95.1) is equal to
+. — a! —g w!
+| o*5Rw=a dQ= feo dQ,
+and by Gauss’ theorem can be transformed into an integral of w' over the hypersurface
+surrounding the whole four-volume. Since the variations of the field are zero at the integra-
+tion limits, this term drops out. Thus, the variation 6S, is equal tot
+3 1 —
+6S, = — —— | (Ru- = 9%R ) dg*\/—g da. .
+g ez | ( ik 3 Gi ) 69 N g dQ (95.2)
+We note that if we had started from the expression
+3 ——
+S = _
+9° ~ l6nk i} GV-g do
++ We note here the following curious fact. If we calculate the variation df RV 9 dQ [with Ry. from
+(92.10)}], considering the Ii, as independent variables and the g,, as constants, and then use expression
+(86.3) for the '{,, we would obtain, as one easily verifies, identically zero. Conversely, one could determine
+the relation between the "i, and the metric tensor by requiring that the variation we have mentioned should
+vanish.

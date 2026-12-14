@@ -1,0 +1,38 @@
+CHAPTER 7
+THE PROPAGATION OF LIGHT
+§ 53. Geometrical optics
+
+A plane wave is characterized by the property that its direction of propagation and
+amplitude are the same everywhere. Arbitrary electromagnetic waves, of course, do not
+have this property. Nevertheless, a great many electromagnetic waves, which are not plane,
+have the property that within each small region of space they can be considered to be plane.
+For this, it is clearly necessary that the amplitude and direction of the wave remain practically
+constant over distances of the order of the wavelength. If this condition is satisfied, we can
+introduce the so-called wave surface, i.e. a surface at all of whose points the phase of the
+wave is the same (at a given time). (The wave surfaces of a plane wave are obviously
+planes perpendicular to the direction of propagation of the wave.) In each small region of
+space we can speak of a direction of propagation of the wave, normal to the wave surface.
+In this way we can introduce the concept of rays—curves whose tangents at each point
+coincide with the direction of propagation of the wave.
+
+The study of the laws of propagation of waves in this case constitutes the domain of
+geometrical optics. Consequently, geometrical optics considers the propagation of waves,
+in particular of light, as the propagation of rays, completely divorced from their wave
+properties. In other words, geometrical optics corresponds to the limiting case of small
+wavelength, 2-0.
+
+We now take up the derivation of the fundamental equation of geometrical optics—the
+equation determining the direction of the rays. Let f be any quantity describing the field
+of the wave (any component of E or H). For a plane monochromatic wave, f has the form
+
+f= aeltk F- atta) = aell~kix! +a) (53.1)
+(we omit the Re; it is understood that we take the real part of all expressions).
+We write the expression for the field in the form
+f= ae’. (53.2)
+In case the wave is not plane, but geometrical optics is applicable, the amplitude a is,
+generally speaking, a function of the coordinates and time, and the phase yw, which is called
+the eikonal, does not have a simple form, as in (53.1). It is essential, however, that y be a
+large quantity. This is clear immediately from the fact that it changes by 2x when we move
+through one wavelength, and geometrical optics corresponds to the limit A 0.
+Over small space regions and time intervals the eikonal y can be expanded in series; to
+130

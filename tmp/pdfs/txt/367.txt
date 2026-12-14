@@ -1,0 +1,56 @@
+§ 110 RADIATION OF GRAVITATIONAL WAVES 355
+(the dot denotes time differentiation), where we have introduced the mass quadrupole
+tensor (99.8):
+
+Dap = § u(3x"x? — 5,97?) dV. (110.10)
+As a result, we obtain the energy flux along the x' axis in the form
+
+k D,,—D33\"
+ct! = ( 2233 +33]. (110.11)
+
+36nc°R2 2 23
+The flux of energy into an element of solid angle in the given direction is then obtained
+by multiplying by R? do.
+
+The two terms in this expression correspond to the radiation of waves of two independent
+polarizations. To write them in invariant form (independent of the choice of the direction
+of radiation) we introduce the three-dimensional unit polarization tensor e,, of the plane
+gravitational wave, which determines the nonzero components of hy, (in the gauge for the
+Ay, in which ho, = hog = A = 0). The polarization tensor is symmetric and satisfies the
+conditions
+
+Caz = 0, Cagng = 0, Cagag = 1, (110.12)
+where n is a unit vector in the direction of propagation of the wave.
+
+Using this tensor we can write the intensity of radiation of a given polarization into
+solid angle do in the form
+
+dl = ne (Dzglap)” do. (110.13)
+
+This expression depends implicitly on the direction of n through the transversality con-
+dition e,gng = 0. The total angular distribution for all polarizations is gotten by summing
+(110.13) over polarizations, or, what is equivalent, averaging over polarization and multiply-
+ing by 2 (the number of independent polarizations). The averaging is done using the formula
+
+Fpl5 = ${nyngnng + (NgNgd,g +NNgOag) —
+—(n.n, Ogg + NgNjOgg + NgNgOg, + NgnzOq,) —
+— 54958 + (5593 + 5py5u8) (110.14)
+(the expression on the right is a tensor formed from the unit tensor and the components of
+the vector n; it has the required symmetry in its indices, it. gives unity on contraction on
+pairs of indices x, y and B, 6, and vanishes after scalar multiplication with n).
+The result is
+Eo 24152 5D 110.15
+dl=s ras ap Iq Ng) +5 ap ~~ Yap a, Ng ny do. ( .15)
+
+The total radiation in all directions, i.e., the energy loss of the system per unit time
+(—d6@/dt), can be found by averaging d//do over all directions and multiplying the result
+by 47. The averaging is easily performed using the formulas given in the footnote on p. 189,
+and gives
+
+dé k
+— — = —-, J},. 110.16
+dt 45c5 **
+
+We note that the radiation of gravitational waves is a fifth order effect in 1/c. This fact,
+together with the smallness of the gravitational constant k, makes the usual effects extremely
+small.

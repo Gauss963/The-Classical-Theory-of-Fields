@@ -1,0 +1,42 @@
+§ 106 EQUATIONS OF MOTION, SECOND APPROXIMATION 339
+no terms lower than 1/c?; differentiation with respect to x° = ct raises the order of smallness
+of quantities by unity.
+The main terms in Rog are of order 1/c?; in addition to them we must also keep terms of
+the next non-vanishing order 1/c*. A simple computation gives the result:
+10 /ah§ 1 Oh§ 1 1 Chg = 1 (G2)
+=-—(— —-——)+-Al = h ——— —-(—— ) —
+Roo c Ot ( 2c sy +3 ‘oot 5 Ox*0x’ 4\ ax*
+~ 1 then (2H _ 2H
+4 ax? \axt = axF J’
+In this computation we have still not used any auxiliary condition for the quantities h,,.
+Making use of this freedom, we now impose the condition
+ohg 1 Ohg
+ax? 2c Or 0, (106.7)
+as a result of which all the terms containing the components hg, drop out of Roo. In the
+remaining terms we substitute
+2 2 1
+hh=- 500, hoo= 34405),
+and obtain, to the required accuracy,
+1 2 2
+Roo = 5 Ahoo+ 4 $AO— 3 (V9) (106.8)
+where we have gone over to three-dimensional notation. In computing the components
+Ro, it is sufficient to keep only the terms of the first nonvanishing order—1/c*. In similar
+fashion, we find:
+1 67h? 1 ah 1 a7nf 1
+R,. = ——— 4 - ——2 ~~ a Fae
+0 = 3 idx? * 2 Sxtdx? 2c Grdxt + 2 Aloe
+and then, using the condition (106.7):
+1 1 ao
+Rog = = Ah = = .
+Oa 2 0a + 23 otax*® (106 9)
+Using the expressions (106.5)-(106.9), we now write the Einstein equations
+8nk 1
+Ry = —5- (Tu = au7)). (106.10)
+c 2
+The time component of equation (106.10) gives:
+4 4 2 _ 8k 3 5d, 302 .
+Ahoot a pAd a (V¢)? = oA Lyme ¢ tartan d(r—r,);
+making use of the identity
+4(Vo)? = 2A(g7)—4¢AG
+and the equation of the Newtonian potential
+Ad = 4k ¥ m,6(t—F,), (106.11)

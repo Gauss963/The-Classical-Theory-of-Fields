@@ -1,0 +1,52 @@
+§ 2 VELOCITY OF PROPAGATION OF INTERACTION 3
+that the velocity of propagation must be different in different inertial systems of reference,
+in contradiction to the principle of relativity. In this matter experiment completely confirms
+the principle of relativity. Measurements first performed by Michelson (1881) showed
+complete lack of dependence of the velocity of light on its direction of propagation; whereas
+according to classical mechanics the velocity of light should be smaller in the direction of the
+earth’s motion than in the opposite direction.
+
+Thus the principle of relativity leads to the result that time is not absolute. Time elapses
+differently in different systems of reference. Consequently the statement that a definite time
+interval has elapsed between two given events acquires meaning only when the reference
+frame to which this statement applies is indicated. In particular, events which are simul-
+taneous in one reference frame will not be simultaneous in other frames.
+
+To clarify this, it is instructive to consider the following simple example.
+
+Let us look at two inertial reference systems K and K’ with coordinate axes X YZ and
+X’ Y’Z’ respectively, where the system K’ moves relative to K along the X(X’) axis (Fig. 1).
+
+z z'
+B-A-C
+x
+hase ,
+YY’
+Fic. 1.
+
+Suppose signals start out from some point A on the X’ axis in two opposite directions.
+Since the velocity of propagation of a signal in the K’ system, as in all inertial systems, is
+equal (for both directions) to c, the signals will reach points B and C, equidistant from A,
+at one and the same time (in the K’ system)
+
+But it is easy to see that the same two events (arrival of the signal at B and C) can by
+no means be simultaneous for an observer in the K system. In fact, the velocity of a signal
+relative to the K system has, according to the principle of relativity, the same value c,
+and since the point B moves (relative to the K system) toward the source of its signal,
+while the point C moves in the direction away from the signal (sent from A to C), in the K
+system the signal will reach point B earlier than point C.
+
+Thus the principle of relativity of Einstein introduces very drastic and fundamental
+changes in basic physical concepts. The notions of space and time derived by us from our
+daily experiences are only approximations linked to the fact that in daily life we happen to
+deal only with velocities which are very small compared with the velocity of light.
+
+§ 2. Intervals
+
+In what follows we shall frequently use the concept of an event. An event is described by
+the place where it occurred and the time when it occurred. Thus an event occurring in a
+certain material particle is defined by the three coordinates of that particle and the time
+when the event occurs.
+
+It is frequently useful for reasons of presentation to use a fictitious four-dimensional
+space, on the axes of which are marked three space coordinates and the time. In this space

@@ -1,0 +1,66 @@
+§ 85 COVARIANT DIFFERENTIATION 241
+
+These formulas can be got by comparing the two equations that determine the covariant
+
+derivatives and requiring that these laws be the same for both. A simple calculation gives
+. Ox! Ax Ax’? = a?x’™ = Ax!
+
+Te =" — ao t+ = 85.15
+
+wee”? x Ax® Ax!” Ax*Ax! Ax™ (85.15)
+
+From this formula we see that the Ij, transforms like a tensor only for linear coordinate
+
+transformations (when the second term in 85.15 drops out).
+
+However we note that this term is symmetric in k and /, and therefore drops out for the
+
+transformation of Si, = Ti, —T',. It therefore transforms like a tensor:
+; im OX!) Ox Ox”?
+Ska = Sip Sm Bok aT?
+Ox’ Ax" Ox
+and is called the “curvature tensor” of the space.
+
+We now show that in this theory, based on the equivalence principle, the curvature tensor
+must be zero. In fact, as already stated, by virtue of the equivalence principle there must
+be a “galilean’’ coordinate system in which the I'j,, and consequently also the Sj, vanish
+at a given point. Since Sj, is a tensor, if it vanishes in one coordinate system it must vanish
+in all frames. This means that the Christoffel symbols must be symmetric in their lower
+indices:
+
+Ty = Ti (85.16)
+Clearly, also
+
+Ties = Tin. (85.17)
+In general, there are altogether forty different quantities Tj,; for each of the four values of
+the index i there are ten different pairs of values of the indices k and / (counting pairs
+obtained by interchanging k and / as the same). ‘
+
+Formula (85.15) enables us to prove easily the assertion made above that it is always
+possible under condition (85.16) to choose a coordinate system in which all the Tj,
+become zero at a previously assigned point (such a system is daid to be /ocally-inertial or
+locally -geodesic (see § 87)).t
+
+In fact, let the given point be chosen as the origin of coordinates, and let the values of the
+Ti, at it be initially (in the coordinates x') equal to (Tj,)o. In the neighborhood of this point,
+we now make the transformation
+
+x" = x! 44 (Tig xt! (85.18)
+Then
+a?x’™ =x! ;
+oT) apr (85.19)
+(ama), (Tiado
+and according to (85.15), all the I’ become equal to zero.
+
+We emphasize that condition (85.16) is essential: the expression on the left side of (85. 19)
+is symmetric in k and /, and so too must be the right side of the equation.
+
+We note that for the transformation (85.18)
+
+ax"!
+(2,4
+ax*],
+
++ It can also be shown that, by a suitable choice of the coordinate system, one can make all the Th go
+to zero not just at a point but all along a given world line. (The proof of this statement can be found in the
+book by P. K. Rashevskii, Riemannian Geometry and Tensor Analysis,, Nauka, 1964, § 91.)

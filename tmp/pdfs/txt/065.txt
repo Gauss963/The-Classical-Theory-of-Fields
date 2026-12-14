@@ -1,0 +1,45 @@
+§ 21 MOTION IN A CONSTANT UNIFORM MAGNETIC FIELD 53
+§ 21. Motion in a constant uniform magnetic field
+We now consider the motion of a charge e in a uniform magnetic field H. We choose the
+direction of the field as the Z axis. We rewrite the equation of motion
+e
+p=-vxH
+P c v
+in another form, by substituting for the momentum, from (9.8),
+_ éy
+Pp ™ C2 ’
+where @ is the energy of the particle, which is constant in the magnetic field. The equation of
+motion then goes over into the form
+Edy e
+s+ > =-vxH 21.1
+dtc. (21.1)
+or, expressed in terms of components,
+b, = wv,, b, = —wv,, vb, = 0, (21.2)
+where we have introduced the notation
+ecH
+o=—. 21.3
+: (21.3)
+We multiply the second equation of (21.2) by i, and add it to the first:
+d
+a (v, +iv,) = —ia(v,+iv,),
+so that
+v, tiv, = ae,
+where a is a complex constant. This can be written in the form a = v9, e~ where vo, and a
+are real. Then
+dz tiv, = vo,e7 Kort
+and, separating real and imaginary parts, we find
+v, = Vo, Cos (wt +a), Vy = —Vo,Sin (wt +a). (21.4)
+The constants vp, and « are determined by the initial conditions; « is the initial phase, and
+as for vo,, from (21.4) it is clear that
+Vor =NV v2+v2,
+that is, vp, is the velocity of the particle in the X Y plane, and stays constant throughout the
+motion.
+From (21.4) we find, integrating once more,
+X=Xj+rsin(wt+a), Y = Yotrcos (wt+a), (21.5)
+where
+Vor Vo.e CP,
+a 21.6
+o ecH eH (21.6)
+(p, is the projection of the momentum on the XY plane). From the third equation of (21.2),
+we find v, = v9, and
+Z = Zot Vogl. (21.7)

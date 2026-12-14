@@ -1,0 +1,50 @@
+§ 55 THE ANGULAR EIKONAL 135
+change in phase along the ray can be determined from formula (54.2) only over sections of
+the ray which do not include its point of tangency to the caustic. Later (in § 59), we shall
+show that actually in passing through the caustic the phase of the field decreases by 7/2.
+This means that if, on the section of the ray before its first intersection with the caustic, the
+field is proportional to the factor e“** (x is the coordinate along the ray), then after passage
+through the caustic the field will be proportional to e‘**~‘*/2)). The same thing occurs in the
+neighborhood of the point of tangency to the second caustic, and beyond that point the field
+is proportional to e!(**~*) +
+
+§ 55. The angular eikonal
+
+A light ray traveling in vacuum and impinging on a transparent body will, on its emergence
+from this body, generally have a direction different from its initial direction. This change in
+direction will, of course, depend on the specific properties of the body and on its form.
+However, it turns out that one can derive general laws relating to the change in direction of a
+light ray on passage through an arbitrary material body. In this it is assumed only that
+geometrical optics is applicable to rays propagating in the interior of the body under con-
+sideration. As is customary, we shall call such transparent bodies, through which rays of
+light propagate, optical systems.
+
+Because of the analogy mentioned in § 53, between the propagation of rays and the motion
+of particles, the same general laws are valid for the change in direction of motion of a particle,
+initially moving in a straight line in vacuum, then passing through some electromagnetic
+field, and once more emerging into vacuum. For definiteness, we shall, however, always
+speak later of the propagation of light rays.
+
+We saw in a previous section that the eikonal equation, describing the propagation of the
+rays, can be written in the form (53.11) (for light of a definite frequency). From now on we
+shall, for convenience, designate by W the eikonal w, divided by the constant w/c. Then the
+basic equation of geometrical optics has the form:
+
+(Vw)? = 1. (55.1)
+
+Each solution of this equation describes a definite beam of rays, in which the direction
+of the rays passing through a given point in space is determined by the gradient of y at that
+point. However, for our purposes this description is insufficient, since we are seeking general
+relations determining the passage through an optical system not of a single definite bundle of
+rays, but of arbitrary rays. Therefore we must use an eikonal expressed in such a form
+that it describes all the generally possible rays of light, i.e. rays passing through any pair of
+points in space. In its usual form the eikonal /(r) is the phase of the rays in a certain bundle
+passing through the point r. Now we must introduce the eikonal as a function y(r, r’) of the
+coordinates of two points (r, r’ are the radius vectors of the initial and end points of the ray).
+A ray can pass through each pair of points r, r’, and y(r, r’) is the phase difference (or, as it
+is called, the optical path length) of this ray between the points r and r’. From now on we
+shall always understand by r and r’ the radius vectors to points on the ray before and after
+its passage through the optical system.
+
+t Although formula (54.2) itself is not valid near the caustic, the change in phase of the field corresponds
+formally to a change in sign (i.e. multiplication by e*) of Ri or Rg in this formula.

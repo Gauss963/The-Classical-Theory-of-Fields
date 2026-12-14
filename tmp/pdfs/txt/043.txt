@@ -1,0 +1,61 @@
+§ 11 DECAY OF PARTICLES 31
+§ 11. Decay of particles
+
+Let us consider the spontaneous decay of a body of mass M into two parts with masses
+m, and m). The law of conservation of energy in the decay, applied in the system of reference
+in which the body is at rest, gives.t
+
+M = 650+ @20- (11.1)
+where &19 and &39 are the energies of the emerging particles. Since 69 > m, and @y9 > m3,
+the equality (11.1) can be satisned only if M > m,+mp, i.e. a body can disintegrate spon-
+taneously into parts the sum of whose masses is less than the mass of the body. On the other
+hand, if M < m,+, the body is stable (with respect to the particular decay) and does not
+decay spontaneously. To cause the decay in this case, we would have to supply to the body
+from outside an amount of energy at least equal to its ‘‘binding energy” (m,+m,—M).
+
+Momentum as well as energy must be conserved in the decay process. Since the initial
+momentum of the body was zero, the sum of the momenta of the emerging particles must
+be zero: pig +P20 = 0. Consequently p?5 = p2o, or
+
+Sio— Mj = S3o—m}. (11.2)
+The two equations (11.1) and (11.2) uniquely determine the energies of the emerging
+particles:
+M2+4m2—m2 M?—m?2+ m2
+bi) = Mtminms 4g, = Momitm (11.3)
+2M 2M
+
+In a certain sense the inverse of this problem is the calculation of the total energy M of
+two colliding particles in the system of reference in which their total momentum is zero.
+(This is abbreviated as the “‘system of the center of inertia” or the “‘C-system”.) The com-
+putation of this quantity gives a criterion for the possible occurrence of various inelastic
+collision processes, accompanied by a change in state of the colliding particles, or the
+“creation” of new particles. A process of this type can occur only if the sum of the masses
+of the ‘reaction products” does not exceed M.
+
+Suppose that in the initial reference system (the “laboratory” system) a particle with mass
+my, and energy &, collides with a particle of mass m, which is at rest. The total energy of the
+two particles is
+
+é= E;+é, =&,+m),
+
+and their total momentum is p = p; +p, = p;. Considering the two particles together as a
+single composite system, we find the velocity of its motion as a whole from (9.8):
+
+P Pi
+
+V=-—= ——-. 11.4
+
+e 6; + m2 ( )
+This quantity is the velocity of the C-system with respect to the laboratory system (the L-
+system).
+
+However, in determining the mass M, there is no need to transform from one reference
+
+t In §§ 11-13 we set c=1. In other words the velocity of light is taken as the unit of velocity (so that
+the dimensions of length and time become the same). This choice is a natural one in relativistic mechanics
+and greatly simplifies the writing of formulas. However, in this book (which also contains a considerable
+amount of nonrelativistic theory) we shall not usually use this system of units, and will explicitly indicate
+when we do.
+
+If c has been set equal to unity in formulas, it is easy to convert back to ordinary units: the velocity is
+introduced to assure correct dimensions.

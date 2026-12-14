@@ -1,0 +1,51 @@
+390 RELATIVISTIC COSMOLOGY § 118
+As it should, « tends to infinity as r—0 for all values of p3 except p; = 1, in accordance with the
+fact that a singularity in the metric with exponents (0, 0, 1) is not physical.
+
+The validity of the approximations used is verified by estimating the components T* that were
+dropped on the right sides of Eqs. (117.2-3). Their main terms are:
+
+To~eur2~t- 1+ P9), T} mew IP),
+T? weuznu? ~t7 (1+ 2P 2-3), T3~eusur ~t-' +P»),
+They all actually increase more slowly as r->0 than the left sides of the equations, which grow like
+t-?,
+§ 118. Oscillating regime of approach to a singular point
+
+Using the model of a universe with a homogeneous space of type IX we shall study the
+time singularity of the metric which has oscillatory character (V. A. Belinskii, E. M. Lifshitz,
+I. M. Khalatnikov, 1968). We shall see in the next section that such a situation has a very
+general significance.
+
+We shall be interested in the behavior of the model near the singularity (which we
+choose as the time origin r = 0). As in the Kasner solution treated in § 117, the presence
+of matter does not affect the qualitative properties of this behavior. For simplicity we shall
+therefore assume at first that the space is empty.
+
+We take the quantities 7,,() in (116.3) to be diagonal, denoting the diagonal elements by
+a’, b’, c?; we here denote the three frame vectors e', e?, e° by I, m, n. Then the spatial
+metric is written as:
+
+Yap = 271, 1p +b?m, mg tc? ng Np. (118.1)
+For a space of type IX the structure constants are:t
+Clh=c?=Cc8=1 (118.2)
+(and C',; = C73, = C*y. = 1).
+From (116.26) it can be seen that for these constants and a diagonal matrix n,,, the compo-
+nents Re, of the Ricci tensor vanish identically in the synchronous reference system.
+According to (116.26), the nondiagonal components P,.,4, also vanish. The remaining
+components of the Einstein equations give the following system of equations for the func-
+tions a, b,c:
+(abe): 1 2 42\2_ 4
+——— = —~—~— [(b°-c*)*—a"],
+abc 2a*b?c? [( ]
+(abc): | 2_,2\2_ pa
+—— = ——~, [(a*-c*)*—b*], (118.3)
+abc 2a*b*c? [( J
+(abc): 1 2 ya
+—— = ——~, [(a*—b*)*-c"],
+abc 2a*b*c? [¢ ) ]
+t The frame vectors corresponding to these constants are:
+1 = (sin x°, —cos x? sin x’, 0), m = (cos x°, sin x? sin x’, 0), n = (0, cos x?, 1).
+The coordinates run through values in the ranges O<x!<7, O<x?<2m, 0<x><4n. The space is closed,
+and its volume _
+V = JV ydx'dx2dx* = abc § sin x'dx'dx?dx® = 16n?abc.
+When a = b =c it goes over into a space of constant positive curvature with radius of curvature 2a.

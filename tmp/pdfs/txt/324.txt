@@ -1,0 +1,54 @@
+312 THE FIELD OF GRAVITATING BODIES § 102
+Taking g,, and goq from (100.14) and dr/dt from (102.5), we find:
+"g
+v? 1 Tr
+1- = = —. (102.7)
+c fe
+Yo
+
+The approach to the gravitational radius, which according to the clocks of the outside
+observer takes an infinite time, occupies only a finite interval of proper time (i.e. time in the
+reference system comoving with the body). This is already clear from the analysis given above,
+but one can also verify it directly by computing the proper time t as the invariant integral
+
+dt?
+ct = [es oo | [tae wate | dr
+Taking dr/dr for the falling particle from (102.5), we get for the proper time for fall from
+ro tor: r
+t= L{(@- *s) “dr. (102.8)
+c ro F9
+This integral converges for r— r,. °
+
+Having reached the gravitational radius (as measured by proper time), the body will con-
+tinue to contract, with all of its particles arriving at the center within a finite time; the
+moment of collapse of each portion of the matter into the center is a true singularity of the
+space-time metric. We do not, however, observe any of this process of collapse of the body
+within the Schwarzschild sphere. The moment when the surface of the body crosses this
+sphere corresponds to ¢ = 00; we may say that the whole process of collapse within the
+Schwarzschild sphere occurs ‘‘after an infinite time’’ for the distant observer—an extreme
+example of the relativity of time. There are, of course, no logical contradictions in this
+picture. In complete accord with it is the statement above about the property of the contract-
+ing coordinate system: in this system no signals emerge from the Schwarzschild sphere.
+Particles or light rays may intersect this sphere (in the comoving reference system) only in
+one direction—toward the inside, and once crossing there, can no longer emerge. Such a
+“‘one-way valve’’ is called the event horizon.
+
+With respect to an external observer the contraction to the gravitational radius is
+accompanied by a “‘closing up” of the body. The time for propagation of signals sent from
+the body tends to infinity: for a light signal c dt = dr/(1—r,/r), the time for propagation
+from r to some rg>r is given by the integral
+
+ro d
+
+cAt -| aK ro—r+r, in "oT "s. (102.9)
+1- ", r—r,
+
+r r
+which [like the integral (102.5)] diverges for r-r,. Intervals of proper time on the surface
+of the body are shortened, as compared to intervals of time ft for the distant observer, in
+the ratio
+
+\9Jo0 = VN 1-",/r:
+
+consequently, as rr, all processes on the body appear to be “‘frozen’’ with respect to the
+external observer.

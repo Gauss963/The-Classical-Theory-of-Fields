@@ -1,0 +1,55 @@
+§ 6 FOUR-VECTORS 17
+(the index i labels the rows, and k the columns, in the order 0, 1, 2, 3). It is clear that
+ik i
+9xA* = Aj, g"A, = A’. (6.6)
+The scalar product of two four-vectors can therefore be written in the form:
+A‘A; = gixA'A* = 9 "A,A,. (6.7)
+
+The tensors 5/, g,,, g“ are special in the sense that their components are the same in all
+coordinate systems. The completely antisymmetric unit tensor of fourth rank, e"", has the
+same property. This is the tensor whose components change sign under interchange of any
+pair of indices, and whose nonzero components are +1. From the antisymmetry it follows
+that all components in which two indices are the same are zero, so that the only non-
+vanishing components are those for which all four indices are different. We set
+
+e3 = +1 (6.8)
+
+(hence @9;23 = —1). Then all the other nonvanishing components e!*’" are equal to +1 or
+—1, according as the numbers i, k, /, m can be brought to the arrangement 0, 1, 2, 3 by an
+even or an odd number of transpositions. The number of such components is 4! = 24. Thus,
+em em = 24. (6.9)
+
+With respect to rotations of the coordinate system, the quantities e“’" behave like the
+components of a tensor; but if we change the sign of one or three of the coordinates the
+components e*, being defined as the same in all coordinate systems, do not change, whereas
+some of the components of a tensor should change sign. Thus e“’ is, strictly speaking,
+not a tensor, but rather a pseudotensor. Pseudotensors of any rank, in particular
+pseudoscalars, behave like tensors under all coordinate transformations except those that
+cannot be reduced to rotations, i.e. reflections, which are changes in sign of the coordinates
+that are not reducible to a rotation.
+
+The products e!"e?’*" form a four-tensor of rank 8, which is a true tensor; by contracting
+on one or more pairs of indices, one obtains tensors of rank 6, 4, and 2. All these tensors
+have the same form in all coordinate systems. Thus their components must be expressed as
+combinations of products of components of the unit tensor 6,—the only true tensor whose
+components are the same in all coordinate systems. These combinations can easily be found
+by starting from the symmetries that they must possess under permutation of indices.
+
+If A is an antisymmetric tensor, the tensor A‘* and the pseudotensor A** = Je" 4),
+are said to be dual to one another. Similarly, e'*’"A,, is an antisymmetric pseudotensor of
+rank 3, dual to the vector A’. The product AA of dual tensors is obviously a pseudoscalar.
+
++ For reference we give the following formulas:
+
+5)! St SEI,
+5 o* OX 3 5, 5 6 .
+ele st = i“ H ; if | etking m= — id ox ox
+5; 5, 6, & | ” 5 ceed!
+oF Or OP OF; pores
+Cerri = —2(5! dk — 515"), ee im = 65).
+The overall coefficient in these formulas can be checked using the result of a complete contraction, which
+should give (6.9).
+As a consequence of these formulas we have:
+Ary Aur Ais Amt = — A€uim.
+elkimePrst 4, Ans Ais Am = 24A,
+where 4 is the determinant formed from the quantities 4,,.

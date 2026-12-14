@@ -1,0 +1,57 @@
+§ Ill ISOTROPIC SPACE 361
+obtained by introducing in place of the coordinate r the “angle” y according to r = a sin x
+(x goes between the limits 0 to z).t Then
+
+dl? = a*[dy?+sin? x(sin? 6 dé? + d6*)]. (111.8)
+The coordinate y determines the distance from the origin, given by ay. The surface of a
+sphere in these coordinates equals 4na? sin? y. We see that as we move away from the
+origin, the surface of a sphere increases, reaching its maximum value 4na? at a distance
+of na/2. After that it begins to decrease, reducing to a point at the “opposite pole” of the
+space, at distance za, the largest distance which can in general exist in such a space [all this
+is also clear from (111.7) if we note that the coordinate r cannot take on values greater
+than aq].
+
+The volume of a space with positive curvature is equal to
+
+arnt
+v= { | a sin? x sin 0 dy do dg.
+000
+so that
+V = 2n7a°. (111.9)
+Thus a space of positive curvature turns out to be “‘closed on itself”. Its volume is finite
+though of course it has no boundaries.
+
+It is interesting to note that in a closed space the total electric charge must be zero.
+Namely, every closed surface in a finite space encloses on each side of itself a finite region
+of space. Therefore the flux of the electric field through this surface is equal, on the one hand,
+to the total charge located in the interior of the surface, and on the other hand to the total
+charge outside of it, with opposite sign. Consequently, the sum of the charges on the two
+sides of the surface is zero.
+
+Similarly, from the expression (96.16) for the four-momentum in the form of a surface
+integral there follows the vanishing of the total four-momentum P’ over all space. Thus the
+definition of the total four-momentum loses its meaning, since the corresponding con-
+servation law degenerates into the empty identity 0 = 0.
+
+We now go on to consider geometry of a space having a constant negative curvature.
+From (111.6) we see that the constant A is negative if a is imaginary. Therefore all the
+formulas for a space with negative curvature can be immediately obtained from the pre-
+ceding ones by replacing a by ia. In other words, the geometry of a space with negative
+curvature is obtained mathematically as the geometry on a four-dimensional pseudosphere
+with imaginary radius.
+
+Thus the constant 4 is now
+
+ae-i, (111.10)
+a
+and the element of length in a space of negative curvature has, in coordinates r, 0, ¢, the
+form
+2 dr? ein? 2 2
+dP? = ~z +1°%(sin* 0 dp” + d6"), (111.11)
+1+ )
+
+t The “cartesian” coordinates x;, X2, Xs, X4 are related to the four-dimensional spherical coordinates
+a, 0, ¢, x by the relations:
+
+xX, =asinzsin@cos¢?, xg=asinz sin @ sin ¢,
+X3 =asin x cos 8, X4 = aos x.

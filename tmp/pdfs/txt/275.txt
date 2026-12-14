@@ -1,0 +1,57 @@
+§ 92 PROPERTIES OF THE CURVATURE TENSOR 263
+
+One also verifies that the cyclic sum of components of Rixim, formed by permutation of
+any three indices, is equal to zero; e.g.,
+
+Rigtim+ Rimi + Ritm = 9. (92.4)
+[The other relations of this type are obtained from (92.4) automatically, because of the
+properties (92.2-3).]
+
+Finally, we also prove the Bianchi identity’:
+
+R" gm + RR" mk:t + Rime =0. (92.5)
+
+It is most conveniently verified by using a locally-geodesic coordinate system. Because of
+its tensor character, the relation (92.5) will then be valid in any other system. Differentiating
+(91.4) and then substituting in it I, = 0, we find for the point under consideration
+
+pe OR OH PS
+hm ox" Ox™éx* = Ax™dx"
+With the aid of this expression it is easy to verify that (92.5) actually holds.
+
+From the curvature tensor we can, by contraction, construct a tensor of the second rank.
+This contraction can be carried out in only one way: contraction of the tensor Rigim On the
+indices i and k or / and m gives zero because of the antisymmetry in these indices, while
+contraction on any other pair always gives the same result, except for sign. We define the
+tensor Rj, (the Ricci tensor) ast
+
+Ri = 9" "Rime = Rie: (92.6)
+According to (91.4), we have:
+ari, ori
+Ru =a - oak +i U in TIT im: (92.7)
+This tensor is clearly symmetric:
+Riu, = Ryi- (92.8)
+
+Finally, contracting R,,. we obtain the invariant
+
+R= 9" Rix = 9g''9""Rintms (92.9)
+which is called the scalar curvature of the space.
+
+The components of the tensor R,, satisfy a differential identity obtained by contracting
+the Bianchi identity (92.5) on the pairs of indices ik and In:
+
+1 ¢R
+Rint “5 ex (92.10)
+
+Because of the relations (92.2-4) not all the components of the curvature tensor are
+independent. Let us determine the number of independent components.
+
+The definition of the curvature tensor as given by the formulas written above applies to
+a space of an arbitrary number of dimensions. Let us first consider the case of two dimen-
+sions, i.e. an ordinary surface; in this case (to distinguish them from four-dimensional
+quantities) we denote the curvature tensor by P,,,4 and the metric tensor by y,,, where the
+indices a, b.... run through the values I, 2. Since in each of the pairs ab and cd the two
+indices must have different values, it is obvious that all the non-vanishing components of
+
++ In the literature one also finds another definition of the tensor R,,, using contraction of Rum on the first
+and last indices. This definition differs in sign from the one used here.

@@ -1,0 +1,50 @@
+300 THE FIELD OF GRAVITATING BODIES § 100
+7 v’ .
+Mhi=> Tio = 5» 12, = —sin 0 cos 0,
+r; = ; e*~”, T32 = —re“?, To = 5 vf,
+5 (100.3)
+T?,=T},=-, I}, =cot 0, Moo=c-
+r 2
+1 A 1 seq 2 -Aa
+Tio =5> T33 = —roin* 0e~*.
+All other components (except for those which differ from the ones we have written by a
+transposition of the indices k and /) are zero.
+
+To get the equations of gravitation we must calculate the components of the tensor R}
+
+according to formula (92.7). A simple calculation leads to the following equations:
+8xk ve 1
+we Tianet(Ta ih) a5, (100.4)
+8xk 8xk 1 vz yay’ 'j’ 1 A? by
+— T? =——_ 328 -2 ” _ UL” cot fe ee 100.5
+ce T2= a Ti=—3e (45+ r +) +38 (i+ 5 :) um)
+8xk _,fi 2# 1
+ae Te=-e (5-2) 45, (100.6)
+i _ gad (100.7)
+c r
+The other components of (95.6) vanish identically. Using (94.9), the components of the
+energy momentum tensor can be expressed in terms of the energy density ¢ of the matter,
+its pressure p, and the radial velocity v.
+
+The equations (100.4—-7) can be integrated exactly in the very important case of a centrally
+symmetric field in vacuum, that is, outside of the masses producing the field. Setting the
+energy-momentum tensor equal to zero, we get the following equations:
+
+ot(E 4 5)-3 30, (100.8)
+
+ror r
+
+7a | 1
+mA _ = 1 9
+6 ( a)+2 , (100.5)
+A=0 (100.10)
+[we do not write the fourth equation, that is, equation (100.5), since it follows from the
+other three equations).
+
+From (100.10) we see directly that 2 does not depend on the time. Further, adding
+equations (100.8) and (100.9), we find 4’+v’ = 0, that is,
+
+Atv =/f(t), (100.11)
+where f(t) is a function only of the time. But when we chose the interval ds? in the form
+(100.2), there still remained the possibility of an arbitrary transformation of the time of the
+form ¢ = f(t’). Such a transformation is equivalent to adding to v an arbitrary function of

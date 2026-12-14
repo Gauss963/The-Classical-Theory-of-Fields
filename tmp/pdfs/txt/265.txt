@@ -1,0 +1,57 @@
+§ 88 THE CONSTANT GRAVITATIONAL FIELD 253
+From (2) we therefore have (for convenience we lower the index «):
+mc? a - - (6 egu\ v*
+Sa = —=— 6 ~— —- In VA4VhA Go bik v ;
+v? ex? Ox? = ex}
+I-s
+c
+or, in the usual three-dimensional notation,t
+mc? - =v
+f= SS f_y In Vi VA ~ (curl ®)} (3)
+c
+/,_2@\
+c2
+
+We note that if the body is at rest, then the force acting on it [the first term in (3)] has a potential.
+For low velocities of motion the second term in (3) has the form mcV hy x (curl g) analogous to
+the Coriolis force which would appear (in the absence of the field) in a coordinate system rotating
+with angular velocity
+
+c fH
+Q= = Vhcurl g.
+2
+2. Derive Fermat's principle for the propagation of a ray in a constant gravitational field.
+Solution: Fermat's principle (§ 53) states:
+of k,dx* =0,
+where the integral is taken along the ray, and the integral must be expressed in terms of the frequency
+(9 (which is constant along the ray) and the coordinate differentials. Noting that Ag = —@w/@x° =
+(o/c), we write:
+(0)
+20 = ko = gosh! = Goo k?+Gouk* = Hk —gek")
+Substituting this in the relation k,k' = gi. &'k* = 0, written in the form
+h(k® ~gak*)? — jag k*k* = 0,
+{ In three-dimensional curvilinear coordinates, the unit antisymmetric tensor is defined as
+Napy = vy Casys 8) = a exsy,
+vy
+where e253 = e!*° = |, and the sign changes under transposition of indices [compare (83.13-14)]. Accord-
+ingly the vector c= axb, defined as the vector dual to the antisymmetric tensor cg, = agb,—a,b,, has
+components:
+- - , ] , 1 ,
+Ca = AV y up, 0% = V7 Cuppa’, ct = V5 ecg = Vy e**’ag by.
+Conversely,
+Cas = VY €agyC’, cs = 1 e747,
+vy
+In particular, curl a should be understood in this same sense as the vector dual to the tensor
+Q5; a—Qa; 5 = (€ag/0x*) —(a,/ex*), so that its contravariant components are
+1 0a Cag
+curl a)* = —~ e%#”( — — —"),
+( ) 2vy (3 |
+In this same connection we repeat that for the three-dimensional divergence of a vector [sec (86.9)]:
+. 1 @ -
+diva = —. — (Vy a’).
+iva Vz ox (V ya‘)
+
+To avoid misunderstandings when comparing with formulas frequently used for the three-dimensional
+vector operations in orthogonal curvilinear coordinates (see, for example, Electrodynamics of Continuous
+Media, appendix), we point out that in these formulas the components of the vectors are understood to be
+the quantities gi. A= V4, A), Vgo2 A?, V gos A®.

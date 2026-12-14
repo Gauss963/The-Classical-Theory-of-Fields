@@ -1,0 +1,56 @@
+388 RELATIVISTIC COSMOLOGY § 117
+92> 93), we can in general bring this matrix to diagonal form. We shall denote its principal
+values (roots of the characteristic equation) by p,, pz, p3, and assume that they are all real
+and distinct (concerning other cases, cf. below); the unit vectors along the corresponding
+principal axes are n“, n°) and n®. Then the solution of equations (117.6) can be written
+in the form
+
+Yap = 1? nD) + 12P2 nn) 4 12? Ont) (117.7)
+(where the coefficients of the powers of t have been made equal to unity by a suitable scale
+change of the coordinates). Finally, choosing the directions of the vectors n"”, n‘?), n as
+the directions of our axes (we call them x, y, z), we bring the metric to the final form
+(E. Kasner, 1922):
+
+ds? = dt? —t??! dx? — 17?2 dy? — 12”3 dz?, (117.8)
+Here p,, p, and p; are any three numbers satisfying the two relations
+
+PitPotps=1,  pitpit+p3=1 (117.9)
+
+[the first of these follows from —g = t?, and the second—from (117.5)}.
+
+The three numbers p,, p, and p; obviously cannot all have the same value. The case
+where two of them are equal occurs for the triples 0,0,1 and — 1/3, 2/3, 2/3. In all other cases
+the numbers p,, p2 and p, are all different, one of them being negative and the other two
+positive. If we arrange them in the order p, < p2 <p3, their values will lie in the intervals
+
+-t}<p, <0, O0< p, <3, <p; <i. (117.10)
+
+Thus the metric (117.8) corresponds to a flat homogeneous but anisotropic space whose
+total volume increases (with increasing f) proportionally to 1; the linear distances along two
+of the axes (y and z) increase, while they decrease along the third axis (x). The moment
+t = 0 is a Singular point of the solution; at this point the metric has a singularity which
+cannot be eliminated by any transformation of the reference system where the invariants
+of the four-dimensional curvature tensor vanish at infinity. f
+
+The metric (117.8) is an exact solution of the Einstein equations for empty space. But
+near the singular point, for small r, it remains an approximate solution (to terms of highest
+order in 1/t) even for the case of matter uniformly distributed in space. How and how fast
+the matter density changes is then determined simply by its equations of motion in the
+given gravitational field, while the influence of the matter back on the field is negligible.
+As t-+00, the matter density tends to infinity—in accordance with the physical character
+of the singularity (cf. problem 3).
+
+t The only exception is the case where py = pz = 0, p3 = 1. For these values we simply have a flat
+space-time; by the transformation f sinh z = (, t cosh z = T we can bring the metric (117.8) to galilean
+form. We also make reference to a paper that gives a variety of exact solutions of various types for the
+Einstein equations in vacuum, depending on a larger number of variables. B. K. Harrison, Phys. Rev. 116,
+1285 (1959).
+
+A solution of the type of (117.8) also exists in the case where the parameter is spacelike; we need only
+make the appropriate changes of sign, for example,
+
+ds? = x??* dt?—dx?—x?? 2 dy?—x??? dz?,
+However, in this case there also exist solutions of another type, which occur when the characteristic equation
+of the matrix \* in equations (117.6) has complex or coincident roots (cf. problems 1 and 2). For the case of
+a timelike parameter ¢, these solutions are not possible, since the determinant g in them would not satisfy
+the necessary condition g <0.

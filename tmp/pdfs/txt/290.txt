@@ -1,0 +1,51 @@
+278 THE GRAVITATIONAL FIELD EQUATIONS § 95
+
+We mention some peculiarities of the structure of the Einstein equations. They are a
+system of second-order partial differential equations. But the equations do not contain the
+time derivatives of all ten components g;,. In fact it is clear from (92.1) that second derivatives
+with respect to the time are contained only in the components Rogog Of the curvature tensor,
+where they enter in the form of the term —49,, (the dot denotes differentiation with
+respect to x°); the second derivatives of the components go, and goo do not appear at all.
+It is therefore clear that the tensor R;,, which is obtained by contraction of the curvature
+tensor, and with it the equations (95.5), also contain the second derivatives with respect to
+the time of only the six spatial components g, 5.
+
+It is also easy to see that these derivatives enter only in the 8-equation of (95.6), i.e. the
+
+equation
+RE—45R = ‘ni TP, (95.11)
+The § and ? equations, i.e. the equations
+Ro-4R = * T?, R= vat To, (95.12)
+contain only first-order time derivatives. One can verify this by checking that in forming the
+quantities R° and R$—4R = 4(R9—R?) from Rus, by contraction, the components of the
+form Roqog actually drop out. This can be seen even more simply from the identity (92.10),
+by writing it in the form
+(R? —467R), 9 = — (Ri-4OIR), « (95.13)
+(i = 0, 1, 2, 3). The highest time derivatives appearing on the right side of this equation are
+second derivatives (appearing in the quantities Rf, R). Since (95.13) is an identity, its left
+side must consequently contain no time derivatives of higher than second order. But one
+time differentiation already appears explicitly in it; therefore the expressions R°—46?R
+themselves cannot contain time derivatives of order higher than the first.
+
+Furthermore, the left sides of equations (95.12) also do not contain the first derivatives
+Goa aNd Goo (but only the derivatives g,,). In fact, of all the Tj, ,,, only P',90 and To, 09
+contain these quantities, but these latter in turn appear only in the components of the
+curvature tensor of the form Rogog Which, as we already know, drop out when we form the
+left sides of equations (95.12).
+
+If one is interested in the solution of the Einstein equations for given initial conditions
+(in the time), we must consider the question of the number of quantities for which the initial
+spatial distribution can be assigned arbitrarily.
+
+The initial conditions for a set of equations of second order must include both the
+quantities to be differentiated as well as their first time derivatives. But since in the present
+case the equations contain second derivatives of only the six g,,, not all the g, and g, can
+be arbitrarily assigned. Thus, we may assign (in addition to the velocity and density of the
+matter) the initial values of the functions g,, and g,,, after which the four equations (95.12)
+determine the admissible initial values of go, and goo; in (95.11) the initial values of go,
+still remain arbitrary.
+
+Among the initial conditions thus assigned there are some functions whose arbitrariness
+is related simply to the arbitrariness in choice of the four-dimensional coordinate system.
+But the only thing that has real physical meaning is the number of “physically different”
+arbitrary functions, which cannot be reduced by any choice of coordinate system. From

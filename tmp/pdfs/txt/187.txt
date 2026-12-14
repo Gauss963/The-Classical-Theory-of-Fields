@@ -1,0 +1,52 @@
+§ 67 DIPOLE RADIATION 175
+
+We note that this same condition (67.1) can also be obtained from (66.7). In the integrand,
+r goes through values in an interval of the order of the dimensions of the system, since outside
+the system j is zero. Therefore the exponent ik-r is small, and can be neglected for those
+waves in which ka < 1, which is equivalent to (67.1).
+
+This condition can be written in still another form by noting that T ~ a/v, so that A ~ ca/v,
+if v is of the order of magnitude of the velocities of the charges. From a < /, we then find
+
+v <e, (67.2)
+that is, the velocities of the charges must be small compared with the velocity of light.
+
+We shall assume that this condition is fulfilled, and take up the study of the radiation at
+distances from the radiating system large compared with the wavelength (and consequently,
+in any case, large compared with the dimensions of the system). As was pointed out in § 66,
+at such distances the field can be considered as a plane wave, and therefore in determining
+the field it is sufficient to calculate only the vector potential.
+
+The vector potential (66.2) of the field now has the form
+
+1
+A= — [ivay, (67.3)
+cRo
+where the time t' = t—(R,/c) now no longer depends on the variable of integration. Sub-
+stituting j = gv, we rewrite (67.3) in the form
+1
+A= —
+cRo ( ev)
+(the summation goes over all the charges of the system; for brevity, we omit the index r’—
+all quantities on the right side of the equation refer to time ¢’). But
+Yev= d Yer=d
+ve dt 7
+where d is the dipole moment of the system. Thus,
+1
+A=—d. 67.4
+cRo ( )
+With the aid of formula (66.3) we find that the magnetic field is equal to
+1 ,
+H= eR, d Xn, (67.5)
+and the electric field to
+1.
+E= FR, (dxn) xn. (67.6)
+
+We note that in the approximation considered here, the radiation is determined by the
+second derivative of the dipole moment of the system. Radiation of this kind is called dipole
+radiation.
+
+Since d = £ er,d = £ ev. Thus the charges can radiate only if they move with acceleration.
+Charges in uniform motion do not radiate. This also follows directly from the principle of
+relativity, since a charge in uniform motion can be considered in the inertial system in which
+it is at rest, and a charge at rest does not radiate.

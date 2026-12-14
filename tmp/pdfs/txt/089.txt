@@ -1,0 +1,54 @@
+§ 32 THE ENERGY-MOMENTUM TENSOR 77
+§ 32. The energy-momentum tensor
+
+In the preceding section we derived an expression for the energy of the electromagnetic
+field. Now we derive this expression, together with one for the field momentum, in four-
+dimensional form. In doing this we shall for simplicity consider for the present an electro-
+magnetic field without charges. Having in mind later applications (to the gravitational field),
+and also to simplify the calculation, we present the derivation in a general form, not
+specializing the nature of the system. So we consider any system whose action integral has
+the form
+
+s= [a oq avat =~ { Aan (32.1)
+
+~ 4 5 ¢ ° .
+
+where A is some function of the quantities g, describing the state of the system, and of their
+first derivatives with respect to coordinates and time (for the electromagnetic field the
+components of the four-potential are the quantities q); for brevity we write here only one
+of the q’s. We note that the space integral { A dV is the Lagrangian of the system, so that A
+can be considered as the Lagrangian “density”. The mathematical expression of the fact that
+the system is closed is the absence of any explicit dependence of A on the x’, similarly to the
+situation for a closed system in mechanics, where the Lagrangian does not depend explicitly
+on the time.
+
+The “‘equations of motion” (i.e. the field equations, if we are dealing with some field) are
+obtained in accordance with the principle of least action by varying S. We have (for brevity
+we write g_; = Qg/dx'),
+
+1 oA 0A
+6S = - = 6q+ — 5q,;)dQ
+c } (5; 1 oq, a)
+1 OA 0 (0A 0 OA
+=- — 6q+ —| — 6q })-—6q —— | do=0.
+c } B 4 ay (sr a) 4 ax! ja
+The second term in the integrand, after transformation by Gauss’ theorem, vanishes upon
+integration over all space, and we then find the following “equations of motion”:
+0 dA OA
+——— -—=0 32.2
+Ox'0q,; 9q (32.2)
+(it is, of course, understood that we sum over any repeated index).
+The remainder of the derivation is similar to the procedure in mechanics for deriving the
+conservation of energy. Namely, we write:
+GA _ OA aq OA 0q.,
+ax' aq ax'  0q., x!”
+Substituting (32.2) and noting that ¢,,;=4,i,,, we find
+ered tes + =o oA
+Oxi Ox \Oq 4) U'" Gqy Ox ax*¥\%' dG)
+On the other hand, we can write
+oA =o OA
+éx' * ax”
+so that, introducing the notation
+0A
+TK =q;—-—o*A, (32.3)
+04,

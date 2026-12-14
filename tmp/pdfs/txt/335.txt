@@ -1,0 +1,59 @@
+§ 114. GRAVITATIONAL COLLAPSE OF NONSPHERICAL AND ROTATING BODIES 323
+
+The question of the ultimate fate of the body in its collapse beyond the event horizon
+(which is not observable from the external reference frame) is not completely clear. Appa-
+rently one can assert that here, too, the collapse terminates in a true singularity of the
+space-time metric, but a singularity of a completely different type than in the centrally
+symmetric case. This question is, however, not settled completely at present.
+
+Let us turn to the case where the weak disturbance of the spherical symmetry is associated
+not with the density distribution but with rotation of the body as a whole; the assumption
+that the perturbation is weak means that we must have a sufficiently slow rotation. All
+the previous remarks remain valid with one exception. It is clear from the start that, because
+of the conservation of the total angular momentum M of the body, the field of the black
+hole cannot depend on just the mass of the body. To this there corresponds the fact that
+among the stationary (but not static) time-independent perturbations of a centrally symmet-
+ric gravitational field there is one which does not increase without limit as ror,. This
+perturbation is just the one that is associated with rotation of the body, and is described
+by adding to the Schwarzschild metric tensor g;, (in the coordinates x° = t,x! =r, x? = 8,
+x? = ¢) the small off-diagonal component :t
+
+2kM .
+Jo3 = —— sin? 0 (104.1)
+r
+
+(cf. the problem in § 105). This expression remains valid (in the external space) as the body
+approaches the gravitational radius, and thus the gravitational field of a slowly rotating
+black hole will (to first approximation in the small angular momentum M) be a centrally
+symmetric Schwarzschild field with the small correction (104.1). This field is no longer
+static but only stationary.
+
+If gravitational collapse is possible for small disturbances of spherical symmetry, then
+collapse of the same character (with movement of the body beyond the event horizon)
+must also be possible in some finite range of sizeable deviations from sphericity; the condi-
+tions determining this region are not as yet established. Independent of these conditions,
+it appears that one can assert that, from the point of view of an external observer, the pro-
+perties of the structure resulting from the collapse (a rotating collapsar) are independent of
+all characteristics of the initial body except for its total mass m and angular momentum M.3
+If the body does not rotate as a whole (M = 0), then the external gravitational field of the
+collapsar is the centrally symmetric Schwarzschild field.§
+
+The gravitational field of the rotating black hole is given by the following axially sym-
+metric stationary Kerr metric:
+
++ In this section, we set c = 1.
+
+t To avoid misunderstandings we remind the reader that we are not considering bodies that carry an
+uncompensated electric charge. . .
+
+§ This assertion is strongly supported by the following theorem due to Israel: among all static solutions
+of the Einstein equations that are galilean at infinity and have closed single-sheeted spatial surfaces Joo =
+const, ¢ = const, the Schwarzschild solution is the only one that has a horizon (goo = 0) without a
+singularity of the space-time metric on it (for the proof cf. W. Israel, Phys. Rev. 164, 1776, 1967).
+
+{ This solution of the Einstein equations was discovered by R. Kerr, 1963, in a different form, and reduced
+to (104.2) by R. H. Boyer and R. W. Lindquist, 1967. There is no constructive analytic derivation of the
+metric (104.2) in the literature that is adequate in its physical ideas, and even a direct check of this solution
+of the Einstein equations involves cumbersome calculations. The claim that the Kerr metric is the unique
+field for a rotating collapsar is supported by a theorem analogous to the theorem of Israel (cf. B. Carter,
+Phys. Rev. Lett. 26, 331, 1971).

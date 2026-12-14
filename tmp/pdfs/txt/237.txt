@@ -1,0 +1,23 @@
+§ 80 SCATTERING OF HIGH-FREQUENCY WAVES 225
+are contained, along with the frequency w, other (though close to w) frequencies. That part
+of the field which has the frequency w (i.e. depends on the time only through the factor
+e~'*"), is obtained if we average the sum L e~'4%'' over time. In accordance with this, the
+expression for the effective coherent scattering cross-section do,,,, differs from the total
+cross-section do in that it contains, in place of the average value of the square modulus of
+the sum, the square modulus of the average value of the sum,
+e\2 2
+dO eon = (=) D e «4 sin’ 6 do. (80.9)
+me
+It is useful to note that this average value of the sum is (except for a factor) just the space
+Fourier component of the average distribution g(r) of the electric charge density in the
+atom:
+e Yew = [oie trav = oy (80.10)
+In case 1 > a, we can again replace e" by unity, so that
+e2 \2
+= in2
+6 on = (2) sin’ 6 do. (80.11)
+Comparing this with the total effective cross-section (80.7), we sce that do,,, = do, that is,
+all the scattering is coherent.
+If 2 <a, then when we average in (80.9) all the terms of the sum (being rapidly oscillating
+functions of the time) vanish, so that do,,, = 0. Thus in this case the scattering is completely
+incoherent.

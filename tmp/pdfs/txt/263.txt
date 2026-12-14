@@ -1,0 +1,55 @@
+§ 88 THE CONSTANT GRAVITATIONAL FIELD 251
+given point. Then we obtain for the energy
+2.7
+mc~
+Ey = S08. (88.9)
+[;-"
+2
+
+This is the quantity which is conserved during the motion of the particle.
+
+It is easy to show that the expression (88.9) remains valid also for a stationary field. if
+only the velocity v is measured in terms of the proper time, as determined by clocks syn-
+chronized along the trajectory of the particle. If the particle departs from point A at the
+moment of world time x° and arrives at the infinitesimally distant point B at the moment
+x°+dx°, then to determine the velocity we must now take, not the time interval
+(x°+dx°)—x° =dx°, but rather the difference between x°+dx° and the moment
+x° ~(Goq/Goo)@x* which is simultaneous at the point B with the moment x° at the point 4:
+
+(x°+dx°) + (- Jos ax’) = dx 4 22 xt,
+Joo Joo
+Multiplying by \/goo/c, we obtain the corresponding interval of proper time, so that the
+velocity is
+c dx*
+v= Sh (88.10)
+Vv h(dx° —g, dx")
+
+where we have introduced the notation
+
+h=9o, g2=- 92 (88.11)
+
+Joo
+
+for the three-dimensional vector g (which was already mentioned in § 84) and for the three-
+dimensional scalar go9. The covariant components of the velocity v form a three-dimen-
+sional vector in the space with metric y,,, and correspondingly the square of this vector is
+to be taken ast
+
+Uy = yap’, vv? = u,v" (88.12)
+We note that with such a definition, the interval ds is expressed in terms of the velocity in
+the usual fashion:
+
+ds? = Joo (Ax°)? + 2goq dx° dx* + Gag ax* dx?
+= h(dx°—g, dx*)? —dl’
+ry 2 v?
+= h(dx*—g, dx*) (1- =) (88.13)
+The components of the four-velocity
+wiz dx!
+ds
+
++ In our further work we shall repeatedly introduce, in addition to four-vectors and four-tensors, three-
+dimensional vectors and tensors defined in the space with metric yas; in particular the vectors g and v, which
+we have already used, are of this type. Just as in four dimensions the tensor operations (in particular, raising
+and lowering of indices) are done using the metric tensor g,,, So, in three dimensions these are done using the
+tensor yas. TO avoid misunderstandings that may arise, we shall denote three-dimensional quantities by
+symbols other than those used for four-dimensional quantities.

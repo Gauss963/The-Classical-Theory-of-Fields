@@ -1,0 +1,38 @@
+262 THE GRAVITATIONAL FIELD EQUATIONS § 92
+joining points on infinitely close geodesics (corresponding to parameter values v and v+dv) that
+have the same value of s.
+From the definition of a covariant derivative and the equality du'/dv = Ov‘/ds (where u' =
+= Ox'/ds), it follows that
+wv =v nu, 10)
+Now consider the second derivative:
+2,,¢
+Dy S (v' nl) = (ui 0") = ul oul bul vi.
+We use (1) again in the second term, and change the order of covariant differentiation in the first
+term using (91.7), and find:
+Div (tl .1tt') et tu Rint",
+ds? —"
+The first term is zero, since u',.u' = 0 along geodesics. Introducing the constant factor 6v, we get
+the final equation:
+Dy ik
+a = Riu‘u'n”™, (2)
+which is called the geodesic deviation.
+2. Write the Maxwell equations in the absence of charges for the 4-potential in the Lorentz gauge.
+Solution: The covariant generalization of the condition (46.9) has the form:
+Ai,=0. ()
+Using formula (91.7) the Maxwell equations can be written as
+Fyi* = Ag, i* — Agi® = Ag’ + A" Rim — Ane’® = 0
+with Ry from (92.6). Then from Eq. (1):
+Aj," — Ry A* =0. (2)
+§ 92. Properties of the curvature tensor
+The curvature tensor has symmetry properties which can be made completely apparent
+by changing from mixed components R‘,,,, to covariant ones:
+Rikim = GinRiim-
+By means of simple transformations it is easy to obtain the following expression:
+1 279m 27941 agi 0°91,
+Ruim = 5 (Fes + Belax" ~ Sxkax™ — een) FOC in Tinh). 92.1)
+From this expression one sees immediately the following symmetry properties:
+Ryaim = — Reiim = — Rie (92.2)
+Reim = Rims (92.3)
+i.e. the tensor is antisymmetric in each of the index pairs i, k and /, m, and is symmetric
+under the interchange of the two pairs with one another. In particular, all components
+Rim, in which i = k or / = m, are zero.

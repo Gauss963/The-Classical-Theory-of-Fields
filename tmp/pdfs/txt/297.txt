@@ -1,0 +1,45 @@
+§ 96 THE ENERGY-MOMENTUM PSEUDOTENSOR 285
+To derive the analogous formula for the angular momentum, we substitute (96.5) in
+(96.13) and write A’ in the form (96.2). Integrating by parts, we obtain:
+1 . 02 Akimn 02 Ailmn
+Mik =- i (eS —t dS,
+c Ox™ Ox" ox™ Ox"
+1 OA kimn Oilman 1 OAKimnn Ojitmn
+=f —x* ——) df — =f (aS — ok —— }dS,
+2c Ox ox" c Ox" Ox’
+= i [cotta dfx _ 1 oO (Akin — pilkny dS,.
+2c mc J Ox" '
+From the definition of the quantities 2" it is easy to see that
+pitkn _ gklin _ gilnk jintk — __ glink
+Thus the remaining integral over dS, is equal to
+1 OAitnk 1
+- —_—__ dS = — Ailnk d *
+c J ax" "'  2¢ i} Yin
+Finally, again choosing a purely spatial surface for the integration, we obtain:
+M* = - | (xipkor — xk pion g jioaky ge (96.17)
+c
+PROBLEM
+Find the expression for the total four-momentum of matter plus gravitational field, using
+formula (32.5).
+Solution: In curvilinear coordinates one has, in place of (32.1),
+S=fAV—g dV dt,
+and therefore to obtain a quantity which is conserved we must in (32.5) write AV —g in place
+of A, so that the four-momentum has the form
+1 — aq a(V —g A)
+Pat | —A i ae dS,
+“Ox*
+In applying this formula to matter, for which the quantities g are different from the g,, we can
+take V —-g out from under the sign of differentiation, and the integrand turns out to be equal to
+V—gT*, where T* is the energy-momentum tensor of the matter. When applying this same
+formula to the gravitational field, we must set A = —(c*/16zk)G, while the quantities g are the
+components g,, of the metric tensor. The total four-momentum of field plus matter is thus equal to
+lf... 3 — ,, ag aAGV—g)
+P=, | Tr V0 ait 5 | CV m9 8 oi agin | Se
+ax*
+Using the expression (93.3) for G, we can rewrite this expression in the form:
+1 emt ne AV 9), AG™V—9)
+= _ — _ —___e_—- —_—__—- dS; .
+P, 1 f fn Vv g+ iéak lev g K+Th, Dat Th Bat ke
+The second term in the curly brackets gives the four-momentum of the gravitational field in the
+absence of matter. The integrand is not symmetric in the indices i, k, so that one cannot formulate
+a law of conservation of angular momentum.

@@ -1,0 +1,59 @@
+§ 85 COVARIANT DIFFERENTIATION 239
+The change 54’ in the components of a vector under an infinitesimal parallel displacement
+depends on the values of the components themselves, where the dependence must clearly be
+linear. This follows directly from the fact that the sum of two vectors must transform accord-
+ing to the same law as each of the constituents. Thus JA! has the form
+b6Ai = —TiA*dx!, (85.2)
+where the Ii, are certain functions of the coordinates. Their form depends, of course, on the
+coordinate system; for a galilean coordinate system Ti, = 0.
+
+From this it is already clear that the quantities Fi, do not form a tensor, since a tensor
+which is equal to zero in one coordinate system is equal to zero in every other one. In a
+curvilinear space it is, of course, impossible to make all the I’, vanish over all of space.
+
+But the principle of equivalence requires that by a suitable choice of coordinate system
+we can eliminate the gravitational field over a given infinitesimal region of space, i.e., we
+can make the quantities Ij, vanish in it. We shall see later in §87 that the Ij, play the role
+of field strengths.
+
+The quantities Tj, are called “connection coefficients” or “Christoffel symbols”.
+
+In addition to the quantities I’; we shall later also use quantities I’, ,,t defined as follows:
+
+Vit = Gin Ui (85.3)
+Conversely,
+Ti = 9'"C nae (85.4)
+
+It is also easy to relate the change in the components of a covariant vector under a parallel
+displacement to the Christoffel symbols. To do this we note that under a parallel displace-
+ment, a scalar is unchanged. In particular, the scalar product of two vectors does not change
+under a parallel displacement.
+
+Let A; and B' be any covariant and contravariant vectors. Then from 6(A; B') = 0, we
+have
+
+— Bi $A, = — A; 6B = Ti, BEA; dx!
+or, changing the indices, .
+Bi 5A, = TA, Bidx!.
+From this, in view of the arbitrariness of the B’,
+5A; = TA, dx! (85.5)
+which determines the change in a covariant vector under a parallel displacement.
+Substituting (85.2) and dA’ = (0A‘/dx') dx! in (85.1), we have
+t
+DAi= (4 + riA*) ds, (85.6)
+Similarly, we find for a covariant vector,
++
+DA, = (3 - riAs) dst. (85.7)
+
+The expressions in parentheses in (85.6) and (85.7) are tensors, since when multiplied by
+the vector dx! they give a vector. Clearly, these are the tensors which give the desired
+generalization of the concept of a derivative to curvilinear coordinates. These tensors are
+called the covariant derivatives of the vectors A‘ and A; respectively. We shall denote them
+by A‘, and A,,,. Thus,
+
+DA'=Al.,dx'; | DA; = A;,, dx', (85.8)
+
+t This is precisely the coordinate system which we have in mind in arguments where we, for brevity’s sake, speak
+of a “galilean” system; still all the proofs remain applicable not only to flat, but also to curved 4-space.
+
+¢ In place of Pf, and T,,,,, the symbols {\} and (*'] are sometimes used.

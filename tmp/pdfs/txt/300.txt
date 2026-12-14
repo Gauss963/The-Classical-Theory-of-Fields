@@ -1,0 +1,53 @@
+288 THE GRAVITATIONAL FIELD EQUATIONS § 97
+tensor Rj,
+10 1
+Roo = — =~ M- ~ xb xs,
+00 2 Ot a 4 ap
+R,. = 1 B B
+Oa = 5 (Ha: 9 *p: 2)» (97.10)
+10 1 . >
+Ry = | (Xap X} — 2x2 %p,) + Pag.
+Here P,, is the three-dimensional Ricci tensor which is expressed in terms of Yag in the same
+way as R;, is expressed in terms of g;,. All operations of raising indices and of covariant
+differentiation are carried out with the three-dimensional metric 7,».
+We write the Einstein equations in mixed components:
+0 1 é a 1 Bat 10)
+Ro = — 5 5 Mam 9 Harp = 8rk (TO—37), (97.11)
+(0) ! B B 0
+R; = 5 a: 0 — %p;0) = Sako, (97.12)
+B B 1 0 [y 8 B B
+Rf = — Ph-— —=— (Vy x4) = 8tk( TE —-4068T). (97.13)
+2Vy at
+
+A characteristic feature of synchronous reference systems is that they are not stationary:
+the gravitational field cannot be constant in such a system. In fact, in a constant field we
+would have x,, = 0. But in the presence of matter the vanishing of all the x,, would con-
+tradict (97.11) (which has a right side different from zero). In empty space we would find
+from (97.13) that all the P,,, and with them all the components of the three-dimensional
+curvature tensor P,,,5, vanish, i.e. the field vanishes entirely (in a synchronous system with
+a euclidean spatial metric the space-time is flat).
+
+At the same time the matter filling the space cannot in general be at rest relative to the
+synchronous reference frame. This is obvious from the fact that particles of matter within
+which there are pressures generally move along lines that are not geodesics; the world line
+of a particle at rest is a time line, and thus is a geodesic in the synchronous reference system.
+An exception is the case of “dust” (p = 0). Here the particles interacting with one another
+will move along geodesic lines; consequently, in this case the condition for a synchronous
+reference system does not contradict the condition that it be comoving with the matter.t
+For other equations of state a similar situation can occur only in special cases when the
+pressure gradient vanishes in all or in certain directions.
+
+From (97.11) one can show that the determinant —g = y of the metric tensor in a syn-
+chronous system must necessarily go to zero in a finite length of time.
+
+To prove this we note that the expression on the right side of this equation is positive
+
++ Even in this case, in order to be able to choose a ‘‘synchronously comoving” system of reference, it is
+still necessary that the matter move “without rotation”. In the comoving system the contravariant components
+of the velocity are u° = 1, v7 =O. If the reference system is also synchronous, the covariant components
+must satisfy up = 1, uq = 0, so that its four-dimensional cur! must vanish:
+
+— Cu, Cu,
+Wine: , = Oxt _- a! =0.
+But this tensor equation must then also be valid in any other reference frame. Thus, in a synchronous, but
+not comoving, system, we then get the condition curl v = 0 for the three-dimensional velocity v.

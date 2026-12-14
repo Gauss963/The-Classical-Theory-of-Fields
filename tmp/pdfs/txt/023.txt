@@ -1,0 +1,56 @@
+§ 4 THE LORENTZ TRANSFORMATION 11
+The inverse formulas, expressing x’, y’, z’, t' in terms of x, y, z, t, are most easily obtained
+by changing V to —V (since the K system moves with velocity —V relative to the K’
+system). The same formulas can be obtained directly by solving equations (4.3) for x’, y’, 2’, t’.
+It is easy to see from (4.3) that on making the transition to the limit c > 00 and classical
+mechanics, the formula for the Lorentz transformation actually goes over into the Galileo
+transformation.
+
+For V > c in formula (4.3) the coordinates x, t are imaginary; this corresponds to the fact
+that motion with a velocity greater than the velocity of light is impossible. Moreover, one
+cannot use a reference system moving with the velocity of light—in that case the
+denominators in (4.3) would go to zero.
+
+For velocities V small compared with the velocity of light, we can use in place of (4.3)
+the approximate formulas:
+
+4
+x=x'4+Vr, yy, z=2', t=t'+ a x’. (4.4)
+
+Suppose there is a rod at rest in the K system, parallel to the X axis. Let its length,
+measured in this system, be Ax = x,— x, (x, and x, are the coordinates of the two ends of
+the rod in the K system). We now determine the length of this rod as measured in the K’
+system. To Udo this we must find the coordinates of the two ends of the rod (x3 and x}) in
+this system at one and the same time ¢’. From (4.3) we find:
+
+x,tvr’ xytVe'
+x, = Es, x» =.
+Vv? Vr
+— i- =
+c c
+The length of the rod in the K’ system is Ax’ = x,—x{; subtracting x, from x, we find
+Ax’
+Ax = nz
+J i" ge
+c
+The proper length of a rod is its length in a reference system in which it is at rest. Let us
+denote it by /) = Ax, and the length of the rod in any other reference frame K’ by /. Then
+—a
+l=l, Ji-%. (4.5)
+c
+
+Thus a rod has its greatest length in the reference system in which it is at rest. Its length
+in a system in which it moves with velocity V is decreased by the factor V1—V?2/c?. This
+result of the theory of relativity is called the Lorentz contraction.
+
+Since the transverse dimensions do not change because of its motion, the volume Y of a
+body decreases according to the similar formula
+
+—>
+r=¥o)1-%, (4.6)
+where %, is the proper volume of the body.
+
+From the Lorentz transformation we can obtain anew the results already known to us
+concerning the proper time (§ 3). Suppose a clock to be at rest in the K’ system. We take
+two events occurring at one and the same point x’, y’, z’ in space in the K’ system. The time
+between these events in the K’ system is At’ = t;—1,. Now we find the time At which

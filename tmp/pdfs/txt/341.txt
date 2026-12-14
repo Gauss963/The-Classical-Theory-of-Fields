@@ -1,0 +1,62 @@
+§ 104 GRAVITATIONAL COLLAPSE OF NONSPHERICAL AND ROTATING BODIES 329
+dt r,ra or rra
+mo = SR b+ (1 +a +“ sin 0). (3)
+db L rey rra
+ve _ 2 3" &
+m ds sanra(! Q? +88 ” (4)
+dr\? I A
+m? (3) = oe [(r? +a?)&o —aL)? 9 (K+m?r?), (5)
+d0\? I I LS
+2 _— = —g2 2 2 —_— 1 _
+m (3) a (K a*m? cos? 6) ga( a8 sind wany (6)
+These integrals are the first integrals of the equations of motion (the equations of the geodesics).
+The equation of the trajectory and the time dependence of the coordinates along the trajectory
+can be found either from (3) to (6) or directly from the equations
+0S'0& = const, GS/6L -= const, O@S/OK = const.
+
+For the case of light rays, we must set m = 0 on the right sides of equations (3)-(6) and write
+@o in place of &o (cf. § 101), while we must replace the derivatives md/ds on the left sides by the
+derivatives d.d/ with respect to the parameter 2, which varies along the ray (cf. the end of § 87).
+
+Equations (4)-(6) permit purely radial motion only along the axis of rotation of the body, as
+is already clear from symmetry arguments. From these same considerations it is clear that motion
+in a “plane” is possible only if the plane is equatorial. In that case, setting 9 = 2/2 and expressing
+K in terms of & and L from the condition d@;ds = 0, we obtain the equations of motion in the
+form
+
+dt ra &o 22 he?
+— = —~2 p+ _° onal 7
+ma LR (Ate +B), (7)
+db M re\ , re
+Te (po s)e (
+" ds a (i 2) +t Eo, 8)
+dr\? ] A
+m (Z) = 7 [? +.47)60—aL} — | [abo —L)? +m’r?], (9)
+
+2. Determine the radius of the circle, closest to the center, that is a stable orbit for a particle
+moving in the equatorial plane of the limiting (a—r,/2) Kerr field (R. Ruffini and J. A. Wheeler,
+1969).
+
+Solution: Proceeding as in problem | of § 102, we introduce the ‘effective potential energy”
+U(r), defined from
+
+((? +a?) U(r) —aL}? — A[(aU(r) —L)? +r?2m?] = 0
+[for &) = U the right side of eq. (9) vanishes]. The radii of stable orbits are determined by the
+minima of the function U(r), i.e. by simultaneous solution of the equations U(r) = #0, U(r) = 0
+for U’(r)>0. The orbit closest to the center corresponds to U"’(rain) = 0; for r< rig» the function
+U(r) has no minima. As a result we obtain the following values for the parameters of the motion:
+(a) When L<0 (motion opposite to the direction of rotation of the collapsar)
+
+rmn 9 9 5 bk _ i
+
+r 2? m 3V3 mr, 3V3
+
+(b) For L> 0 (motion in the direction of rotation of the collapsar) as a—r,/2 the radius r,,,, tends
+toward the radius of the horizon. Setting a = (r,.2) (1 +0), we find, for 60:
+
+nor Vv art Trin
+= (1+ V 20), _ d{1 +(46)4}.
+Then ° ,
+Eo L 1
+—=— = — +
+m 7 mr, 7 yl +O)

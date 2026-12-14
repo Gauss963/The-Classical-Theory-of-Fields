@@ -1,0 +1,54 @@
+196 RADIATION OF ELECTROMAGNETIC WAVES § 73
+four-velocity u' are equal to zero, and
+
+du’ du, w?
+
+ds ds c*’
+therefore the space components of dP! become zero and the time component gives equation
+(73.1).
+
+The total four-momentum radiated during the time of passage of the particle through a
+
+given electromagnetic field is equal to the integral of (73.3), that is,
+; 2e? ¢ du du,
+APi = — — | —- — dx’. 73.4
+3c | ds ds “~ (73.4)
+We rewrite this formula in another form, expressing the four-acceleration du'/ds in terms of
+the electromagnetic field tensor, using the equation of motion (23.4):
+du, e
+me 7 =o Fyu'.
+We then obtain
+i 2e* ly pkm i
+AP! = — Imes (Fyu (Feu, )dx'. (73.5)
+
+The time component of (73.4) or (73.5) gives the total radiated energy A&. Substituting
+for all the four-dimensional quantities their expressions in terms of three-dimensional
+quantities, we find
+
+> (vxw)?
+der pe
+Aé = 303 | 7 pA dt (73.6)
+2
+(w = ¥ is the acceleration of the particle), or, in terms of the external electric and magnetic
+fields:
+1 > 4 2
+a “4E+-vxH? —-;(E-vy)
+c=. | £ . dt (73.7)
+Aé = rr dt. .
+3m?c3 v?
+wn 1--5
+The expressions for the total radiated momentum differ by having an extra factor v in the
+integrand.
+
+It is clear from formula (73.7) that for velocities close to the velocity of light, the total
+energy radiated per unit time varies with the velocity essentially like [1 —(v?/c?)]~', that is,
+proportionally to the square of the energy of the moving particle. The only exception is
+motion in an electric field, along the direction of the field. In this case the factor [1 —(v?/c?)]
+standing in the denominator is cancelled by an identical factor in the numerator, and the
+radiation does not depend on the energy of the particle.
+
+Finally there is the question of the angular distribution of the radiation from a rapidly
+moving charge. To solve this problem, it is convenient to use the Lienard-Wiechert expres-
+sions for the fields, (63.8) and (63.9). At large distances we must retain only the term of
+lowest order in 1/R [the second term in (63.8)]. Introducing the unit vector nin the direction
+of the radiation (R = nR), we get the formulas

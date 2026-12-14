@@ -1,0 +1,57 @@
+§ 69 RADIATION OF LOW FREQUENCY IN COLLISIONS 181
+taken over the two colliding particles. We note that the coefficient of dt» is independent of
+frequency. In other words, at low frequencies [condition (69.1)], the spectral distribution is
+independent of frequency, i.e. d&,,,/dw tends toward a constant limit as w > 0.+
+
+If the velocities of the colliding particles are small compared with the velocity of light, then
+(69.4) becomes
+
+1
+denn = Fah cy e(v, —v,) xn]? dodw. (69.5)
+This expression corresponds to the case of dipole radiation. with the vector potential given
+by formula (67.4).
+
+An interesting application of these formulas is to the radiation produced in the emission
+of a new charged particle (e.g. the emergence of a f-particle from a nucleus). This process is
+to be treated as an instantaneous change in the velocity of the particle from zero to its
+actual value. [Because of the symmetry of formula (69.5) with respect to interchange of v,
+and v2, the radiation originating in this process is identical with the radiation which would
+be produced in the inverse process—the instantaneous stopping of the particle.] The
+essential point is that, since the “‘time’* for the process is t > 0, condition (69.1) is actually
+satisfied for all frequencies.t
+
+PROBLEM
+
+Find the spectral distribution of the total radiation produced when a charged particle is emitted
+which moves with velocity v.
+
+Solution: According to formula (69.4) (in which we set v2 = v, v; = 0), we have:
+
+* in2
+e2y? sin? 6 .
+dé, = do rer | 7B 2x sin 0d0.
+» | 1— - cos 6
+c
+Evaluation of the integral gives :§
+e? (ce, e+v
+dé, = — ( - In —— —2} do. 1
+xe € c—v ) ° i)
+For v<c, this formula goes over into
+2e?y?
+dé, = ne do,
+which can also be obtained directly from (69.5).
+
++ By integrating over the impact parameters, we can obtain an analogous result for the effective radiation
+in the scattering of a beam of particles. However it must be remembered that this result is not valid for the
+effective radiation when there is a Coulomb interaction of the colliding particles. because then the integral
+over @ is divergent (logarithmically) for large 0. We shall see in the next section that in this case the effective
+radiation at low frequencies depends logarithmically on frequency and does not remain constant.
+
+t However, the applicability of these formulas is limited by the quantum condition that fw be small
+compared with the total kinetic energy of the particle.
+
+§ Even though, as we have already pointed out, condition (69.1) is satisfied for all frequencies, because the
+process is “‘instantaneous” we cannot find the total radiated energy by integrating (1) over co—the integral
+diverges at high frequencies. We mention that. aside from the violation of the conditions for classical
+behavior at high frequencies, in the present case the cause of the divergence lies in the incorrect formulation
+of the classical problem, in which the particle has an infinite acceleration at the initial time.

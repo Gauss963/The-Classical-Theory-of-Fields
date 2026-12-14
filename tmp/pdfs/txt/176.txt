@@ -1,0 +1,44 @@
+164 THE FIELD OF MOVING CHARGES § 64
+where 0, is the angle between R, and v. Consequently the first term in (63.8) is identical
+with the expression (38.8).
+PROBLEM
+Derive the Lienard—Wiechert potentials by integrating (62.9-10).
+Solution: We write formula (62.8) in the form:
+o(r’,t) 1 , ,
+=|joe —t+-|r- dtdV
+o(r, ¢) [[So(- +r r| jdt
+(and similarly for A(r, 7)), introducing the additional delta function and thus eliminating the
+implicit arguments in the function @. For a point charge, moving in a trajectory r =ro(t), we have:
+o(r’, t) = ed[r’ —ro(7)].
+Substituting this expression and integrating over dV’, we get:
+dt 1
+r,t)=e | —— 6 ]1r-1+-- |r—r,(t)] |.
+aenme | Ty 8 [ret nc]
+The 7 integration is done using the formula
+_ (t—t’)
+O[F(2)] = Fr)
+[where ¢’ is the root of F(t’) = 0], and gives formula (63.5).
+§ 64. Spectral resolution of the retarded potentials
+
+The field produced by moving charges can be expanded into monochromatic waves. The
+potentials of the different monochromatic components of the field have the form ¢,,e7',
+A,,e ‘*'. The charge and current densities of the system of charges producing the field can
+also be expanded in a Fourier series or integral. It is clear that each Fourier component of g
+and j is responsible for the creation of the corresponding monochromatic component of the
+field.
+
+In order to express the Fourier components of the field in terms of the Fourier components
+of the charge density and current, we substitute in (62.9) for @ and @ respectively, ¢,,e7'”
+and g,,e7'”. We then obtain
+
+~iw (1-2)
+“i e ‘
+ne = few 7 dV.
+Factoring e~' and introducing the absolute value of the wave vector k = w/c, we have:
+eikR
+bo= | 0a Gav. (64.1)
+R
+Similarly, for A,, we get
+e@lkR
+Ay = (i. = av. (64.2)
+. cR

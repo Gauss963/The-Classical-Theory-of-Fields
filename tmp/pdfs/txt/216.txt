@@ -1,0 +1,59 @@
+204 RADIATION OF ELECTROMAGNETIC WAVES § 74
+F(t)
+;
+og2t— | |
+| | |
+| | |
+|
+|
+05 a
+| |
+|
+0 |
+029 1 2 3 4
+g
+Fic. 17.
+
+Finally, a few comments on the case when the particle moves, not in a plane orbit, but in
+a helical trajectory, i.e. has a longitudinal velocity (along the field) v, = v cos x (where x
+is the angle between H and v). The frequency of the rotational motion is given by the same
+formula (74:1), but now the vector v moves, not in a circle, but on the surface of a cone with
+its axis along H and with vertex angle 27. The total intensity of the radiation (defined as the
+total energy loss per sec from the particle) will differ from (74.2) in having H replaced by
+HH, = Hsiny.
+
+In the ultrarelativistic case the radiation is concentrated in directions near the generators
+of the ‘“‘velocity cone”. The spectral distribution and the total intensity (in the same sense as
+above) are obtained from (74.17) and (74.10) by the substitution H — H,. If we are talking
+about the intensity as seen in these directions by an observer at rest, then we must introduce
+an additional factor which takes into account the approach or moving away of the radiator
+(a particle moving in a circle). This factor is given by the ratio dt/dr,,,, where df,,, is the
+time interval between arrival at the observer of signals emitted by the source at an interval
+dt. It is obvious that
+
+1
+Algps = dl I-- tj}, cos 9 .
+
+where 9 is the angle between the directions of k and H (the latter being taken as the positive
+direction of the velocity v,,). In the ultrarelativistic case, when the direction of k is close
+to the direction of v, we have xy, so that
+
+dt L 7 1
+
+—_—-= 1——! cas y x: (74.19)
+
+dtavs c sin* ¥
+
+PROBLEMS
+
+1. Find the law of variation of energy with time for a charge moving in a circular orbit in a
+constant uniform magnetic field, and losing energy by radiation.
+
+Solution: According to (74.2), we have for the energy loss per unit time:
+
+dé 2etH?
+_~e = 62 —m2c4
+di Smet PO)
+é is the energy of the particle). From this we find:
+a th 2etH® t--const
+mer ON '"N Sines

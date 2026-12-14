@@ -1,0 +1,58 @@
+356 GRAVITATIONAL WAVES § 110
+PROBLEMS
+
+1. Two bodies, attracting each other according to Newton's law, move in circular orbits (around
+their common center of inertia). Determine the average (over a rotation period) of the intensity
+of radiation of gravitational waves and its distribution in polarization and direction.
+
+Solution: Choosing the coordinate origin at the center of inertia, we have for the radius vectors
+of the two bodies:
+
+m2 m,
+ry) = —— Pr, fr, = —~———r, r=fr,-f2.
+m,+m, m,+m
+The components of the tensor D,, are (if the xy plane coincides with the plane of motion):
+D,,, = urQ3cos*y—1), Dy, = ur?(3 sin? y—1),
+D,, = 3ur? cosysiny, D,, = —ur?,
+where « = m,m2/(m,+mz,), y is the polar angle of the vector r in the xy plane. For circular motion
+r = const, and y = r-?Vk(m, +m) =o. ,
+
+We assign the direction of n by the polar angle @ and azimuth ¢, with the polar axis z perpendi-
+cular to the plane of the motion. Let us consider the two polarizations for which: (1) e,, = W/Vv2;
+(2) e55 = ey, = 1/2. Projecting the tensor D,, on the directions of the spherical unit vectors
+e, and e,, calculating with formula (110.13) and averaging over the time, we find the result for
+these two cases and for the sum J = 1, +/2:
+
+‘dl, kutwrt dl, ku?w®rt
+— = ——— 4cos?0, — = ——-—~ (1 +cos?8)?,
+do 2nc* os do 2x5 (+ )
+dl ku2wor*
+>= “eo (1 +6 cos? 6 +cos* 6),
+do 2nc
+and after integrating over all directions:
+dE, _ 32kwrosr* _ 32k¢mimy(m +m) ti _ 5
+do t~<C Se5r8 > TT, 7
+[for calculating the total intensity / alone, we should, of course, have used (110.16)).
+
+The loss of energy from the radiating system leads to a gradual (secular) approach of the two
+
+bodies. Since € = —km,m,;/2r, the velocity of approach is
+pa 2 dE _ _ OAK Pmym.(m, +m2)
+kmm, dt 5cPr3 ,
+
+2. Find the average (over a rotation period) of the energy radiated in the form of gravitational
+waves by a system of two bodies moving in elliptical orbits (P. C. Peters and J. Mathews).t
+
+Solution: In contrast to the case of circular motion, the distance r and the angular velocity vary
+along the orbit according to the laws
+
+a(l—e? a l
+te) ttecosy, Y =~ tk(ms+mz)a(l —e)}*,
+r dt or
+where e is the eccentricity and a is the semimajor axis of the orbit (cf. Mechanics, § 15). A quite
+lengthy calculation using (110.16) gives:
+dé 8k*mimi(m +m2) .
+-— = (Ite *(12U ci 2 +¢? sin? y).
+ai T5a5e%(1 -e4)* (1 +e cos p)* [12(1 +e cos y)? +e? sin? y)
+In averaging over the period of rotation, the integration over f is replaced by integration over y,
++ For the angular, polarization, and spectral distributions of this radiation, cf. Phys. Rev. 131, 435 (1963).

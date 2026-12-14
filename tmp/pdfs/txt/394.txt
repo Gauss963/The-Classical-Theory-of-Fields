@@ -1,0 +1,53 @@
+382 RELATIVISTIC COSMOLOGY § 116
+translation is determined by three parameters—the components of the displacement vector
+of the coordinate origin. All these transformations leave invariant the three independent
+differentials (dx, dy, dz) from which the line element is constructed.
+
+In the general case of a noneuclidean homogeneous space, the transformations of its
+group of motions again leave invariant three independent linear differential forms, which
+do not, however, reduce to total differentials of any coordinate functions. We write these
+forms as
+
+ef dx", (116.1)
+where the Latin index (a) labels three independent vectors (coordinate functions); we call
+these vectors a frame.
+
+Using the forms (116.1) we construct a spatial metric invariant under the given group of
+motions:
+
+dl? = nalel dx*\(ey” dx’), (116.2)
+i.e. the metric tensor is
+Yep = Nav ex” ef”. (116.3)
+where the coefficients 7,,, which are symmetric in the indices a and ), are functions of the
+time.
+
+Thus we arrive at a “triad” representation of the spatial metric using a triple of coordi-
+nate vectors; all the formulas obtained in § 98 are applicable to this representation. The
+choice of basis vectors is dictated by the symmetry properties of the space and, in general,
+these basis vectors are not orthogonal (so that the matrix 7,, is not diagonal).
+
+As in § 98, along with the triple of vectors e) we introduce the reciprocal triple of vectors
+Cas for which
+
+C7) C0” = 58 ela eg” = 5G. (116.4)
+In the three-dimensional case, the relation between the two vector triples can be written
+explicitly:
+1 1 1
+e1) = 5 xe, €2) = 5 exe, e3) = 5e xe, (116.5)
+where
+v = el = ee) xe),
+and e,,, and e” should be regarded as cartesian vectors with components e{,, and e;”)
+respectively. The determinant of the metric tensor (116.3) is
+y = nv’, (116.6)
+where yn is the. determinant of the matrix nqy.
+
+The invariance of the differential forms (116.1) means that
+
+ex) dx® = ex’) dx’, (116.7)
+where the e’?) on the two sides of the equation are the same functions of the old and new
+coordinates, respectively. Multiplying this equation by e?,)(x’), setting dx’? = =F dx*,
+
+x
+and comparing coefficients of the same differentials dx*, we find
+ax’?
+ae of y(x'Je(x). (116.8)

@@ -1,0 +1,37 @@
+§ 22 MOTION OF A CHARGE IN CONSTANT UNIFORM ELECTRIC AND MAGNETIC FIELDS 57
+y
+YOY
+x
+y
+oN
+—_ x
+y
+c
+YN
+Fic. 6.
+Integrating equation (22.3) again, and choosing the constant of integration so that at
+t=0, x = y = 0, we obtain
+x= “sin t+ CEs “ (cos wt—1) (22.6
+=— —t; y = — (cos wt—1). .
+@ H- “  @ )
+Considered as parametric equations of a curve, these equations define a trochoid. Depend-
+ing on whether ais larger or smaller in absolute value than the quantity cE,/H, the projection
+of the trajectory on the plane X Y has the forms shown in Figs. 6a and 6b, respectively.
+If a= —cE,/H, then (22.6) becomes
+cE, .
+x = — (wt—sin wt),
+oH ¢ )
+cE,
+= — (1-—cos wt 22.7
+y= oH! ) (22.7)
+that is, the projection of the trajectory on the XY plane is a cycloid (Fig. 6c).
+PROBLEMS
+1. Determine the relativistic motion of a charge in parallel uniform electric and magnetic fields.
+Solution: The magnetic field has no influence on the motion along the common direction of E
+and H (the z axis), which therefore occurs under the influence of the electric field alone; therefore
+according to § 20 we find:
+é
+7= SE’ rin = V 604 (ceEt)?.
+For the motion in the xy plane we have the equation
+. @ . e
+P: =~ Hy, Py = < Hes,

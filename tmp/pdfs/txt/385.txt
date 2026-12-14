@@ -1,0 +1,47 @@
+§ 114 THE RED SHIFT 373
+Substituting in equation (113.4), € = uc* and H = ca'/a’, we get for the open model the
+following relation:
+c? 8k
+= = W-— x. 114.11
+a 3 BK ( )
+Combining this equation with the equality
+c sinh c n
+= ——_———,,, = - coth -
+A a,(coshn—1)2 a com >
+we obtain
+cosh 2 ale. 114.12
+sh= = ne .
+2 Saku (114.12)
+For the closed model we would get:
+c? 8k 3
+i ae (114.13)
+i] 3
+=-=H ./——. .
+cos 5 Vea (114.14)
+Comparing (114.11) and (114.13), we see that the curvature of the space is negative or
+positive according as the difference (87k/3)u—h? is negative or positive. This difference
+goes to zero for u = py, where
+_ 3H 2
+Mh = eo (114.15)
+With the value (114.10), we get 4, % 1x 107? g/cm?. In the present state of astronomical
+knowledge, the value of the average density of matter in space can be estimated only with
+very low accuracy. For an estimate, based on the number of galaxies and their average mass,
+one now takes a value of about 3 x 1073? g/cm?. This value is 30 times less than y, and thus
+would speak in favor of the open model. But even if we forget about the doubtful reliability
+of this number, we should keep in mind that it does not take into account the possible
+existence of a metagalactic dark gas, which could greatly increase the average matter
+density.
+Let us note here a certain inequality which one can obtain for a given value of the quantity
+c sinh
+H. For the open model we have H = agleosh n=”
+and therefore
+a. sinh n(sinh 7—n)
+t=— hyn-1) = ———_..
+¢ (sink n—1) = “Fcosh n= 1)?
+Since 0 < n < 0, we must have
+2 1
+= <t<=.
+an <'<F (114.16)
+Similarly, for the closed model we obtain
+t= sin n(n —sin n)
+~ H(1—cos n)?°

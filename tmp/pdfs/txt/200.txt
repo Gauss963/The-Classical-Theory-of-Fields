@@ -1,0 +1,60 @@
+188 RADIATION OF ELECTROMAGNETIC WAVES § 70
+1 (the integral over ¢ is taken between the limits —¢o and -;- $9). The result for the case of attraction
+is
+’ 349 + , , e e 2
+AG = au tan Z d(x (12 3tan?2) 6 tanZ$(2 -),
+3c3| a! 2 Nn 2 2/ \nn me
+and for the case of repulsion:
+1G v4 Z x [e 2 \?
+Aé = —* tan? =< (x~- 7) { 1-+3 tan? >) —6 tan —-—).
+3034 2 {ix “) ( :) 2{ \m, me
+In both, z is understood to be a positive angle, determined from the relation
+x rye
+cot 5
+Thus for a head-on collision (»—>0, ~—->) of charges repelling each other:
+45c8a\m, me
+
+3. Calculate the total effective radiation in the scattering of a beam of particles in a repulsive
+Coulomb field.
+
+Solution: The required quantity is
+
+o+o o+rm
+2a2 fe, e2\? 1
+x= Idt2no do = — |— — —)} 22 —dt undo.
+i | vee 3608 (¢ m2 J pa eae
+0 -2x 0 -a
+We replace the time integration by integration over r along the trajectory of the charge, writing
+dt =dr/v,, where the radial velocity vr, =r is expressed in terms of r by the formula
+/2 M? / e7v2 =a
+tc, = -|é—-——-U(r = 12 me ae? ne ma,
+’ m | 2ur? ( | Yo r2 ur
+The integration over r goes between the limits from co to the distance of closest approach ro = ro(v)
+(the point at which v, = 0), and then from ro once again to infinity; this reduces to twice the integral
+from ro to oo. The calculation of the double integral is conveniently done by changing the order of
+integration—integrating first over » and then over r. The result of the calculation is:
+8x , ey e2 2
+4=— om —_—-—)}.
+9e3 MPO mM, Me
+
+4. Calculate the angular distribution of the total radiation emitted when one charge passes by
+another, if the velocity is so large (though still small compared with the velocity of light) that the
+deviation from straight-line motion can be considered small.
+
+Solution: The angle of deflection is small if the kinetic energy uv?/2 is large compared to the
+potential energy, which is of order «/@(pv? > «/@). We choose the plane of the motion as the x, y
+plane, with the origin at the center of inertia and the x axis along the direction of the velocity. In
+first approximation, the trajectory is the straight line x = vr, y= 9. In the next approximation, the
+equations of motion give
+
+HX at .  &Y_ aO
+Wee WE
+with ;
+re Vx? + y? we V 924+ 22,
+Using formula (67.7), we have:
+“
+2 2
+H 1 e2 7 oe © .
+CE, =do— (|— -— Fy? — (kno 2
+dé, = doz (2 =) | [¥? 5-3? — ing jy)? ] dt,
+~k

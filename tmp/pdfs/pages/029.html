@@ -1,0 +1,54 @@
+<div data-bbox="37 10 77 30" data-label="Page-Header">§ 6</div>
+<div data-bbox="415 12 577 28" data-label="Page-Header">FOUR-VECTORS</div>
+<div data-bbox="938 12 968 30" data-label="Page-Header">17</div>
+<div data-bbox="34 40 928 61" data-label="Text">
+<p>(the index <math>i</math> labels the rows, and <math>k</math> the columns, in the order 0, 1, 2, 3). It is clear that</p>
+</div>
+<div data-bbox="336 68 968 91" data-label="Equation-Block">
+<math display="block">g_{ik}A^k = A_i, \quad g^{ik}A_k = A^i. \quad (6.6)</math>
+</div>
+<div data-bbox="34 98 823 118" data-label="Text">
+<p>The scalar product of two four-vectors can therefore be written in the form:</p>
+</div>
+<div data-bbox="336 125 968 147" data-label="Equation-Block">
+<math display="block">A^i A_i = g_{ik}A^i A^k = g^{ik}A_i A_k. \quad (6.7)</math>
+</div>
+<div data-bbox="34 154 968 276" data-label="Text">
+<p>The tensors <math>\delta_k^i</math>, <math>g_{ik}</math>, <math>g^{ik}</math> are special in the sense that their components are the same in all coordinate systems. The <i>completely antisymmetric unit tensor</i> of fourth rank, <math>e^{iklm}</math>, has the same property. This is the tensor whose components change sign under interchange of any pair of indices, and whose nonzero components are <math>\pm 1</math>. From the antisymmetry it follows that all components in which two indices are the same are zero, so that the only non-vanishing components are those for which all four indices are different. We set</p>
+</div>
+<div data-bbox="431 282 968 304" data-label="Equation-Block">
+<math display="block">e^{0123} = +1 \quad (6.8)</math>
+</div>
+<div data-bbox="34 311 968 374" data-label="Text">
+<p>(hence <math>e_{0123} = -1</math>). Then all the other nonvanishing components <math>e^{iklm}</math> are equal to <math>+1</math> or <math>-1</math>, according as the numbers <math>i</math>, <math>k</math>, <math>l</math>, <math>m</math> can be brought to the arrangement 0, 1, 2, 3 by an even or an odd number of transpositions. The number of such components is <math>4! = 24</math>. Thus,</p>
+</div>
+<div data-bbox="407 380 968 402" data-label="Equation-Block">
+<math display="block">e^{iklm} e_{iklm} = -24. \quad (6.9)</math>
+</div>
+<div data-bbox="34 410 966 569" data-label="Text">
+<p>With respect to rotations of the coordinate system, the quantities <math>e^{iklm}</math> behave like the components of a tensor; but if we change the sign of one or three of the coordinates the components <math>e^{iklm}</math>, being defined as the same in all coordinate systems, do not change, whereas some of the components of a tensor should change sign. Thus <math>e^{iklm}</math> is, strictly speaking, not a tensor, but rather a <i>pseudotensor</i>. Pseudotensors of any rank, in particular <i>pseudoscalars</i>, behave like tensors under all coordinate transformations except those that cannot be reduced to rotations, i.e. reflections, which are changes in sign of the coordinates that are not reducible to a rotation.</p>
+</div>
+<div data-bbox="34 570 966 692" data-label="Text">
+<p>The products <math>e^{iklm} e^{prst}</math> form a four-tensor of rank 8, which is a true tensor; by contracting on one or more pairs of indices, one obtains tensors of rank 6, 4, and 2. All these tensors have the same form in all coordinate systems. Thus their components must be expressed as combinations of products of components of the unit tensor <math>\delta_k^i</math>—the only true tensor whose components are the same in all coordinate systems. These combinations can easily be found by starting from the symmetries that they must possess under permutation of indices.†</p>
+</div>
+<div data-bbox="34 691 968 753" data-label="Text">
+<p>If <math>A^{ik}</math> is an antisymmetric tensor, the tensor <math>A^{ik}</math> and the pseudotensor <math>A^{*ik} = \frac{1}{2} e^{iklm} A_{lm}</math> are said to be <i>dual</i> to one another. Similarly, <math>e^{iklm} A_m</math> is an antisymmetric pseudotensor of rank 3, dual to the vector <math>A^i</math>. The product <math>A^{ik} A_{ik}^*</math> of dual tensors is obviously a pseudoscalar.</p>
+</div>
+<div data-bbox="52 765 473 783" data-label="Text">
+<p>† For reference we give the following formulas:</p>
+</div>
+<div data-bbox="216 785 769 877" data-label="Equation-Block">
+<math display="block">e^{iklm} e_{prst} = - \begin{vmatrix} \delta_p^i &amp; \delta_s^i &amp; \delta_s^i &amp; \delta_t^i \\ \delta_p^k &amp; \delta_r^k &amp; \delta_s^k &amp; \delta_t^k \\ \delta_p^l &amp; \delta_r^l &amp; \delta_s^l &amp; \delta_t^l \\ \delta_p^m &amp; \delta_r^m &amp; \delta_s^m &amp; \delta_t^m \end{vmatrix}, \quad e^{iklm} e_{prsm} = - \begin{vmatrix} \delta_p^i &amp; \delta_r^i &amp; \delta_s^i \\ \delta_p^k &amp; \delta_r^k &amp; \delta_s^k \\ \delta_p^l &amp; \delta_r^l &amp; \delta_s^l \\ \delta_p^m &amp; \delta_r^m &amp; \delta_s^m \end{vmatrix}, \quad e^{iklm} e_{prlm} = -2(\delta_p^i \delta_p^k - \delta_i^j \delta_p^k), \quad e^{iklm} e_{prsm} = -6\delta_p^i.</math>
+</div>
+<div data-bbox="34 879 964 911" data-label="Text">
+<p>The overall coefficient in these formulas can be checked using the result of a complete contraction, which should give (6.9).</p>
+</div>
+<div data-bbox="52 910 449 927" data-label="Text">
+<p>As a consequence of these formulas we have:</p>
+</div>
+<div data-bbox="357 930 649 967" data-label="Equation-Block">
+<math display="block">e^{prst} A_{lp} A_{kr} A_{ls} A_{mt} = - A e_{iklm}, \\ e^{iklm} e^{prst} A_{lp} A_{kr} A_{ls} A_{mt} = 24A,</math>
+</div>
+<div data-bbox="34 969 549 987" data-label="Text">
+<p>where <math>A</math> is the determinant formed from the quantities <math>A_{ik}</math>.</p>
+</div>

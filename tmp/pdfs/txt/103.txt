@@ -1,0 +1,60 @@
+§ 37 ELECTROSTATIC ENERGY OF CHARGES 91
+
+If we apply our formula to a single elementary charged particle (say, an electron), and the
+field which the charge itself produces, we arrive at the result that the charge must have a
+certain “‘self”’-potential energy equal to e¢/2, where ¢ is the potential of the field produced
+by the charge at the point where it is located. But we know that in the theory of relativity
+every elementary particle must be considered as pointlike. The potential ¢ = e/R of its field
+becomes infinite at the point R = 0. Thus according to electrodynamics, the electron would
+have to have an infinite “self-energy”, and consequently also an infinite mass. The physical
+absurdity of this result shows that the basic principles of electrodynamics itself lead to the
+result that its application must be restricted to definite limits.
+
+We note that in view of the infinity obtained from electrodynamics for the self-energy and
+mass, it is impossible within the framework of classical electrodynamics itself to pose the
+question whether the total mass of the electron is electrodynamic (that is, associated with the
+electromagnetic self-energy of the particle).
+
+Since the occurrence of the physically meaningless infinite self-energy of the elementary
+particle is related to the fact that such a particle must be considered as pointlike, we can
+conclude that electrodynamics as a logically closed physical theory presents internal con-
+tradictions when we go to sufficiently small distances. We can pose the question as to the
+order of magnitude of such distances. We can answer this question by noting that for the
+electromagnetic self-energy of the electron we should obtain a value of the order of the rest
+energy mc’. If, on the other hand, we consider an electron as possessing a certain radius Ro,
+then its self-potential energy would be of order e?/Ry. From the requirement that these two
+quantities be of the same order, e?/Ry ~ mc’, we find
+
+e
+Ry ~ mab (37.3)
+
+This dimension (the ‘‘radius’” of the electron) determines the limit of applicability of
+electrodynamics to the electron, and follows already from its fundamental principles. We
+must, however, keep in mind that actually the limits of applicability of the classical electro-
+dynamics which is presented here lie much higher, because of the occurrence of quantum
+phenomena.t
+
+We now turn again to formula (37.2). The potentials ¢, which appear there are equal, from
+Coulomb’s law, to
+
+= at (37.4)
+‘ab
+where R,, is the distance between the charges e,, e,. The expression for the energy (37.2)
+consists of two parts. First, it contains an infinite constant, the self-energy of the charges, not
+depending on their mutual separations. The second part is the energy of interaction of the
+charges, depending on their separations. Only this part has physical interest. It is equal to
+U'=4) ends, (37.5)
+where
+
+' ep
+d= > R. (37.6)
+
+b#a Nab
+
++ From the purely formal point of view, the finiteness of the electron mass can be handled by introducing
+an infinite negative mass of nonelectromagnetic origin which compensates the infinity of the electromagnetic
+mass (mass “‘renormalization’’). However, we shall see later (§ 75) that this does not eliminate all the internal
+contradictions of classical electrodynamics.
+
+t Quantum effects become important for distances of the order of h/mc, where h is Planck’s constant. The ratio
+of these distances to Ry is of order hc/e? ~ 137.

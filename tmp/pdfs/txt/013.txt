@@ -1,0 +1,46 @@
+CHAPTER 1
+THE PRINCIPLE OF RELATIVITY
+§ 1. Velocity of propagation of interaction
+
+For the description of processes taking place in nature, one must have a system of
+reference. By a system of reference we understand a system of coordinates serving to indicate
+the position of a particle in space, as well as clocks fixed in this system serving to indicate
+the time.
+
+There exist systems of reference in which a freely moving body, i.e. a moving body which
+is not acted upon by external forces, proceeds with constant velocity. Such reference systems
+are said to be inertial.
+
+If two reference systems move uniformly relative to each other, and if one of them is an
+inertial system, then clearly the other is also inertial (in this system too every free motion will
+be linear and uniform). In this way one can obtain arbitrarily many inertial systems of
+reference, moving uniformly relative to one another.
+
+Experiment shows that the so-called principle of relativity is valid. According to this
+principle all the laws of nature are identical in all inertial systems of reference. In other
+words, the equations expressing the laws of nature are invariant with respect to transforma-
+tions of coordinates and time from one inertial system to another. This means that the
+equation describing any law of nature, when written in terms of coordinates and time in
+different inertial reference systems, has one and the same form.
+
+The interaction of material particles is described in ordinary mechanics by means of a
+potential energy of interaction, which appears as a function of the coordinates of the inter-
+acting particles. It is easy to see that this manner of describing interactions contains the
+assumption of instantaneous propagation of interactions. For the forces exerted on each
+of the particles by the other particles at a particular instant of time depend, according to this
+description, only on the positions of the particles at this one instant. A change in the position
+of any of the interacting particles influences the other particles immediately.
+
+However, experiment shows that instantaneous interactions do not exist in nature. Thus a
+mechanics based on the assumption of instantaneous propagation of interactions contains
+within itself a certain inaccuracy. In actuality, if any change takes place in one of the inter-
+acting bodies, it will influence the other bodies only after the lapse of a certain interval of
+time. It is only after this time interval that processes caused by the initial change begin to
+take place in the second body. Dividing the distance between the two bodies by this time
+interval, we obtain the velocity of propagation of the interaction.
+
+We note that this velocity should, strictly speaking, be called the maximum velocity of
+propagation of interaction. It determines only that interval of time after which a change
+occurring in one body begins to manifest itself in another. It is clear that the existence of a
+
+1

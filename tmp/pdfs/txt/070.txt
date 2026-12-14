@@ -1,0 +1,56 @@
+58 CHARGES IN ELECTROMAGNETIC FIELDS § 22
+or
+d . cH, |. ieHc .
+gy (Pst ips) =-!I Ws ivy) = ~ Sam (p+ ipy).
+Consequently
+p:+ipy = pre,
+where p, is the constant value of the projection of the momentum on the xy plane, and the auxiliary
+quantity ¢ is defined by the relation
+dt
+d¢ =eHc —,
+Fyn
+from which
+& . _E
+t = — sinh — ¢. 1
+“ eE ' H 6 ())
+Furthermore we have:
+¢ eH d(x+iy)
+7 = nid Chin (5 py OTE a s
+Pz+ipy = pre 2 (x+i9) c. dé
+so that
+ch. cPr
+= axe ancl . 2
+x cy sin és y oH 605% (2)
+Formulas (1), (2) together with the formula
+&o E
+= —cosh — 3
+z= 5 0osh Fo, (3)
+determine the motion of the particle in parametric form. The trajectory is a helix with radius
+cp,/eH and monotonically increasing step, along which the particle moves with decreasing angular
+velocity ¢ = eHc/éxin and with a velocity along the z axis which tends toward the value c.
+2. Determine the relativistic motion of a charge in electric and magnetic fields which are mutually
+perpendicular and equal in magnitude.t
+Solution: Choosing the z axis along H and the » axis along E and setting E = H, we write the
+equations of motion:
+dp; _@ apy v; ap:
+—=-Ev,, —-=eE(1—-—]), —=0
+dt ec” dS c dt
+and, as a consequence of them, formula (17.7),
+dé,
+“a = eEvy.
+From these equations we have:
+pz = const, 6 xin —Cpz = Const = a.
+Also using the equation
+Oxin —cp? = (4 xin +cp:)(Frin —cp:) = c?p} +e?
+(where ¢? = 1?c*-+c?p? = const), we find:
+|
+Srin top: = a (c?p; +e7),
+and so
+a  c*p?+e?
+@gu,=-+—e""
+in = 5 + 2a?
+a  c2p?+_?
+P= — 50+ Qac
+{t The problem of motion in mutually perpendicular fields E and H which are not equal in magnitude can,
+by a suitable transformation of the reference system, be reduced to the problem of motion in a pure electric
+or a pure magnetic field (see § 25).

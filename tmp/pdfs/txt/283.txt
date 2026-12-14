@@ -1,0 +1,60 @@
+§ 94 THE ENERGY-MOMENTUM TENSOR 271
+to (32.5) suitable terms of the form (0/dx')W;,,, where Wig = —Wix. We shall now give
+another method of calculating the energy-momentum tensor which has the advantage of
+leading at once to the correct expression.
+
+In (94.1) we carry out a transformation from the coordinates x' to the coordinates
+x" = x'+2€', where the €' are small quantities. Under this transformation the g'* are trans-
+formed according to the formulas:
+
+, ex" 6x" _ eé oct
+rihe val Imy, vt Im i h
+x“) = g"(x') —— = 6+ on+
+g(x") = 9" axe 9g (4 ay im x)
+m OE 4 OE!
+= y(x')+g'™ +g" x
+Ox ex
+Here the tensor gy’ is a function of the x’', while the tensor g'* is a function of the original
+coordinates x'. In order to represent all terms as functions of one and the same variables, we
+expand g*(x'+ é') in powers of €'. Furthermore, if we neglect terms of higher order in £',
+we can in all terms containing ¢', replace g’* by g'*. Thus we find
+a ik a ck Api
+ike yl ike ty 28 OF uw 2S a OS
+X)=9%(x)-F — +g tg
+PM HT RMS STtI satT 5a
+
+It is easy to verify by direct trial that the last three terms on the right can be written as a
+sum &**+4 &4! of contravariant derivatives of the €'. Thus we finally obtain the transforma-
+tion of the g* in the form ,
+
+gi* = git +59", dgi* = CR kit, (94.2)
+For the covariant components, we have:
+
+Tix = Gin + OG ins OG = — Sinan Sei (94.3)
+(so that, to terms of first order we satisfy the condition g;,g’"' = d*).¢
+
+Since the action S is a scalar, it does not change under a transformation of coordinates.
+On the other hand, the change 6S in the action under a transformation of coordinates can
+be written in the following form. As in § 32, let q denote the quantities defining the physical
+system to which the action S applies. Under coordinate transformation the quantities q
+change by 6q. In calculating 5S we need not write terms containing the changes in q. All
+such terms must cancel each other by virtue of the “equations of motion” of the physical
+system, since these equations are obtained by equating to zero the variation of S with
+respect to the quantities g. Therefore it is sufficient to write the terms associated with changes
+in the g,,. Using Gauss’ theorem, and setting dg'* = 0 at the integration limits, we find 6S
+in the formt
+
+t+ We note that the equations
+
+Ek. Fk t =O
+determine the infinitesimal coordinate transformations that do not change the metric. In the literature these
+are often called the Killing equations.
+
+t It is necessary to emphasize that the notation of differentiation with respect to the components of the
+symmetric tensor gx, which we introduce here, has in a certain sense a symbolic character. Namely, the
+derivative 0F/@gy, (F is some function of the g,) actually has a meaning only as the expression of the fact
+that dF = (@F/0g.)dgy,. But in the sum (0F/09,.)dg,,, the terms with differentials dg,., of components with
+i#k, appear twice. Therefore in differentiating the actual expression for F with respect to any definite
+component g, with i # k, we would obtain a value which is twice as large as that which we denote by
+8F/@gu.. This remark must be kept in mind if we assign definite values to the indices i, k, in formulas in which
+the derivatives with respect to g,, appear.

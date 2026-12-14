@@ -1,0 +1,59 @@
+§ 82 THE GRAVITATIONAL FIELD IN RELATIVISTIC MECHANICS 229
+
+By an appropriate choice of coordinates, we can, however, bring the quantities g;, to
+galilean form at any individual point of the non-galilean space-time: this amounts to the
+reduction to diagonal form of a quadratic form with constant coefficients (the values of gj,
+at the given point). Such a coordinate system is said to be galilean for the given point.t
+
+We note that, after reduction to diagonal form at a given point, the matrix of the quanti-
+ties g;, has one positive and three negative principal values.t From this it follows, in par-
+ticular, that the determinant g, formed from the quantities g,,, is always negative for a real
+space-time:
+
+g<0. (82.3)
+
+A change in the metric of space-time also means a change in the purely spatial metric.
+To a galilean g;, in flat space-time. there corresponds a euclidean geometry of space. In a
+gravitational field, the geometry of space becomes non-euclidean. This applies both to
+“true” gravitational fields. in which space-time is “‘curved”, as well as to fields resulting
+from the fact that the reference system is non-inertial, which leave the space-time flat.
+
+The problem of spatial geometry in a gravitational field will be considered in more detail
+in § 84. It is useful to give here a simple argument which shows pictorially that space will
+become non-euclidean when we change to a non-inertial system of reference. Let us con-
+sider two reference frames. of which one (K) is inertial, while the other (K ’) rotates uniformly
+with respect to K around their common = axis. A circle in the x, y plane of the K system
+(with its center at the origin) can also be regarded as a circle in the x’, y’ plane of the K’
+system. Measuring the length of the circle and its diameter with a yardstick in the K system,
+we obtain values whose ratio is equal to z, in accordance with the euclidean character of
+the geometry in the inertial reference system. Now let the measurement be carried out with
+a yardstick at rest relative to K’. Observing this process from the K system, we find that the
+yardstick laid along the circumference suffers a Lorentz contraction, whereas the yardstick
+placed radially is not changed. It is therefore clear that the ratio of the circumference to the
+diameter, obtained from such a measurement, will be greater than 7.
+
+In the general case of an arbitrary, varying gravitational field, the metric of space is not
+only non-euclidean, but also varies with the time. This means that the relations between
+different geometrical distances change with time. As a result, the relative position of ‘‘test
+bodies” introduced into the field cannot remain unchanged in any coordinate system. § Thus
+if the particles are placed around the circumference of a circle and along a diameter, since
+the ratio of the circumference to the diameter is not equal to 7 and changes with time, it is
+clear that if the separations of the particles along the diameter remain unchanged the separa-
+tions around the circumference must change, and conversely. Thus in the general theory
+of relativity it is impossible in general to have a system of bodies which are fixed relative to
+one another.
+
+This result essentially changes the very concept of a system of reference in the general
+theory of relativity, as compared to its meaning in the special theory. In the latter we meant
+
++ To avoid misunderstanding, we state immediately that the choice of such a coordinate system does not
+mean that the gravitational field has been eliminated over the corresponding infinitesimal volume of four-
+space. Such an elimination is also always possible, by virtue of the principle of equivalence, and has a greater
+significance (see § 87).
+
+¢ This set of signs is called the signature of the matrix.
+
+§ Strictly speaking, the number of particles should be greater than four. Since we can construct a tetra-
+hedron from any six line segments, we can always, by a suitable definition of the reference system, make a
+system of four particles form an invariant tetrahedron. A fortiori, we can fix the particles relative to one
+another in systems of three or two particles.

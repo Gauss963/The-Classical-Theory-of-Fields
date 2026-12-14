@@ -1,0 +1,56 @@
+182 RADIATION OF ELECTROMAGNETIC WAVES § 70
+§ 70. Radiation in the case of Coulomb interaction
+
+In this section we present, for reference purposes, a series of formulas relating to the
+dipole radiation of a system of two charged particles; it is assumed that the velocities of the
+particles are small compared with the velocity of light.
+
+Uniform motion of the system as a whole, i.e. motion of its center of mass, is not of
+interest, since it does not lead to radiation, therefore we need only consider the relative
+motion of the particles. We choose the origin of coordinates at the center of mass. Then the
+dipole moment of the system d = e,r,; +e, Fr, has the form
+
+e;M,—e,m e e
+d= + tray (2-2 r (70.1)
+m,+m), my, My
+where the indices | and 2 refer to the two particles, and r=r,—r, is the radius vector
+between them, and
+mM,
+= ——
+m,+my,
+is the reduced mass.
+
+We start with the radiation accompanying the elliptical motion of two particles attracting
+each other according to the Coulomb law. As we know from mechanicsf, this motion can be
+expressed as the motion of a particle with mass yj in the ellipse whose equation in polar
+coordinates is
+
+a(l—«?
+l+ecos ¢ aalze) (70.2)
+r
+where the semimajor axis a and the eccentricity ¢ are
+a 2\E|M?
+a=nt, cn, fp 22M (70.3)
+216 | px
+Here ¢ is the total energy of the particles (omitting their rest energy!) and is negative for a
+finite motion; M = yr? ¢ is the angular momentum, and @ is the constant in the Coulomb
+law:
+a = |e,e,].
+The time dependence of the coordinates can be expressed in terms of the parametric
+equations
+hae
+r=a(l1—«cos é), t= ,/— (€-esin ). (70.4)
+a
+One full revolution in the ellipse corresponds to a change of the parameter € from 0 to 27;
+the period of the motion is
+oy
+a
+T =2n J “a.
+a
+
+We calculate the Fourier components of the dipole moment. Since the motion is periodic
+we are dealing with an expansion in Fourier series. Since the dipole moment is proportional
+to the radius vector r, the problem reduces to the calculation of the Fourier components of
+the coordinates x = rcos ¢, y=rsin d. The time dependence of x and y is given by the
+
+t See Mechanics, § 15.

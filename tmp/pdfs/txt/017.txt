@@ -1,0 +1,62 @@
+§ 2 INTERVALS 5
+two inertial systems. It cannot depend on the coordinates or the time, since then different
+points in space and different moments in time would not be equivalent, which would be in
+contradiction to the homogeneity of space and time. Similarly, it cannot depend on the
+direction of the relative velocity, since that would contradict the isotropy of space.
+
+Let us consider three reference systems K, K,, K,, and let V, and V. be the velocities of
+systems K, and K, relative to K. We then have:
+
+ds? = a(V,)ds?, ds? = a(V,)ds3.
+
+Similarly we can write
+
+ds? = a(V,2)ds3,
+where V,, is the absolute value of the velocity of K, relative to K,. Comparing these relations
+with one another, we find that we must have
+
+a(V,)
+
+— = (V2). (2.5)
+
+a(V;)
+But V,, depends not only on the absolute values of the vectors V, and V3, but also on the
+angle between them. However, this angle does not appear on the left side of formula (2.5).
+It is therefore clear that this formula can be correct only if the function a(V) reduces to a
+constant, which is equal to unity according to this same formula.
+
+Thus,
+
+ds? = ds’?, (2.6)
+and from the equality of the infinitesimal intervals there follows the equality of finite
+intervals: s =’.
+
+Thus we arrive at a very important result: the interval between two events is the same in all
+inertial systems of reference, i.e. it is invariant under transformation from one inertial
+system to any other. This invariance is the mathematical expression of the constancy of the
+velocity of light.
+
+Again let x,)')2,f, and x3", z,¢, be the coordinates of two events in a certain
+reference system K. Does there exist a coordinate system K’, in which these two events
+occur at one and the same point in space?
+
+We introduce the notation
+
+. 2a. ye ao. - 2-72
+t2—ty = tha, (X2— 4)" + (2-1)? + (22-21)? = I.
+Then the interval betwcen events in the K system is:
+2 2,2 2
+St2 = C°lya— lh
+and in the K’ system
+si. = erly,
+whereupon, because of the invariance of intervals,
+eth Hy = cM}.
+We want the two events to occur at the same point in the K’ system, that is, we require
+1. =0. Then
+s?,=07,-P, =c7t, > 0.
+Consequently a system of reference with the required property exists if s?, > 0, that is, if
+the interval between the two events is a real number. Real intervals are said to be timelike.
+
+Thus, if the interval between two events is timelike, then there exists a system of reference
+
+in which the two events occur at one and the same place. The time which elapses between

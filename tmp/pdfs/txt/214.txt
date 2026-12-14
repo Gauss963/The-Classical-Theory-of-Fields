@@ -1,0 +1,65 @@
+202 RADIATION OF ELECTROMAGNETIC WAVES § 74
+out in finite form. By a series of transformations, making use of certain relations from the
+theory of Bessel functions, the required integral can be written in the following form:
+2 P
+v
+2e*H? (1 - “] 2 9 n §
+c nv nv 2 v .
+I, = rep r J, (=) —n ¢ - 5) | J4,(2ng) ae] . (74.9)
+0
+
+We consider in more detail the ultrarelativistic case where the velocity of motion of the
+particle is close to the velocity of light.
+
+Setting v = c in the numerator of (74.2), we find that in the ultrarelativistic case the total
+intensity of the synchrotron radiation is proportional to the square of the particle energy &:
+
+2etH? ( 6 \?
+1=—; |—). 74.10
+3m2c3 (3) ( )
+
+The angular distribution of the radiation is highly anisotropic. The radiation is con-
+centrated mainly in the plane of the orbit. The “width” A@ of the angular range within
+which most of the radiation is included is easily evaluated from the condition 1 —(v?/c?)
+cos? 6 ~ 1—(v?/c?), writing 6 = 7/2+A0, sin 0 = 1 —(A6)?/2. It is clear thatt
+
+2 2
+Dv mc
+ao~ [1-5 = ME. 74.11
+ce ¢€ ( )
+We shall see below that in the ultrarelativistic case the main role in the radiation is played
+by frequencies with large m (Arzimovich and Pomeranchuk, 1945). We can therefore use
+the asymptotic formula (70.9), according to which:
+1
+J,,(2né) = ——~ O[ni(1 — €?)]. (74.12)
+Vani
+Substituting in (74.9), we get the following formula for the spectral distribution of the
+radiation for large values of n:t
+2
+2e*H? me" ut i)
+é u
+I,=- Fa {ows = | ouyaul, (74.13)
+Vam?c3 2
+u
+2\2
+mc
++
+u=n*{—}.
+(")
+For u—-0 the function in the curly brackets approaches the constant limit
+@'(0) = —0.4587...§ Therefore for u < 1, we have
+
++ This result is, of course, in agreement with the angular distribution of the instantaneous intensity which
+we found in the preceding section [sce (73.12)]; however, the reader should not confuse the angle 6 of this
+section with the angle 0 between n and v in § 73!
+
++ In making the substitution, the limit n?/° of the integral can be changed to infinity, to within the required
+accuracy; we have also set v = c wherever possible. Even though values of & close to 1 are important in the
+integral (74.9), the use of formula (74.12) is still permissible, since the integral converges rapidly at the lower
+limit.
+
+§ From the definition of the Airy function, we have:
+
+17... @ aa, 31°r(3)
+(0) = —-—= in — d= ——=>——_ ~ 1/3 gj =-
+o’(0) va les 3 dé Vaan | * sin x dx Wn”

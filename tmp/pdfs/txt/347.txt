@@ -1,0 +1,42 @@
+§ 105 GRAVITATIONAL FIELDS AT LARGE DISTANCES FROM BODIES 335
+roa! 9 _¢ 3 gers, (105,22)
+0 J-9 ex? Oi7- .
+Integrating R° J-9 over (three-dimensional) space and using the three-dimensional
+Gauss formula, we obtain:
+fas V-g wad J 99° Toi df.
+Taking a sufficiently remote surface for the integration and using the expressions (105.6)
+for the g,;, we find, after simple calculations:
+_ 4nk 4nk
+[rsa dV= ;m= 5 P%
+c c
+Noting also that, according to the field equations,
+82k 4dxk
+Ro = <a (T0~4T) =a (TO-T1-T3-T3),
+we get the required formula:
+| _—
+P® = me = » ers Ti-T?- T3)y—g dV. (105.23)
+¢
+This formula expresses the total energy of the matter and the constant gravitational field
+(i.e., the total mass of the body) in terms of the energy-momentum tensor of the matter
+alone (R. Tolman, 1930). We recall that in the case of central symmetry of the field we
+had still another expression for this quantity—formula (100.23).
+PROBLEMS
+1. Show that formula (105.16) remains valid for the field over all space outside of the rotating
+spherical body under conditions of slow rotation (M-<cmr,) but without the requirement that the
+centrally symmetric part of the field be small (A. G. Doroshkevich, Ya. B. Zel’dovich and I. D.
+Novikov, 1965; V. Gurovich, 1965).
+Solution: In spherical spatial coordinates (x! =r, x? =6, x? = ¢) formula (105.16) is written
+as
+hos = 2kM sin? 6. (1)
+r
+Considering this quantity to be a small correction to the Schwarzschild metric (100.14), we must
+verify that the equation Ro; = 0, linearized in hos, is satisfied (since in the other field equations
+the correction terms drop out identically). Ro3 can be calculated using formula (4) of the problem
+in § 95, where the linearization means that the three-dimensional tensor operations should be carried
+out with the “unperturbed” metric (100.15). As a result we get the following equation
+r,\ Ghos , 20, _sindd ( 1 Ohos\ _
+(: 2) Gee 7 OM sind wa) = 0,
+which expression (1) actually does satisfy.
+2. Determine the systematic (“‘secular’’) shift of the orbit of a particle moving in the field of a
+central body, associated with the rotation of the latter (J. Lense, H. Thirring, 1918).
+Solution: Because all the relativistic effects are small, they superpose linearly with one another,

@@ -1,0 +1,51 @@
+§ 104 GRAVITATIONAL COLLAPSE OF NONSPHERICAL AND ROTATING BODIES 325
+nates is accomplished with the formulas:
+x = Vr?+a’ sin 6 cos ¢,
+y = Vr?+a’ sin 6 sin ¢,
+z =rcos6;
+the surfaces r = const are oblate ellipsoids of rotation:
+x? + y? + 2? ,
+rt+a ro
+
+The metric (104.2) has a fictitious singularity, just as the Schwarzschild metric (100.14)
+has a fictitious singularity at r = r,. But, whereas in the Schwarzschild case goo goes to
+0 and g,, to infinity simultaneously on the surface r = r,, in the Kerr metric these two
+surfaces are separated. The equality go9 = 0 holds when p? = rr,; the larger of the two
+roots of this quadratic equation is
+
+rg ryV 2 ane2
+ro= at 5 —a’* cos* (Joo = 0). (104.8)
+The quantity g,, goes to infinity when A = 0; the larger of the two roots of this equation is
+"9 rg ; 2
+nor = = +./|=—]) —a (91; = ©). (104.9)
+2 2
+For brevity, we shall denote the surfaces r = ro and r = r,,,, whose physical meaning is
+explained below, by Sp and S,,,. The surface S,,, is a sphere, while Sp is an oblate figure
+of rotation; S,,, is contained inside Sp, and the two surfaces touch at the poles (@ = 0
+and 6 = z).
+
+As we see from (104.8-9), the surfaces Sp and S,,, exist only when a<r,/2. When a>r,/2
+the character of the metric (104.2) changes radically and begins to show physically inadmis-
+sible properties that violate the principle of causality.
+
+The fact that the Kerr metric is no longer meaningful for a>r,/2 implies that the value
+
+r mr
+Qmax = > Minax = -—*s (104.10)
+2 2
+gives the upper limit of possible angular momenta of a collapsar. It must be regarded as a
+limiting value that can be approached arbitrarily closely, while exact equality a = a,,, is
+impossible. The corresponding limiting values of the radii of the surfaces Sp and S,,,, are
+r . r
+ro = J (1+sin 9), rho = (104.11)
+2 2
+
+We shall show that the surface S,, is the event horizon, which is passed by a moving
+particle or light ray in only one direction, toward the interior.
+
+t The violations manifest themselves in the appearance of closed timelike world lines: they would make it
+possible to head into the past and then later develop into the future. We point out immediately that these
+same violations would appear if we extended the Kerr metric inside of S,,,, even when a<r,/2, which shows
+the physical inapplicability of this metric inside of S,,, (we shall return to this point later). For this same
+reason, there is no physical interest in the surfaces defined by the two smaller roots of the quadratic equations
+Goo = 0 and 1/g,, = 0, which lie inside S,,,; cf. B. Carter, Phys. Rev. 174, 1559 (1968).

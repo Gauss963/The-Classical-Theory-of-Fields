@@ -1,0 +1,54 @@
+122 ELECTROMAGNETIC WAVES § 50
+(without averaging). i.e. the components of the tensor can be written as products of com-
+ponents of some constant vector. The necessary and sufficient condition for this is that the
+determinant vanish:
+
+Pan! = P11 P22—Pi2P21 = 9. (50.6)
+
+The opposite case is that of unpolarized or natural light. Complete absence of polarization
+means that all directions (in the », plane) are equivalent. In other words the polarization
+tensor must have the form:
+
+Pap = $5 gp- (50.7)
+The determinant is |p,,| = 4.
+
+-In the general case of arbitrary polarization the determinant has values between 0 and 4.*
+
+By the degree of polarization we mean the positive quantity P, defined from
+\Pap| = $1 —P?). (50.8)
+It runs from the value 0 for unpolarized to 1 for polarized light.
+An arbitrary tensor p,, can be split into two parts—a symmetric and an antisymmetric
+part. Of these, the first
+Sy = Pap t Pgs)
+is real because of the hermiticity of p,,. The antisymmetric part is pure imaginary. Like any
+antisymmetric tensor of rank equal to the number of dimensions, it reduces to a pseudo-
+scalar (see the footnote on p. 17):
+I
+(Pap — Pua) = — 5 exp,
+where A is a real pseudoscalar. e,, is the unit antisymmetric tensor (with components
+€;, = —¢;, = 1). Thus the polarization tensor has the form:
+. i
+Pap = Sag 5 CA. Sip = Spx (50.9)
+i.e. it reduces to one real symmetric tensor and one pseudoscalar.
+For a circularly polarized wave, the vector E, = const, where
+Eo2 = LiEg;.
+It is easy to see that then S,, = 36up5 while A = +1. On the other hand, for a linearly
+polarized wave the constant vector E, can be chosen to be real, so that A = 0. In the general
+case the quantity A may be called the degree of circular polarization; it runs through values
+from +1 to —1, where the limiting values: correspond to right- and left-circularly polarized
+waves, respectively.
+
+The real symmetric tensor S,,, like any symmetric tensor, can be brought to principal
+axes, with different principal values which we denote by 4, and 4;. The directions of the
+principal axes are mutually perpendicular. Denoting the unit vectors along these directions
+by n‘!’ and n'”’, we can write S,, in the form:
+
+Sap =A Meng Any ng’, Ay +A, = A. (50.10)
+The quantities 2, and /, are positive and take on values from 0 to I.
+
++ The fact that the determinant is positive for any tensor of the form (50.1) is easily seen by considering
+the averaging, for simplicity, as a summation over discrete values, and using the well-known algebraic
+inequality
+
+JX xvod? ~ LT prul? £ [yol?.
+a,b a o

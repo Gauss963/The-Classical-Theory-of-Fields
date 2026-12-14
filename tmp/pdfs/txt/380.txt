@@ -1,0 +1,59 @@
+368 RELATIVISTIC COSMOLOGY § 113
+the following equations:
+8k | 3 /db\? 3Inb de const
+ze!§=Ralst =— | —— +const.
+c? b? \dt/]’ pte
+For the case of low pressures, we find
+pub? =const, b=const t?/, (113.11)
+For small t we must again consider the case p = ¢/3, for which we find
+eb* = const, b = const Vt. (113.12)
+Thus in this case also the metric has a singular point (¢ = 0).
+
+We note that all the isotropic solutions found exist only when the matter density is
+different from zero; for empty space the Einstein equations have no such solutions.t We
+also mention that mathematically they are a special case of a more general class of solutions
+that contain three physically different arbitrary functions of the space coordinates (see the
+problem).
+
+PROBLEM
+
+Find the general form near the singular point for the metric in which the expansion of the space
+proceeds “‘quasihomogeneously”, i.e. so that all components yas = —Zas (in the synchronous
+reference system) tend to zero according to the same law. The space is filled with matter with the
+equation of state p = ¢/3 (E. M. Lifshitz and I. M. Khalatnikov, 1960).
+
+Solution: We look for a solution near the singularity (¢ = 0) in the form:
+
+Yas =tdeptt*bast ..., ql)
+where das and bas are functions of the (space) coordinatest; below, we shall set c = 1. The reciprocal
+tensor is
+
+1
+yh =) att — 528,
+where the tensor a* is reciprocal to aus, while 674 = a*’a**b,,; all raising and lowering of indices
+and covariant differentiation is done using the time-independent metric aas.
+
+Calculating the left sides of equations (97.11) and (97.12) to the necessary order in 1/1, we get
+
+3.1. 82k 5
+
+a P= MMe,
+1 322k
+> (b; a— 8; y= > Eula Uo
+(where b = 62). Also using the identity
+1
+l=uu' er uy— ; Ug uga*,
+we find:
+3 6b r
+ke = - = = ~~ (b, — bh). 2
+8 € 4r2 or uy 3 10 a) ¢ )
+t For «=0 we would get from (113.5) a=aoe" = ct [whereas the equations (112.7) are meaningless
+because the roots are imaginary]. But the metric
+ds? = c? dt?—c?t? {dy? + sinh? x(d0?+sin? 8 d¢)}
+can be transformed by the substitution r = ct sinh x, t =f cosh x, to the form
+ds? = c?dt?—dr?—r2(d0?-+ sin? 6 d¢?),
+i.e. to a galilean space-time.
+
+¢ The Friedmann solution corresponds to a special choice of the functions a,,, corresponding to a space
+
+of constant curvature.

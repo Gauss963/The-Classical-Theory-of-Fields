@@ -1,0 +1,57 @@
+318 THE FIELD OF GRAVITATING BODIES § 103
+corresponds a definite value of R; the function r(t, R) for this value of R determines the
+law of motion of the particular particle, while the derivative 7 is its radial velocity. An
+important property of the solution obtained here is that the assignment of the arbitrary
+functions appearing in it over the interval from 0 to some Ry completely determines the
+behaviour of the sphere of this radius; it does not depend on how the functions are assigned
+for R> Ro. One automatically obtains the solution of the interior problem for any finite
+sphere. The total mass of the sphere is given, according to (100.23), by the integral
+r(t,Ro) Ro
+m= 4n [ er’dr = 4n fervar
+0 r
+Substituting (103.11) and noting that F(0) = 0 (when R = 0, we must have r = 0), we find
+F(Ro)
+m= TR ry = F(Ro) (103.12)
+(r, is the gravitational radius of the sphere).
+
+For F = const 40, we find « = 0 from (103.11), so that the solution applies to empty
+space, i.e. it describes the field of a point mass (located at the center, the singular point
+of the metric). So, setting F = r,, f = 0, to = R, we obtain the metric (102.3).t
+
+Formulas (103.8-10) describe both contraction and expansion of the sphere (depending
+on the range of values taken by the parameter 7); both are equally admissible for the field
+equations. The important problem of behaviour of an unstable massive body corresponds
+to contraction-—gravitational collapse. The solutions (103.8-10) are written so that contrac-
+tion occurs when rt, while increasing, tends to tg. To the moment t = T)(R) there corres-
+ponds the arrival at the center of the matter with a given radial coordinate R (where we
+must have t, >0).
+
+The limiting character of the metric inside the sphere as t+t,(R) is the same for all
+three cases (103.8--10):
+
+oF ) 2F\* tw
+r=(—}] (to—-1)?, ev? w( —) = (t9-1) 7h. (103.13)
+( 4 3) V1+
+
+This means that all radial distances (in the comoving reference frame used here) tend to
+infinity, while tangential distances go to zero (like t— 79). Correspondingly the matter
+
+density increases without limit :§
+
+-
+8xke = _ oF (103.114)
+3Ft9(to —T)
+
+t+ The case of F = 0 (where (103.7) gives r = Vf(r—10)) corresponds to the absence of a field; by a
+suitable transformation of variables, the metric can be brought to Galilean form.
+
+t The geometry on a “‘plane”’ passing through the center is that which would exist on a conical surface of
+revolution which is stretching in the course of time along its generators and at the same time contracting
+along its bounding circles.
+
+§ The fact that in this solution collapse occurs for any mass of the sphere is a natural consequence of
+neglecting the pressure. Clearly, as «oo, from the physical point of view the assumption that the matter
+is dustlike is never admissible, and we should use the ultrarelativistic equation of state p = ¢/3. It appears
+however, that the general character of the limiting laws of compression are to a large extent independent
+of the equation of state of the matter (cf. E. M. Lifshitz and-I. M. Khalatnikov, JETP 39, 149, 1960; Soviet
+Phys. JETP, 12, 108, 1961).

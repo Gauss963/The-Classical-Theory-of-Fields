@@ -1,0 +1,57 @@
+302 THE FIELD OF GRAVITATING BODIES § 100
+The equality sign holds only at infinity, where ¢ coincides with the proper time. Thus at
+finite distances from the masses there is a ‘‘slowing down” of the time compared with the
+time at infinity.
+
+Finally, we present an approximate expression for ds? at large distances from the origin
+of coordinates:
+
+2 2_ 2km a a
+ds = dso— ~z~ (dr +c? dt’). (100.18)
+The second term represents a small correction to the galilean metric ds2. At large distances
+from the masses producing it, every field appears centrally symmetric. Therefore (100.18)
+determines the metric at large distances from any system of bodies.
+
+Certain general considerations can also be made concerning the behavior of a centrally
+symmetric gravitational field in the interior of the gravitating masses. From equation (100.6)
+we see that for r-+0, 2 must also vanish at least like r?; if this were not so the right side
+of the equation would become infinite for r+0, that is, 7? would have a singular point at
+r = 0, which is physically impossible. Formally integrating (100.6) with the limiting con-
+dition A|,_9 = 0, we obtain .
+
+8xk
+am in {i= 2 f 790? ark, (100.19)
+0
+Since, from (100.10), T = e~ "To, 20, it is clear that A>0, that is,
+e*> I. (100.20)
+Subtracting equation (100.6) term by term from (100.4), we get:
+v?
+- (+p(1+2,)
+a 8rk 2
+<— (+4) == (73-T}) = + 20,
+r c 1- vu
+c
+ic. v'+A'>0. But for roo (far from the masses) the metric becomes galilean, i.e.
+v0, 4-0. Therefore, from v’+2' 2 0 it follows that over all space
+vti<d. (100.21)
+Since 4 > 0, it then follows that v < 0, i.e.
+e<i. (100.22)
+
+The inequalities obtained show that the above properties (100.16) and (100.17) of the
+spatial metric and the behaviour of clocks in a centrally symmetric field in vacuum apply
+equally well to the field in the interior of the gravitating masses.
+
+If the gravitational field ‘is produced by a spherical body of ‘radius a, then for r>a,
+we have 72 = 0. For points with r>a, formula (100.19) therefore gives
+
+82k
+A=-—lIn {1- or | Tor? ar}.
+0
+
+On the other hand, we can here apply the expression (100.14) referring to vacuum, according
+to which
+
+2k
+
+i=-In (1 - =)
+c’r

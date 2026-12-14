@@ -1,0 +1,59 @@
+§ 92 PROPERTIES OF THE CURVATURE TENSOR 267
+The complex quantity 4 = 4’+i4" is a scalar and cannot be changed. But the quantity yu
+can be given any nonzero value by a suitable complex rotation; we can therefore, without
+loss of generality, assume it to be real. As a result we get the following canonical type
+for the real tensors A,, and B,,:
+
+A ou 0 A” — 0 0
+
+Ag= {uw 0 |, Bag = 0 A" +p O }. (92.22)
+
+0 0 —-22’ 0 0 — 2,”
+In this case there are just two invariants 4’ and 2’. Then, in accordance with (92.22),
+I, = 27, 1, = 43, so that J} = 72.
+
+(III) There is just one eigenvector, and its square is zero. All the eigenvalues 4 are then
+identical and consequently equal to zero. The solutions of equations (92.18) can be brought
+to the form D,, = D,, = D,, = 0, D,3 = wu, D3 = ip, so that
+
+0 0 xz 00 0
+Ay ={90 0 0}, By ={90 0 pw. (92.23)
+uh 0 O 0 nu 0
+In this case the curvature tensor has no invariants at all and we have a peculiar situation:
+the four-space is curved, but there are no invariants which could be used as a measure of
+its curvature. ft
+PROBLEMS
+
+1. Express the curvature tensor P..,. of three-dimensional space in terms of the second-rank
+tensor Pas.
+
+Solution: We look for Pus,, in the form
+
+Pasye = Aas '30—Aeo1'8,~> Ape yur—Aay ir oy
+which satisfies the symmetry conditions; here Aas is some symmetric tensor whose relation to Pes
+is determined by contracting the expression we have written on the indices a and y. We thus find:
+P, = Aya +Aa . Aas = Pa — }Pyas,
+and finally, ‘ ‘ ‘ , ,
+P
+Pasys = Pay Yss—Pas YaytPssYay—Poy Yast 3 (Yas Yer—Yar Ya)
+2. Calculate the components of the tensors Rixim and Ry, for a metric in which gy, = 0 for i # k.
+Solution: We represent the nonzero components of the metric tensor in the form
+gu=ee, eg=1, eg=—l.
+The calculation according to formula (92.4) gives the following expressions for the nonzero com-
+ponents of the curvature tensor:
+Rue = €:€7F [Fie Fe it Fie Fim Fit Fic —Fidh i xk AL;
+Ru = ee (Fy Fit FF pee F, Fi F 2 — Fi.—
+. eel YD eene2t-F MF, Fim FFL
+m#i,t
+(no summation over repeated indices!). The subscripts preceded by a comma denote ordinary
+differentiation with respect to the corresponding coordinate.
+
+Contracting the curvature tensor on two indices, we obtain:
+
+Ru SD (Fun Feat Fie Fim FiiFie—Finds bk;
+tik
+
+Ru = © Fic Fia Fr Fi teverett- FFF Fini- Fin Fm)
+tei mei
+
+t The same situation occurs in the degenerate case (II) when A’ = A” = 0; this case is called type N.

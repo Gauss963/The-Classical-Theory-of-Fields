@@ -1,0 +1,53 @@
+§ 19 CONSTANT ELECTROMAGNETIC FIELD |
+Thus the presence of the field adds to the energy of the particle the term ed, the potential
+energy of the charge in the field. We note the important fact that the energy depends only on
+the scalar and not on the vector potential. This means that the magnetic field does not affect
+the energy of the charge. Only the electric field can change the energy of the particle. This is
+related to the fact that the magnetic field, unlike the electric field, does no work on the charge.
+If the field intensities are the same at all points in space, then the field is said to be uniform.
+The scalar potential of a uniform electric field can be expressed in terms of the field intensity
+as
+¢g=-E-r. (19.3)
+In fact, since E = const, V(E-r) = (E-V)r = E.
+
+The vector potential of a uniform magnetic field can be expressed in terms of its field
+
+intensity as
+
+A=4Hxr. (19.4)
+In fact, recalling that H = const, we obtain with the aid of well-known formulas of vector
+analysis:
+
+curl (H xr) = H div r—(H- V)r = 2H
+(noting that div r = 3).
+The vector potential of a uniform magnetic field can also be chosen in the form
+A, = —Hy, A, = A, =0 (19.5)
+
+(the z axis is along the direction of H). It is easily verified that with this choice for A we
+have H =curl A. In accordance with the transformation formulas (18.3), the potentials
+(19.4) and (19.5) differ from one another by the gradient of some function: formula (19.5)
+is obtained from (19.4) by adding Vf, where f= —xyH/2.
+
+PROBLEM
+
+Give the variational principle for the trajectory of a particle (Maupertuis’ principle) in a ccnstant
+electromagnetic field in relativistic mechanics.
+
+Solution: Maupertuis’ principle consists in the statement that if the energy of a particle is con-
+served (motion in a constant field), then its trajectory can be determined from the variational
+equation
+
+5 [ P-dr=0,
+where P is the generalized momentum of the particle, expressed in terms of the energy and the
+coordinate differentials, and the integral is taken along the trajectory of the particle.t Substituting
+P =p+(e/c)A and noting that the directions of p and dr coincide, we have
+5 [ (oar+£ a-ar) =0,
+where di = V dr? is the clement of arc. Determining p from
+é— 2
+p2+mc? = (=) ,
+c
+we obtain finally
+—ed\2
+6 | { (=) —m?c2dl+ é ava} =0.
+c c
+t See Mechanics, § 44.
