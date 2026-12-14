@@ -1,0 +1,60 @@
+<div data-bbox="38 17 68 34" data-label="Page-Header">98</div>
+<div data-bbox="294 19 720 35" data-label="Page-Header">CONSTANT ELECTROMAGNETIC FIELDS</div>
+<div data-bbox="928 17 973 36" data-label="Page-Header">§ 41</div>
+<div data-bbox="62 47 284 66" data-label="Text">
+<p>The field intensity is:</p>
+</div>
+<div data-bbox="201 75 788 118" data-label="Equation-Block">
+<math display="block">\mathbf{E} = -\text{grad} \frac{\mathbf{d} \cdot \mathbf{R}_0}{R_0^3} = -\frac{1}{R_0^3} \text{grad} (\mathbf{d} \cdot \mathbf{R}_0) - (\mathbf{d} \cdot \mathbf{R}_0) \text{grad} \frac{1}{R_0^3},</math>
+</div>
+<div data-bbox="36 120 142 138" data-label="Text">
+<p>or finally,</p>
+</div>
+<div data-bbox="411 140 973 181" data-label="Equation-Block">
+<math display="block">\mathbf{E} = \frac{3(\mathbf{n} \cdot \mathbf{d})\mathbf{n} - \mathbf{d}}{R_0^3}, \quad (40.8)</math>
+</div>
+<div data-bbox="35 191 819 212" data-label="Text">
+<p>where <math>\mathbf{n}</math> is a unit vector along <math>\mathbf{R}_0</math>. Another useful expression for the field is</p>
+</div>
+<div data-bbox="410 221 973 262" data-label="Equation-Block">
+<math display="block">\mathbf{E} = (\mathbf{d} \cdot \nabla) \nabla \frac{1}{R_0}. \quad (40.9)</math>
+</div>
+<div data-bbox="32 271 973 372" data-label="Text">
+<p>Thus the potential of the field at large distances produced by a system of charges with total charge equal to zero is inversely proportional to the square of the distance, and the field intensity is inversely proportional to the cube of the distance. This field has axial symmetry around the direction of <math>\mathbf{d}</math>. In a plane passing through this direction (which we choose as the <math>z</math> axis), the components of the vector <math>\mathbf{E}</math> are:</p>
+</div>
+<div data-bbox="267 380 973 423" data-label="Equation-Block">
+<math display="block">E_z = d \frac{3 \cos^2 \theta - 1}{R_0^3}, \quad E_x = d \frac{3 \sin \theta \cos \theta}{R_0^3}. \quad (40.10)</math>
+</div>
+<div data-bbox="32 433 606 453" data-label="Text">
+<p>The radial and tangential components in this plane are</p>
+</div>
+<div data-bbox="312 462 973 503" data-label="Equation-Block">
+<math display="block">E_R = d \frac{2 \cos \theta}{R_0^3}, \quad E_\theta = -d \frac{\sin \theta}{R_0^3}. \quad (40.11)</math>
+</div>
+<div data-bbox="32 565 297 585" data-label="Section-Header">
+<h4>§ 41. Multipole moments</h4>
+</div>
+<div data-bbox="55 595 597 616" data-label="Text">
+<p>In the expansion of the potential in powers of <math>1/R_0</math>,</p>
+</div>
+<div data-bbox="337 622 969 644" data-label="Equation-Block">
+<math display="block">\phi = \phi^{(0)} + \phi^{(1)} + \phi^{(2)} + \dots, \quad (41.1)</math>
+</div>
+<div data-bbox="28 650 970 713" data-label="Text">
+<p>the term <math>\phi^{(n)}</math> is proportional to <math>1/R_0^{n+1}</math>. We saw that the first term, <math>\phi^{(0)}</math>, is determined by the sum of all the charges; the second term, <math>\phi^{(1)}</math>, sometimes called the dipole potential of the system, is determined by the dipole moment of the system.</p>
+</div>
+<div data-bbox="55 713 413 733" data-label="Text">
+<p>The third term in the expansion is</p>
+</div>
+<div data-bbox="310 740 968 784" data-label="Equation-Block">
+<math display="block">\phi^{(2)} = \frac{1}{2} \sum e x_a x_\beta \frac{\partial^2}{\partial X_a \partial X_\beta} \left( \frac{1}{R_0} \right), \quad (41.2)</math>
+</div>
+<div data-bbox="26 793 968 875" data-label="Text">
+<p>where the sum goes over all charges; we here drop the index numbering the charges; <math>x_a</math> are the components of the vector <math>\mathbf{r}</math>, and <math>X_a</math> those of the vector <math>\mathbf{R}_0</math>. This part of the potential is usually called the <i>quadrupole potential</i>. If the sum of the charges and the dipole moment of the system are both equal to zero, the expansion begins with <math>\phi^{(2)}</math>.</p>
+</div>
+<div data-bbox="26 874 966 935" data-label="Text">
+<p>In the expression (41.2) there enter the six quantities <math>\sum e x_a x_\beta</math>. However, it is easy to see that the field depends not on six independent quantities, but only on five. This follows from the fact that the function <math>1/R_0</math> satisfies the Laplace equation, that is,</p>
+</div>
+<div data-bbox="308 941 661 986" data-label="Equation-Block">
+<math display="block">\Delta \left( \frac{1}{R_0} \right) = \delta_{\alpha\beta} \frac{\partial^2}{\partial X_a \partial X_\beta} \left( \frac{1}{R_0} \right) = 0.</math>
+</div>

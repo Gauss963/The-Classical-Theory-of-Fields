@@ -1,0 +1,66 @@
+<div data-bbox="31 4 73 23" data-label="Page-Header">136</div>
+<div data-bbox="331 9 661 24" data-label="Page-Header">THE PROPAGATION OF LIGHT</div>
+<div data-bbox="918 7 964 25" data-label="Page-Header">§ 55</div>
+<div data-bbox="31 35 966 117" data-label="Text">
+<p>If in <math>\psi(\mathbf{r}, \mathbf{r}')</math> one of the radius vectors, say <math>\mathbf{r}'</math>, is fixed, then <math>\psi</math> as a function of <math>\mathbf{r}</math> describes a definite bundle of rays, namely, the bundle of rays passing through the point <math>\mathbf{r}'</math>. Then <math>\psi</math> must satisfy equation (55.1), where the differentiations are applied to the components of <math>\mathbf{r}</math>. Similarly, if <math>\mathbf{r}</math> is assumed fixed, we again obtain an equation for <math>\psi(\mathbf{r}, \mathbf{r}')</math>, so that</p>
+</div>
+<div data-bbox="333 120 964 141" data-label="Equation-Block">
+<math display="block">(\nabla_{\mathbf{r}} \psi)^2 = 1, \quad (\nabla_{\mathbf{r}} \psi)^2 = 1. \quad (55.2)</math>
+</div>
+<div data-bbox="31 146 964 226" data-label="Text">
+<p>The direction of the ray is determined by the gradient of its phase. Since <math>\psi(\mathbf{r}, \mathbf{r}')</math> is the difference in phase at the points <math>\mathbf{r}</math> and <math>\mathbf{r}'</math>, the direction of the ray at the point <math>\mathbf{r}'</math> is given by the vector <math>\mathbf{n}' = \partial\psi/\partial\mathbf{r}'</math>, and at the point <math>\mathbf{r}</math> by the vector <math>\mathbf{n} = -\partial\psi/\partial\mathbf{r}</math>. From (55.2) it is clear that <math>\mathbf{n}</math> and <math>\mathbf{n}'</math> are unit vectors:</p>
+</div>
+<div data-bbox="402 227 964 247" data-label="Equation-Block">
+<math display="block">\mathbf{n}^2 = \mathbf{n}'^2 = 1. \quad (55.3)</math>
+</div>
+<div data-bbox="31 254 964 314" data-label="Text">
+<p>The four vectors <math>\mathbf{r}</math>, <math>\mathbf{r}'</math>, <math>\mathbf{n}</math>, <math>\mathbf{n}'</math> are interrelated, since two of them (<math>\mathbf{n}</math>, <math>\mathbf{n}'</math>) are derivatives of a certain function <math>\psi</math> with respect to the other two (<math>\mathbf{r}</math>, <math>\mathbf{r}'</math>). The function <math>\psi</math> itself satisfies the auxiliary conditions (55.2).</p>
+</div>
+<div data-bbox="31 314 964 395" data-label="Text">
+<p>To obtain the relation between <math>\mathbf{n}</math>, <math>\mathbf{n}'</math>, <math>\mathbf{r}</math>, <math>\mathbf{r}'</math>, it is convenient to introduce, in place of <math>\psi</math>, another quantity, on which no auxiliary condition is imposed (i.e., is not required to satisfy any differential equations). This can be done as follows. In the function <math>\psi</math> the independent variables are <math>\mathbf{r}</math> and <math>\mathbf{r}'</math>, so that for the differential <math>d\psi</math> we have</p>
+</div>
+<div data-bbox="262 401 687 440" data-label="Equation-Block">
+<math display="block">d\psi = \frac{\partial\psi}{\partial\mathbf{r}} \cdot d\mathbf{r} + \frac{\partial\psi}{\partial\mathbf{r}'} \cdot d\mathbf{r}' = -\mathbf{n} \cdot d\mathbf{r} + \mathbf{n}' \cdot d\mathbf{r}'.</math>
+</div>
+<div data-bbox="31 449 964 488" data-label="Text">
+<p>We now make a Legendrè transformation from <math>\mathbf{r}</math>, <math>\mathbf{r}'</math> to the new independent variables <math>\mathbf{n}</math>, <math>\mathbf{n}'</math>, that is, we write</p>
+</div>
+<div data-bbox="264 489 681 509" data-label="Equation-Block">
+<math display="block">d\psi = -d(\mathbf{n} \cdot \mathbf{r}) + \mathbf{r} \cdot d\mathbf{n} + d(\mathbf{n}' \cdot \mathbf{r}') - \mathbf{r}' \cdot d\mathbf{n}',</math>
+</div>
+<div data-bbox="31 514 417 534" data-label="Text">
+<p>from which, introducing the function</p>
+</div>
+<div data-bbox="381 540 964 560" data-label="Equation-Block">
+<math display="block">\chi = \mathbf{n}' \cdot \mathbf{r}' - \mathbf{n} \cdot \mathbf{r} - \psi, \quad (55.4)</math>
+</div>
+<div data-bbox="31 560 119 577" data-label="Text">
+<p>we have</p>
+</div>
+<div data-bbox="357 580 964 600" data-label="Equation-Block">
+<math display="block">d\chi = -\mathbf{r} \cdot d\mathbf{n} + \mathbf{r}' \cdot d\mathbf{n}'. \quad (55.5)</math>
+</div>
+<div data-bbox="31 604 964 707" data-label="Text">
+<p>The function <math>\chi</math> is called the <i>angular eikonal</i>; as we see from (55.5), the independent variables in it are <math>\mathbf{n}</math> and <math>\mathbf{n}'</math>. No auxiliary conditions are imposed on <math>\chi</math>. In fact, equation (55.3) now states only a condition referring to the independent variables: of the three components <math>n_x</math>, <math>n_y</math>, <math>n_z</math>, of the vector <math>\mathbf{n}</math> (and similarly for <math>\mathbf{n}'</math>), only two are independent. As independent variables we shall use <math>n_y</math>, <math>n_z</math>, <math>n'_y</math>, <math>n'_z</math>; then</p>
+</div>
+<div data-bbox="263 710 703 736" data-label="Equation-Block">
+<math display="block">n_x = \sqrt{1 - n_y^2 - n_z^2}, \quad n'_x = \sqrt{1 - n'_y^2 - n'_z^2}.</math>
+</div>
+<div data-bbox="56 738 391 759" data-label="Text">
+<p>Substituting these expressions in</p>
+</div>
+<div data-bbox="217 764 753 785" data-label="Equation-Block">
+<math display="block">d\chi = -x dn_x - y dn_y - z dn_z + x' dn'_x + y' dn'_y + z' dn'_z,</math>
+</div>
+<div data-bbox="31 789 371 810" data-label="Text">
+<p>we obtain for the differential <math>d\chi</math>:</p>
+</div>
+<div data-bbox="100 815 909 857" data-label="Equation-Block">
+<math display="block">d\chi = -\left(y - \frac{n_y}{n_x} x\right) dn_y - \left(z - \frac{n_z}{n_x} x\right) dn_z + \left(y' - \frac{n'_y}{n'_x} x'\right) dn'_y + \left(z' - \frac{n'_z}{n'_x} x'\right) dn'_z.</math>
+</div>
+<div data-bbox="31 862 591 884" data-label="Text">
+<p>From this we obtain, finally, the following equations:</p>
+</div>
+<div data-bbox="261 890 964 981" data-label="Equation-Block">
+<math display="block">\begin{aligned} y - \frac{n_y}{n_x} x &amp;= -\frac{\partial\chi}{\partial n_y}, &amp; z - \frac{n_z}{n_x} x &amp;= -\frac{\partial\chi}{\partial n_z}, \\ y' - \frac{n'_y}{n'_x} x' &amp;= \frac{\partial\chi}{\partial n'_y}, &amp; z' - \frac{n'_z}{n'_x} x' &amp;= \frac{\partial\chi}{\partial n'_z}, \end{aligned} \quad (55.6)</math>
+</div>

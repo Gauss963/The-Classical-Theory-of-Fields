@@ -1,0 +1,73 @@
+<div data-bbox="36 11 77 28" data-label="Page-Header">100</div>
+<div data-bbox="290 14 714 29" data-label="Page-Header">CONSTANT ELECTROMAGNETIC FIELDS</div>
+<div data-bbox="922 11 967 29" data-label="Page-Header">§ 41</div>
+<div data-bbox="34 41 968 101" data-label="Text">
+<p>where <math>\chi</math> is the angle between <math>\mathbf{R}_0</math> and <math>\mathbf{r}</math>. We introduce the spherical angles <math>\Theta</math>, <math>\Phi</math> and <math>\theta</math>, <math>\phi</math>, formed by the vectors <math>\mathbf{R}_0</math> and <math>\mathbf{r}</math>, respectively, with the fixed coordinate axes, and use the addition theorem for the spherical harmonics:</p>
+</div>
+<div data-bbox="198 105 968 149" data-label="Equation-Block">
+<math display="block">P_l(\cos \chi) = \sum_{m=-l}^l \frac{(l-|m|)!}{(l+|m|)!} P_l^{|m|}(\cos \Theta) P_l^{|m|}(\cos \theta) e^{-im(\Phi-\phi)}, \quad (41.10)</math>
+</div>
+<div data-bbox="34 154 607 175" data-label="Text">
+<p>where the <math>P_l^m</math> are the associated Legendre polynomials.</p>
+</div>
+<div data-bbox="59 175 502 194" data-label="Text">
+<p>We also introduce the spherical functions†</p>
+</div>
+<div data-bbox="177 202 968 275" data-label="Equation-Block">
+<math display="block">Y_{lm}(\theta, \phi) = (-1)^{ml} \sqrt{\frac{2l+1}{4\pi} \frac{(l-m)!}{(l+m)!}} P_l^m(\cos \theta) e^{im\phi}, \quad m \geq 0, \quad (41.11)</math>
+<math display="block">Y_{l,-|m|}(\theta, \phi) = (-1)^{l-m} Y_{l,|m|}^*.</math>
+</div>
+<div data-bbox="34 280 472 300" data-label="Text">
+<p>Then the expansion (41.9) takes the form:</p>
+</div>
+<div data-bbox="220 305 733 349" data-label="Equation-Block">
+<math display="block">\left| \frac{1}{\mathbf{R}_0 - \mathbf{r}} \right| = \sum_{l=0}^{\infty} \sum_{m=-l}^l \frac{r^l}{R_0^{l+1}} \frac{4\pi}{2l+1} Y_{lm}^*(\Theta, \Phi) Y_{lm}(\theta, \phi).</math>
+</div>
+<div data-bbox="34 353 968 394" data-label="Text">
+<p>Carrying out this expansion in each term of (40.1), we finally get the following expression for the <math>l</math>'th term of the expansion of the potential:</p>
+</div>
+<div data-bbox="266 399 968 444" data-label="Equation-Block">
+<math display="block">\phi^{(l)} = \frac{1}{R_0^{l+1}} \sum_{m=-l}^l \sqrt{\frac{4\pi}{2l+1}} Q_m^{(l)} Y_{lm}^*(\Theta, \Phi), \quad (41.12)</math>
+</div>
+<div data-bbox="34 447 99 464" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="313 466 968 510" data-label="Equation-Block">
+<math display="block">Q_m^{(l)} = \sum_a e_a r_a^l \sqrt{\frac{4\pi}{2l+1}} Y_{lm}(\theta_a, \phi_a). \quad (41.13)</math>
+</div>
+<div data-bbox="32 516 875 539" data-label="Text">
+<p>The set of <math>2l+1</math> quantities <math>Q_m^{(l)}</math> form the <math>2l</math>-pole moment of the system of charges</p>
+</div>
+<div data-bbox="32 536 968 577" data-label="Text">
+<p>The quantities <math>Q_m^{(1)}</math> defined in this way are related to the components of the dipole moment vector <math>\mathbf{d}</math> by the formulas</p>
+</div>
+<div data-bbox="297 582 968 625" data-label="Equation-Block">
+<math display="block">Q_0^{(1)} = id_z, \quad Q_{\pm 1}^{(1)} = \mp \frac{i}{\sqrt{2}} (d_x \pm id_y). \quad (41.14)</math>
+</div>
+<div data-bbox="32 627 832 650" data-label="Text">
+<p>The quantities <math>Q_m^{(2)}</math> are related to the tensor components <math>D_{ab}</math> by the relations</p>
+</div>
+<div data-bbox="243 655 968 746" data-label="Equation-Block">
+<math display="block">\begin{aligned} Q_0^{(2)} &amp;= -\frac{1}{2} D_{xz}, &amp; Q_{\pm 1}^{(2)} &amp;= \pm \frac{1}{\sqrt{6}} (D_{xz} \pm i D_{yz}), \\ Q_{\pm 2}^{(2)} &amp;= -\frac{1}{2\sqrt{6}} (D_{xx} - D_{yy} \pm 2i D_{xy}). \end{aligned} \quad (41.15)</math>
+</div>
+<div data-bbox="407 769 542 786" data-label="Section-Header">
+<h2>PROBLEM</h2>
+</div>
+<div data-bbox="54 797 955 816" data-label="Text">
+<p>Determine the quadrupole moment of a uniformly charged ellipsoid with respect to its center.</p>
+</div>
+<div data-bbox="32 814 968 848" data-label="Text">
+<p><i>Solution:</i> Replacing the summation in (41.3) by an integration over the volume of the ellipsoid, we have:</p>
+</div>
+<div data-bbox="294 849 700 880" data-label="Equation-Block">
+<math display="block">D_{xz} = \rho \int \int \int (2x^2 - y^2 - z^2) dx dy dz, \quad \text{etc.}</math>
+</div>
+<div data-bbox="32 882 970 933" data-label="Text">
+<p>Let us choose the coordinate axes along the axes of the ellipsoid with the origin at its center; from symmetry considerations it is obvious that these axes are the principal axes of the tensor <math>D_{ab}</math>. By means of the transformation</p>
+</div>
+<div data-bbox="346 933 654 951" data-label="Equation-Block">
+<math display="block">x = x'a, \quad y = y'b, \quad z = z'c</math>
+</div>
+<div data-bbox="54 962 620 981" data-label="Footnote">
+<p>† In accordance with the definition used in quantum mechanics.</p>
+</div>

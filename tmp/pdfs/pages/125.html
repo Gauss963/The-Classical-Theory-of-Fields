@@ -1,0 +1,72 @@
+<div data-bbox="33 6 79 25" data-label="Page-Header">§ 47</div>
+<div data-bbox="418 9 580 24" data-label="Page-Header">PLANE WAVES</div>
+<div data-bbox="928 6 970 23" data-label="Page-Header">113</div>
+<div data-bbox="33 36 972 97" data-label="Text">
+<p>The flux of momentum of the field is determined by the components <math>\sigma_{\alpha\beta}</math> of the Maxwell stress tensor (33.3). Choosing the direction of propagation of the wave as the <math>X</math> axis, we find that the only nonzero component of <math>T^{\alpha\beta}</math> is</p>
+</div>
+<div data-bbox="410 106 970 127" data-label="Equation-Block">
+<math display="block">T^{xx} = -\sigma_{xx} = W. \quad (47.6)</math>
+</div>
+<div data-bbox="35 129 970 169" data-label="Text">
+<p>As it must be, the flux of momentum is along the direction of propagation of the wave, and is equal in magnitude to the energy density.</p>
+</div>
+<div data-bbox="35 170 970 228" data-label="Text">
+<p>Let us find the law of transformation of the energy density of a plane electromagnetic wave when we change from one inertial reference system to another. To do this we start from the formula</p>
+</div>
+<div data-bbox="302 229 693 292" data-label="Equation-Block">
+<math display="block">W = \frac{1}{1 - \frac{V^2}{c^2}} \left( W' + 2 \frac{V}{c^2} S'_x + \frac{V^2}{c^2} \sigma'_{xx} \right)</math>
+</div>
+<div data-bbox="32 303 507 323" data-label="Text">
+<p>(see the problem in § 33) and must substitute</p>
+</div>
+<div data-bbox="311 331 682 352" data-label="Equation-Block">
+<math display="block">S'_x = cW' \cos \alpha', \sigma'_{xx} = -W' \cos^2 \alpha',</math>
+</div>
+<div data-bbox="32 357 968 398" data-label="Text">
+<p>where <math>\alpha'</math> is the angle (in the <math>K'</math> system) between the <math>X'</math> axis (along which the velocity <math>V</math> is directed) and the direction of propagation of the wave. We find:</p>
+</div>
+<div data-bbox="358 404 968 490" data-label="Equation-Block">
+<math display="block">W = W' \frac{\left(1 + \frac{V}{c} \cos \alpha'\right)^2}{1 - \frac{V^2}{c^2}}. \quad (47.7)</math>
+</div>
+<div data-bbox="32 501 968 544" data-label="Text">
+<p>Since <math>W = E^2/4\pi = H^2/4\pi</math>, the absolute values of the field intensities in the wave transform like <math>\sqrt{W}</math>.</p>
+</div>
+<div data-bbox="420 593 569 610" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="32 621 968 655" data-label="Text">
+<p>1. Determine the force exerted on a wall from which an incident plane electromagnetic wave is reflected (with reflection coefficient <math>R</math>).</p>
+</div>
+<div data-bbox="32 655 966 689" data-label="Text">
+<p><i>Solution:</i> The force <math>\mathbf{f}</math> acting on unit area of the wall is given by the flux of momentum through this area, i.e., it is the vector with components</p>
+</div>
+<div data-bbox="398 693 609 713" data-label="Equation-Block">
+<math display="block">f_\alpha = -\sigma_{\alpha\beta} N_\beta - \sigma'_{\alpha\beta} N_\beta,</math>
+</div>
+<div data-bbox="32 715 966 750" data-label="Text">
+<p>where <math>\mathbf{N}</math> is the vector normal to the surface of the wall, and <math>\sigma_{\alpha\beta}</math> and <math>\sigma'_{\alpha\beta}</math> are the components of the energy-momentum tensors for the incident and reflected waves. Using (47.6), we obtain:</p>
+</div>
+<div data-bbox="362 754 632 771" data-label="Equation-Block">
+<math display="block">\mathbf{f} = W\mathbf{n}(\mathbf{N} \cdot \mathbf{n}) + W'\mathbf{n}'(\mathbf{N} \cdot \mathbf{n}').</math>
+</div>
+<div data-bbox="32 775 966 827" data-label="Text">
+<p>From the definition of the reflection coefficient, we have: <math>W' = RW</math>. Also introducing the angle of incidence <math>\theta</math> (which is equal to the reflection angle) and writing out components, we find the normal force ("light pressure")</p>
+</div>
+<div data-bbox="391 825 595 844" data-label="Equation-Block">
+<math display="block">f_N = W(1+R) \cos^2 \theta</math>
+</div>
+<div data-bbox="32 843 259 860" data-label="Text">
+<p>and the tangential force</p>
+</div>
+<div data-bbox="370 859 613 877" data-label="Equation-Block">
+<math display="block">f_t = W(1-R) \sin \theta \cos \theta.</math>
+</div>
+<div data-bbox="32 886 963 921" data-label="Text">
+<p>2. Use the Hamilton-Jacobi method to find the motion of a charge in the field of a plane electromagnetic wave with vector potential <math>\mathbf{A}[t-(x/c)]</math>.</p>
+</div>
+<div data-bbox="52 920 780 938" data-label="Text">
+<p><i>Solution:</i> We write the Hamilton-Jacobi equation in four-dimensional form:</p>
+</div>
+<div data-bbox="301 942 963 983" data-label="Equation-Block">
+<math display="block">g^{ik} \left( \frac{\partial S}{\partial x^i} + \frac{e}{c} A_i \right) \left( \frac{\partial S}{\partial x^k} + \frac{e}{c} A_k \right) = m^2 c^2. \quad (1)</math>
+</div>

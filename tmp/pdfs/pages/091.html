@@ -1,0 +1,75 @@
+<div data-bbox="35 14 87 33" data-label="Page-Header">§ 32</div>
+<div data-bbox="318 16 680 32" data-label="Page-Header">THE ENERGY-MOMENTUM TENSOR</div>
+<div data-bbox="938 14 968 31" data-label="Page-Header">79</div>
+<div data-bbox="32 44 968 84" data-label="Text">
+<p>requirement that the four-tensor of angular momentum (see § 14) of the system be expressed in terms of the four-momentum by</p>
+</div>
+<div data-bbox="241 91 968 132" data-label="Equation-Block">
+<math display="block">M^{ik} = \int (x^i dP^k - x^k dP^i) = \frac{1}{c} \int (x^i T^{kl} - x^k T^{il}) dS_l, \quad (32.8)</math>
+</div>
+<div data-bbox="32 138 968 177" data-label="Text">
+<p>that is its “density” is expressed in terms of the “density” of momentum by the usual formula.</p>
+</div>
+<div data-bbox="32 179 968 259" data-label="Text">
+<p>It is easy to determine what conditions the energy-momentum tensor must satisfy in order that this be valid. We note that the law of conservation of angular momentum can be expressed, as we already know, by setting equal to zero the divergence of the expression under the integral sign in <math>M^{ik}</math>. Thus</p>
+</div>
+<div data-bbox="358 260 968 299" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial x^i} (x^i T^{kl} - x^k T^{il}) = 0. \quad (32.9)</math>
+</div>
+<div data-bbox="32 306 700 329" data-label="Text">
+<p>Noting that <math>\partial x^i / \partial x^l = \delta_i^l</math> and that <math>\partial T^{kl} / \partial x^l = 0</math>, we find from this</p>
+</div>
+<div data-bbox="336 330 625 352" data-label="Equation-Block">
+<math display="block">\delta_i^l T^{kl} - \delta_l^k T^{il} = T^{ki} - T^{ik} = 0</math>
+</div>
+<div data-bbox="32 355 61 372" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="431 371 968 392" data-label="Equation-Block">
+<math display="block">T^{ik} = T^{ki}, \quad (32.10)</math>
+</div>
+<div data-bbox="32 398 624 419" data-label="Text">
+<p>that is, the energy-momentum tensor must be symmetric.</p>
+</div>
+<div data-bbox="32 418 968 479" data-label="Text">
+<p>We note that <math>T^{ik}</math>, defined by formula (32.5), is generally speaking not symmetric, but can be made so by transformation (32.7) with suitable <math>\psi^{ikl}</math>. Later on (§ 94) we shall see that there is a direct method for obtaining a symmetric tensor <math>T^{ik}</math>.</p>
+</div>
+<div data-bbox="32 478 966 519" data-label="Text">
+<p>As we mentioned above, if we carry out the integration in (32.6) over the hyperplane <math>x^0 = \text{const}</math>, then <math>P^i</math> takes on the form</p>
+</div>
+<div data-bbox="403 520 966 560" data-label="Equation-Block">
+<math display="block">P^i = \frac{1}{c} \int T^{i0} dV, \quad (32.11)</math>
+</div>
+<div data-bbox="32 566 966 628" data-label="Text">
+<p>where the integration extends over the whole (three-dimensional) space. The space components of <math>P^i</math> form the three-dimensional momentum vector of the system and the time component is its energy multiplied by <math>1/c</math>. Thus the vector with components</p>
+</div>
+<div data-bbox="357 633 598 673" data-label="Equation-Block">
+<math display="block">\frac{1}{c} T^{10}, \quad \frac{1}{c} T^{20}, \quad \frac{1}{c} T^{30}</math>
+</div>
+<div data-bbox="32 682 621 703" data-label="Text">
+<p>may be called the “<i>momentum density</i>”, and the quantity</p>
+</div>
+<div data-bbox="431 703 531 724" data-label="Equation-Block">
+<math display="block">W = T^{00}</math>
+</div>
+<div data-bbox="32 732 248 752" data-label="Text">
+<p>the “<i>energy density</i>”.</p>
+</div>
+<div data-bbox="32 751 964 792" data-label="Text">
+<p>To clarify the meaning of the remaining components of <math>T^{ik}</math>, we separate the conservation equation (32.4) into space and time parts:</p>
+</div>
+<div data-bbox="263 795 964 838" data-label="Equation-Block">
+<math display="block">\frac{1}{c} \frac{\partial T^{00}}{\partial t} + \frac{\partial T^{0\alpha}}{\partial x^\alpha} = 0, \quad \frac{1}{c} \frac{\partial T^{\alpha 0}}{\partial t} + \frac{\partial T^{\alpha \beta}}{\partial x^\beta} = 0. \quad (32.12)</math>
+</div>
+<div data-bbox="32 845 856 866" data-label="Text">
+<p>We integrate these equations over a volume <math>V</math> in space. From the first equation</p>
+</div>
+<div data-bbox="310 869 644 912" data-label="Equation-Block">
+<math display="block">\frac{1}{c} \frac{\partial}{\partial t} \int T^{00} dV + \int \frac{\partial T^{0\alpha}}{\partial x^\alpha} dV = 0</math>
+</div>
+<div data-bbox="32 919 613 939" data-label="Text">
+<p>or, transforming the second integral by Gauss’ theorem,</p>
+</div>
+<div data-bbox="334 944 964 985" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \int T^{00} dV = -c \oint T^{0\alpha} df_\alpha, \quad (32.13)</math>
+</div>

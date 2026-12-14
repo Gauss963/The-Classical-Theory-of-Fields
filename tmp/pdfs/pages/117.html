@@ -1,0 +1,75 @@
+<div data-bbox="33 9 79 28" data-label="Page-Header">§ 44</div>
+<div data-bbox="382 13 618 28" data-label="Page-Header">MAGNETIC MOMENTS</div>
+<div data-bbox="928 12 970 29" data-label="Page-Header">105</div>
+<div data-bbox="33 41 330 61" data-label="Text">
+<p>that <math>\mathbf{R}_0</math> is a constant vector)</p>
+</div>
+<div data-bbox="195 69 796 109" data-label="Equation-Block">
+<math display="block">\Sigma e(\mathbf{R}_0 \cdot \mathbf{r}) \mathbf{v} = \frac{1}{2} \frac{d}{dt} \sum e\mathbf{r}(\mathbf{r} \cdot \mathbf{R}_0) + \frac{1}{2} \sum e[\mathbf{v}(\mathbf{r} \cdot \mathbf{R}_0) - \mathbf{r}(\mathbf{v} \cdot \mathbf{R}_0)].</math>
+</div>
+<div data-bbox="33 122 967 163" data-label="Text">
+<p>Upon substitution of this expression in <math>\bar{\mathbf{A}}</math>, the average of the first term (containing the time derivative) again goes to zero, and we get</p>
+</div>
+<div data-bbox="311 174 668 216" data-label="Equation-Block">
+<math display="block">\bar{\mathbf{A}} = \frac{1}{2cR_0^3} \sum \overline{e[\mathbf{v}(\mathbf{r} \cdot \mathbf{R}_0) - \mathbf{r}(\mathbf{v} \cdot \mathbf{R}_0)]}.</math>
+</div>
+<div data-bbox="56 222 308 240" data-label="Text">
+<p>We introduce the vector</p>
+</div>
+<div data-bbox="405 243 966 282" data-label="Equation-Block">
+<math display="block">m = \frac{1}{2c} \sum e\mathbf{r} \times \mathbf{v}, \quad (44.2)</math>
+</div>
+<div data-bbox="31 295 767 316" data-label="Text">
+<p>which is called the <i>magnetic moment</i> of the system. Then we get for <math>\bar{\mathbf{A}}</math>:</p>
+</div>
+<div data-bbox="357 327 966 369" data-label="Equation-Block">
+<math display="block">\bar{\mathbf{A}} = \frac{\bar{m} \times \mathbf{R}_0}{R_0^3} = \nabla \frac{1}{R_0} \times \bar{m} \quad (44.3)</math>
+</div>
+<div data-bbox="31 379 966 419" data-label="Text">
+<p>Knowing the vector potential, it is easy to find the magnetic field. With the aid of the formula</p>
+</div>
+<div data-bbox="240 420 740 440" data-label="Equation-Block">
+<math display="block">\text{curl}(\mathbf{a} \times \mathbf{b}) = (\mathbf{b} \cdot \nabla)\mathbf{a} - (\mathbf{a} \cdot \nabla)\mathbf{b} + \mathbf{a} \operatorname{div} \mathbf{b} - \mathbf{b} \operatorname{div} \mathbf{a},</math>
+</div>
+<div data-bbox="31 441 110 459" data-label="Text">
+<p>we find</p>
+</div>
+<div data-bbox="215 461 772 505" data-label="Equation-Block">
+<math display="block">\bar{\mathbf{H}} = \text{curl} \bar{\mathbf{A}} = \text{curl} \left( \frac{\bar{m} \times \mathbf{R}_0}{R_0^3} \right) = \bar{m} \operatorname{div} \frac{\mathbf{R}_0}{R_0^3} - (\bar{m} \cdot \nabla) \frac{\mathbf{R}_0}{R_0^3}.</math>
+</div>
+<div data-bbox="31 505 171 523" data-label="Text">
+<p>Furthermore,</p>
+</div>
+<div data-bbox="285 525 689 567" data-label="Equation-Block">
+<math display="block">\operatorname{div} \frac{\mathbf{R}_0}{R_0^3} = \mathbf{R}_0 \cdot \text{grad} \frac{1}{R_0^3} + \frac{1}{R_0^3} \operatorname{div} \mathbf{R}_0 = 0</math>
+</div>
+<div data-bbox="31 569 73 587" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="168 588 798 632" data-label="Equation-Block">
+<math display="block">(\bar{m} \cdot \nabla) \frac{\mathbf{R}_0}{R_0^3} = \frac{1}{R_0^3} (\bar{m} \cdot \nabla) \mathbf{R}_0 + \mathbf{R}_0 (\bar{m} \cdot \nabla) \frac{1}{R_0^3} = \frac{\bar{m}}{R_0^3} - \frac{3\mathbf{R}_0(\bar{m} \cdot \mathbf{R}_0)}{R_0^5}.</math>
+</div>
+<div data-bbox="31 633 91 652" data-label="Text">
+<p>Thus,</p>
+</div>
+<div data-bbox="378 653 963 695" data-label="Equation-Block">
+<math display="block">\bar{\mathbf{H}} = \frac{3\mathbf{n}(\bar{m} \cdot \mathbf{n}) - \bar{m}}{R_0^3}, \quad (44.4)</math>
+</div>
+<div data-bbox="28 705 963 767" data-label="Text">
+<p>where <math>\mathbf{n}</math> is again the unit vector along <math>\mathbf{R}_0</math>. We see that the magnetic field is expressed in terms of the magnetic moment by the same formula by which the electric field was expressed in terms of the dipole moment [see (40.8)].</p>
+</div>
+<div data-bbox="52 766 963 787" data-label="Text">
+<p>If all the charges of the system have the same ratio of charge to mass, then we can write</p>
+</div>
+<div data-bbox="307 799 660 838" data-label="Equation-Block">
+<math display="block">m = \frac{1}{2c} \cdot \sum e\mathbf{r} \times \mathbf{v} = \frac{e}{2mc} \cdot \sum m\mathbf{r} \times \mathbf{v}.</math>
+</div>
+<div data-bbox="28 850 960 891" data-label="Text">
+<p>If the velocities of all the charges <math>v \ll c</math>, then <math>m\mathbf{v}</math> is the momentum <math>\mathbf{p}</math> of the charge and we get</p>
+</div>
+<div data-bbox="330 895 960 933" data-label="Equation-Block">
+<math display="block">m = \frac{e}{2mc} \sum \mathbf{r} \times \mathbf{p} = \frac{e}{2mc} \mathbf{M}, \quad (44.5)</math>
+</div>
+<div data-bbox="28 943 960 986" data-label="Text">
+<p>where <math>\mathbf{M} = \Sigma \mathbf{r} \times \mathbf{p}</math> is the mechanical angular momentum of the system. Thus in this case, the ratio of magnetic moment to the angular momentum is constant and equal to <math>e/2mc</math>.</p>
+</div>

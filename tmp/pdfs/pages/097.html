@@ -1,0 +1,66 @@
+<div data-bbox="34 12 87 31" data-label="Page-Header">§ 35</div>
+<div data-bbox="174 15 823 30" data-label="Page-Header">THE ENERGY-MOMENTUM TENSOR FOR MACROSCOPIC BODIES</div>
+<div data-bbox="938 13 970 29" data-label="Page-Header">85</div>
+<div data-bbox="56 48 313 67" data-label="Text">
+<p>We average the equation</p>
+</div>
+<div data-bbox="380 66 577 109" data-label="Equation-Block">
+<math display="block">\frac{1}{c} \frac{\partial T^{\alpha 0}}{\partial t} + \frac{\partial T^{\alpha \beta}}{\partial x^\beta} = 0</math>
+</div>
+<div data-bbox="30 118 970 159" data-label="Text">
+<p>[see (32.11)] with respect to the time. The average of the derivative <math>\partial T^{\alpha 0}/\partial t</math>, like the average of the derivative of any bounded quantity, is zero.† Therefore we get</p>
+</div>
+<div data-bbox="403 165 528 204" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial x^\beta} \overline{T}_a^\beta = 0.</math>
+</div>
+<div data-bbox="32 214 970 255" data-label="Text">
+<p>We multiply this equation by <math>x^\alpha</math> and integrate over all space. We transform the integral by Gauss' theorem, keeping in mind that at infinity <math>T_a^\beta = 0</math>, and so the surface integral vanishes:</p>
+</div>
+<div data-bbox="218 260 762 304" data-label="Equation-Block">
+<math display="block">\int x^\alpha \frac{\partial \overline{T}_a^\beta}{\partial x^\beta} dV = - \int \frac{\partial x^\alpha}{\partial x^\beta} \overline{T}_a^\beta dV = - \int \delta_\beta^\alpha \overline{T}_a^\beta dV = 0,</math>
+</div>
+<div data-bbox="32 307 136 326" data-label="Text">
+<p>or finally,</p>
+</div>
+<div data-bbox="406 326 969 356" data-label="Equation-Block">
+<math display="block">\int \overline{T}_a^\alpha dV = 0. \quad (34.3)</math>
+</div>
+<div data-bbox="56 360 829 385" data-label="Text">
+<p>On the basis of this equality we can write for the integral of <math>\overline{T}_i^i = \overline{T}_a^\alpha + \overline{T}_0^0</math>:</p>
+</div>
+<div data-bbox="358 388 612 418" data-label="Equation-Block">
+<math display="block">\int \overline{T}_i^i dV = \int \overline{T}_0^0 dV = \mathcal{E},</math>
+</div>
+<div data-bbox="32 423 460 443" data-label="Text">
+<p>where <math>\mathcal{E}</math> is the total energy of the system.</p>
+</div>
+<div data-bbox="53 444 408 464" data-label="Text">
+<p>Finally, substituting (34.1) we get:</p>
+</div>
+<div data-bbox="353 468 966 516" data-label="Equation-Block">
+<math display="block">\mathcal{E} = \sum_a m_a c^2 \sqrt{1 - \frac{v_a^2}{c^2}}. \quad (34.4)</math>
+</div>
+<div data-bbox="32 523 970 564" data-label="Text">
+<p>This relation is the relativistic generalization of the <i>virial theorem</i> of classical mechanics. (See <i>Mechanics</i>, §10.) For low velocities, it becomes</p>
+</div>
+<div data-bbox="355 565 628 611" data-label="Equation-Block">
+<math display="block">\mathcal{E} - \sum_a m_a c^2 = - \sum_a \frac{\overline{m_a v_a^2}}{2},</math>
+</div>
+<div data-bbox="32 615 970 676" data-label="Text">
+<p>that is, the total energy (minus the rest energy) is equal to the negative of the average value of the kinetic energy—in agreement with the result given by the classical virial theorem for a system of charged particles (interacting according to the Coulomb law).</p>
+</div>
+<div data-bbox="32 675 972 794" data-label="Text">
+<p>We must point out that our formulas have a quite formal character and need to be made more precise. The point is that the electromagnetic field energy contains terms that give an infinite contribution to the electromagnetic self-energy of point charges (see §37). To give meaning to the corresponding expressions we should omit these terms, considering that the intrinsic electromagnetic energy is already included in the kinetic energy of the particle (9.4). This means that we should “renormalize” the energy making the replacement</p>
+</div>
+<div data-bbox="366 800 630 846" data-label="Equation-Block">
+<math display="block">\mathcal{E} \rightarrow \mathcal{E} - \sum_a \int \frac{\mathbf{E}_a^2 + \mathbf{H}_a^2}{8\pi} dV</math>
+</div>
+<div data-bbox="53 875 970 893" data-label="Footnote">
+<p>† Let <math>f(t)</math> be such a quantity. Then the average value of the derivative <math>df/dt</math> over a certain time interval <math>T</math> is</p>
+</div>
+<div data-bbox="372 895 620 946" data-label="Equation-Block">
+<math display="block">\frac{df}{dt} = \frac{1}{T} \int_0^T \frac{df}{dt} dt = \frac{f(T) - f(0)}{T}.</math>
+</div>
+<div data-bbox="34 952 970 985" data-label="Footnote">
+<p>Since <math>f(t)</math> varies only within finite limits, then as <math>T</math> increases without limit, the average value of <math>df/dt</math> clearly goes to zero.</p>
+</div>

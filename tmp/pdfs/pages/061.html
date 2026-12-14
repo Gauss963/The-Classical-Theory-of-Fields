@@ -1,0 +1,54 @@
+<div data-bbox="37 17 89 35" data-label="Page-Header">§ 18</div>
+<div data-bbox="391 19 609 34" data-label="Page-Header">GAUGE INVARIANCE</div>
+<div data-bbox="938 18 969 34" data-label="Page-Header">49</div>
+<div data-bbox="33 47 969 87" data-label="Text">
+<p>According to (17.3) and (17.4), this does not change the scalar potential, while the vector potential changes sign:</p>
+</div>
+<div data-bbox="385 88 969 107" data-label="Equation-Block">
+<math display="block">\phi \rightarrow \phi, \quad \mathbf{A} \rightarrow -\mathbf{A}, \quad (17.9)</math>
+</div>
+<div data-bbox="33 112 969 152" data-label="Text">
+<p>Thus, if a certain motion is possible in an electromagnetic field, then the reversed motion is possible in a field in which the direction of <math>\mathbf{H}</math> is reversed.</p>
+</div>
+<div data-bbox="427 188 568 206" data-label="Section-Header">
+<h2>PROBLEM</h2>
+</div>
+<div data-bbox="33 217 969 251" data-label="Text">
+<p>Express the acceleration of a particle in terms of its velocity and the electric and magnetic field intensities.</p>
+</div>
+<div data-bbox="33 250 969 286" data-label="Text">
+<p><i>Solution:</i> Substitute in the equation of motion (17.5) <math>\mathbf{p} = \mathbf{v} \boldsymbol{\epsilon}_{\text{kln}}/c^2</math>, and take the expression for <math>d\boldsymbol{\epsilon}_{\text{kln}}/dt</math> from (17.7). As a result, we get</p>
+</div>
+<div data-bbox="289 289 706 330" data-label="Equation-Block">
+<math display="block">\dot{\mathbf{v}} = \frac{e}{m} \sqrt{1 - \frac{v^2}{c^2}} \left\{ \mathbf{E} + \frac{1}{c} \mathbf{v} \times \mathbf{H} - \frac{1}{c^2} \mathbf{v}(\mathbf{v} \cdot \mathbf{E}) \right\}.</math>
+</div>
+<div data-bbox="33 381 276 400" data-label="Section-Header">
+<h3>§ 18. Gauge invariance</h3>
+</div>
+<div data-bbox="33 410 970 511" data-label="Text">
+<p>Let us consider to what extent the potentials are uniquely determined. First of all we call attention to the fact that the field is characterized by the effect which it produces on the motion of a charge located in it. But in the equation of motion (17.5) there appear not the potentials, but the field intensities <math>\mathbf{E}</math> and <math>\mathbf{H}</math>. Therefore two fields are physically identical if they are characterized by the same vectors <math>\mathbf{E}</math> and <math>\mathbf{H}</math>.</p>
+</div>
+<div data-bbox="33 511 969 610" data-label="Text">
+<p>If we are given potentials <math>\mathbf{A}</math> and <math>\phi</math>, then these uniquely determine (according to (17.3) and (17.4)) the fields <math>\mathbf{E}</math> and <math>\mathbf{H}</math>. However, to one and the same field there can correspond different potentials. To show this, let us add to each component of the potential the quantity <math>-\partial f / \partial x^k</math>, where <math>f</math> is an arbitrary function of the coordinates and the time. Then the potential <math>A_k</math> goes over into</p>
+</div>
+<div data-bbox="404 612 967 651" data-label="Equation-Block">
+<math display="block">A'_k = A_k - \frac{\partial f}{\partial x^k}. \quad (18.1)</math>
+</div>
+<div data-bbox="33 660 942 680" data-label="Text">
+<p>As a result of this change there appears in the action integral (16.1) the additional term</p>
+</div>
+<div data-bbox="378 686 967 728" data-label="Equation-Block">
+<math display="block">\frac{e}{c} \frac{\partial f}{\partial x^k} dx^k = d \left( \frac{e}{c} f \right), \quad (18.2)</math>
+</div>
+<div data-bbox="33 734 967 774" data-label="Text">
+<p>which is a total differential and has no effect on the equations of motion. (See <i>Mechanics</i>, § 2.)</p>
+</div>
+<div data-bbox="33 774 967 814" data-label="Text">
+<p>If in place of the four-potential we introduce the scalar and vector potentials, and in place of <math>x^i</math>, the coordinates <math>ct</math>, <math>x</math>, <math>y</math>, <math>z</math>, then the four equations (18.1) can be written in the form</p>
+</div>
+<div data-bbox="309 819 967 860" data-label="Equation-Block">
+<math display="block">\mathbf{A}' = \mathbf{A} + \text{grad } f, \quad \phi' = \phi - \frac{1}{c} \frac{\partial f}{\partial t}. \quad (18.3)</math>
+</div>
+<div data-bbox="33 868 967 986" data-label="Text">
+<p>It is easy to check that electric and magnetic fields determined from equations (17.3) and (17.4) actually do not change upon replacement of <math>\mathbf{A}</math> and <math>\phi</math> by <math>\mathbf{A}'</math> and <math>\phi'</math>, defined by (18.3). Thus the transformation of potentials (18.1) does not change the fields. The potentials are therefore not uniquely defined; the vector potential is determined to within the gradient of an arbitrary function, and the scalar potential to within the time derivative of the same function.</p>
+</div>

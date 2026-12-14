@@ -1,0 +1,72 @@
+<div data-bbox="37 15 87 33" data-label="Page-Header">§ 31</div>
+<div data-bbox="323 18 724 33" data-label="Page-Header">ENERGY DENSITY AND ENERGY FLUX</div>
+<div data-bbox="938 18 969 34" data-label="Page-Header">75</div>
+<div data-bbox="32 45 969 86" data-label="Text">
+<p>first pair of Maxwell equations they completely determine the electromagnetic field, and are the fundamental equations of the theory of such fields, i.e. of <i>electrodynamics</i>.</p>
+</div>
+<div data-bbox="32 86 969 125" data-label="Text">
+<p>Let us write these equations in integral form. Integrating (30.4) over a volume and applying Gauss' theorem</p>
+</div>
+<div data-bbox="383 126 607 157" data-label="Equation-Block">
+<math display="block">\int \operatorname{div} \mathbf{E} dV = \oint \mathbf{E} \cdot d\mathbf{f},</math>
+</div>
+<div data-bbox="32 157 104 175" data-label="Text">
+<p>we get</p>
+</div>
+<div data-bbox="382 177 969 207" data-label="Equation-Block">
+<math display="block">\oint \mathbf{E} \cdot d\mathbf{f} = 4\pi \int \varrho dV. \quad (30.5)</math>
+</div>
+<div data-bbox="32 211 969 251" data-label="Text">
+<p>Thus the flux of the electric field through a closed surface is equal to <math>4\pi</math> times the total charge contained in the volume bounded by the surface.</p>
+</div>
+<div data-bbox="56 252 775 273" data-label="Text">
+<p>Integrating (30.3) over an open surface and applying Stokes' theorem</p>
+</div>
+<div data-bbox="358 277 600 308" data-label="Equation-Block">
+<math display="block">\int \operatorname{curl} \mathbf{H} \cdot d\mathbf{f} = \oint \mathbf{H} \cdot dl,</math>
+</div>
+<div data-bbox="32 308 110 325" data-label="Text">
+<p>we find</p>
+</div>
+<div data-bbox="287 328 967 370" data-label="Equation-Block">
+<math display="block">\oint \mathbf{H} \cdot dl = \frac{1}{c} \frac{\partial}{\partial t} \int \mathbf{E} \cdot d\mathbf{f} + \frac{4\pi}{c} \int \mathbf{j} \cdot d\mathbf{f}. \quad (30.6)</math>
+</div>
+<div data-bbox="32 371 167 391" data-label="Text">
+<p>The quantity</p>
+</div>
+<div data-bbox="451 393 967 433" data-label="Equation-Block">
+<math display="block">\frac{1}{4\pi} \frac{\partial \mathbf{E}}{\partial t} \quad (30.7)</math>
+</div>
+<div data-bbox="30 439 739 460" data-label="Text">
+<p>is called the "<i>displacement current</i>". From (30.6) written in the form</p>
+</div>
+<div data-bbox="312 466 966 508" data-label="Equation-Block">
+<math display="block">\oint \mathbf{H} \cdot dl = \frac{4\pi}{c} \int \left( \mathbf{j} + \frac{1}{4\pi} \frac{\partial \mathbf{E}}{\partial t} \right) \cdot d\mathbf{f}, \quad (30.8)</math>
+</div>
+<div data-bbox="30 514 967 572" data-label="Text">
+<p>we see that the circulation of the magnetic field around any contour is equal to <math>4\pi/c</math> times the sum of the true current and displacement current passing through a surface bounded by this contour.</p>
+</div>
+<div data-bbox="30 574 965 614" data-label="Text">
+<p>From the Maxwell equations we can obtain the already familiar continuity equation (29.3). Taking the divergence of both sides of (30.3), we find</p>
+</div>
+<div data-bbox="308 620 660 660" data-label="Equation-Block">
+<math display="block">\operatorname{div} \operatorname{curl} \mathbf{H} = \frac{1}{c} \frac{\partial}{\partial t} \operatorname{div} \mathbf{E} + \frac{4\pi}{c} \operatorname{div} \mathbf{j}.</math>
+</div>
+<div data-bbox="30 668 965 709" data-label="Text">
+<p>But <math>\operatorname{div} \operatorname{curl} \mathbf{H} = 0</math> and <math>\operatorname{div} \mathbf{E} = 4\pi\varrho</math>, according to (30.4). Thus we arrive once more at equation (29.3). In four-dimensional form, from (30.2), we have:</p>
+</div>
+<div data-bbox="379 712 578 755" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 F^{ik}}{\partial x^i \partial x^k} = - \frac{4\pi}{c} \frac{\partial j^i}{\partial x^i}.</math>
+</div>
+<div data-bbox="28 761 965 822" data-label="Text">
+<p>But when the operator <math>\partial^2/\partial x^i \partial x^k</math>, which is symmetric in the indices <math>i</math> and <math>k</math>, is applied to the antisymmetric tensor <math>F^{ik}</math>, it gives zero identically and we arrive at the continuity equation (29.4) expressed in four-dimensional form.</p>
+</div>
+<div data-bbox="30 872 410 893" data-label="Section-Header">
+<h3>§ 31. Energy density and energy flux</h3>
+</div>
+<div data-bbox="30 898 963 939" data-label="Text">
+<p>Let us multiply both sides of (30.3) by <math>\mathbf{E}</math> and both sides of (26.1) by <math>\mathbf{H}</math> and combine the resultant equations. Then we get</p>
+</div>
+<div data-bbox="191 943 776 985" data-label="Equation-Block">
+<math display="block">\frac{1}{c} \mathbf{E} \cdot \frac{\partial \mathbf{E}}{\partial t} + \frac{1}{c} \mathbf{H} \cdot \frac{\partial \mathbf{H}}{\partial t} = - \frac{4\pi}{c} \mathbf{j} \cdot \mathbf{E} - (\mathbf{H} \cdot \operatorname{curl} \mathbf{E} - \mathbf{E} \cdot \operatorname{curl} \mathbf{H}).</math>
+</div>

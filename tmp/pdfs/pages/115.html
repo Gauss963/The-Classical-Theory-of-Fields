@@ -1,0 +1,75 @@
+<div data-bbox="35 8 81 27" data-label="Page-Header">§ 43</div>
+<div data-bbox="342 10 660 26" data-label="Page-Header">CONSTANT MAGNETIC FIELD</div>
+<div data-bbox="929 8 970 25" data-label="Page-Header">103</div>
+<div data-bbox="35 37 970 78" data-label="Text">
+<p>the time average magnetic field <math>\mathbf{H}</math>, produced by the charges; this field will now be a function only of the coordinates and not of the time, that is, it will be constant.</p>
+</div>
+<div data-bbox="35 78 970 118" data-label="Text">
+<p>In order to find equations for the average magnetic field <math>\mathbf{H}</math>, we take the time average of the Maxwell equations</p>
+</div>
+<div data-bbox="314 119 656 158" data-label="Equation-Block">
+<math display="block">\text{div } \mathbf{H} = 0, \text{ curl } \mathbf{H} = \frac{1}{c} \frac{\partial \mathbf{E}}{\partial t} + \frac{4\pi}{c} \mathbf{j}.</math>
+</div>
+<div data-bbox="35 162 346 182" data-label="Text">
+<p>The first of these gives simply</p>
+</div>
+<div data-bbox="433 182 969 201" data-label="Equation-Block">
+<math display="block">\text{div } \mathbf{H} = 0. \quad (43.1)</math>
+</div>
+<div data-bbox="35 204 970 265" data-label="Text">
+<p>In the second equation the average value of the derivative <math>\partial \mathbf{E} / \partial t</math>, like the derivative of any quantity which varies over a finite range, is zero (cf. the footnote on p. 84). Therefore the second Maxwell equation becomes</p>
+</div>
+<div data-bbox="406 267 969 304" data-label="Equation-Block">
+<math display="block">\text{curl } \mathbf{H} = \frac{4\pi}{c} \mathbf{j}. \quad (43.2)</math>
+</div>
+<div data-bbox="35 310 575 331" data-label="Text">
+<p>These two equations determine the constant field <math>\mathbf{H}</math>.</p>
+</div>
+<div data-bbox="57 330 721 352" data-label="Text">
+<p>We introduce the average vector potential <math>\bar{\mathbf{A}}</math> in accordance with</p>
+</div>
+<div data-bbox="431 353 557 372" data-label="Equation-Block">
+<math display="block">\text{curl } \bar{\mathbf{A}} = \mathbf{H}.</math>
+</div>
+<div data-bbox="33 376 507 397" data-label="Text">
+<p>We substitute this in equation (43.2). We find</p>
+</div>
+<div data-bbox="358 398 611 436" data-label="Equation-Block">
+<math display="block">\text{grad } \text{div } \bar{\mathbf{A}} - \Delta \bar{\mathbf{A}} = \frac{4\pi}{c} \mathbf{j}.</math>
+</div>
+<div data-bbox="32 442 967 484" data-label="Text">
+<p>But we know that the vector potential of a field is not uniquely defined, and we can impose an arbitrary auxiliary condition on it. On this basis, we choose the potential <math>\bar{\mathbf{A}}</math> so that</p>
+</div>
+<div data-bbox="430 486 966 506" data-label="Equation-Block">
+<math display="block">\text{div } \bar{\mathbf{A}} = 0. \quad (43.3)</math>
+</div>
+<div data-bbox="32 510 928 530" data-label="Text">
+<p>Then the equation defining the vector potential of the constant magnetic field becomes</p>
+</div>
+<div data-bbox="403 537 966 576" data-label="Equation-Block">
+<math display="block">\Delta \bar{\mathbf{A}} = -\frac{4\pi}{c} \mathbf{j}. \quad (43.4)</math>
+</div>
+<div data-bbox="30 585 966 666" data-label="Text">
+<p>It is easy to find the solution of this equation by noting that (43.4) is completely analogous to the Poisson equation (36.4) for the scalar potential of a constant electric field, where in place of the charge density <math>\rho</math> we here have the current density <math>\mathbf{j}/c</math>. By analogy with the solution (36.8) of the Poisson equation, we can write</p>
+</div>
+<div data-bbox="400 671 963 712" data-label="Equation-Block">
+<math display="block">\bar{\mathbf{A}} = \frac{1}{c} \int \frac{\mathbf{j}}{R} dV, \quad (43.5)</math>
+</div>
+<div data-bbox="28 719 761 740" data-label="Text">
+<p>where <math>R</math> is the distance from the field point to the volume element <math>dV</math>.</p>
+</div>
+<div data-bbox="28 739 963 821" data-label="Text">
+<p>In formula (43.5) we can go over from the integral to a sum over the charges, by substituting in place of <math>\mathbf{j}</math> the product <math>\rho \mathbf{v}</math>, and recalling that all the charges are pointlike. In this we must keep in mind that in the integral (43.5), <math>R</math> is simply an integration variable, and is therefore not subject to the averaging process. If we write in place of the integral</p>
+</div>
+<div data-bbox="329 825 620 867" data-label="Equation-Block">
+<math display="block">\int \frac{\mathbf{j}}{R} dV, \text{ the sum } \sum \frac{e_a \mathbf{v}_a}{R_a},</math>
+</div>
+<div data-bbox="26 873 960 915" data-label="Text">
+<p>then <math>R_a</math> here are the radius vectors of the various particles, which change during the motion of the charges. Therefore we must write</p>
+</div>
+<div data-bbox="396 909 960 956" data-label="Equation-Block">
+<math display="block">\bar{\mathbf{A}} = \frac{1}{c} \sum \frac{e_a \mathbf{v}_a}{R_a}, \quad (43.6)</math>
+</div>
+<div data-bbox="25 962 714 983" data-label="Text">
+<p>where we average the whole expression under the summation sign.</p>
+</div>

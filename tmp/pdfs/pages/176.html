@@ -1,0 +1,63 @@
+<div data-bbox="102 9 140 27" data-label="Page-Header">164</div>
+<div data-bbox="364 13 702 28" data-label="Page-Header">THE FIELD OF MOVING CHARGES</div>
+<div data-bbox="918 12 964 30" data-label="Page-Header">§ 64</div>
+<div data-bbox="101 40 964 79" data-label="Text">
+<p>where <math>\theta_i</math> is the angle between <math>\mathbf{R}_i</math> and <math>\mathbf{v}</math>. Consequently the first term in (63.8) is identical with the expression (38.8).</p>
+</div>
+<div data-bbox="470 120 594 137" data-label="Section-Header">
+<h3>PROBLEM</h3>
+</div>
+<div data-bbox="120 147 694 167" data-label="Text">
+<p>Derive the Lienard–Wiechert potentials by integrating (62.9–10).</p>
+</div>
+<div data-bbox="120 170 539 187" data-label="Text">
+<p><i>Solution:</i> We write formula (62.8) in the form:</p>
+</div>
+<div data-bbox="330 197 740 239" data-label="Equation-Block">
+<math display="block">\phi(\mathbf{r}, t) = \iint \frac{\varrho(\mathbf{r}', \tau)}{|\mathbf{r} - \mathbf{r}'|} \delta\left(\tau - t + \frac{1}{c} |\mathbf{r} - \mathbf{r}'|\right) d\tau dV'</math>
+</div>
+<div data-bbox="101 247 966 283" data-label="Text">
+<p>(and similarly for <math>\mathbf{A}(\mathbf{r}, t)</math>), introducing the additional delta function and thus eliminating the implicit arguments in the function <math>\varrho</math>. For a point charge, moving in a trajectory <math>\mathbf{r} = \mathbf{r}_0(t)</math>, we have:</p>
+</div>
+<div data-bbox="425 291 621 309" data-label="Equation-Block">
+<math display="block">\varrho(\mathbf{r}', \tau) = e \delta[\mathbf{r}' - \mathbf{r}_0(\tau)].</math>
+</div>
+<div data-bbox="101 316 649 336" data-label="Text">
+<p>Substituting this expression and integrating over <math>dV'</math>, we get:</p>
+</div>
+<div data-bbox="327 345 740 386" data-label="Equation-Block">
+<math display="block">\phi(\mathbf{r}, t) = e \int \frac{d\tau}{|\mathbf{r} - \mathbf{r}_0(\tau)|} \delta\left[\tau - t + \frac{1}{c} |\mathbf{r} - \mathbf{r}_0(\tau)|\right].</math>
+</div>
+<div data-bbox="101 394 489 413" data-label="Text">
+<p>The <math>\tau</math> integration is done using the formula</p>
+</div>
+<div data-bbox="453 422 616 459" data-label="Equation-Block">
+<math display="block">\delta[F(\tau)] = \frac{\delta(\tau - t')}{F'(t')}</math>
+</div>
+<div data-bbox="101 468 631 487" data-label="Text">
+<p>[where <math>t'</math> is the root of <math>F(t') = 0</math>], and gives formula (63.5).</p>
+</div>
+<div data-bbox="102 552 583 572" data-label="Section-Header">
+<h4>§ 64. Spectral resolution of the retarded potentials</h4>
+</div>
+<div data-bbox="101 581 966 700" data-label="Text">
+<p>The field produced by moving charges can be expanded into monochromatic waves. The potentials of the different monochromatic components of the field have the form <math>\phi_\omega e^{-i\omega t}</math>, <math>\mathbf{A}_\omega e^{-i\omega t}</math>. The charge and current densities of the system of charges producing the field can also be expanded in a Fourier series or integral. It is clear that each Fourier component of <math>\varrho</math> and <math>\mathbf{j}</math> is responsible for the creation of the corresponding monochromatic component of the field.</p>
+</div>
+<div data-bbox="101 702 966 763" data-label="Text">
+<p>In order to express the Fourier components of the field in terms of the Fourier components of the charge density and current, we substitute in (62.9) for <math>\phi</math> and <math>\varrho</math> respectively, <math>\phi_\omega e^{-i\omega t}</math> and <math>\varrho_\omega e^{-i\omega t}</math>. We then obtain</p>
+</div>
+<div data-bbox="383 768 672 824" data-label="Equation-Block">
+<math display="block">\phi_\omega e^{-i\omega t} = \int \varrho_\omega \frac{e^{-i\omega(t - \frac{R}{c})}}{R} dV.</math>
+</div>
+<div data-bbox="103 833 953 856" data-label="Text">
+<p>Factoring <math>e^{-i\omega t}</math> and introducing the absolute value of the wave vector <math>k = \omega/c</math>, we have:</p>
+</div>
+<div data-bbox="428 865 966 907" data-label="Equation-Block">
+<math display="block">\phi_\omega = \int \varrho_\omega \frac{e^{ikR}}{R} dV. \quad (64.1)</math>
+</div>
+<div data-bbox="105 912 340 934" data-label="Text">
+<p>Similarly, for <math>\mathbf{A}_\omega</math> we get</p>
+</div>
+<div data-bbox="429 938 966 981" data-label="Equation-Block">
+<math display="block">\mathbf{A}_\omega = \int \mathbf{j}_\omega \frac{e^{ikR}}{cR} dV. \quad (64.2)</math>
+</div>

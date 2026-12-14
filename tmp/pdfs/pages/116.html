@@ -1,0 +1,63 @@
+<div data-bbox="36 12 77 30" data-label="Page-Header">104</div>
+<div data-bbox="287 16 714 32" data-label="Page-Header">CONSTANT ELECTROMAGNETIC FIELDS</div>
+<div data-bbox="922 13 970 31" data-label="Page-Header">§ 44</div>
+<div data-bbox="59 41 558 62" data-label="Text">
+<p>Knowing <math>\bar{\mathbf{A}}</math>, we can also find the magnetic field,</p>
+</div>
+<div data-bbox="335 71 644 112" data-label="Equation-Block">
+<math display="block">\bar{\mathbf{H}} = \text{curl } \bar{\mathbf{A}} = \text{curl} \frac{1}{c} \int \frac{\mathbf{j}}{R} dV.</math>
+</div>
+<div data-bbox="32 122 970 184" data-label="Text">
+<p>The curl operator refers to the coordinates of the field point. Therefore the curl can be brought under the integral sign and <math>\mathbf{j}</math> can be treated as constant in the differentiation. Applying the well known formula</p>
+</div>
+<div data-bbox="336 192 641 212" data-label="Equation-Block">
+<math display="block">\text{curl } f\mathbf{a} = f \text{curl } \mathbf{a} + \text{grad } f \times \mathbf{a},</math>
+</div>
+<div data-bbox="32 221 842 242" data-label="Text">
+<p>where <math>f</math> and <math>\mathbf{a}</math> are an arbitrary scalar and vector, to the product <math>\mathbf{j}</math>. <math>1/R</math>, we get</p>
+</div>
+<div data-bbox="334 250 632 290" data-label="Equation-Block">
+<math display="block">\text{curl} \frac{\mathbf{j}}{R} = \text{grad} \frac{1}{R} \times \mathbf{j} = \frac{\mathbf{j} \times \mathbf{R}}{R^3},</math>
+</div>
+<div data-bbox="32 293 221 313" data-label="Text">
+<p>and consequently,</p>
+</div>
+<div data-bbox="381 313 967 355" data-label="Equation-Block">
+<math display="block">\bar{\mathbf{H}} = \frac{1}{c} \int \frac{\mathbf{j} \times \mathbf{R}}{R^3} dV \quad (43.7)</math>
+</div>
+<div data-bbox="32 364 969 404" data-label="Text">
+<p>(the radius vector <math>\mathbf{R}</math> is directed from <math>dV</math> to the field point). This is the <i>law of Biot and Savart</i>.</p>
+</div>
+<div data-bbox="32 467 293 486" data-label="Section-Header">
+<h4>§ 44. Magnetic moments</h4>
+</div>
+<div data-bbox="32 496 967 536" data-label="Text">
+<p>Let us consider the average magnetic field produced by a system of charges in stationary motion, at large distances from the system.</p>
+</div>
+<div data-bbox="30 536 967 636" data-label="Text">
+<p>We introduce a coordinate system with its origin anywhere within the system of charges, just as we did in § 40. Again we denote the radius vectors of the various charges by <math>\mathbf{r}_a</math>, and the radius vector of the point at which we calculate the field by <math>\mathbf{R}_0</math>. Then <math>\mathbf{R}_0 - \mathbf{r}_a</math> is the radius vector from the charge <math>e_a</math> to the field point. According to (43.6), we have for the vector potential:</p>
+</div>
+<div data-bbox="379 636 965 686" data-label="Equation-Block">
+<math display="block">\bar{\mathbf{A}} = \frac{1}{c} \sum \overline{\frac{e_a \mathbf{v}_a}{|\mathbf{R}_0 - \mathbf{r}_a|}}. \quad (44.1)</math>
+</div>
+<div data-bbox="30 692 965 732" data-label="Text">
+<p>As in § 40, we expand this expression in powers of <math>\mathbf{r}_a</math>. To terms of first order (we omit the index <math>a</math>), we have</p>
+</div>
+<div data-bbox="308 732 669 780" data-label="Equation-Block">
+<math display="block">\bar{\mathbf{A}} = \frac{1}{cR_0} \sum e\bar{\mathbf{v}} - \frac{1}{c} \sum e\mathbf{v} \left( \mathbf{r} \cdot \nabla \frac{1}{R_0} \right).</math>
+</div>
+<div data-bbox="30 785 336 804" data-label="Text">
+<p>In the first term we can write</p>
+</div>
+<div data-bbox="401 805 570 849" data-label="Equation-Block">
+<math display="block">\sum e\bar{\mathbf{v}} = \overline{\frac{d}{dt} \sum e\mathbf{r}}.</math>
+</div>
+<div data-bbox="30 860 965 902" data-label="Text">
+<p>But the average value of the derivative of a quantity changing within a finite interval (like <math>\sum e\mathbf{r}</math>) is zero. Thus there remains for <math>\bar{\mathbf{A}}</math> the expression</p>
+</div>
+<div data-bbox="261 908 719 956" data-label="Equation-Block">
+<math display="block">\bar{\mathbf{A}} = -\frac{1}{c} \sum e\mathbf{v} \left( \mathbf{r} \cdot \nabla \frac{1}{R_0} \right) = \frac{1}{cR_0^3} \sum e\mathbf{v}(\mathbf{r} \cdot \mathbf{R}_0).</math>
+</div>
+<div data-bbox="55 964 965 986" data-label="Text">
+<p>We transform this expression as follows. Noting that <math>\mathbf{v} = \dot{\mathbf{r}}</math>, we can write (remembering</p>
+</div>

@@ -1,0 +1,72 @@
+<div data-bbox="35 9 77 27" data-label="Page-Header">128</div>
+<div data-bbox="352 14 654 30" data-label="Page-Header">ELECTROMAGNETIC WAVES</div>
+<div data-bbox="924 14 972 32" data-label="Page-Header">§ 52</div>
+<div data-bbox="35 41 260 60" data-label="Text">
+<p>From (52.3), we have</p>
+</div>
+<div data-bbox="342 58 656 79" data-label="Equation-Block">
+<math display="block">(\mathbf{k} \times \mathbf{A}_k) \cdot (\mathbf{k} \times \mathbf{A}_k^*) = k^2 \mathbf{A}_k \cdot \mathbf{A}_k^*,</math>
+</div>
+<div data-bbox="35 79 111 96" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="321 97 970 138" data-label="Equation-Block">
+<math display="block">\delta = \frac{V}{8\pi c^2} \sum_k \{ \dot{\mathbf{A}}_k \cdot \dot{\mathbf{A}}_k^* + k^2 c^2 \mathbf{A}_k \cdot \mathbf{A}_k^* \}. \quad (52.8)</math>
+</div>
+<div data-bbox="35 142 876 163" data-label="Text">
+<p>Each term of this sum corresponds to one of the terms of the expansion (52.1).</p>
+</div>
+<div data-bbox="32 162 970 262" data-label="Text">
+<p>Because of (52.4), the vectors <math>\mathbf{A}_k</math> are harmonic functions of the time with frequencies <math>\omega_k = ck</math>, depending only on the absolute value of the wave vector. Depending on the choice of these functions, the terms in the expansion (52.1) can represent standing or running plane waves. We shall write the expansion so that its terms describe running waves. To do this we write it in the form</p>
+</div>
+<div data-bbox="352 262 970 293" data-label="Equation-Block">
+<math display="block">\mathbf{A} = \sum_k (\mathbf{a}_k e^{ikr} + \mathbf{a}_k^* e^{-ikr}) \quad (52.9)</math>
+</div>
+<div data-bbox="32 299 968 339" data-label="Text">
+<p>which explicitly exhibits that <math>\mathbf{A}</math> is real, and each of the vectors <math>\mathbf{a}_k</math> depends on the time according to the law</p>
+</div>
+<div data-bbox="384 338 968 360" data-label="Equation-Block">
+<math display="block">\mathbf{a}_k \sim e^{-i\omega kt}, \quad \omega_k = ck. \quad (52.10)</math>
+</div>
+<div data-bbox="32 362 968 404" data-label="Text">
+<p>Then each individual term in the sum (52.9) will be a function only of the difference <math>\mathbf{k} \cdot \mathbf{r} - \omega_k t</math>, which corresponds to a wave propagating in the <math>\mathbf{k}</math> direction.</p>
+</div>
+<div data-bbox="32 403 968 443" data-label="Text">
+<p>Comparing the expansions (52.9) and (52.1), we find that their coefficients are related by the formulas</p>
+</div>
+<div data-bbox="418 444 574 465" data-label="Equation-Block">
+<math display="block">\mathbf{A}_k = \mathbf{a}_k + \mathbf{a}_{-k}^*,</math>
+</div>
+<div data-bbox="32 475 577 495" data-label="Text">
+<p>and from (52.10) the time derivatives are related by</p>
+</div>
+<div data-bbox="384 500 611 524" data-label="Equation-Block">
+<math display="block">\dot{\mathbf{A}}_k = -ick(\mathbf{a}_k - \mathbf{a}_{-k}^*).</math>
+</div>
+<div data-bbox="32 533 970 614" data-label="Text">
+<p>Substituting in (52.8), we express the field energy in terms of the coefficients of the expansion (52.9). Terms with products of the form <math>\mathbf{a}_k \cdot \mathbf{a}_{-k}</math> or <math>\mathbf{a}_k^* \cdot \mathbf{a}_{-k}^*</math> cancel one another; also noting that the sums <math>\sum \mathbf{a}_k \cdot \mathbf{a}_k^*</math> and <math>\sum \mathbf{a}_{-k} \cdot \mathbf{a}_{-k}^*</math> differ only in the labeling of the summation index, and therefore coincide, we finally obtain:</p>
+</div>
+<div data-bbox="309 615 968 657" data-label="Equation-Block">
+<math display="block">\delta = \sum_k \delta_k, \quad \delta_k = \frac{k^2 V}{2\pi} \mathbf{a}_k \cdot \mathbf{a}_k^*. \quad (52.11)</math>
+</div>
+<div data-bbox="32 670 968 710" data-label="Text">
+<p>Thus the total energy of the field is expressed as a sum of the energies <math>\delta_k</math>, associated with each of the plane waves individually.</p>
+</div>
+<div data-bbox="55 710 942 730" data-label="Text">
+<p>In a completely analogous fashion, we can calculate the total momentum of the field,</p>
+</div>
+<div data-bbox="334 740 639 782" data-label="Equation-Block">
+<math display="block">\frac{1}{c^2} \int \mathbf{S} dV = \frac{1}{4\pi c} \int \mathbf{E} \times \mathbf{H} dV,</math>
+</div>
+<div data-bbox="32 787 243 806" data-label="Text">
+<p>for which we obtain</p>
+</div>
+<div data-bbox="404 811 968 852" data-label="Equation-Block">
+<math display="block">\sum_k \frac{\mathbf{k}}{k} \frac{\delta_k}{c}. \quad (52.12)</math>
+</div>
+<div data-bbox="32 863 965 904" data-label="Text">
+<p>This result could have been anticipated in view of the relation between the energy and momentum of a plane wave (see § 47).</p>
+</div>
+<div data-bbox="32 903 967 985" data-label="Text">
+<p>The expansion (52.9) succeeds in expressing the field in terms of a series of discrete parameters (the vectors <math>\mathbf{a}_k</math>), in place of the description in terms of a continuous series of parameters, which is essentially what is done when we give the potential <math>\mathbf{A}(x, y, z, t)</math> at all points of space. We now make a transformation of the variables <math>\mathbf{a}_k</math>, which has the result</p>
+</div>

@@ -1,0 +1,54 @@
+<div data-bbox="31 15 61 33" data-label="Page-Header">78</div>
+<div data-bbox="276 18 734 34" data-label="Page-Header">THE ELECTROMAGNETIC FIELD EQUATIONS</div>
+<div data-bbox="915 16 969 34" data-label="Page-Header">§ 32</div>
+<div data-bbox="31 47 439 66" data-label="Text">
+<p>we can express the relation in the form</p>
+</div>
+<div data-bbox="429 72 969 113" data-label="Equation-Block">
+<math display="block">\frac{\partial T_i^k}{\partial x^k} = 0. \quad (32.4)</math>
+</div>
+<div data-bbox="31 123 969 162" data-label="Text">
+<p>We note that if there is not one but several quantities <math>q^{(i)}</math>, then in place of (32.3) we must write</p>
+</div>
+<div data-bbox="360 166 969 208" data-label="Equation-Block">
+<math display="block">T_i^k = \sum_i q_{i,i}^{(i)} \frac{\partial \Lambda}{\partial q_{i,k}^{(i)}} - \delta_i^k \Lambda. \quad (32.5)</math>
+</div>
+<div data-bbox="31 214 970 325" data-label="Text">
+<p>But in § 29 we saw that an equation of the form <math>\partial A^k / \partial x^k = 0</math>, i.e. the vanishing of the four-divergence of a vector, is equivalent to the statement that the integral <math>\int A^k dS_k</math> of the vector over a hypersurface which contains all of three-dimensional space is conserved. It is clear that an analogous result holds for the divergence of a tensor; the equation (32.4) asserts that the vector <math>P^i = \text{const} \int T^{ik} dS_k</math> is conserved.</p>
+</div>
+<div data-bbox="31 324 970 404" data-label="Text">
+<p>This vector must be identified with the four-vector of momentum of the system. We choose the constant factor in front of the integral so that, in accord with our previous definition, the time component <math>P^0</math> is equal to the energy of the system multiplied by <math>1/c</math>. To do this we note that</p>
+</div>
+<div data-bbox="288 405 690 436" data-label="Equation-Block">
+<math display="block">P^0 = \text{const} \int T^{0k} dS_k = \text{const} \int T^{00} dV</math>
+</div>
+<div data-bbox="31 441 970 483" data-label="Text">
+<p>if the integration is extended over the hyperplane <math>x^0 = \text{const}</math>. On the other hand, according to (32.3),</p>
+</div>
+<div data-bbox="337 484 660 525" data-label="Equation-Block">
+<math display="block">T^{00} = \dot{q} \frac{\partial \Lambda}{\partial \dot{q}} - \Lambda. \quad \left( \dot{q} \equiv \frac{\partial q}{\partial t} \right)</math>
+</div>
+<div data-bbox="31 534 970 614" data-label="Text">
+<p>Comparing with the usual formulas relating the energy and the Lagrangian, we see that this quantity must be considered as the energy density of the system, and therefore <math>\int T^{00} dV</math> is the total energy of the system. Thus we must set <math>\text{const} = 1/c</math>, and we get finally for the four-momentum of the system the expression</p>
+</div>
+<div data-bbox="406 621 970 662" data-label="Equation-Block">
+<math display="block">P^i = \frac{1}{c} \int T^{ik} dS_k. \quad (32.6)</math>
+</div>
+<div data-bbox="31 671 726 692" data-label="Text">
+<p>The tensor <math>T^{ik}</math> is called the <i>energy-momentum tensor</i> of the system.</p>
+</div>
+<div data-bbox="31 691 972 731" data-label="Text">
+<p>It is necessary to point out that the definition of the tensor <math>T^{ik}</math> is not unique. In fact, if <math>T^{ik}</math> is defined by (32.3), then any other tensor of the form</p>
+</div>
+<div data-bbox="346 739 970 778" data-label="Equation-Block">
+<math display="block">T^{ik} + \frac{\partial}{\partial x^i} \psi^{ikl}, \quad \psi^{ikl} = -\psi^{ilk} \quad (32.7)</math>
+</div>
+<div data-bbox="31 787 972 829" data-label="Text">
+<p>will also satisfy equation (32.4), since we have identically <math>\partial^2 \psi^{ikl} / \partial x^k \partial x^l = 0</math>. The total four-momentum of the system does not change, since according to (6.17) we can write</p>
+</div>
+<div data-bbox="199 834 777 879" data-label="Equation-Block">
+<math display="block">\int \frac{\partial \psi^{ikl}}{\partial x^i} dS_k = \frac{1}{2} \int \left( dS_k \frac{\partial \psi^{ikl}}{\partial x^i} - dS_i \frac{\partial \psi^{ikl}}{\partial x^k} \right) = \frac{1}{2} \int \psi^{ikl} df_{kl}^*,</math>
+</div>
+<div data-bbox="31 886 972 987" data-label="Text">
+<p>where the integration on the right side of the equation is extended over the (ordinary) surface which “bounds” the hypersurface over which the integration on the left is taken. This surface is clearly located at infinity in the three-dimensional space, and since neither field nor particles are present at infinity this integral is zero. Thus the four-momentum of the system is, as it must be, a uniquely determined quantity. To define the tensor <math>T^{ik}</math> uniquely we can use the</p>
+</div>

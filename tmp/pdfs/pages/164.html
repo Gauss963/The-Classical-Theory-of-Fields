@@ -1,0 +1,45 @@
+<div data-bbox="31 4 74 23" data-label="Page-Header">152</div>
+<div data-bbox="334 9 663 24" data-label="Page-Header">THE PROPAGATION OF LIGHT</div>
+<div data-bbox="922 6 970 25" data-label="Page-Header">§ 60</div>
+<div data-bbox="30 35 972 137" data-label="Text">
+<p>Let the distance from the light source <math>Q</math> to the origin be <math>D_q</math>. We denote the <math>x</math>-coordinate of the point of observation <math>P</math> by <math>D_p</math>, and its <math>z</math>-coordinate, i.e. its distance from the <math>XY</math> plane, by <math>d</math>. According to geometrical optics, the light should pass only through points lying above the <math>XY</math> plane; the region below the <math>XY</math> plane is the region which according to geometrical optics should be in shadow (region of geometrical shadow).</p>
+</div>
+<div data-bbox="30 137 972 198" data-label="Text">
+<p>We now determine the distribution of light intensity on the screen near the edge of the geometrical shadow, i.e. for values of <math>d</math> small compared with <math>D_p</math> and <math>D_q</math>. A negative <math>d</math> means that the point <math>P</math> is located within the geometrical shadow.</p>
+</div>
+<div data-bbox="30 198 972 320" data-label="Text">
+<p>As the surface of integration in (59.2) we choose the half-plane passing through the line of the edge of the screen and perpendicular to the <math>XY</math> plane. The coordinates <math>x</math> and <math>y</math> of points on this surface are related by the equation <math>x = y \tan \alpha</math> (<math>\alpha</math> is the angle between the line of the edge of the screen and the <math>Y</math> axis), and the <math>z</math>-coordinate is positive. The field of the wave produced by the source <math>Q</math>, at the distance <math>R_q</math> from it, is proportional to the factor <math>e^{ikR_q}</math>. Therefore the field <math>u</math> on the surface of integration is proportional to</p>
+</div>
+<div data-bbox="290 323 691 348" data-label="Equation-Block">
+<math display="block">u \sim \exp \{ik\sqrt{y^2 + z^2 + (D_q + y \tan \alpha)^2}\}.</math>
+</div>
+<div data-bbox="30 352 571 373" data-label="Text">
+<p>In the integral (59.2) we must now substitute for <math>R</math>,</p>
+</div>
+<div data-bbox="292 377 664 401" data-label="Equation-Block">
+<math display="block">R = \sqrt{y^2 + (z - d)^2 + (D_p - y \tan \alpha)^2}.</math>
+</div>
+<div data-bbox="30 406 972 467" data-label="Text">
+<p>The slowly varying factors in the integrand are unimportant compared with the exponential. Therefore we may consider <math>1/R</math> constant, and write <math>dy dz</math> in place of <math>df_n</math>. We then find that the field at the point <math>P</math> is</p>
+</div>
+<div data-bbox="30 471 972 547" data-label="Equation-Block">
+<math display="block">u_p \sim \int_{-\infty}^{+\infty} \int_0^\infty \exp \{ik(\sqrt{(D_q + y \tan \alpha)^2 + y^2 + z^2} + \sqrt{(D_p - y \tan \alpha)^2 + (z - d)^2 + y^2})\} dy dz. \quad (60.1)</math>
+</div>
+<div data-bbox="30 551 972 630" data-label="Text">
+<p>As we have already said, the light passing through the point <math>P</math> comes mainly from points of the plane of integration which are in the neighborhood of <math>O</math>. Therefore in the integral (60.1) only values of <math>y</math> and <math>z</math> which are small (compared with <math>D_q</math> and <math>D_p</math>) are important. For this reason we can write</p>
+</div>
+<div data-bbox="154 629 822 727" data-label="Equation-Block">
+<math display="block">\begin{aligned} \sqrt{(D_q + y \tan \alpha)^2 + y^2 + z^2} &amp;\simeq D_q + \frac{y^2 + z^2}{2D_q} + y \tan \alpha, \\ \sqrt{(D_p - y \tan \alpha)^2 + (z - d)^2 + y^2} &amp;\simeq D_p + \frac{(z - d)^2 + y^2}{2D_p} - y \tan \alpha. \end{aligned}</math>
+</div>
+<div data-bbox="30 731 972 793" data-label="Text">
+<p>We substitute this in (60.1). Since we are interested only in the field as a function of the distance <math>d</math>, the constant factor <math>\exp \{ik(D_p + D_q)\}</math> can be omitted; the integral over <math>y</math> also gives an expression not containing <math>d</math>, so we omit it also. We then find</p>
+</div>
+<div data-bbox="268 798 737 859" data-label="Equation-Block">
+<math display="block">u_p \sim \int_0^\infty \exp \left\{ ik \left( \frac{1}{2D_q} z^2 + \frac{1}{2D_p} (z - d)^2 \right) \right\} dz.</math>
+</div>
+<div data-bbox="30 866 529 886" data-label="Text">
+<p>This expression can also be written in the form</p>
+</div>
+<div data-bbox="151 890 972 982" data-label="Equation-Block">
+<math display="block">u_p \sim \exp \left\{ ik \frac{d^2}{2(D_p + D_q)} \right\} \int_0^\infty \exp \left\{ ik \frac{\frac{1}{2} \left[ \left( \frac{1}{D_p} + \frac{1}{D_q} \right) z - \frac{d}{D_p} \right]^2}{\frac{1}{D_p} + \frac{1}{D_q}} \right\} dz. \quad (60.2)</math>
+</div>

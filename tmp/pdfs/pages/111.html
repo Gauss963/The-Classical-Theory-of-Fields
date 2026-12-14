@@ -1,0 +1,72 @@
+<div data-bbox="33 12 77 31" data-label="Page-Header">§ 41</div>
+<div data-bbox="378 14 623 29" data-label="Page-Header">MULTIPOLE MOMENTS</div>
+<div data-bbox="938 12 969 28" data-label="Page-Header">99</div>
+<div data-bbox="33 40 446 61" data-label="Text">
+<p>We can therefore write <math>\phi^{(2)}</math> in the form</p>
+</div>
+<div data-bbox="241 65 714 110" data-label="Equation-Block">
+<math display="block">\phi^{(2)} = \frac{1}{2} \sum e \left( x_\alpha x_\beta - \frac{1}{3} r^2 \delta_{\alpha\beta} \right) \frac{\partial^2}{\partial X_\alpha \partial X_\beta} \left( \frac{1}{R_0} \right).</math>
+</div>
+<div data-bbox="33 112 148 130" data-label="Text">
+<p>The tensor</p>
+</div>
+<div data-bbox="360 130 969 152" data-label="Equation-Block">
+<math display="block">D_{\alpha\beta} = \sum e(3x_\alpha x_\beta - r^2 \delta_{\alpha\beta}) \quad (41.3)</math>
+</div>
+<div data-bbox="33 155 969 196" data-label="Text">
+<p>is called the <i>quadrupole moment</i> of the system. From the definition of <math>D_{\alpha\beta}</math> it is clear that the sum of its diagonal elements is zero:</p>
+</div>
+<div data-bbox="432 202 969 221" data-label="Equation-Block">
+<math display="block">D_{\alpha\alpha} = 0. \quad (41.4)</math>
+</div>
+<div data-bbox="33 227 969 268" data-label="Text">
+<p>Therefore the symmetric tensor <math>D_{\alpha\beta}</math> has altogether five independent components. With the aid of <math>D_{\alpha\beta}</math>, we can write</p>
+</div>
+<div data-bbox="360 268 969 311" data-label="Equation-Block">
+<math display="block">\phi^{(2)} = \frac{D_{\alpha\beta}}{6} \frac{\partial^2}{\partial X_\alpha \partial X_\beta} \left( \frac{1}{R_0} \right), \quad (41.5)</math>
+</div>
+<div data-bbox="33 311 385 331" data-label="Text">
+<p>or, performing the differentiation,</p>
+</div>
+<div data-bbox="335 335 630 380" data-label="Equation-Block">
+<math display="block">\frac{\partial^2}{\partial X_\alpha \partial X_\beta} \frac{1}{R_0} = \frac{3X_\alpha X_\beta}{R_0^5} - \frac{\delta_{\alpha\beta}}{R_0^3},</math>
+</div>
+<div data-bbox="33 385 463 406" data-label="Text">
+<p>and using the fact that <math>\delta_{\alpha\beta} D_{\alpha\beta} = D_{\alpha\alpha} = 0</math>,</p>
+</div>
+<div data-bbox="406 406 969 447" data-label="Equation-Block">
+<math display="block">\phi^{(2)} = \frac{D_{\alpha\beta} n_\alpha n_\beta}{2R_0^3}. \quad (41.6)</math>
+</div>
+<div data-bbox="33 453 969 555" data-label="Text">
+<p>Like every symmetric three-dimensional tensor, the tensor <math>D_{\alpha\beta}</math> can be brought to principal axes. Because of (41.4), in general only two of the three principal values will be independent. If it happens that the system of charges is symmetric around some axis (the <math>z</math> axis)† then this axis must be one of the principal axes of the tensor <math>D_{\alpha\beta}</math>, the location of the other two axes in the <math>x, y</math> plane is arbitrary, and the three principal values are related to one another:</p>
+</div>
+<div data-bbox="383 559 969 580" data-label="Equation-Block">
+<math display="block">D_{xx} = D_{yy} = -\frac{1}{2} D_{zz}. \quad (41.7)</math>
+</div>
+<div data-bbox="33 584 966 625" data-label="Text">
+<p>Denoting the component <math>D_{zz}</math> by <math>D</math> (in this case it is simply called the quadrupole moment), we get for the potential</p>
+</div>
+<div data-bbox="263 626 966 667" data-label="Equation-Block">
+<math display="block">\phi^{(2)} = \frac{D}{4R_0^3} (3 \cos^2 \theta - 1) = \frac{D}{2R_0^3} P_2(\cos \theta), \quad (41.8)</math>
+</div>
+<div data-bbox="33 673 876 694" data-label="Text">
+<p>where <math>\theta</math> is the angle between <math>\mathbf{R}_0</math> and the <math>z</math> axis, and <math>P_2</math> is a Legendre polynomial.</p>
+</div>
+<div data-bbox="33 693 966 754" data-label="Text">
+<p>Just as we did for the dipole moment in the preceding section, we can easily show that the quadrupole moment of a system does not depend on the choice of the coordinate origin, if both the total charge and the dipole moment of the system are equal to zero.</p>
+</div>
+<div data-bbox="33 754 966 834" data-label="Text">
+<p>In similar fashion we could also write the succeeding terms of the expansion (41.1). The <math>l</math>'th term of the expansion defines a tensor (which is called the tensor of the <math>2^l</math>-pole moment) of rank <math>l</math>, symmetric in all its indices and vanishing when contracted on any pair of indices; it can be shown that such a tensor has <math>2l+1</math> independent components.‡</p>
+</div>
+<div data-bbox="33 833 965 875" data-label="Text">
+<p>We shall express the general term in the expansion of the potential in another form, by using the well-known formula of the theory of spherical harmonics</p>
+</div>
+<div data-bbox="215 879 965 927" data-label="Equation-Block">
+<math display="block">\frac{1}{|\mathbf{R}_0 - \mathbf{r}|} = \frac{1}{\sqrt{R_0^2 + r^2 - 2rR_0 \cos \chi}} = \sum_{l=0}^{\infty} \frac{r^l}{R_0^{l+1}} P_l(\cos \chi), \quad (41.9)</math>
+</div>
+<div data-bbox="50 938 694 957" data-label="Footnote">
+<p>† We are assuming a symmetry axis of any order higher than the second.</p>
+</div>
+<div data-bbox="33 952 963 987" data-label="Footnote">
+<p>‡ Such a tensor is said to be <i>irreducible</i>. The vanishing on contraction means that no tensor of lower rank can be formed from the components.</p>
+</div>

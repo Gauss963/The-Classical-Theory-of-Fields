@@ -1,0 +1,66 @@
+<div data-bbox="36 12 89 31" data-label="Page-Header">§ 33</div>
+<div data-bbox="163 15 840 30" data-label="Page-Header">ENERGY-MOMENTUM TENSOR OF THE ELECTROMAGNETIC FIELD</div>
+<div data-bbox="938 13 967 30" data-label="Page-Header">81</div>
+<div data-bbox="57 42 969 62" data-label="Text">
+<p>To calculate the derivatives of <math>\Lambda</math> which appear here, we find the variation <math>\delta\Lambda</math>. We have</p>
+</div>
+<div data-bbox="241 71 730 113" data-label="Equation-Block">
+<math display="block">\delta\Lambda = -\frac{1}{8\pi} F^{kl} \delta F_{kl} = -\frac{1}{8\pi} F^{kl} \left( \delta \frac{\partial A_l}{\partial x^k} - \delta \frac{\partial A_k}{\partial x^l} \right)</math>
+</div>
+<div data-bbox="32 124 747 144" data-label="Text">
+<p>or, interchanging indices and making use of the fact that <math>F_{kl} = -F_{lk}</math>,</p>
+</div>
+<div data-bbox="383 152 598 192" data-label="Equation-Block">
+<math display="block">\delta\Lambda = -\frac{1}{4\pi} F^{kl} \delta \frac{\partial A_l}{\partial x^k}.</math>
+</div>
+<div data-bbox="34 196 261 214" data-label="Text">
+<p>From this we see that</p>
+</div>
+<div data-bbox="383 217 600 281" data-label="Equation-Block">
+<math display="block">\frac{\partial \Lambda}{\partial \left( \frac{\partial A_l}{\partial x^k} \right)} = -\frac{1}{4\pi} F^{kl},</math>
+</div>
+<div data-bbox="34 283 176 301" data-label="Text">
+<p>and therefore</p>
+</div>
+<div data-bbox="313 303 672 343" data-label="Equation-Block">
+<math display="block">T_i^k = -\frac{1}{4\pi} \frac{\partial A_l}{\partial x^i} F^{kl} + \frac{1}{16\pi} \delta_i^k F_{lm} F^{lm},</math>
+</div>
+<div data-bbox="34 355 428 375" data-label="Text">
+<p>or, for the contravariant components:</p>
+</div>
+<div data-bbox="313 382 687 425" data-label="Equation-Block">
+<math display="block">T^{ik} = -\frac{1}{4\pi} \frac{\partial A^i}{\partial x_i} F_i^k + \frac{1}{16\pi} g^{ik} F_{lm} F^{lm}.</math>
+</div>
+<div data-bbox="34 435 768 455" data-label="Text">
+<p>But this tensor is not symmetric. To symmetrize it we add the quantity</p>
+</div>
+<div data-bbox="428 464 540 506" data-label="Equation-Block">
+<math display="block">\frac{1}{4\pi} \frac{\partial A^i}{\partial x_i} F_i^k.</math>
+</div>
+<div data-bbox="32 515 965 537" data-label="Text">
+<p>According to the field equation (30.2) in the absence of charges, <math>\partial F_i^k / \partial x_i = 0</math>, and therefore</p>
+</div>
+<div data-bbox="357 544 638 586" data-label="Equation-Block">
+<math display="block">\frac{1}{4\pi} \frac{\partial A^i}{\partial x_i} F_i^k = \frac{1}{4\pi} \frac{\partial}{\partial x^i} (A^i F^{kl}),</math>
+</div>
+<div data-bbox="32 595 965 656" data-label="Text">
+<p>so that the change made in <math>T^{ik}</math> is of the form (32.7) and is admissible. Since <math>\partial A^i / \partial x_i - \partial A^i / \partial x_i = F^{il}</math>, we get finally the following expression for the energy-momentum tensor of the electromagnetic field:</p>
+</div>
+<div data-bbox="311 658 963 697" data-label="Equation-Block">
+<math display="block">T^{ik} = \frac{1}{4\pi} (-F^{il} F_i^k + \frac{1}{4} g^{ik} F_{lm} F^{lm}). \quad (33.1)</math>
+</div>
+<div data-bbox="55 708 792 728" data-label="Text">
+<p>This tensor is obviously symmetric. In addition it has the property that</p>
+</div>
+<div data-bbox="453 735 963 757" data-label="Equation-Block">
+<math display="block">T_i^i = 0, \quad (33.2)</math>
+</div>
+<div data-bbox="30 764 454 783" data-label="Text">
+<p>i.e. the sum of its diagonal terms is zero.</p>
+</div>
+<div data-bbox="30 783 965 883" data-label="Text">
+<p>Let us express the components of the tensor <math>T^{ik}</math> in terms of the electric and magnetic field intensities. By using the values (23.5) for the components <math>F^{ik}</math>, we easily verify that the quantity <math>T^{00}</math> coincides with the energy density (31.5), while the components <math>cT^{02}</math> are the same as the components of the Poynting vector (31.2). The space components <math>T^{ab}</math> form a three-dimensional tensor with components</p>
+</div>
+<div data-bbox="258 893 712 981" data-label="Equation-Block">
+<math display="block">\begin{aligned} -\sigma_{xx} &amp;= \frac{1}{8\pi} (E_y^2 + E_z^2 - E_x^2 + H_y^2 + H_z^2 - H_x^2), \\ -\sigma_{xy} &amp;= -\frac{1}{4\pi} (E_x E_y + H_x H_y), \end{aligned}</math>
+</div>

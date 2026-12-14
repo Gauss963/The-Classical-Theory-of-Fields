@@ -1,0 +1,45 @@
+<div data-bbox="22 22 67 41" data-label="Page-Header">§ 61</div>
+<div data-bbox="334 25 643 41" data-label="Page-Header">FRAUNHOFER DIFFRACTION</div>
+<div data-bbox="918 24 960 41" data-label="Page-Header">155</div>
+<div data-bbox="26 53 964 174" data-label="Text">
+<p>This problem can be solved by starting from the general formula (59.2) and passing to the limit where the light source and the point of observation are at infinite distances from the screen. A characteristic feature of the case we are considering is that, in the integral which determines the intensity of the diffracted light, the whole wave surface over which the integral is taken is important (in contrast to the case of Fresnel diffraction, where only the portions of the wave surface near the edge of the screens are important).†</p>
+</div>
+<div data-bbox="26 174 964 214" data-label="Text">
+<p>However, it is simpler to treat this problem anew, without recourse to the general formula (59.2).</p>
+</div>
+<div data-bbox="26 214 964 314" data-label="Text">
+<p>Let us denote by <math>u_0</math> the field which would exist beyond the screens if geometrical optics were rigorously valid. This field is a plane wave, but its cross section has certain regions (corresponding to the “shadows” of opaque screens) in which the field is zero. We denote by <math>S</math> the part of the plane cross-section on which the field <math>u_0</math> is different from zero; since each such plane is a wave surface of the plane wave, <math>u_0 = \text{const}</math> over the whole surface <math>S</math>.</p>
+</div>
+<div data-bbox="26 314 964 375" data-label="Text">
+<p>Actually, however, a wave with a limited cross-sectional area cannot be strictly plane (see § 58). In its spatial Fourier expansion there appear components with wave vectors having different directions, and this is precisely the origin of the diffraction.</p>
+</div>
+<div data-bbox="26 375 964 435" data-label="Text">
+<p>Let us expand the field <math>u_0</math> into a two-dimensional Fourier integral with respect to the coordinates <math>y, z</math> in the plane of the transverse cross-section of the wave. For the Fourier components, we have:</p>
+</div>
+<div data-bbox="334 436 964 477" data-label="Equation-Block">
+<math display="block">u_q = \int \int u_0 e^{-iq \cdot r} dy dz, \quad (61.1)</math>
+</div>
+<div data-bbox="26 484 964 604" data-label="Text">
+<p>where the vectors <math>q</math> are constant vectors in the <math>y, z</math> plane; the integration actually extends only over that portion <math>S</math> of the <math>y, z</math> plane on which <math>u_0</math> is different from zero. If <math>k</math> is the wave vector of the incident wave, the field component <math>u_q e^{iq \cdot r}</math> gives the wave vector <math>k' = k + q</math>. Thus the vector <math>q = k' - k</math> determines the change in the wave vector of the light in the diffraction. Since the absolute values <math>k = k' = \omega/c</math>, the small diffraction angles <math>\theta_y, \theta_z</math> in the <math>xy</math>- and <math>xz</math>-planes are related to the components of the vector <math>q</math> by the equations</p>
+</div>
+<div data-bbox="354 611 964 648" data-label="Equation-Block">
+<math display="block">q_y = \frac{\omega}{c} \theta_y, \quad q_z = \frac{\omega}{c} \theta_z. \quad (61.2)</math>
+</div>
+<div data-bbox="26 655 964 715" data-label="Text">
+<p>For small deviations from geometrical optics, the components in the expansion of the field <math>u_0</math> can be assumed to be identical with the components of the actual field of the diffracted light, so that formula (61.1) solves our problem.</p>
+</div>
+<div data-bbox="26 715 964 775" data-label="Text">
+<p>The intensity distribution of the diffracted light is given by the square <math>|u_q|^2</math> as a function of the vector <math>q</math>. The quantitative connection with the intensity of the incident light is established by the formula</p>
+</div>
+<div data-bbox="309 776 964 817" data-label="Equation-Block">
+<math display="block">\int \int u_0^2 dy dz = \int \int |u_q|^2 \frac{dq_y dq_z}{(2\pi)^2} \quad (61.3)</math>
+</div>
+<div data-bbox="26 832 964 911" data-label="Footnote">
+<p>† The criteria for Fresnel and Fraunhofer diffraction are easily found by returning to formula (60.2) and applying it, for example, to a slit of width <math>a</math> (instead of to the edge of an isolated screen). The integration over <math>z</math> in (60.2) should then be taken between the limits from 0 to <math>a</math>. Fresnel diffraction corresponds to the case when the term containing <math>z^2</math> in the exponent of the integrand is important, and the upper limit of the integral can be replaced by <math>\infty</math>. For this to be the case, we must have</p>
+</div>
+<div data-bbox="399 912 588 952" data-label="Equation-Block">
+<math display="block">ka^2 \left( \frac{1}{D_p} \div \frac{1}{D_0} \right) \gg 1.</math>
+</div>
+<div data-bbox="26 954 964 987" data-label="Footnote">
+<p>On the other hand, if this inequality is reversed, the term in <math>z^2</math> can be dropped; this corresponds to the case of Fraunhofer diffraction.</p>
+</div>

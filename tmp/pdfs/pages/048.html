@@ -1,0 +1,72 @@
+<div data-bbox="34 12 64 30" data-label="Page-Header">36</div>
+<div data-bbox="361 15 640 30" data-label="Page-Header">RELATIVISTIC MECHANICS</div>
+<div data-bbox="915 13 968 32" data-label="Page-Header">§ 13</div>
+<div data-bbox="34 43 968 83" data-label="Text">
+<p>Substituting (12.5) or (12.6) in (12.4) and then in (12.1), we get the final formulas for solving our problem:</p>
+</div>
+<div data-bbox="289 87 968 134" data-label="Equation-Block">
+<math display="block">dv = \sigma \frac{\sqrt{(p_{11}p_2^i)^2 - m_1^2 m_2^2}}{\mathcal{E}_1 \mathcal{E}_2} n_1 n_2 dV dt \quad (12.7)</math>
+</div>
+<div data-bbox="34 143 62 158" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="290 159 968 184" data-label="Equation-Block">
+<math display="block">dv = \sigma \sqrt{(v_1 - v_2)^2 - (v_1 \times v_2)^2} n_1 n_2 dV dt \quad (12.8)</math>
+</div>
+<div data-bbox="32 189 212 208" data-label="Text">
+<p>(W. Pauli, 1933).</p>
+</div>
+<div data-bbox="32 209 968 248" data-label="Text">
+<p>If the velocities <math>v_1</math> and <math>v_2</math> are collinear, then <math>v_1 \times v_2 = 0</math>, so that formula (12.8) takes the form:</p>
+</div>
+<div data-bbox="361 253 968 275" data-label="Equation-Block">
+<math display="block">dv = \sigma |v_1 - v_2| n_1 n_2 dV dt. \quad (12.9)</math>
+</div>
+<div data-bbox="430 311 572 330" data-label="Section-Header">
+<h2>PROBLEM</h2>
+</div>
+<div data-bbox="56 340 636 359" data-label="Text">
+<p>Find the "element of length" in relativistic "velocity space".</p>
+</div>
+<div data-bbox="34 357 968 393" data-label="Text">
+<p><i>Solution:</i> The required line element <math>dl_v</math> is the relative velocity of two points with velocities <math>v</math> and <math>v + dv</math>. We therefore find from (12.6)</p>
+</div>
+<div data-bbox="230 400 790 437" data-label="Equation-Block">
+<math display="block">dl_v^2 = \frac{(dv)^2 - (v \times dv)^2}{(1 - v^2)^2} = \frac{dv^2}{(1 - v^2)^2} + \frac{v^2}{1 - v^2} (d\theta^2 + \sin^2 \theta \cdot d\phi^2),</math>
+</div>
+<div data-bbox="34 447 968 483" data-label="Text">
+<p>where <math>\theta, \phi</math> are the polar angle and azimuth of the direction of <math>v</math>. If in place of <math>v</math> we introduce the new variable <math>\chi</math> through the equation <math>v = \tanh \chi</math>, the line element is expressed as:</p>
+</div>
+<div data-bbox="327 490 673 509" data-label="Equation-Block">
+<math display="block">dl_v^2 = d\chi^2 + \sin^2 \chi (d\theta^2 + \sin^2 \theta \cdot d\phi^2).</math>
+</div>
+<div data-bbox="34 518 968 553" data-label="Text">
+<p>From the geometrical point of view this is the line element in three-dimensional Lobachevskii space—the space of constant negative curvature (see (111.12)).</p>
+</div>
+<div data-bbox="32 613 390 633" data-label="Section-Header">
+<h3>§ 13. Elastic collisions of particles</h3>
+</div>
+<div data-bbox="32 643 968 743" data-label="Text">
+<p>Let us consider, from the point of view of relativistic mechanics, the <i>elastic collision</i> of particles. We denote the momenta and energies of the two colliding particles (with masses <math>m_1</math> and <math>m_2</math>) by <math>p_1, \mathcal{E}_1</math> and <math>p_2, \mathcal{E}_2</math>; we use primes for the corresponding quantities after collision. The laws of conservation of momentum and energy in the collision can be written together as the equation for conservation of the four-momentum:</p>
+</div>
+<div data-bbox="384 749 968 770" data-label="Equation-Block">
+<math display="block">p_1^i + p_2^i = p_1'^i + p_2'^i. \quad (13.1)</math>
+</div>
+<div data-bbox="32 776 968 817" data-label="Text">
+<p>From this four-vector equation we construct invariant relations which will be helpful in further computations. To do this we rewrite (13.1) in the form:</p>
+</div>
+<div data-bbox="386 820 573 842" data-label="Equation-Block">
+<math display="block">p_1^i + p_2^i - p_1'^i = p_2'^i.</math>
+</div>
+<div data-bbox="32 848 968 909" data-label="Text">
+<p>and square both sides (i.e. we write the scalar product of each side with itself). Noting that the squares of the four-momenta <math>p_1^i</math> and <math>p_1'^i</math> are equal to <math>m_1^2</math>, and the squares of <math>p_2^i</math> and <math>p_2'^i</math> are equal to <math>m_2^2</math>, we get:</p>
+</div>
+<div data-bbox="315 912 968 934" data-label="Equation-Block">
+<math display="block">m_1^2 + p_{11}p_2^i - p_{11}p_1'^i - p_{21}p_1'^i = 0. \quad (13.2)</math>
+</div>
+<div data-bbox="34 937 642 960" data-label="Text">
+<p>Similarly, squaring the equation <math>p_1^i + p_2^i - p_2'^i = p_1'^i</math>, we get:</p>
+</div>
+<div data-bbox="315 962 968 984" data-label="Equation-Block">
+<math display="block">m_2^2 + p_{11}p_2^i - p_2^i p_2'^i - p_{11}p_2'^i = 0. \quad (13.3)</math>
+</div>

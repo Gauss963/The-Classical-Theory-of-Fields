@@ -1,0 +1,60 @@
+<div data-bbox="23 6 70 24" data-label="Page-Header">§ 52</div>
+<div data-bbox="245 7 738 23" data-label="Page-Header">CHARACTERISTIC VIBRATIONS OF THE FIELD</div>
+<div data-bbox="922 7 964 24" data-label="Page-Header">127</div>
+<div data-bbox="25 35 964 75" data-label="Text">
+<p>vectors <math>\mathbf{A}_k</math> are, of course, functions of the time; from the wave equation (46.7), they satisfy the equation</p>
+</div>
+<div data-bbox="400 66 964 92" data-label="Equation-Block">
+<math display="block">\ddot{\mathbf{A}}_k + c^2 k^2 \mathbf{A}_k = 0. \quad (52.4)</math>
+</div>
+<div data-bbox="25 96 964 176" data-label="Text">
+<p>If the dimensions <math>\mathbf{A}</math>, <math>\mathbf{B}</math>, <math>\mathbf{C}</math> of the volume are sufficiently large, then neighboring values of <math>k_x</math>, <math>k_y</math>, <math>k_z</math> (for which <math>n_x</math>, <math>n_y</math>, <math>n_z</math> differ by unity) are very close to one another. In this case we may speak of the number of possible values of <math>k_x</math>, <math>k_y</math>, <math>k_z</math> in the small intervals <math>\Delta k_x</math>, <math>\Delta k_y</math>, <math>\Delta k_z</math>.</p>
+</div>
+<div data-bbox="25 177 964 237" data-label="Text">
+<p>Since to neighboring values of, say, <math>k_x</math>, there correspond values of <math>n_x</math> differing by unity, the number <math>\Delta n_x</math> of possible values of <math>k_x</math> in the interval <math>\Delta k_x</math> is equal simply to the number of values of <math>n_x</math> in the corresponding interval. Thus, we obtain</p>
+</div>
+<div data-bbox="210 243 744 283" data-label="Equation-Block">
+<math display="block">\Delta n_x = \frac{A}{2\pi} \Delta k_x, \quad \Delta n_y = \frac{B}{2\pi} \Delta k_y, \quad \Delta n_z = \frac{C}{2\pi} \Delta k_z.</math>
+</div>
+<div data-bbox="23 289 961 331" data-label="Text">
+<p>The total number <math>\Delta n</math> of possible values of the vector <math>\mathbf{k}</math> with components in the intervals <math>\Delta k_x</math>, <math>\Delta k_y</math>, <math>\Delta k_z</math> is equal to the product <math>\Delta n_x \Delta n_y \Delta n_z</math>, that is,</p>
+</div>
+<div data-bbox="350 336 960 376" data-label="Equation-Block">
+<math display="block">\Delta n = \frac{V}{(2\pi)^3} \Delta k_x \Delta k_y \Delta k_z, \quad (52.5)</math>
+</div>
+<div data-bbox="23 383 964 483" data-label="Text">
+<p>where <math>V = ABC</math> is the volume of the field. It is easy to determine from this the number of possible values of the wave vector having absolute values in the interval <math>\Delta k</math>, and directed into the element of solid angle <math>\Delta o</math>. To get this we need only transform to polar coordinates in the "<math>k</math> space" and write in place of <math>\Delta k_x \Delta k_y \Delta k_z</math> the element of volume in these coordinates. Thus</p>
+</div>
+<div data-bbox="372 480 959 521" data-label="Equation-Block">
+<math display="block">\Delta n = \frac{V}{(2\pi)^3} k^2 \Delta k \Delta o. \quad (52.6)</math>
+</div>
+<div data-bbox="23 525 963 566" data-label="Text">
+<p>Replacing <math>\Delta o</math> by <math>4\pi</math>, we find the number of possible values of <math>\mathbf{k}</math> with absolute value in the interval <math>\Delta k</math> and pointing in all directions: <math>\Delta n = (V/2\pi^2)k^2 \Delta k</math>.</p>
+</div>
+<div data-bbox="48 566 357 586" data-label="Text">
+<p>We calculate the total energy</p>
+</div>
+<div data-bbox="369 584 611 628" data-label="Equation-Block">
+<math display="block">\mathcal{E} = \frac{1}{8\pi} \int (\mathbf{E}^2 + \mathbf{H}^2) dV</math>
+</div>
+<div data-bbox="23 634 960 673" data-label="Text">
+<p>of the field, expressing it in terms of the quantities <math>\mathbf{A}_k</math>. For the electric and magnetic fields we have</p>
+</div>
+<div data-bbox="338 671 959 754" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathbf{E} &amp;= -\frac{1}{c} \dot{\mathbf{A}} = -\frac{1}{c} \sum_k \dot{\mathbf{A}}_k e^{i\mathbf{k} \cdot \mathbf{r}}, \\ \mathbf{H} &amp;= \text{curl } \mathbf{A} = i \sum_k (\mathbf{k} \times \mathbf{A}_k) e^{i\mathbf{k} \cdot \mathbf{r}}. \end{aligned} \quad (52.7)</math>
+</div>
+<div data-bbox="23 760 960 821" data-label="Text">
+<p>When calculating the squares of these sums, we must keep in mind that all products of terms with wave vectors <math>\mathbf{k}</math> and <math>\mathbf{k}'</math> such that <math>\mathbf{k} \neq \mathbf{k}'</math> give zero on integration over the whole volume. In fact, such terms contain factors of the form <math>e^{i(\mathbf{k} + \mathbf{k}') \cdot \mathbf{r}}</math>, and the integral, e.g. of</p>
+</div>
+<div data-bbox="420 824 554 876" data-label="Equation-Block">
+<math display="block">\int_0^A e^{i \frac{2\pi}{A} n_x x} dx,</math>
+</div>
+<div data-bbox="23 879 960 920" data-label="Text">
+<p>with integer <math>n_x</math> different from zero, gives zero. In those terms with <math>\mathbf{k}' = -\mathbf{k}</math>, the exponentials drop out and integration over <math>dV</math> gives just the volume <math>V</math>.</p>
+</div>
+<div data-bbox="48 921 279 939" data-label="Text">
+<p>As a result, we obtain</p>
+</div>
+<div data-bbox="268 938 725 982" data-label="Equation-Block">
+<math display="block">\mathcal{E} = \frac{V}{8\pi} \sum_k \left\{ \frac{1}{c^2} \dot{\mathbf{A}}_k \cdot \dot{\mathbf{A}}_k^* + (\mathbf{k} \times \mathbf{A}_k) \cdot (\mathbf{k} \times \mathbf{A}_k^*) \right\}.</math>
+</div>

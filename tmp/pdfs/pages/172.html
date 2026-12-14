@@ -1,0 +1,48 @@
+<div data-bbox="35 4 77 23" data-label="Page-Header">160</div>
+<div data-bbox="318 9 684 25" data-label="Page-Header">THE FIELD OF MOVING CHARGES</div>
+<div data-bbox="922 6 970 24" data-label="Page-Header">§ 62</div>
+<div data-bbox="33 36 970 77" data-label="Text">
+<p>charge density is <math>\varrho = de(t) \delta(\mathbf{R})</math>, where <math>\mathbf{R}</math> is the distance from the origin. Thus we must solve the equation</p>
+</div>
+<div data-bbox="315 80 970 121" data-label="Equation-Block">
+<math display="block">\Delta\phi - \frac{1}{c^2} \frac{\partial^2 \phi}{\partial t^2} = -4\pi de(t) \delta(\mathbf{R}). \quad (62.5)</math>
+</div>
+<div data-bbox="59 135 778 155" data-label="Text">
+<p>Everywhere, except at the origin, <math>\delta(\mathbf{R}) = 0</math>, and we have the equation</p>
+</div>
+<div data-bbox="387 165 970 205" data-label="Equation-Block">
+<math display="block">\Delta\phi - \frac{1}{c^2} \frac{\partial^2 \phi}{\partial t^2} = 0. \quad (62.6)</math>
+</div>
+<div data-bbox="35 219 970 279" data-label="Text">
+<p>It is clear that in the case we are considering <math>\phi</math> has central symmetry, i.e., <math>\phi</math> is a function only of <math>R</math>. Therefore if we write the Laplace operator in spherical coordinates, (62.6) reduces to</p>
+</div>
+<div data-bbox="340 282 656 325" data-label="Equation-Block">
+<math display="block">\frac{1}{R^2} \frac{\partial}{\partial R} \left( R^2 \frac{\partial \phi}{\partial R} \right) - \frac{1}{c^2} \frac{\partial^2 \phi}{\partial t^2} = 0.</math>
+</div>
+<div data-bbox="59 336 933 357" data-label="Text">
+<p>To solve this equation, we make the substitution <math>\phi = \chi(R, t)/R</math>. Then, we find for <math>\chi</math></p>
+</div>
+<div data-bbox="388 366 578 407" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 \chi}{\partial R^2} - \frac{1}{c^2} \frac{\partial^2 \chi}{\partial t^2} = 0.</math>
+</div>
+<div data-bbox="37 421 862 441" data-label="Text">
+<p>But this is the equation of plane waves, whose solution has the form (see § 47):</p>
+</div>
+<div data-bbox="342 452 640 493" data-label="Equation-Block">
+<math display="block">\chi = f_1 \left( t - \frac{R}{c} \right) + f_2 \left( t + \frac{R}{c} \right).</math>
+</div>
+<div data-bbox="37 505 973 566" data-label="Text">
+<p>Since we only want a particular solution of the equation, it is sufficient to choose only one of the functions <math>f_1</math> and <math>f_2</math>. Usually it turns out to be convenient to take <math>f_2 = 0</math> (concerning this, see below). Then, everywhere except at the origin, <math>\phi</math> has the form</p>
+</div>
+<div data-bbox="412 576 970 639" data-label="Equation-Block">
+<math display="block">\phi = \frac{\chi \left( t - \frac{R}{c} \right)}{R}. \quad (62.7)</math>
+</div>
+<div data-bbox="37 653 975 815" data-label="Text">
+<p>So far the function <math>\chi</math> is arbitrary; we now choose it so that we also obtain the correct value for the potential at the origin. In other words, we must select <math>\chi</math> so that at the origin equation (62.5) is satisfied. This is easily done noting that as <math>R \rightarrow 0</math>, the potential increases to infinity, and therefore its derivatives with respect to the coordinates increase more rapidly than its time derivative. Consequently as <math>R \rightarrow 0</math>, we can, in equation (62.5), neglect the term <math>(1/c^2)/(\partial^2 \phi / \partial t^2)</math> compared with <math>\Delta\phi</math>. Then (62.5) goes over into the familiar equation (36.9) leading to the Coulomb law. Thus, near the origin, (62.7) must go over into the Coulomb law, from which it follows that <math>\chi(t) = de(t)</math>, that is,</p>
+</div>
+<div data-bbox="414 825 589 888" data-label="Equation-Block">
+<math display="block">\phi = \frac{de \left( t - \frac{R}{c} \right)}{R}.</math>
+</div>
+<div data-bbox="37 899 975 983" data-label="Text">
+<p>From this it is easy to get to the solution of equation (62.4) for an arbitrary distribution of charges <math>\varrho(x, y, z, t)</math>. To do this, it is sufficient to write <math>de = \varrho dV</math> (<math>dV</math> is the volume element) and integrate over the whole space. To this solution of the inhomogeneous equation (62.4) we can still add the solution <math>\phi_0</math> of the same equation without the right-hand side. Thus,</p>
+</div>

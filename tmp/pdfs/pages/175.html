@@ -1,0 +1,57 @@
+<div data-bbox="28 12 75 31" data-label="Page-Header">§ 63</div>
+<div data-bbox="283 14 709 30" data-label="Page-Header">THE LIENARD-WIECHERT POTENTIALS</div>
+<div data-bbox="924 12 967 29" data-label="Page-Header">163</div>
+<div data-bbox="28 42 967 84" data-label="Text">
+<p>required derivatives we must first calculate the derivatives of <math>t'</math>. Differentiating the relation <math>R(t') = c(t-t')</math> with respect to <math>t</math>, we get</p>
+</div>
+<div data-bbox="285 89 700 132" data-label="Equation-Block">
+<math display="block">\frac{\partial R}{\partial t} = \frac{\partial R}{\partial t'} \frac{\partial t'}{\partial t} = -\frac{\mathbf{R} \cdot \mathbf{v}}{R} \frac{\partial t'}{\partial t} = c \left( 1 - \frac{\partial t'}{\partial t} \right).</math>
+</div>
+<div data-bbox="28 137 967 199" data-label="Text">
+<p>(The value of <math>\partial R/\partial t'</math> is obtained by differentiating the identity <math>R^2 = \mathbf{R}^2</math> and substituting <math>\partial \mathbf{R}(t')/\partial t' = -\mathbf{v}(t')</math>. The minus sign is present because <math>\mathbf{R}</math> is the radius vector from the charge <math>e</math> to the point <math>P</math>, and not the reverse.)</p>
+</div>
+<div data-bbox="55 200 116 219" data-label="Text">
+<p>Thus,</p>
+</div>
+<div data-bbox="402 219 967 283" data-label="Equation-Block">
+<math display="block">\frac{\partial t'}{\partial t} = \frac{1}{1 - \frac{\mathbf{v} \cdot \mathbf{R}}{Rc}}. \quad (63.6)</math>
+</div>
+<div data-bbox="30 289 884 310" data-label="Text">
+<p>Similarly, differentiating the same relation with respect to the coordinates, we find</p>
+</div>
+<div data-bbox="215 314 727 356" data-label="Equation-Block">
+<math display="block">\text{grad } t' = -\frac{1}{c} \text{grad } R(t') = -\frac{1}{c} \left( \frac{\partial R}{\partial t'} \text{grad } t' + \frac{\mathbf{R}}{R} \right),</math>
+</div>
+<div data-bbox="30 359 107 377" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="332 379 967 443" data-label="Equation-Block">
+<math display="block">\text{grad } t' = -\frac{\mathbf{R}}{c \left( R - \frac{\mathbf{R} \cdot \mathbf{v}}{c} \right)}. \quad (63.7)</math>
+</div>
+<div data-bbox="30 449 967 490" data-label="Text">
+<p>With the aid of these formulas, there is no difficulty in carrying out the calculation of the fields <math>\mathbf{E}</math> and <math>\mathbf{H}</math>. Omitting the intermediate calculations, we give the final results:</p>
+</div>
+<div data-bbox="117 495 967 586" data-label="Equation-Block">
+<math display="block">\mathbf{E} = e \frac{1 - \frac{\mathbf{v}^2}{c^2}}{\left( R - \frac{\mathbf{R} \cdot \mathbf{v}}{c} \right)^3} \left( \mathbf{R} - \frac{\mathbf{v}}{c} R \right) + \frac{e}{c^2 \left( R - \frac{\mathbf{R} \cdot \mathbf{v}}{c} \right)^3} \mathbf{R} \times \left\{ \left( \mathbf{R} - \frac{\mathbf{v}}{c} R \right) \times \dot{\mathbf{v}} \right\}, \quad (63.8)</math>
+</div>
+<div data-bbox="401 592 967 629" data-label="Equation-Block">
+<math display="block">\mathbf{H} = \frac{1}{R} \mathbf{R} \times \mathbf{E}. \quad (63.9)</math>
+</div>
+<div data-bbox="28 637 964 697" data-label="Text">
+<p>Here, <math>\dot{\mathbf{v}} = \partial \mathbf{v}/\partial t'</math>; all quantities on the right sides of the equations refer to the time <math>t'</math>. It is interesting to note that the magnetic field turns out to be everywhere perpendicular to the electric.</p>
+</div>
+<div data-bbox="28 697 964 799" data-label="Text">
+<p>The electric field (63.8) consists of two parts of different type. The first term depends only on the velocity of the particle (and not on its acceleration) and varies at large distances like <math>1/R^2</math>. The second term depends on the acceleration, and for large <math>R</math> it varies like <math>1/R</math>. Later (§ 66) we shall see that this latter term is related to the electromagnetic waves radiated by the particle.</p>
+</div>
+<div data-bbox="28 798 964 840" data-label="Text">
+<p>As for the first term, since it is independent of the acceleration it must correspond to the field produced by a uniformly moving charge. In fact, for constant velocity the difference</p>
+</div>
+<div data-bbox="352 849 620 884" data-label="Equation-Block">
+<math display="block">\mathbf{R}_{t'} - \frac{\mathbf{v}}{c} R_t = \mathbf{R}_{t'} - \mathbf{v}(t-t')</math>
+</div>
+<div data-bbox="28 891 964 933" data-label="Text">
+<p>is the distance <math>\mathbf{R}_t</math> from the charge to the point of observation at precisely the moment of observation. It is also easy to show directly that</p>
+</div>
+<div data-bbox="188 937 786 981" data-label="Equation-Block">
+<math display="block">R_{t'} - \frac{1}{c} \mathbf{R}_{t'} \cdot \mathbf{v} = \sqrt{R_t^2 - \frac{1}{c^2} (\mathbf{v} \times \mathbf{R}_t)^2} = R_t \sqrt{1 - \frac{\mathbf{v}^2}{c^2} \sin^2 \theta_t},</math>
+</div>

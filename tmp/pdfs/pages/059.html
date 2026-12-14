@@ -1,0 +1,69 @@
+<div data-bbox="33 12 86 31" data-label="Page-Header">§ 17</div>
+<div data-bbox="232 15 765 31" data-label="Page-Header">EQUATIONS OF MOTION OF A CHARGE IN A FIELD</div>
+<div data-bbox="937 14 968 31" data-label="Page-Header">47</div>
+<div data-bbox="33 44 138 62" data-label="Text">
+<p>equations</p>
+</div>
+<div data-bbox="405 63 968 106" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \left( \frac{\partial L}{\partial \mathbf{v}} \right) = \frac{\partial L}{\partial \mathbf{r}}, \quad (17.1)</math>
+</div>
+<div data-bbox="32 110 397 130" data-label="Text">
+<p>where <math>L</math> is given by formula (16.4).</p>
+</div>
+<div data-bbox="32 131 968 169" data-label="Text">
+<p>The derivative <math>\partial L / \partial \mathbf{v}</math> is the generalized momentum of the particle (16.5). Further, we write</p>
+</div>
+<div data-bbox="311 173 670 212" data-label="Equation-Block">
+<math display="block">\frac{\partial L}{\partial \mathbf{r}} = \nabla L = \frac{e}{c} \text{grad } \mathbf{A} \cdot \mathbf{v} - e \text{grad } \phi.</math>
+</div>
+<div data-bbox="32 220 432 239" data-label="Text">
+<p>But from a formula of vector analysis.</p>
+</div>
+<div data-bbox="219 245 766 265" data-label="Equation-Block">
+<math display="block">\text{grad } (\mathbf{a} \cdot \mathbf{b}) = (\mathbf{a} \cdot \nabla) \mathbf{b} + (\mathbf{b} \cdot \nabla) \mathbf{a} + \mathbf{b} \times \text{curl } \mathbf{a} + \mathbf{a} \times \text{curl } \mathbf{b},</math>
+</div>
+<div data-bbox="32 270 967 311" data-label="Text">
+<p>where <math>\mathbf{a}</math> and <math>\mathbf{b}</math> are two arbitrary vectors. Applying this formula to <math>\mathbf{A} \cdot \mathbf{v}</math>, and remembering that differentiation with respect to <math>\mathbf{r}</math> is carried out for constant <math>\mathbf{v}</math>, we find</p>
+</div>
+<div data-bbox="287 316 704 356" data-label="Equation-Block">
+<math display="block">\frac{\partial L}{\partial \mathbf{r}} = \frac{e}{c} (\mathbf{v} \cdot \nabla) \mathbf{A} + \frac{e}{c} \mathbf{v} \times \text{curl } \mathbf{A} - e \text{grad } \phi.</math>
+</div>
+<div data-bbox="32 364 451 385" data-label="Text">
+<p>So the Lagrange equation has the form:</p>
+</div>
+<div data-bbox="217 391 735 432" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \left( \mathbf{p} + \frac{e}{c} \mathbf{A} \right) = \frac{e}{c} (\mathbf{v} \cdot \nabla) \mathbf{A} + \frac{e}{c} \mathbf{v} \times \text{curl } \mathbf{A} - e \text{grad } \phi.</math>
+</div>
+<div data-bbox="32 438 967 500" data-label="Text">
+<p>But the total differential <math>(d\mathbf{A}/dt)dt</math> consists of two parts: the change <math>(\partial \mathbf{A} / \partial t)dt</math> of the vector potential with time at a fixed point in space, and the change due to motion from one point in space to another at distance <math>d\mathbf{r}</math>. This second part is equal to <math>(d\mathbf{r} \cdot \nabla) \mathbf{A}</math>. Thus</p>
+</div>
+<div data-bbox="381 506 588 545" data-label="Equation-Block">
+<math display="block">\frac{d\mathbf{A}}{dt} = \frac{\partial \mathbf{A}}{\partial t} + (\mathbf{v} \cdot \nabla) \mathbf{A}.</math>
+</div>
+<div data-bbox="32 554 551 573" data-label="Text">
+<p>Substituting this in the previous equation, we find</p>
+</div>
+<div data-bbox="285 579 964 619" data-label="Equation-Block">
+<math display="block">\frac{d\mathbf{p}}{dt} = -\frac{e}{c} \frac{\partial \mathbf{A}}{\partial t} - e \text{grad } \phi + \frac{e}{c} \mathbf{v} \times \text{curl } \mathbf{A}. \quad (17.2)</math>
+</div>
+<div data-bbox="30 626 966 748" data-label="Text">
+<p>This is the equation of motion of a particle in an electromagnetic field. On the left side stands the derivative of the particle's momentum with respect to the time. Therefore the expression on the right of (17.2) is the force exerted on the charge in an electromagnetic field. We see that this force consists of two parts. The first part (first and second terms on the right side of 17.2) does not depend on the velocity of the particle. The second part (third term) depends on the velocity, being proportional to the velocity and perpendicular to it.</p>
+</div>
+<div data-bbox="30 748 964 788" data-label="Text">
+<p>The force of the first type, per unit charge, is called the <i>electric field intensity</i>; we denote it by <math>\mathbf{E}</math>. So by definition,</p>
+</div>
+<div data-bbox="355 789 964 829" data-label="Equation-Block">
+<math display="block">\mathbf{E} = -\frac{1}{c} \frac{\partial \mathbf{A}}{\partial t} - \text{grad } \phi. \quad (17.3)</math>
+</div>
+<div data-bbox="28 836 964 878" data-label="Text">
+<p>The factor of <math>\mathbf{v}/c</math> in the force of the second type, per unit charge, is called the <i>magnetic field intensity</i>. We designate it by <math>\mathbf{H}</math>. So by definition,</p>
+</div>
+<div data-bbox="429 882 964 901" data-label="Equation-Block">
+<math display="block">\mathbf{H} = \text{curl } \mathbf{A}. \quad (17.4)</math>
+</div>
+<div data-bbox="32 906 964 968" data-label="Text">
+<p>If in an electromagnetic field, <math>\mathbf{E} \neq 0</math> but <math>\mathbf{H} = 0</math>, then we speak of an electric field; if <math>\mathbf{E} = 0</math> but <math>\mathbf{H} \neq 0</math>, then the field is said to be magnetic. In general, the electromagnetic field is a superposition of electric and magnetic fields.</p>
+</div>
+<div data-bbox="55 968 671 988" data-label="Text">
+<p>We note that <math>\mathbf{E}</math> is a polar vector while <math>\mathbf{H}</math> is an axial vector.</p>
+</div>

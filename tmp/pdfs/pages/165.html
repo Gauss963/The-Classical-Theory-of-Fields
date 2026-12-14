@@ -1,0 +1,51 @@
+<div data-bbox="31 6 77 24" data-label="Page-Header">§ 60</div>
+<div data-bbox="372 12 626 26" data-label="Page-Header">FRESNEL DIFFRACTION</div>
+<div data-bbox="929 12 970 29" data-label="Page-Header">153</div>
+<div data-bbox="31 38 970 119" data-label="Text">
+<p>The light intensity is determined by the square of the field, that is, by the square modulus <math>|u_p|^2</math>. Therefore, when calculating the intensity, the factor standing in front of the integral is irrelevant, since when multiplied by the complex conjugate expression it gives unity. An obvious substitution reduces the integral to</p>
+</div>
+<div data-bbox="403 129 970 178" data-label="Equation-Block">
+<math display="block">u_p \sim \int_{-w}^{\infty} e^{i\eta^2} d\eta, \quad (60.3)</math>
+</div>
+<div data-bbox="29 179 94 195" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="356 199 967 247" data-label="Equation-Block">
+<math display="block">w = d \sqrt{\frac{kD_q}{2D_p(D_q + D_p)}}. \quad (60.4)</math>
+</div>
+<div data-bbox="29 250 426 271" data-label="Text">
+<p>Thus, the intensity <math>I</math> at the point <math>P</math> is:</p>
+</div>
+<div data-bbox="167 281 966 342" data-label="Equation-Block">
+<math display="block">I = \frac{I_0}{2} \left| \sqrt{\frac{2}{\pi}} \int_{-w}^{\infty} e^{i\eta^2} d\eta \right|^2 = \frac{I_0}{2} \left\{ \left( C(w^2) + \frac{1}{2} \right)^2 + \left( S(w^2) + \frac{1}{2} \right)^2 \right\}, \quad (60.5)</math>
+</div>
+<div data-bbox="29 343 93 360" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="213 362 769 430" data-label="Equation-Block">
+<math display="block">C(z) = \sqrt{\frac{2}{\pi}} \int_0^{\sqrt{z}} \cos \eta^2 d\eta, \quad S(z) = \sqrt{\frac{2}{\pi}} \int_0^{\sqrt{z}} \sin \eta^2 d\eta</math>
+</div>
+<div data-bbox="25 438 966 520" data-label="Text">
+<p>are called the <i>Fresnel integrals</i>. Formula (60.5) solves our problem of determining the light intensity as a function of <math>d</math>. The quantity <math>I_0</math> is the intensity in the illuminated region at points not too near the edge of the shadow; more precisely, at those points with <math>w \gg 1</math> (<math>C(\infty) = S(\infty) = \frac{1}{2}</math> in the limit <math>w \rightarrow \infty</math>).</p>
+</div>
+<div data-bbox="25 519 964 580" data-label="Text">
+<p>The region of geometrical shadow corresponds to negative <math>w</math>. It is easy to find the asymptotic form of the function <math>I(w)</math> for large negative values of <math>w</math>. To do this we proceed as follows. Integrating by parts, we have</p>
+</div>
+<div data-bbox="281 591 686 655" data-label="Equation-Block">
+<math display="block">\int_{|w|}^{\infty} e^{i\eta^2} d\eta = -\frac{1}{2i|w|} e^{iw^2} + \frac{1}{2i} \int_{|w|}^{\infty} e^{i\eta^2} \frac{d\eta}{\eta^2}.</math>
+</div>
+<div data-bbox="23 663 959 704" data-label="Text">
+<p>Integrating by parts once more on the right side of the equation and repeating this process, we obtain an expansion in powers of <math>1/|w|</math>:</p>
+</div>
+<div data-bbox="255 715 959 780" data-label="Equation-Block">
+<math display="block">\int_{|w|}^{\infty} e^{i\eta^2} d\eta = e^{iw^2} \left[ -\frac{1}{2i|w|} + \frac{1}{4|w|^3} - \dots \right]. \quad (60.6)</math>
+</div>
+<div data-bbox="21 788 959 888" data-label="Text">
+<p>Although an infinite series of this type does not converge, nevertheless, because the successive terms decrease very rapidly for large values of <math>|w|</math>, the first term already gives a good representation of the function on the left for sufficiently large <math>|w|</math> (such a series is said to be <i>asymptotic</i>). Thus, for the intensity <math>I(w)</math>, (60.5), we obtain the following asymptotic formula, valid for large negative values of <math>w</math>:</p>
+</div>
+<div data-bbox="417 890 956 929" data-label="Equation-Block">
+<math display="block">I = \frac{I_0}{4\pi w^2}. \quad (60.7)</math>
+</div>
+<div data-bbox="21 942 954 982" data-label="Text">
+<p>We see that in the region of geometric shadow, far from its edge, the intensity goes to zero as the inverse square of the distance from the edge of the shadow.</p>
+</div>

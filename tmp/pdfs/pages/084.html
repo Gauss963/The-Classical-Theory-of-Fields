@@ -1,0 +1,78 @@
+<div data-bbox="37 12 68 30" data-label="Page-Header">72</div>
+<div data-bbox="275 15 731 30" data-label="Page-Header">THE ELECTROMAGNETIC FIELD EQUATIONS</div>
+<div data-bbox="918 13 970 31" data-label="Page-Header">§ 29</div>
+<div data-bbox="37 41 970 82" data-label="Text">
+<p>unit time is consequently <math>\oint \varrho v \cdot d\mathbf{f}</math>, where the integral extends over the whole of the closed surface bounding the volume.</p>
+</div>
+<div data-bbox="62 83 590 103" data-label="Text">
+<p>From the equality of these two expressions, we get</p>
+</div>
+<div data-bbox="363 106 970 148" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \int \varrho dV = - \oint \varrho v \cdot d\mathbf{f}. \quad (29.1)</math>
+</div>
+<div data-bbox="35 153 970 234" data-label="Text">
+<p>The minus sign appears on the right, since the left side is positive if the total charge in the given volume increases. The equation (29.1) is the so-called <i>equation of continuity</i>, expressing the conservation of charge in integral form. Noting that <math>\varrho v</math> is the current density, we can rewrite (29.1) in the form</p>
+</div>
+<div data-bbox="360 235 970 276" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \int \varrho dV = - \oint \mathbf{j} \cdot d\mathbf{f}. \quad (29.2)</math>
+</div>
+<div data-bbox="34 281 967 322" data-label="Text">
+<p>We also write this equation in differential form. To do this we apply Gauss' theorem to (29.2):</p>
+</div>
+<div data-bbox="386 321 597 353" data-label="Equation-Block">
+<math display="block">\oint \mathbf{j} \cdot d\mathbf{f} = \int \operatorname{div} \mathbf{j} dV.</math>
+</div>
+<div data-bbox="33 353 159 371" data-label="Text">
+<p>and we find</p>
+</div>
+<div data-bbox="361 374 603 415" data-label="Equation-Block">
+<math display="block">\int \left( \operatorname{div} \mathbf{j} + \frac{\partial \varrho}{\partial t} \right) dV = 0.</math>
+</div>
+<div data-bbox="33 420 966 440" data-label="Text">
+<p>Since this must hold for integration over an arbitrary volume, the integrand must be zero:</p>
+</div>
+<div data-bbox="407 445 967 484" data-label="Equation-Block">
+<math display="block">\operatorname{div} \mathbf{j} + \frac{\partial \varrho}{\partial t} = 0. \quad (29.3)</math>
+</div>
+<div data-bbox="33 491 592 511" data-label="Text">
+<p>This is the equation of continuity in differential form.</p>
+</div>
+<div data-bbox="33 511 967 572" data-label="Text">
+<p>It is easy to check that the expression (28.1) for <math>\varrho</math> in <math>\delta</math>-function form automatically satisfies the equation (29.3). For simplicity we assume that we have altogether only one charge, so that</p>
+</div>
+<div data-bbox="409 572 561 592" data-label="Equation-Block">
+<math display="block">\varrho = e\delta(\mathbf{r} - \mathbf{r}_0).</math>
+</div>
+<div data-bbox="33 593 248 612" data-label="Text">
+<p>The current <math>\mathbf{j}</math> is then</p>
+</div>
+<div data-bbox="407 612 566 632" data-label="Equation-Block">
+<math display="block">\mathbf{j} = e\mathbf{v} \delta(\mathbf{r} - \mathbf{r}_0),</math>
+</div>
+<div data-bbox="31 636 965 677" data-label="Text">
+<p>where <math>\mathbf{v}</math> is the velocity of the charge. We determine the derivative <math>\partial \varrho / \partial t</math>. During the motion of the charge its coordinates change, that is, the vector <math>\mathbf{r}_0</math> changes. Therefore</p>
+</div>
+<div data-bbox="404 681 555 723" data-label="Equation-Block">
+<math display="block">\frac{\partial \varrho}{\partial t} = \frac{\partial \varrho}{\partial \mathbf{r}_0} \cdot \frac{\partial \mathbf{r}_0}{\partial t}.</math>
+</div>
+<div data-bbox="30 727 963 749" data-label="Text">
+<p>But <math>\partial \mathbf{r}_0 / \partial t</math> is just the velocity <math>\mathbf{v}</math> of the charge. Furthermore, since <math>\varrho</math> is a function of <math>\mathbf{r} - \mathbf{r}_0</math>,</p>
+</div>
+<div data-bbox="427 752 558 793" data-label="Equation-Block">
+<math display="block">\frac{\partial \varrho}{\partial \mathbf{r}_0} = - \frac{\partial \varrho}{\partial \mathbf{r}}.</math>
+</div>
+<div data-bbox="28 795 173 814" data-label="Text">
+<p>Consequently</p>
+</div>
+<div data-bbox="332 816 643 855" data-label="Equation-Block">
+<math display="block">\frac{\partial \varrho}{\partial t} = -\mathbf{v} \cdot \operatorname{grad} \varrho = -\operatorname{div}(\varrho \mathbf{v})</math>
+</div>
+<div data-bbox="28 859 963 900" data-label="Text">
+<p>(the velocity <math>\mathbf{v}</math> of the charge of course does not depend on <math>\mathbf{r}</math>). Thus we arrive at the equation (29.3).</p>
+</div>
+<div data-bbox="28 899 963 941" data-label="Text">
+<p>It is easily verified that, in four-dimensional form, the continuity equation (29.3) is expressed by the statement that the four-divergence of the current four-vector is zero:</p>
+</div>
+<div data-bbox="449 944 963 985" data-label="Equation-Block">
+<math display="block">\frac{\partial j^i}{\partial x^i} = 0. \quad (29.4)</math>
+</div>

@@ -1,0 +1,66 @@
+<div data-bbox="35 21 77 39" data-label="Page-Header">158</div>
+<div data-bbox="338 24 667 40" data-label="Page-Header">THE PROPAGATION OF LIGHT</div>
+<div data-bbox="924 21 969 41" data-label="Page-Header">§ 61</div>
+<div data-bbox="33 50 970 102" data-label="Text">
+<p>For the case of a large number of slits (<math>N \rightarrow \infty</math>), this formula can be written in another form. For values <math>q = \pi n/d</math>, where <math>n</math> is an integer, <math>dI/dq</math> has a maximum; near such a maximum (i.e. for <math>qd = n\pi \div \varepsilon</math>, with <math>\varepsilon</math> small)</p>
+</div>
+<div data-bbox="357 102 646 142" data-label="Equation-Block">
+<math display="block">dI = I_0 a \left( \frac{\sin qa}{qa} \right)^2 \frac{\sin^2 N\varepsilon}{\pi N\varepsilon^2} dq.</math>
+</div>
+<div data-bbox="35 146 404 164" data-label="Text">
+<p>But for <math>N \rightarrow \infty</math>, we have the formula†</p>
+</div>
+<div data-bbox="404 164 602 199" data-label="Equation-Block">
+<math display="block">\lim_{N \rightarrow \infty} \frac{\sin^2 N\varepsilon}{\pi N\varepsilon^2} = \delta(x).</math>
+</div>
+<div data-bbox="35 209 609 228" data-label="Text">
+<p>We therefore have, in the neighborhood of each maximum:</p>
+</div>
+<div data-bbox="376 232 632 272" data-label="Equation-Block">
+<math display="block">dI = I_0 \frac{a}{d} \left( \frac{\sin qa}{qa} \right)^2 \delta(\varepsilon) d\varepsilon,</math>
+</div>
+<div data-bbox="33 276 970 311" data-label="Text">
+<p>i.e., in the limit the widths of the maxima are infinitely narrow and the total light intensity in the <math>n</math>'th maximum is</p>
+</div>
+<div data-bbox="383 311 627 346" data-label="Equation-Block">
+<math display="block">I^{(n)} = I_0 \frac{d}{\pi^2 a} \frac{\sin^2(n\pi a/d)}{n^2}.</math>
+</div>
+<div data-bbox="35 352 970 387" data-label="Text">
+<p>3. Find the distribution of intensity over direction for the diffraction of light which is incident normal to the plane of a circular aperture of radius <math>a</math>.</p>
+</div>
+<div data-bbox="35 391 973 460" data-label="Text">
+<p><i>Solution:</i> We introduce cylindrical coordinates <math>z</math>, <math>r</math>, <math>\phi</math> with the <math>z</math> axis passing through the center of the aperture and perpendicular to its plane. It is obvious that the diffraction is symmetric about the <math>z</math> axis, so that the vector <math>\mathbf{q}</math> has only a radial component <math>q</math>, <math>= q = k\theta</math>. Measuring the angle <math>\phi</math> from the direction <math>\mathbf{q}</math>, and integrating in (61.1) over the plane of the aperture, we find:</p>
+</div>
+<div data-bbox="278 466 731 515" data-label="Equation-Block">
+<math display="block">u_q = u_0 \int_0^a \int_0^{2\pi} e^{-iqr \cos \phi} r d\phi dr = 2\pi u_0 \int_0^a J_0(qr) r dr,</math>
+</div>
+<div data-bbox="35 521 767 540" data-label="Text">
+<p>where <math>J_0</math> is the zero'th order Bessel function. Using the well-known formula</p>
+</div>
+<div data-bbox="390 553 620 609" data-label="Equation-Block">
+<math display="block">\int_0^a J_0(qr) r dr = \frac{a}{q} J_1(aq),</math>
+</div>
+<div data-bbox="35 617 168 634" data-label="Text">
+<p>we then have</p>
+</div>
+<div data-bbox="413 637 598 671" data-label="Equation-Block">
+<math display="block">u_q = 2\pi \frac{u_0 a}{q} J_1(aq),</math>
+</div>
+<div data-bbox="35 676 973 710" data-label="Text">
+<p>and according to (61.4) we obtain for the intensity of the light diffracted into the element of solid angle <math>do</math>:</p>
+</div>
+<div data-bbox="411 709 605 744" data-label="Equation-Block">
+<math display="block">dI = I_0 \frac{J_1^2(ak\theta)}{\pi\theta^2} do,</math>
+</div>
+<div data-bbox="35 751 676 770" data-label="Text">
+<p>where <math>I_0</math> is the total intensity of the light incident on the aperture.</p>
+</div>
+<div data-bbox="35 796 973 829" data-label="Footnote">
+<p>† For <math>x \neq 0</math> the function on the left side of the equation is zero, while according to a well-known formula of the theory of Fourier series.</p>
+</div>
+<div data-bbox="368 836 683 892" data-label="Equation-Block">
+<math display="block">\lim_{N \rightarrow \infty} \left( \frac{1}{\pi} \int_{-a}^a f(x) \frac{\sin^2 Nx}{Nx^2} dx \right) = f(0).</math>
+</div>
+<div data-bbox="35 896 973 929" data-label="Text">
+<p>From this we see that the properties of this function actually coincide with those of the <math>\delta</math>-function (see the footnote on p. 70).</p>
+</div>

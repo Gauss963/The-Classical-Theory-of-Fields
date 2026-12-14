@@ -1,0 +1,60 @@
+<div data-bbox="31 9 62 26" data-label="Page-Header">60</div>
+<div data-bbox="285 11 714 27" data-label="Page-Header">CHARGES IN ELECTROMAGNETIC FIELDS</div>
+<div data-bbox="916 9 969 28" data-label="Page-Header">§ 23</div>
+<div data-bbox="30 38 970 124" data-label="Text">
+<p>The case where the particle also has a longitudinal velocity <math>v_{\parallel}</math> (along <math>n</math>) reduces to the previous case if we go over to a reference frame which is rotating about the instantaneous center of curvature of the force line (which is the trajectory of the guiding center) with angular velocity <math>v_{\parallel}/\rho</math>. In this reference system the particle has no longitudinal velocity, but there is an additional transverse force, the centrifugal force <math>mv_{\parallel}^2/\rho</math>. Thus the total transverse force is</p>
+</div>
+<div data-bbox="398 133 593 174" data-label="Equation-Block">
+<math display="block">\mathbf{f}_{\perp} = \mathbf{v} \frac{m}{\rho} \left( v_{\parallel}^2 + \frac{v_{\perp}^2}{2} \right).</math>
+</div>
+<div data-bbox="31 180 970 216" data-label="Text">
+<p>This force is equivalent to a constant electric field of strength <math>\mathbf{f}_{\perp}/e</math>. According to (22.4) it causes a drift of the guiding center of the orbit with a velocity</p>
+</div>
+<div data-bbox="382 221 623 260" data-label="Equation-Block">
+<math display="block">\mathbf{v}_d = \frac{1}{\omega_{\rho}} \left( v_{\parallel}^2 + \frac{v_{\perp}^2}{2} \right) \mathbf{v} \times \mathbf{n}.</math>
+</div>
+<div data-bbox="31 266 601 283" data-label="Text">
+<p>The sign of this velocity depends on the sign of the charge.</p>
+</div>
+<div data-bbox="31 347 425 367" data-label="Section-Header">
+<h3>§ 23 The electromagnetic field tensor</h3>
+</div>
+<div data-bbox="31 377 970 437" data-label="Text">
+<p>In § 17, we derived the equation of motion of a charge in a field, starting from the Lagrangian (16.4) written in three-dimensional form. We now derive the same equation directly from the action (16.1) written in four-dimensional notation.</p>
+</div>
+<div data-bbox="55 438 417 457" data-label="Text">
+<p>The principle of least action states</p>
+</div>
+<div data-bbox="312 466 969 529" data-label="Equation-Block">
+<math display="block">\delta S = \delta \int_a^b \left( -mc ds - \frac{e}{c} A_i dx^i \right) = 0. \quad (23.1)</math>
+</div>
+<div data-bbox="31 532 968 557" data-label="Text">
+<p>Noting that <math>ds = \sqrt{dx_i dx^i}</math>, we find (the limits of integration <math>a</math> and <math>b</math> are omitted for brevity):</p>
+</div>
+<div data-bbox="218 564 760 607" data-label="Equation-Block">
+<math display="block">\delta S = - \int \left( mc \frac{dx_i d\delta x^i}{ds} + \frac{e}{c} A_i d\delta x^i + \frac{e}{c} \delta A_i dx^i \right) = 0.</math>
+</div>
+<div data-bbox="31 617 969 658" data-label="Text">
+<p>We integrate the first two terms in the integrand by parts. Also, in the first term we set <math>dx_i/ds = u_i</math>, where <math>u_i</math> are the components of the four-velocity. Then</p>
+</div>
+<div data-bbox="124 667 969 709" data-label="Equation-Block">
+<math display="block">\int \left( mc du_i \delta x^i + \frac{e}{c} \delta x^i dA_i - \frac{e}{c} \delta A_i dx^i \right) - \left[ \left( mc u_i + \frac{e}{c} A_i \right) \delta x^i \right] = 0. \quad (23.2)</math>
+</div>
+<div data-bbox="31 718 969 757" data-label="Text">
+<p>The second term in this equation is zero, since the integral is varied with fixed coordinate values at the limits. Furthermore:</p>
+</div>
+<div data-bbox="312 760 661 798" data-label="Equation-Block">
+<math display="block">\delta A_i = \frac{\partial A_i}{\partial x^k} \delta x^k, \quad dA_i = \frac{\partial A_i}{\partial x^k} dx^k,</math>
+</div>
+<div data-bbox="31 803 174 820" data-label="Text">
+<p>and therefore</p>
+</div>
+<div data-bbox="242 822 747 864" data-label="Equation-Block">
+<math display="block">\int \left( mc du_i \delta x^i + \frac{e}{c} \frac{\partial A_i}{\partial x^k} \delta x^i dx^k - \frac{e}{c} \frac{\partial A_i}{\partial x^k} dx^i \delta x^k \right) = 0.</math>
+</div>
+<div data-bbox="31 872 968 933" data-label="Text">
+<p>In the first term we write <math>du_i = (du_i/ds)ds</math>, in the second and third, <math>dx^i = u^i ds</math>. In addition, in the third term we interchange the indices <math>i</math> and <math>k</math> (this changes nothing since the indices <math>i</math> and <math>k</math> are summed over). Then</p>
+</div>
+<div data-bbox="265 941 710 983" data-label="Equation-Block">
+<math display="block">\int \left[ mc \frac{du_i}{ds} - \frac{e}{c} \left( \frac{\partial A_k}{\partial x^i} - \frac{\partial A_i}{\partial x^k} \right) u^k \right] \delta x^i ds = 0.</math>
+</div>

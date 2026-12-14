@@ -1,0 +1,69 @@
+<div data-bbox="31 12 62 30" data-label="Page-Header">74</div>
+<div data-bbox="241 15 733 30" data-label="Page-Header">THE ELECTROMAGNETIC FIELD EQUATIONS</div>
+<div data-bbox="916 12 967 30" data-label="Page-Header">§ 30</div>
+<div data-bbox="31 43 968 83" data-label="Text">
+<p>Therefore the variation of the first term in (28.6) is zero, and in the second we must not vary the current <math>j^i</math>. Thus,</p>
+</div>
+<div data-bbox="265 84 710 125" data-label="Equation-Block">
+<math display="block">\delta S = - \int \frac{1}{c} \left\{ \frac{1}{c} j^i \delta A_i + \frac{1}{8\pi} F^{ik} \delta F_{ik} \right\} d\Omega = 0.</math>
+</div>
+<div data-bbox="31 129 968 171" data-label="Text">
+<p>(where we have used the fact that <math>F^{ik} \delta F_{ik} \equiv F_{ik} \delta F^{ik}</math>). Substituting <math>F_{ik} = \partial A_k / \partial x^i - \partial A_i / \partial x^k</math> we have</p>
+</div>
+<div data-bbox="171 173 780 214" data-label="Equation-Block">
+<math display="block">\delta S = - \int \frac{1}{c} \left\{ \frac{1}{c} j^i \delta A_i + \frac{1}{8\pi} F^{ik} \frac{\partial}{\partial x^i} \delta A_k - \frac{1}{8\pi} F^{ik} \frac{\partial}{\partial x^k} \delta A_i \right\} d\Omega.</math>
+</div>
+<div data-bbox="31 221 968 261" data-label="Text">
+<p>In the second term we interchange the indices <math>i</math> and <math>k</math>, over which the expressions are summed, and in addition replace <math>F^{ik}</math> by <math>-F^{ik}</math>. Then we obtain</p>
+</div>
+<div data-bbox="264 267 706 308" data-label="Equation-Block">
+<math display="block">\delta S = - \int \frac{1}{c} \left\{ \frac{1}{c} j^i \delta A_i - \frac{1}{4\pi} F^{ik} \frac{\partial}{\partial x^k} \delta A_i \right\} d\Omega.</math>
+</div>
+<div data-bbox="31 314 920 335" data-label="Text">
+<p>The second of these integrals we integrate by parts, that is, we apply Gauss' theorem:</p>
+</div>
+<div data-bbox="194 339 967 382" data-label="Equation-Block">
+<math display="block">\delta S = - \frac{1}{c} \int \left\{ \frac{1}{c} j^i + \frac{1}{4\pi} \frac{\partial F^{ik}}{\partial x^k} \right\} \delta A_i d\Omega - \frac{1}{4\pi c} \int F^{ik} \delta A_i dS_k. \quad (30.1)</math>
+</div>
+<div data-bbox="31 388 968 488" data-label="Text">
+<p>In the second term we must insert the values at the limits of integration. The limits for the coordinates are at infinity, where the field is zero. At the limits of the time integration, that is, at the given initial and final time values, the variation of the potentials is zero, since in accord with the principle of least action the potentials are given at these times. Thus the second term in (30.1) is zero, and we find</p>
+</div>
+<div data-bbox="337 488 651 530" data-label="Equation-Block">
+<math display="block">\int \left( \frac{1}{c} j^i + \frac{1}{4\pi} \frac{\partial F^{ik}}{\partial x^k} \right) \delta A_i d\Omega = 0.</math>
+</div>
+<div data-bbox="31 536 968 577" data-label="Text">
+<p>Since according to the principle of least action, the variations <math>\delta A_i</math> are arbitrary, the coefficients of the <math>\delta A_i</math> must be set equal to zero:</p>
+</div>
+<div data-bbox="417 581 968 621" data-label="Equation-Block">
+<math display="block">\frac{\partial F^{ik}}{\partial x^k} = - \frac{4\pi}{c} j^i. \quad (30.2)</math>
+</div>
+<div data-bbox="57 630 952 650" data-label="Text">
+<p>Let us express these four (<math>i = 0, 1, 2, 3</math>) equations in three-dimensional form. For <math>i = 1</math>:</p>
+</div>
+<div data-bbox="267 653 694 696" data-label="Equation-Block">
+<math display="block">\frac{\partial F^{11}}{\partial x} + \frac{\partial F^{12}}{\partial y} + \frac{\partial F^{13}}{\partial z} + \frac{1}{c} \frac{\partial F^{10}}{\partial t} = - \frac{4\pi}{c} j^1.</math>
+</div>
+<div data-bbox="31 703 635 724" data-label="Text">
+<p>Substituting the values for the components of <math>F^{ik}</math>, we find</p>
+</div>
+<div data-bbox="336 728 626 770" data-label="Equation-Block">
+<math display="block">\frac{\partial H_z}{\partial y} - \frac{\partial H_y}{\partial z} - \frac{1}{c} \frac{\partial E_x}{\partial t} = \frac{4\pi}{c} j_x.</math>
+</div>
+<div data-bbox="31 777 968 817" data-label="Text">
+<p>This together with the two succeeding equations (<math>i = 2, 3</math>) can be written as one vector equation:</p>
+</div>
+<div data-bbox="359 818 968 857" data-label="Equation-Block">
+<math display="block">\text{curl } \mathbf{H} = \frac{1}{c} \frac{\partial \mathbf{E}}{\partial t} + \frac{4\pi}{c} \mathbf{j}. \quad (30.3)</math>
+</div>
+<div data-bbox="31 866 456 887" data-label="Text">
+<p>Finally, the fourth equation (<math>i = 0</math>) gives</p>
+</div>
+<div data-bbox="408 891 968 910" data-label="Equation-Block">
+<math display="block">\text{div } \mathbf{E} = 4\pi \varrho. \quad (30.4)</math>
+</div>
+<div data-bbox="57 915 968 936" data-label="Text">
+<p>Equations (30.3) and (30.4) are the second pair of Maxwell equations. † Together with the</p>
+</div>
+<div data-bbox="31 952 965 985" data-label="Footnote">
+<p>† The Maxwell equations in a form applicable to point charges in the electromagnetic field in vacuum were formulated by H. A. Lorentz.</p>
+</div>

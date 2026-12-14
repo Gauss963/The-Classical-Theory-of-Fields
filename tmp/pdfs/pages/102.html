@@ -1,0 +1,60 @@
+<div data-bbox="31 14 61 32" data-label="Page-Header">90</div>
+<div data-bbox="285 17 711 33" data-label="Page-Header">CONSTANT ELECTROMAGNETIC FIELDS</div>
+<div data-bbox="918 16 967 35" data-label="Page-Header">§ 37</div>
+<div data-bbox="31 45 940 65" data-label="Text">
+<p>distance from the charge. This is the <i>Coulomb law</i>. The potential of this field is, clearly,</p>
+</div>
+<div data-bbox="454 77 964 112" data-label="Equation-Block">
+<math display="block">\phi = \frac{e}{R}. \quad (36.7)</math>
+</div>
+<div data-bbox="31 124 966 185" data-label="Text">
+<p>If we have a system of charges, then the field produced by this system is equal, according to the principle of superposition, to the sum of the fields produced by each of the particles individually. In particular, the potential of such a field is</p>
+</div>
+<div data-bbox="431 197 545 234" data-label="Equation-Block">
+<math display="block">\phi = \sum_a \frac{e_a}{R_a},</math>
+</div>
+<div data-bbox="31 244 966 284" data-label="Text">
+<p>where <math>R_a</math> is the distance from the charge <math>e_a</math> to the point at which we are determining the potential. If we introduce the charge density <math>\varrho</math>, this formula takes on the form</p>
+</div>
+<div data-bbox="410 293 967 332" data-label="Equation-Block">
+<math display="block">\phi = \int \frac{\varrho}{R} dV, \quad (36.8)</math>
+</div>
+<div data-bbox="33 342 898 362" data-label="Text">
+<p>where <math>R</math> is the distance from the volume element <math>dV</math> to the given point of the field.</p>
+</div>
+<div data-bbox="33 362 968 403" data-label="Text">
+<p>We note a mathematical relation which is obtained from (36.4) by substituting the values of <math>\varrho</math> and <math>\phi</math> for a point charge, i.e. <math>\varrho = e \delta(\mathbf{R})</math> and <math>\phi = e/R</math>. We then find</p>
+</div>
+<div data-bbox="386 411 967 452" data-label="Equation-Block">
+<math display="block">\Delta \left( \frac{1}{R} \right) = -4\pi \delta(\mathbf{R}). \quad (36.9)</math>
+</div>
+<div data-bbox="33 514 416 534" data-label="Section-Header">
+<h3>§ 37. Electrostatic energy of charges</h3>
+</div>
+<div data-bbox="31 544 969 604" data-label="Text">
+<p>We determine the energy of a system of charges. We start from the energy of the field, that is, from the expression (31.5) for the energy density. Namely, the energy of the system of charges must be equal to</p>
+</div>
+<div data-bbox="386 605 568 645" data-label="Equation-Block">
+<math display="block">U = \frac{1}{8\pi} \int E^2 dV,</math>
+</div>
+<div data-bbox="31 655 966 696" data-label="Text">
+<p>where <math>\mathbf{E}</math> is the field produced by these charges, and the integral goes over all space. Substituting <math>\mathbf{E} = -\text{grad } \phi</math>, <math>U</math> can be changed to the following form:</p>
+</div>
+<div data-bbox="126 701 839 743" data-label="Equation-Block">
+<math display="block">U = -\frac{1}{8\pi} \int \mathbf{E} \cdot \text{grad } \phi dV = -\frac{1}{8\pi} \int \text{div}(\mathbf{E}\phi) dV + \frac{1}{8\pi} \int \phi \text{div } \mathbf{E} dV.</math>
+</div>
+<div data-bbox="31 750 968 830" data-label="Text">
+<p>According to Gauss' theorem, the first integral is equal to the integral of <math>\mathbf{E}\phi</math> over the surface bounding the volume of integration, but since the integral is taken over all space and since the field is zero at infinity, this integral vanishes. Substituting in the second integral, <math>\text{div } \mathbf{E} = 4\pi\varrho</math>, we find the following expression for the energy of a system of charges:</p>
+</div>
+<div data-bbox="410 835 967 864" data-label="Equation-Block">
+<math display="block">U = \frac{1}{2} \int \varrho \phi dV. \quad (37.1)</math>
+</div>
+<div data-bbox="31 870 967 910" data-label="Text">
+<p>For a system of point charges, <math>e_a</math>, we can write in place of the integral a sum over the charges</p>
+</div>
+<div data-bbox="410 908 967 939" data-label="Equation-Block">
+<math display="block">U = \frac{1}{2} \sum_a e_a \phi_a, \quad (37.2)</math>
+</div>
+<div data-bbox="31 945 967 986" data-label="Text">
+<p>where <math>\phi_a</math> is the potential of the field produced by all the charges, at the point where the charge <math>e_a</math> is located.</p>
+</div>

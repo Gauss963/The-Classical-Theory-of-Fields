@@ -1,0 +1,78 @@
+<div data-bbox="28 9 69 27" data-label="Page-Header">110</div>
+<div data-bbox="343 12 647 27" data-label="Page-Header">ELECTROMAGNETIC WAVES</div>
+<div data-bbox="918 11 961 29" data-label="Page-Header">§46</div>
+<div data-bbox="28 39 651 60" data-label="Text">
+<p>In fact, substituting for <math>\mathbf{E}</math> from (46.4) in <math>\text{div } \mathbf{E} = 0</math>, we have</p>
+</div>
+<div data-bbox="356 62 596 103" data-label="Equation-Block">
+<math display="block">\text{div} \frac{\partial \mathbf{A}}{\partial t} = \frac{\partial}{\partial t} \text{div } \mathbf{A} = 0,</math>
+</div>
+<div data-bbox="28 109 960 150" data-label="Text">
+<p>that is, <math>\text{div } \mathbf{A}</math> is a function only of the coordinates. This function can always be made zero by adding to <math>\mathbf{A}</math> the gradient of a suitable time-independent function.</p>
+</div>
+<div data-bbox="55 150 407 170" data-label="Text">
+<p>The equation (46.5) now becomes</p>
+</div>
+<div data-bbox="381 170 962 210" data-label="Equation-Block">
+<math display="block">\Delta \mathbf{A} - \frac{1}{c^2} \frac{\partial^2 \mathbf{A}}{\partial t^2} = 0. \quad (46.7)</math>
+</div>
+<div data-bbox="28 217 962 258" data-label="Text">
+<p>This is the equation which determines the potentials of electromagnetic waves. It is called the <i>d'Alembert equation</i>, or the <i>wave equation</i>.†</p>
+</div>
+<div data-bbox="28 258 963 298" data-label="Text">
+<p>Applying to (46.7) the operators curl and <math>\partial/\partial t</math>, we can verify that the electric and magnetic fields <math>\mathbf{E}</math> and <math>\mathbf{H}</math> satisfy the same wave equation.</p>
+</div>
+<div data-bbox="28 298 963 339" data-label="Text">
+<p>We repeat the derivation of the wave equation in four-dimensional form. We write the second pair of Maxwell equations for the field in the absence of charges in the form</p>
+</div>
+<div data-bbox="429 340 528 382" data-label="Equation-Block">
+<math display="block">\frac{\partial F^{ik}}{\partial x^k} = 0.</math>
+</div>
+<div data-bbox="28 388 963 410" data-label="Text">
+<p>(This is equation (30.2) with <math>j^i = 0</math>.) Substituting <math>F^{ik}</math>, expressed in terms of the potentials,</p>
+</div>
+<div data-bbox="405 411 586 455" data-label="Equation-Block">
+<math display="block">F^{ik} = \frac{\partial A^k}{\partial x_i} - \frac{\partial A^i}{\partial x_k},</math>
+</div>
+<div data-bbox="31 458 103 476" data-label="Text">
+<p>we get</p>
+</div>
+<div data-bbox="383 475 963 519" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 A^k}{\partial x_i \partial x^k} - \frac{\partial^2 A^i}{\partial x_k \partial x^k} = 0. \quad (46.8)</math>
+</div>
+<div data-bbox="55 523 607 544" data-label="Text">
+<p>We impose on the potentials the auxiliary condition:</p>
+</div>
+<div data-bbox="431 548 963 589" data-label="Equation-Block">
+<math display="block">\frac{\partial A^k}{\partial x^k} = 0. \quad (46.9)</math>
+</div>
+<div data-bbox="31 596 963 636" data-label="Text">
+<p>(This condition is called the <i>Lorentz condition</i>, and potentials that satisfy it are said to be in the <i>Lorentz gauge</i>.) Then the first term in (46.8) drops out and there remains</p>
+</div>
+<div data-bbox="362 638 963 682" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 A^i}{\partial x_k \partial x^k} \equiv g^{ki} \frac{\partial^2 A^i}{\partial x^k \partial x^i} = 0. \quad (46.10)</math>
+</div>
+<div data-bbox="31 686 712 706" data-label="Text">
+<p>This is the wave equation expressed in four-dimensional form.‡</p>
+</div>
+<div data-bbox="55 706 583 726" data-label="Text">
+<p>In three-dimensional form, the condition (46.9) is:</p>
+</div>
+<div data-bbox="386 730 963 771" data-label="Equation-Block">
+<math display="block">\frac{1}{c} \frac{\partial \phi}{\partial t} + \text{div } \mathbf{A} = 0. \quad (46.11)</math>
+</div>
+<div data-bbox="31 776 967 857" data-label="Text">
+<p>It is more general than the conditions <math>\phi = 0</math> and <math>\text{div } \mathbf{A} = 0</math> that were used earlier; potentials that satisfy those conditions also satisfy (46.11). But unlike them the Lorentz condition has a relativistically invariant character: potentials satisfying it in one frame satisfy it in any other frame (whereas condition (46.6) is generally violated if the frame is changed).</p>
+</div>
+<div data-bbox="55 863 674 883" data-label="Text">
+<p>† The wave equation is sometimes written in the form <math>\square \mathbf{A} = 0</math>, where</p>
+</div>
+<div data-bbox="380 883 632 917" data-label="Equation-Block">
+<math display="block">\square = - \frac{\partial^2}{\partial x_i \partial x^i} = \Delta - \frac{1}{c^2} \frac{\partial^2}{\partial t^2}</math>
+</div>
+<div data-bbox="31 916 352 934" data-label="Text">
+<p>is called the <i>d'Alembertian operator</i>.</p>
+</div>
+<div data-bbox="31 936 967 985" data-label="Text">
+<p>‡ It should be mentioned that the condition (46.9) still does not determine the choice of the potentials uniquely. We can add to <math>\mathbf{A}</math> a term <math>\text{grad } f</math>, and subtract a term <math>1/c (\partial f / \partial t)</math> from <math>\phi</math>, where the function <math>f</math> is not arbitrary but must satisfy the wave equation <math>\square f = 0</math>.</p>
+</div>

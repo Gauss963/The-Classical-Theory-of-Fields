@@ -1,0 +1,69 @@
+<div data-bbox="38 6 69 23" data-label="Page-Header">76</div>
+<div data-bbox="277 9 735 25" data-label="Page-Header">THE ELECTROMAGNETIC FIELD EQUATIONS</div>
+<div data-bbox="924 9 974 26" data-label="Page-Header">§ 31</div>
+<div data-bbox="62 36 576 56" data-label="Text">
+<p>Using the well-known formula of vector analysis,</p>
+</div>
+<div data-bbox="318 61 658 81" data-label="Equation-Block">
+<math display="block">\operatorname{div}(\mathbf{a} \times \mathbf{b}) = \mathbf{b} \cdot \operatorname{curl} \mathbf{a} - \mathbf{a} \cdot \operatorname{curl} \mathbf{b},</math>
+</div>
+<div data-bbox="37 86 404 104" data-label="Text">
+<p>we rewrite this relation in the form</p>
+</div>
+<div data-bbox="269 109 696 149" data-label="Equation-Block">
+<math display="block">\frac{1}{2c} \frac{\partial}{\partial t} (E^2 + H^2) = - \frac{4\pi}{c} \mathbf{j} \cdot \mathbf{E} - \operatorname{div}(\mathbf{E} \times \mathbf{H})</math>
+</div>
+<div data-bbox="36 155 64 170" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="315 172 970 216" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \left( \frac{E^2 + H^2}{8\pi} \right) = - \mathbf{j} \cdot \mathbf{E} - \operatorname{div} \mathbf{S}. \quad (31.1)</math>
+</div>
+<div data-bbox="35 217 151 234" data-label="Text">
+<p>The vector</p>
+</div>
+<div data-bbox="409 241 970 276" data-label="Equation-Block">
+<math display="block">\mathbf{S} = \frac{c}{4\pi} \mathbf{E} \times \mathbf{H} \quad (31.2)</math>
+</div>
+<div data-bbox="33 280 330 300" data-label="Text">
+<p>is called the <i>Poynting vector</i>.</p>
+</div>
+<div data-bbox="33 301 970 340" data-label="Text">
+<p>We integrate (31.1) over a volume and apply Gauss' theorem to the second term on the right. Then we obtain</p>
+</div>
+<div data-bbox="267 341 970 384" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \int \frac{E^2 + H^2}{8\pi} dV = - \int \mathbf{j} \cdot \mathbf{E} dV - \oint \mathbf{S} \cdot d\mathbf{f}. \quad (31.3)</math>
+</div>
+<div data-bbox="32 388 970 449" data-label="Text">
+<p>If the integral extends over all space, then the surface integral vanishes (the field is zero at infinity). Furthermore, we can express the integral <math>\int \mathbf{j} \cdot \mathbf{E} dV</math> as a sum <math>\sum \mathbf{e} v \cdot \mathbf{E}</math> over all the charges, and substitute from (17.7):</p>
+</div>
+<div data-bbox="430 451 596 489" data-label="Equation-Block">
+<math display="block">\mathbf{e} v \cdot \mathbf{E} = \frac{d}{dt} \mathcal{E}_{kin}.</math>
+</div>
+<div data-bbox="32 492 249 512" data-label="Text">
+<p>Then (31.3) becomes</p>
+</div>
+<div data-bbox="311 512 967 556" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \left\{ \int \frac{E^2 + H^2}{8\pi} dV + \sum \mathcal{E}_{kin} \right\} = 0. \quad (31.4)</math>
+</div>
+<div data-bbox="29 560 968 641" data-label="Text">
+<p>Thus for the closed system consisting of the electromagnetic field and particles present in it, the quantity in brackets in this equation is conserved. The second term in this expression is the kinetic energy (including the rest energy of all the particles; see the footnote on p. 48), the first term is consequently the energy of the field itself. We can therefore call the quantity</p>
+</div>
+<div data-bbox="406 644 965 685" data-label="Equation-Block">
+<math display="block">W = \frac{E^2 + H^2}{8\pi} \quad (31.5)</math>
+</div>
+<div data-bbox="29 690 964 711" data-label="Text">
+<p>the <i>energy density</i> of the electromagnetic field; it is the energy per unit volume of the field.</p>
+</div>
+<div data-bbox="29 711 964 751" data-label="Text">
+<p>If we integrate over any finite volume, then the surface integral in (31.3) generally does not vanish, so that we can write the equation in the form</p>
+</div>
+<div data-bbox="263 756 963 799" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} \left\{ \int \frac{E^2 + H^2}{8\pi} dV + \sum \mathcal{E}_{kin} \right\} = - \oint \mathbf{S} \cdot d\mathbf{f}, \quad (31.6)</math>
+</div>
+<div data-bbox="26 805 965 925" data-label="Text">
+<p>where now the second term in the brackets is summed only over the particles present in the volume under consideration. On the left stands the change in the total energy of field and particles per unit time. Therefore the integral <math>\oint \mathbf{S} \cdot d\mathbf{f}</math> must be interpreted as the flux of field energy across the surface bounding the given volume, so that the Poynting vector <math>\mathbf{S}</math> is this flux density—the amount of field energy passing through unit area of the surface in unit time.†</p>
+</div>
+<div data-bbox="24 934 963 981" data-label="Footnote">
+<p>† We assume that at the given moment there are no charges on the surface itself. If this were not the case, then on the right we would have to include the energy flux transported by particles passing through the surface.</p>
+</div>

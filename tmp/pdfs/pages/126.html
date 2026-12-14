@@ -1,0 +1,63 @@
+<div data-bbox="39 9 80 26" data-label="Page-Header">114</div>
+<div data-bbox="352 12 656 27" data-label="Page-Header">ELECTROMAGNETIC WAVES</div>
+<div data-bbox="926 9 972 28" data-label="Page-Header">§ 47</div>
+<div data-bbox="35 37 972 90" data-label="Text">
+<p>The fact that the field is a plane wave means that the <math>A^i</math> are functions of one independent variable, which can be written in the form <math>\xi = k_i x^i</math>, where <math>k^i</math> is a constant four-vector with its square equal to zero, <math>k_i k^i = 0</math> (see the following section). We subject the potentials to the Lorentz condition</p>
+</div>
+<div data-bbox="414 98 587 135" data-label="Equation-Block">
+<math display="block">\frac{\partial A^i}{\partial x^i} = \frac{dA^i}{d\xi} k_i = 0;</math>
+</div>
+<div data-bbox="33 145 659 164" data-label="Text">
+<p>for the variables field this is equivalent to the condition <math>A^i k_i = 0</math>.</p>
+</div>
+<div data-bbox="56 163 506 181" data-label="Text">
+<p>We seek a solution of equation (1) in the form</p>
+</div>
+<div data-bbox="417 189 587 208" data-label="Equation-Block">
+<math display="block">S = -f_i x^i + F(\xi),</math>
+</div>
+<div data-bbox="33 216 970 269" data-label="Text">
+<p>where <math>f^i = (f^0, \mathbf{f})</math> is a constant vector satisfying the condition <math>f_i f^i = m^2 c^2</math> (<math>S = -f_i x^i</math> is the solution of the Hamilton-Jacobi equation for a free particle with four-momentum <math>p^i = f^i</math>). Substitution in (1) gives the equation</p>
+</div>
+<div data-bbox="353 277 641 313" data-label="Equation-Block">
+<math display="block">\frac{e^2}{c^2} A_i A^i - 2\gamma \frac{dF}{d\xi} - \frac{2e}{c} f_i A^i = 0,</math>
+</div>
+<div data-bbox="33 323 777 343" data-label="Text">
+<p>where the constant <math>\gamma = k_i f^i</math>. Having determined <math>F</math> from this equation, we get</p>
+</div>
+<div data-bbox="292 352 967 393" data-label="Equation-Block">
+<math display="block">S = -f_i x^i - \frac{e}{c\gamma} \int f_i A^i d\xi + \frac{e^2}{2\gamma c^2} \int A_i A^i d\xi. \quad (2)</math>
+</div>
+<div data-bbox="31 401 970 454" data-label="Text">
+<p>Changing to three-dimensional notation with a fixed reference frame, we choose the direction of propagation of the wave as the <math>x</math> axis. Then <math>\xi = ct - x</math>, while the constant <math>\gamma = f^0 - f^1</math>. Denoting the two-dimensional vector <math>f_y, f_z</math> by <math>\mathbf{k}</math>, we find from the condition <math>f_i f^i = (f^0)^2 - (f^1)^2 - \mathbf{k}^2 = m^2 c^2</math>,</p>
+</div>
+<div data-bbox="395 463 589 500" data-label="Equation-Block">
+<math display="block">f^0 + f^1 = \frac{m^2 c^2 + \mathbf{k}^2}{\gamma},</math>
+</div>
+<div data-bbox="31 509 967 544" data-label="Text">
+<p>We choose the potentials in the gauge in which <math>\phi = 0</math>, while <math>\mathbf{A}(\xi)</math> lies in the <math>yz</math> plane. Then equation (2) takes the form:</p>
+</div>
+<div data-bbox="191 544 788 585" data-label="Equation-Block">
+<math display="block">S = \mathbf{k} \cdot \mathbf{r} - \frac{\gamma}{2} (ct + x) - \frac{m^2 c^2 + \mathbf{k}^2}{2\gamma} \xi + \frac{e}{c\gamma} \int \mathbf{k} \cdot \mathbf{A} d\xi - \frac{e^2}{2\gamma c^2} \int \mathbf{A}^2 d\xi.</math>
+</div>
+<div data-bbox="31 593 967 645" data-label="Text">
+<p>According to the general rules (<i>Mechanics</i>, § 47), to determine the motion we must equate the derivatives <math>\partial S / \partial \kappa</math>, <math>\partial S / \partial \gamma</math> to certain new constants, which can be made to vanish by a suitable choice of the coordinate and time origins. We thus obtain the parametric equations in <math>\xi</math>:</p>
+</div>
+<div data-bbox="156 655 834 741" data-label="Equation-Block">
+<math display="block">y = \frac{1}{\gamma} \kappa_y \xi - \frac{e}{c\gamma} \int A_y d\xi, \quad z = \frac{1}{\gamma} \kappa_z \xi - \frac{e}{c\gamma} \int A_z d\xi,</math>
+<math display="block">x = \frac{1}{2} \left( \frac{m^2 c^2 + \kappa^2}{\gamma^2} - 1 \right) \xi - \frac{e}{c\gamma^2} \int \mathbf{k} \cdot \mathbf{A} d\xi + \frac{e^2}{2\gamma^2 c^2} \int \mathbf{A}^2 d\xi, \quad ct = \xi + x.</math>
+</div>
+<div data-bbox="29 749 964 785" data-label="Text">
+<p>The generalized momentum <math>\mathbf{P} = \mathbf{p} + (e/c)\mathbf{A}</math> and the energy <math>\mathcal{E}</math> are found by differentiating the action with respect to the coordinates and the time; this gives:</p>
+</div>
+<div data-bbox="289 797 696 897" data-label="Equation-Block">
+<math display="block">p_y = \kappa_y - \frac{e}{c} A_y, \quad p_z = \kappa_z - \frac{e}{c} A_z,</math>
+<math display="block">p_z = -\frac{\gamma}{2} + \frac{m^2 c^2 + \kappa^2}{2\gamma} - \frac{e}{c\gamma} \mathbf{k} \cdot \mathbf{A} + \frac{e^2}{2\gamma c^2} \mathbf{A}^2,</math>
+<math display="block">\mathcal{E} = (\gamma + p_z)c.</math>
+</div>
+<div data-bbox="26 904 962 957" data-label="Text">
+<p>If we average these over the time, the terms of first degree in the periodic function <math>\mathbf{A}(\xi)</math> vanish. We assume that the reference system has been chosen so that the particle is at rest in it on the average, i.e. so that its averaged momentum is zero. Then</p>
+</div>
+<div data-bbox="353 955 628 991" data-label="Equation-Block">
+<math display="block">\mathbf{k} = 0, \quad \gamma^2 = m^2 c^2 + \frac{e^2}{c^2} A^2.</math>
+</div>

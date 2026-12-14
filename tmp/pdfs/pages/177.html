@@ -1,0 +1,63 @@
+<div data-bbox="23 7 69 24" data-label="Page-Header">§ 64</div>
+<div data-bbox="182 9 799 24" data-label="Page-Header">SPECTRAL RESOLUTION OF THE RETARDED POTENTIALS</div>
+<div data-bbox="918 7 960 23" data-label="Page-Header">165</div>
+<div data-bbox="25 36 960 77" data-label="Text">
+<p>We note that formula (64.1) represents a generalization of the solution of the Poisson equation to a more general equation of the form</p>
+</div>
+<div data-bbox="352 81 960 102" data-label="Equation-Block">
+<math display="block">\Delta\phi_\omega + k^2\phi_\omega = -4\pi\varrho_\omega \quad (64.3)</math>
+</div>
+<div data-bbox="25 106 960 128" data-label="Text">
+<p>(obtained from equations (62.4) for <math>\varrho</math>, <math>\phi</math> depending on the time through the factor <math>e^{-i\omega t}</math>).</p>
+</div>
+<div data-bbox="25 127 960 167" data-label="Text">
+<p>If we were dealing with expansion into a Fourier integral, then the Fourier components of the charge density would be</p>
+</div>
+<div data-bbox="374 167 555 217" data-label="Equation-Block">
+<math display="block">\varrho_\omega = \int_{-\infty}^{+\infty} \varrho e^{i\omega t} dt.</math>
+</div>
+<div data-bbox="25 223 485 243" data-label="Text">
+<p>Substituting this expression in (64.1), we get</p>
+</div>
+<div data-bbox="327 247 960 311" data-label="Equation-Block">
+<math display="block">\phi_\omega = \int_{-\infty}^{+\infty} \int \frac{\varrho}{R} e^{i(\omega t + kR)} dV dt. \quad (64.4)</math>
+</div>
+<div data-bbox="25 316 960 357" data-label="Text">
+<p>We must still go over from the continuous distribution of charge density to the point charges whose motion we are actually considering. Thus, if there is just one point charge, we set</p>
+</div>
+<div data-bbox="401 362 580 383" data-label="Equation-Block">
+<math display="block">\varrho = e \delta[\mathbf{r} - \mathbf{r}_0(t)],</math>
+</div>
+<div data-bbox="25 387 960 448" data-label="Text">
+<p>where <math>\mathbf{r}_0(t)</math> is the radius vector of the charge, and is a given function of the time. Substituting this expression in (64.4) and carrying out the space integration [which reduces to replacing <math>\mathbf{r}</math> by <math>\mathbf{r}_0(t)</math>], we get:</p>
+</div>
+<div data-bbox="327 449 960 512" data-label="Equation-Block">
+<math display="block">\phi_\omega = e \int_{-\infty}^{\infty} \frac{1}{R(t)} e^{i\omega[t + R(t)/c]} dt, \quad (64.5)</math>
+</div>
+<div data-bbox="25 517 960 557" data-label="Text">
+<p>where now <math>R(t)</math> is the distance from the moving particle to the point of observation. Similarly we find for the vector potential:</p>
+</div>
+<div data-bbox="327 563 960 626" data-label="Equation-Block">
+<math display="block">\mathbf{A}_\omega = \frac{e}{c} \int_{-\infty}^{\infty} \frac{\mathbf{v}(t)}{R(t)} e^{i\omega[t + R(t)/c]} dt, \quad (64.6)</math>
+</div>
+<div data-bbox="25 631 496 651" data-label="Text">
+<p>where <math>\mathbf{v} = \dot{\mathbf{r}}_0(t)</math> is the velocity of the particle.</p>
+</div>
+<div data-bbox="25 651 960 751" data-label="Text">
+<p>Formulas analogous to (64.5), (64.6) can also be written for the case where the spectral resolution of the charge and current densities contains a discrete series of frequencies. Thus, for a periodic motion of a point charge (with period <math>T = 2\pi/\omega_0</math>) the spectral resolution of the field contains only frequencies of the form <math>n\omega_0</math>, and the corresponding components of the vector potential are</p>
+</div>
+<div data-bbox="327 750 960 815" data-label="Equation-Block">
+<math display="block">\mathbf{A}_n = \frac{e}{cT} \int_0^T \frac{\mathbf{v}(t)}{R(t)} e^{in\omega_0[t + R(t)/c]} dt \quad (64.7)</math>
+</div>
+<div data-bbox="25 820 960 860" data-label="Text">
+<p>(and similarly for <math>\phi_n</math>). In both (64.6) and (64.7) the Fourier components are defined in accordance with § 49.</p>
+</div>
+<div data-bbox="425 887 561 905" data-label="Section-Header">
+<h2>PROBLEM</h2>
+</div>
+<div data-bbox="51 913 897 933" data-label="Text">
+<p>Find the expansion in plane waves of the field of a charge in uniform rectilinear motion.</p>
+</div>
+<div data-bbox="25 930 962 984" data-label="Text">
+<p><i>Solution:</i> We proceed in similar fashion to that used in § 51. We write the charge density in the form <math>\varrho = e \delta(\mathbf{r} - \mathbf{v}t)</math>, where <math>\mathbf{v}</math> is the velocity of the particle. Taking Fourier components of the equation <math>\square\phi = -4\pi e \delta(\mathbf{r} - \mathbf{v}t)</math>, we find <math>(\square\phi)_{\mathbf{k}} = -4\pi e e^{-i(\mathbf{v} \cdot \mathbf{k})t}</math>.</p>
+</div>

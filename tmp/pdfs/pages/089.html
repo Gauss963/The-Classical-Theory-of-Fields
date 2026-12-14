@@ -1,0 +1,52 @@
+<div data-bbox="33 4 87 25" data-label="Page-Header">§ 32</div>
+<div data-bbox="317 7 679 23" data-label="Page-Header">THE ENERGY-MOMENTUM TENSOR</div>
+<div data-bbox="938 7 968 24" data-label="Page-Header">77</div>
+<div data-bbox="33 36 400 56" data-label="Section-Header">§ 32. The energy-momentum tensor</div>
+<div data-bbox="30 66 970 206" data-label="Text">
+<p>In the preceding section we derived an expression for the energy of the electromagnetic field. Now we derive this expression, together with one for the field momentum, in four-dimensional form. In doing this we shall for simplicity consider for the present an electromagnetic field without charges. Having in mind later applications (to the gravitational field), and also to simplify the calculation, we present the derivation in a general form, not specializing the nature of the system. So we consider any system whose action integral has the form</p>
+</div>
+<div data-bbox="287 208 967 250" data-label="Equation-Block">
+<math display="block">S = \int \Lambda \left( q, \frac{\partial q}{\partial x^i} \right) dV dt = \frac{1}{c} \int \Lambda d\Omega, \quad (32.1)</math>
+</div>
+<div data-bbox="30 255 970 415" data-label="Text">
+<p>where <math>\Lambda</math> is some function of the quantities <math>q</math>, describing the state of the system, and of their first derivatives with respect to coordinates and time (for the electromagnetic field the components of the four-potential are the quantities <math>q</math>); for brevity we write here only one of the <math>q</math>'s. We note that the space integral <math>\int \Lambda dV</math> is the Lagrangian of the system, so that <math>\Lambda</math> can be considered as the <i>Lagrangian “density”</i>. The mathematical expression of the fact that the system is closed is the absence of any explicit dependence of <math>\Lambda</math> on the <math>x^i</math>, similarly to the situation for a closed system in mechanics, where the Lagrangian does not depend explicitly on the time.</p>
+</div>
+<div data-bbox="30 416 968 478" data-label="Text">
+<p>The “equations of motion” (i.e. the field equations, if we are dealing with some field) are obtained in accordance with the principle of least action by varying <math>S</math>. We have (for brevity we write <math>q_{,i} \equiv \partial q / \partial x^i</math>),</p>
+</div>
+<div data-bbox="193 480 777 571" data-label="Equation-Block">
+<math display="block">\begin{aligned} \delta S &amp;= \frac{1}{c} \int \left( \frac{\partial \Lambda}{\partial q} \delta q + \frac{\partial \Lambda}{\partial q_{,i}} \delta q_{,i} \right) d\Omega \\ &amp;= \frac{1}{c} \int \left[ \frac{\partial \Lambda}{\partial q} \delta q + \frac{\partial}{\partial x^i} \left( \frac{\partial \Lambda}{\partial q_{,i}} \delta q \right) - \delta q \frac{\partial}{\partial x^i} \frac{\partial \Lambda}{\partial q_{,i}} \right] d\Omega = 0. \end{aligned}</math>
+</div>
+<div data-bbox="30 574 964 615" data-label="Text">
+<p>The second term in the integrand, after transformation by Gauss' theorem, vanishes upon integration over all space, and we then find the following “equations of motion”:</p>
+</div>
+<div data-bbox="380 618 964 662" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial x^i} \frac{\partial \Lambda}{\partial q_{,i}} - \frac{\partial \Lambda}{\partial q} = 0 \quad (32.2)</math>
+</div>
+<div data-bbox="28 667 720 688" data-label="Text">
+<p>(it is, of course, understood that we sum over any repeated index).</p>
+</div>
+<div data-bbox="28 687 964 728" data-label="Text">
+<p>The remainder of the derivation is similar to the procedure in mechanics for deriving the conservation of energy. Namely, we write:</p>
+</div>
+<div data-bbox="354 732 620 776" data-label="Equation-Block">
+<math display="block">\frac{\partial \Lambda}{\partial x^i} = \frac{\partial \Lambda}{\partial q} \frac{\partial q}{\partial x^i} + \frac{\partial \Lambda}{\partial q_{,k}} \frac{\partial q_{,k}}{\partial x^i}.</math>
+</div>
+<div data-bbox="28 781 603 803" data-label="Text">
+<p>Substituting (32.2) and noting that <math>q_{,k,i} = q_{,i,k}</math>, we find</p>
+</div>
+<div data-bbox="215 806 727 851" data-label="Equation-Block">
+<math display="block">\frac{\partial \Lambda}{\partial x^i} = \frac{\partial}{\partial x^k} \left( \frac{\partial \Lambda}{\partial q_{,k}} \right) q_{,i} + \frac{\partial \Lambda}{\partial q_{,k}} \frac{\partial q_{,i}}{\partial x^k} = \frac{\partial}{\partial x^k} \left( q_{,i} \frac{\partial \Lambda}{\partial q_{,k}} \right).</math>
+</div>
+<div data-bbox="52 855 393 875" data-label="Text">
+<p>On the other hand, we can write</p>
+</div>
+<div data-bbox="426 876 562 916" data-label="Equation-Block">
+<math display="block">\frac{\partial \Lambda}{\partial x^i} = \delta_i^k \frac{\partial \Lambda}{\partial x^k},</math>
+</div>
+<div data-bbox="28 919 369 939" data-label="Text">
+<p>so that, introducing the notation</p>
+</div>
+<div data-bbox="380 939 962 982" data-label="Equation-Block">
+<math display="block">T_i^k = q_{,i} \frac{\partial \Lambda}{\partial q_{,k}} - \delta_i^k \Lambda, \quad (32.3)</math>
+</div>

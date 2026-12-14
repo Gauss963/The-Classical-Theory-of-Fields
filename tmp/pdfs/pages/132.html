@@ -1,0 +1,63 @@
+<div data-bbox="42 9 83 26" data-label="Page-Header">120</div>
+<div data-bbox="347 11 640 26" data-label="Page-Header">ELECTROMAGNETIC WAVES</div>
+<div data-bbox="900 9 947 27" data-label="Page-Header">§ 50</div>
+<div data-bbox="45 38 376 58" data-label="Text">
+<p>of the function <math>f</math> by the integrals</p>
+</div>
+<div data-bbox="402 61 947 127" data-label="Equation-Block">
+<math display="block">f_n = \frac{1}{T} \int_{-T/2}^{T/2} f(t) e^{i\omega t} dt. \quad (49.2)</math>
+</div>
+<div data-bbox="68 127 329 146" data-label="Text">
+<p>Because <math>f(t)</math> must be real,</p>
+</div>
+<div data-bbox="439 146 947 166" data-label="Equation-Block">
+<math display="block">f_{-n} = f_n^* \quad (49.3)</math>
+</div>
+<div data-bbox="45 172 950 211" data-label="Text">
+<p>In more complicated cases, the expansion may contain integral multiples (and sums of integral multiples) of several different incommensurable fundamental frequencies.</p>
+</div>
+<div data-bbox="45 212 950 291" data-label="Text">
+<p>When the sum (49.1) is squared and averaged over the time, the products of terms with different frequencies give zero because they contain oscillating factors. Only terms of the form <math>f_n f_{-n} = |f_n|^2</math> remain. Thus the average of the square of the field, i.e. the average intensity of the wave, is the sum of the intensities of its monochromatic components:</p>
+</div>
+<div data-bbox="339 297 947 336" data-label="Equation-Block">
+<math display="block">\bar{f}^2 = \sum_{n=-\infty}^{\infty} |f_n|^2 = 2 \sum_{n=1}^{\infty} |f_n|^2. \quad (49.4)</math>
+</div>
+<div data-bbox="45 340 947 361" data-label="Text">
+<p>(where it is assumed that the average of the function <math>f</math> over a period is zero, i.e. <math>f_0 = \bar{f} = 0</math>).</p>
+</div>
+<div data-bbox="45 361 950 441" data-label="Text">
+<p>Another category consists of fields which are expandable in a Fourier integral containing a continuous distribution of different frequencies. For this to be possible, the function <math>f(t)</math> must satisfy certain definite conditions; usually we consider functions which vanish for <math>t \rightarrow \pm \infty</math>. Such an expansion has the form</p>
+</div>
+<div data-bbox="381 446 947 509" data-label="Equation-Block">
+<math display="block">f(t) = \int_{-\infty}^{\infty} f_\omega e^{-i\omega t} \frac{d\omega}{2\pi}, \quad (49.5)</math>
+</div>
+<div data-bbox="45 514 905 535" data-label="Text">
+<p>where the Fourier components are given in terms of the function <math>f(t)</math> by the integrals</p>
+</div>
+<div data-bbox="383 539 950 589" data-label="Equation-Block">
+<math display="block">f_\omega = \int_{-\infty}^{\infty} f(t) e^{i\omega t} dt. \quad (49.6)</math>
+</div>
+<div data-bbox="45 590 276 609" data-label="Text">
+<p>Analogously to (49.3),</p>
+</div>
+<div data-bbox="433 608 950 629" data-label="Equation-Block">
+<math display="block">f_{-\omega} = f_\omega^*. \quad (49.7)</math>
+</div>
+<div data-bbox="45 633 950 674" data-label="Text">
+<p>Let us express the total intensity of the wave, i.e. the integral of <math>f^2</math> over all time, in terms of the intensity of the Fourier components. Using (49.5) and (49.6), we have:</p>
+</div>
+<div data-bbox="85 679 920 743" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} f^2 dt = \int_{-\infty}^{\infty} \left\{ f \int_{-\infty}^{\infty} f_\omega e^{-i\omega t} \frac{d\omega}{2\pi} \right\} dt = \int_{-\infty}^{\infty} \left\{ f_\omega \int_{-\infty}^{\infty} f e^{-i\omega t} dt \right\} \frac{d\omega}{2\pi} = \int_{-\infty}^{\infty} f_\omega f_{-\omega} \frac{d\omega}{2\pi},</math>
+</div>
+<div data-bbox="45 749 211 768" data-label="Text">
+<p>or, using (49.7),</p>
+</div>
+<div data-bbox="302 768 950 830" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} f^2 dt = \int_{-\infty}^{\infty} |f_\omega|^2 \frac{d\omega}{2\pi} = 2 \int_0^{\infty} |f_\omega|^2 \frac{d\omega}{2\pi}. \quad (49.8)</math>
+</div>
+<div data-bbox="51 885 353 905" data-label="Section-Header">
+<h3>§ 50. Partially polarized light</h3>
+</div>
+<div data-bbox="49 913 953 974" data-label="Text">
+<p>Every monochromatic wave is, by definition, necessarily polarized. However we usually have to deal with waves which are only approximately monochromatic, and which contain frequencies in a small interval <math>\Delta\omega</math>. We consider such a wave, and let <math>\omega</math> be some average</p>
+</div>
