@@ -1,0 +1,13 @@
+note: Running TeX ...
+warning: chapter3:22: Underfull \hbox (badness 1286) in paragraph at lines 21--22
+note: Rerunning TeX because "main.aux" changed ...
+warning: chapter3:22: Underfull \hbox (badness 1286) in paragraph at lines 21--22
+warning: chapter12:470: Overfull \vbox (0.32397pt too high) has occurred while \output is active
+note: Rerunning TeX because "main.aux" changed ...
+warning: chapter3:22: Underfull \hbox (badness 1286) in paragraph at lines 21--22
+warning: chapter12:470: Overfull \vbox (0.32397pt too high) has occurred while \output is active
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+note: Writing `main.pdf` (2.0106887817382813 MiB)
+note: Writing `main.log` (45.2431640625 KiB)
+note: Skipped writing 4 intermediate files (use --keep-intermediates to keep them)

@@ -1,0 +1,6 @@
+\begin{tikzpicture}[mechanics,x=.43cm,y=5.42cm]
+\draw[axisline](-10.34,0)--(10.34,0)node[right]{$x$};
+\draw[axisline](0,-.05)--(0,1.12)node[right=4pt]{$\dfrac{\sin^2 x}{x^2}$};
+\draw[track]plot[domain=-9.42478:9.42478,samples=301]
+  (\x,{(sin(deg(\x))/(\x==0?1:\x))^2+(\x==0?1:0)});
+\end{tikzpicture}

@@ -1,0 +1,8 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\fill (0,0) rectangle (.94,1.66);
+\draw[line width=.9pt] (.93,.83)--(8,.83);
+\draw[white,line width=.9pt] (0,.83)--(.94,.83);
+\foreach \y/\l/\name in {1.24/B/UTTERWORTH,.405/H/EINEMANN}{
+\node[white,font=\sffamily\bfseries\LARGE] at (.47,\y){\l};
+\node[anchor=west,inner sep=0pt] at (1.08,\y){\resizebox{6.92cm}{.45cm}{\sffamily\bfseries \name}};}
+\end{tikzpicture}

@@ -26,8 +26,8 @@ The homogeneity and isotropy of space mean that we can choose a world time so th
 
 First we take up the study of the metric of the isotropic space as such, disregarding for the moment any possible time dependence. As we did previously, we denote the three-dimensional metric tensor by $\gamma_{\alpha\beta}$, i.e.~we write the element of spatial distance in the form
 \[\dd l^2 = \gamma_{\alpha\beta} \dd x^\alpha \dd x^\beta.\tag{111.1}\]
-The curvature of the space is completely determined by its three-dimensional curvature tensor, which we shall denote by $P_{\beta\gamma\delta}^z$ in distinction to the four-dimensional tensor $R_{ilm}^z$. In the case of complete isotropy, the tensor $P_{\beta\gamma\delta}^z$ must clearly be expressible in terms of the metric tensor $\gamma_{\alpha\beta}$ alone. It is easy to see from the symmetry properties of $P_{\beta\gamma\delta}^z$ that it must have the form:
-\[P_{\alpha\beta\gamma\delta} = \lambda(\gamma_{\alpha\gamma\delta} - \gamma_{\alpha\delta}\gamma_{\beta\gamma\delta}),\tag{111.2}\]
+The curvature of the space is completely determined by its three-dimensional curvature tensor, which we shall denote by $P_{\beta\gamma\delta}^\alpha$ in distinction to the four-dimensional tensor $R_{ilm}^k$. In the case of complete isotropy, the tensor $P_{\beta\gamma\delta}^\alpha$ must clearly be expressible in terms of the metric tensor $\gamma_{\alpha\beta}$ alone. It is easy to see from the symmetry properties of $P_{\beta\gamma\delta}^\alpha$ that it must have the form:
+\[P_{\alpha\beta\gamma\delta} = \lambda(\gamma_{\alpha\gamma}\gamma_{\beta\delta} - \gamma_{\alpha\delta}\gamma_{\beta\gamma}),\tag{111.2}\]
 where $\lambda$ is some constant. The Ricci tensor $P_{\alpha\beta} = P_{\alpha\gamma\beta}^\gamma$ is accordingly equal to
 \[P_{\alpha\beta} = 2\lambda\gamma_{\alpha\beta}\tag{111.3}\]
 and the scalar curvature
@@ -125,7 +125,7 @@ we obtain:
 Here there enter two unknown functions $\varepsilon$ and $a$; therefore we must obtain still another
 % Source PDF 376
 \origpage{364}%
-equation. For this is convenient to choose (in place of the spatial components of the field equations) the equation $T_{0,i}^i = 0$, which is one of the four equations (94.7) contained, as we know, in the equations of gravitation. This equation can also be derived directly with the help of thermodynamic relations, in the following fashion.
+equation. For this it is convenient to choose (in place of the spatial components of the field equations) the equation $T_{0;i}^i = 0$, which is one of the four equations (94.7) contained, as we know, in the equations of gravitation. This equation can also be derived directly with the help of thermodynamic relations, in the following fashion.
 
 When in the field equations we use the expression (94.9) for the energy-momentum tensor, we are neglecting all those processes which involve energy dissipation and lead to an increase in entropy. This neglect is here completely justified, since the auxiliary terms which should be added to $T_i^k$ in connection with such processes of energy dissipation are negligibly small compared with the energy density $\varepsilon$, which contains the rest energy of the material bodies.
 
@@ -194,7 +194,7 @@ Corresponding to this we find, instead of (112.7)
 % Source PDF 379
 \origpage{367}%
 For material in the form of dust, we find:\fn{We note that, by the transformation
-\[\begin{aligned} r &= Ae^n \sinh \chi, & c\tau &= Ae^n \cosh \chi, \\ Ae^n &= \sqrt{c^2 \tau^2 - r^2}, & \tanh \chi &= \frac{r}{c\tau}, \end{aligned}\]
+\[\begin{aligned} r &= A\e^{\eta} \sinh \chi, & c\tau &= A\e^{\eta} \cosh \chi, \\ A\e^{\eta} &= \sqrt{c^2 \tau^2 - r^2}, & \tanh \chi &= \frac{r}{c\tau}, \end{aligned}\]
 the expression (113.2) is reduced to the ``conformal-galilean'' form
 \[\dd s^2 = f(r, \tau)[c^2 \dd \tau^2 - \dd r^2 - r^2(\dd \theta^2 + \sin^2 \theta \dd \phi^2)].\]
 Specifically, in the case of (113.6), setting $A$ equal to $a_0/2$,
@@ -227,7 +227,10 @@ For small $t$ we must again consider the case $p = \varepsilon/3$, for which we 
 Thus in this case also the metric has a singular point ($t = 0$).
 
 We note that all the isotropic solutions found exist only when the matter density is different from zero; for empty space the Einstein equations have no such solutions.\fn{For $\varepsilon = 0$ we would get from (113.5) $a = a_0 e^\eta = ct$ [whereas the equations (112.7) are meaningless because the roots are imaginary]. But the metric
-\[\dd s^2 = c^2 \dd t^2 - c^2 t^2 \{\dd \chi^2 + \sinh^2 \chi (\dd \theta^2 + \sin^2 \theta \dd \phi^2)\}\]} We also mention that mathematically they are a special case of a more general class of solutions that contain three physically different arbitrary functions of the space coordinates (see the problem).
+\[\dd s^2 = c^2 \dd t^2 - c^2 t^2 \{\dd \chi^2 + \sinh^2 \chi (\dd \theta^2 + \sin^2 \theta \dd \phi^2)\}\]
+can be transformed by the substitution $r = ct \sinh \chi$, $\tau = t \cosh \chi$, to the form
+\[\dd s^2 = c^2 \dd \tau^2 - \dd r^2 - r^2 (\dd \theta^2 + \sin^2 \theta \dd \phi^2),\]
+i.e.~to a galilean space-time.} We also mention that mathematically they are a special case of a more general class of solutions that contain three physically different arbitrary functions of the space coordinates (see the problem).
 
 \par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
 
@@ -237,17 +240,15 @@ Find the general form near the singular point for the metric in which the expans
 \[\gamma_{\alpha\beta} = t a_{\alpha\beta} + t^2 b_{\alpha\beta} + \dots,\tag{1}\]
 where $a_{\alpha\beta}$ and $b_{\alpha\beta}$ are functions of the (space) coordinates\fn{The Friedmann solution corresponds to a special choice of the functions $a_{\alpha\beta}$, corresponding to a space of constant curvature.}; below, we shall set $c = 1$. The reciprocal tensor is
 \[\gamma^{\alpha\beta} = \frac{1}{t} a^{\alpha\beta} - b^{\alpha\beta},\]
-where the tensor $a^{\alpha\beta}$ is reciprocal to $a_{\alpha\beta}$, while $b^{\alpha\beta} = a^\alpha \gamma^{\beta\delta} b_{\gamma\delta}$; all raising and lowering of indices and covariant differentiation is done using the time-independent metric $a_{\alpha\beta}$.
+where the tensor $a^{\alpha\beta}$ is reciprocal to $a_{\alpha\beta}$, while $b^{\alpha\beta} = a^{\alpha\gamma}a^{\beta\delta} b_{\gamma\delta}$; all raising and lowering of indices and covariant differentiation is done using the time-independent metric $a_{\alpha\beta}$.
 
 Calculating the left sides of equations (97.11) and (97.12) to the necessary order in $1/t$, we get
-\[\begin{aligned} -\frac{3}{4t^2} + \frac{1}{2t} b &= \frac{8\pi k}{3} \varepsilon (-4u_0^2 + 1), \\ \frac{1}{2} (b_{;\alpha} - b_{\alpha;\beta}^b) &= -\frac{32\pi k}{3} \varepsilon u_\alpha u_0 \end{aligned}\]
-(where $b = b_\alpha^a$). Also using the identity
+\[\begin{aligned} -\frac{3}{4t^2} + \frac{1}{2t} b &= \frac{8\pi k}{3} \varepsilon (-4u_0^2 + 1), \\ \frac{1}{2} (b_{;\alpha} - b_{\alpha;\beta}^\beta) &= -\frac{32\pi k}{3} \varepsilon u_\alpha u_0 \end{aligned}\]
+(where $b = b_\alpha^\alpha$). Also using the identity
 \[1 = u_i u^i \approx u_0^2 - \frac{1}{t} u_\alpha u_\beta a^{\alpha\beta},\]
 we find:
-\[8\pi k \varepsilon = \frac{3}{4t^2} - \frac{b}{2t}, \quad u_\alpha = -\frac{t^2}{2} (b_{;\alpha} - b_{\alpha;\beta}^b).\tag{2}\]
-can be transformed by the substitution $r = ct \sinh \chi$, $\tau = t \cosh \chi$, to the form
-\[\dd s^2 = c^2 \dd \tau^2 - \dd r^2 - r^2 (\dd \theta^2 + \sin^2 \theta \dd \phi^2),\]
-i.e.~to a galilean space-time.
+\[8\pi k \varepsilon = \frac{3}{4t^2} - \frac{b}{2t}, \quad u_\alpha = -\frac{t^2}{2} (b_{;\alpha} - b_{\alpha;\beta}^\beta).\tag{2}\]
+
 
 % Source PDF 381
 \origpage{369}%
@@ -256,7 +257,7 @@ The three-dimensional Christoffel symbols, and with them the tensor $P_{\alpha\b
 from which
 \[b_{\alpha}^{\beta} = -\frac{4}{3} P_{\alpha}^{\beta} + \frac{5}{18} \delta_{\alpha}^{\beta} P,\tag{3}\]
 (where $P = a^{\beta\gamma} P_{\beta\gamma}$). In view of the identity
-\[P_{\alpha;\beta} - \frac{1}{2} P_{;\alpha} = 0\]
+\[P_{\alpha;\beta}^\beta - \frac{1}{2} P_{;\alpha} = 0\]
 [see (92.10)] the relation
 \[b_{\alpha;\beta}^{\beta} = \frac{7}{9} b_{;\alpha}\]
 is valid, so that the $u_{\alpha}$ can be written in the form:
@@ -275,7 +276,7 @@ This prediction of the theory must be compared with a fundamental astronomical f
 
 % Source PDF 382
 \origpage{370}%
-Let us consider the propagation of a light ray in an isotropic space. For this purpose it is simplest to use the fact that along the world line of the propagation of a light signal the interval $\dd s = 0$. We choose the point from which the light emerges as the origin of coordinates $x, \theta, \phi$. From symmetry considerations it is clear that the light ray will propagate ``radially'', i.e.~along a line $\theta = \text{const}$, $\phi = \text{const}$. In accordance with this, we set $\dd \theta = \dd \phi = 0$ in (112.4) or (113.2) and obtain $\dd s^2 = a^2(\dd \eta^2 - \dd \chi^2)$. Setting this equal to zero, we find $\dd \eta = \pm \dd \chi$ or, integrating,
+Let us consider the propagation of a light ray in an isotropic space. For this purpose it is simplest to use the fact that along the world line of the propagation of a light signal the interval $\dd s = 0$. We choose the point from which the light emerges as the origin of coordinates $\chi, \theta, \phi$. From symmetry considerations it is clear that the light ray will propagate ``radially'', i.e.~along a line $\theta = \text{const}$, $\phi = \text{const}$. In accordance with this, we set $\dd \theta = \dd \phi = 0$ in (112.4) or (113.2) and obtain $\dd s^2 = a^2(\dd \eta^2 - \dd \chi^2)$. Setting this equal to zero, we find $\dd \eta = \pm \dd \chi$ or, integrating,
 \[\chi = \pm \eta + \text{const}.\tag{114.1}\]
 The plus sign applies to a ray going out from the coordinate origin, and the minus sign to a ray approaching the origin. In this form, equation (114.1) applies to the open as well as to the closed model. With the help of the formulas of the preceding section, we can from this express the distance traversed by the beam as a function of the time.
 
@@ -290,7 +291,7 @@ This result, which applies to the open as well as to the closed model, is very e
 The farther the region observed by the observer at a given moment of time recedes from him, the earlier the moment of time to which it corresponds. Let us look at the spherical surface which is the geometrical locus of the points from which light started out at the time $t(\eta - \chi)$ and is observed at the origin at the time $t(\eta)$. The area of this surface is $4\pi a^2(\eta - \chi) \sin^2 \chi$ (in the closed model), or $4\pi a^2(\eta - \chi) \sinh^2 \chi$ (in the open model). As it recedes from the observer, the area of the ``visible sphere'' at first increases from zero (for $\chi = 0$) and then reaches a maximum, after which it decreases once more, dropping back to zero for $\chi = \eta$ (where $a(\eta - \chi) = a(0) = 0$). This means that the section through the light cone is not only
 % Source PDF 383
 \origpage{371}%
-finite but also closed. It is as if it closed at the point ``conjugate'' to the observer; it can be seen by observing along any direction in space. At this point $\epsilon \rightarrow \infty$, so that matter in all stages of its evolution is, in principle, accessible to observation.
+finite but also closed. It is as if it closed at the point ``conjugate'' to the observer; it can be seen by observing along any direction in space. At this point $\varepsilon \rightarrow \infty$, so that matter in all stages of its evolution is, in principle, accessible to observation.
 
 The total amount of \emph{observed} matter is equal in the open model to
 \[M_{\text{obs}} = 4\pi \int_0^\eta \mu a^3 \sinh^2 \chi \cdot \dd \chi.\]
@@ -335,7 +336,7 @@ It corresponds to an increase in the ``velocity of recession'' by 75 km/sec for 
 Substituting in equation (113.4), $\varepsilon = \mu c^4$ and $H = ca'/a^2$, we get for the open model the following relation:
 \[\frac{c^2}{a^2} = H^2 - \frac{8\pi k}{3} \mu.\tag{114.11}\]
 Combining this equation with the equality
-\[H = \frac{c \sinh \eta}{a_0(\cosh \eta - 1)_*^2} = \frac{c}{a} \coth \frac{\eta}{2},\]
+\[H = \frac{c \sinh \eta}{a_0(\cosh \eta - 1)^2} = \frac{c}{a} \coth \frac{\eta}{2},\]
 we obtain
 \[\cosh \frac{\eta}{2} = H \sqrt{\frac{3}{8\pi k\mu}}.\tag{114.12}\]
 For the closed model we would get:
@@ -366,7 +367,7 @@ Since the intensity is defined as the flux of light energy per unit time, there 
 \[I = \text{const} \frac{a^2(\eta - \chi)}{a^4(\eta) \sinh^2 \chi}.\tag{114.18}\]
 For the closed model we would similarly obtain
 \[I = \text{const} \frac{a^2(\eta - \chi)}{a^4(\eta) \sin^2 \chi}.\tag{114.19}\]
-These formulas determine the dependence of the apparent brightness of an observed object on its distance (for a given absolute brightness). For small $\chi$ we can set $a(\eta - \chi) \simeq a(\eta)$, and then $I \sim 1/a^2(\eta)\chi^2 = 1/I^2$, that is, we have the usual law of decrease of intensity inversely as the square of the distance.
+These formulas determine the dependence of the apparent brightness of an observed object on its distance (for a given absolute brightness). For small $\chi$ we can set $a(\eta - \chi) \simeq a(\eta)$, and then $I \sim 1/a^2(\eta)\chi^2 = 1/l^2$, that is, we have the usual law of decrease of intensity inversely as the square of the distance.
 
 Finally, let us consider the question of the so-called proper motions of bodies. In speaking of the density and motion of matter, we have always understood this to be the average density and average motion; in particular, in the system of reference which we have always used, the velocity of the average motion is zero. The actual velocities of the bodies will undergo a certain fluctuation around this average value. In the course of time, the velocities of proper motion of the bodies change. To determine the law of this change, let us consider a freely moving body and choose the origin of coordinates at any point along its trajectory. Then the trajectory will be a radial line, $\theta = \text{const}$, $\phi = \text{const}$. The Hamilton-Jacobi equation (87.6), after substitution of the values of $g^{ik}$, takes the form
 \[\left(\frac{\partial S}{\partial \chi}\right)^2 - \left(\frac{\partial S}{\partial \eta}\right)^2 + m^2 c^2 a^2(\eta) = 0.\tag{114.20}\]
@@ -377,15 +378,15 @@ Since $\chi$ does not enter into the coefficients in this equation (i.e., $\chi$
 Introducing the velocity $v$ of proper motion of the body according to
 \[p = \frac{mv}{\sqrt{1 - \frac{v^2}{c^2}}},\]
 we obtain
-\[\sqrt{\frac{va}{1 - \frac{v^2}{c^2}}} = \text{const.}\tag{114.22}\]
+\[\frac{va}{\sqrt{1-v^2/c^2}}=\text{const.}\tag{114.22}\]
 The law of change of velocity with time is determined by these relations. With increasing $a$, the velocity $v$ decreases monotonically.
 
 \problems
 
-\problem Find the first two terms in the expansion of the apparent brightness of a galaxy as a function of its red shift; the absolute brightness of a galaxy varies with time according to an exponential law, $I_{abs} = \text{const} \cdot e^{at}$ (H. Robertson, 1955).
+\problem Find the first two terms in the expansion of the apparent brightness of a galaxy as a function of its red shift; the absolute brightness of a galaxy varies with time according to an exponential law, $I_{\mathrm{abs}} = \text{const} \cdot \e^{\alpha t}$ (H. Robertson, 1955).
 
 \solution The dependence on distance $\chi$ of the apparent brightness of a galaxy at the ``instant'' $\eta$, is given (for the closed model) by the formula
-\[I = \text{const} \cdot e^{a(t(\eta-\chi) - t(\eta))} \frac{a^2(\eta-\chi)}{a^4(\eta) \sin^2 \chi}.\]
+\[I = \text{const} \cdot \e^{\alpha(t(\eta-\chi) - t(\eta))} \frac{a^2(\eta-\chi)}{a^4(\eta) \sin^2 \chi}.\]
 We define the red shift as the relative change in wave length:
 \[z = \frac{\lambda - \lambda_0}{\lambda_0} = \frac{\omega_0 - \omega}{\omega} = \frac{a(\eta) - a(\eta - \chi)}{a(\eta - \chi)}.\]
 Expanding $I$ and $z$ in powers of $\chi$ [using the functions $a(\eta)$ and $t(\eta)$ from (112.9) and (112.10)] and then eliminating $\chi$ from the resulting equations, we find the result:
@@ -425,40 +426,40 @@ Because of the smallness of $\delta\varepsilon$ and $\delta p$, we can write $\d
 Formulas for $\delta R_i^k$ can be gotten by varying the expression (97.10). Since the unperturbed metric tensor $\gamma_{\alpha\beta} = a^2\delta_{\alpha\beta}$, the unperturbed values are
 \[\kappa_{\alpha\beta} = \frac{2\dot{a}}{a}\gamma_{\alpha\beta} = \frac{2a'}{a^2}\gamma_{\alpha\beta}, \quad \kappa_\alpha^\beta = \frac{2a'}{a^2}\delta_\alpha^\beta,\]
 where the dot denotes differentiation with respect to $ct$, and the prime with respect to $\eta$. The perturbations of $\kappa_{\alpha\beta}$ and $\kappa_\alpha^\beta = \kappa_{\alpha\gamma}\gamma^{\gamma\beta}$ are:
-\[\delta\kappa_{\alpha\beta} = h_{\alpha\beta} = \frac{1}{a}h'_{\alpha\beta}, \quad \delta\kappa_\alpha^\beta = -h^{\beta\gamma}\kappa_{\alpha\gamma} + \gamma^{\beta\gamma}h_{\alpha\gamma} = h_\alpha^\beta = \frac{1}{a}h_\alpha^{\beta'}\]
+\[\delta\kappa_{\alpha\beta} = \dot h_{\alpha\beta} = \frac{1}{a}h'_{\alpha\beta}, \quad \delta\kappa_\alpha^\beta = -h^{\beta\gamma}\kappa_{\alpha\gamma} + \gamma^{\beta\gamma}\dot h_{\alpha\gamma} = \dot h_\alpha^\beta = \frac{1}{a}h_\alpha^{\beta'}\]
 where $h_\alpha^\beta = \gamma^{\beta\gamma}h_{\alpha\gamma}$. For the euclidean metric (115.1) the unperturbed values of the three%
 % Source PDF 389
 \origpage{377}%
 dimensional $P_\alpha^\beta$ are zero. The variations $\delta P_\alpha^\beta$ are calculated from formulas (108.3--4): it is obvious that $\delta P_\alpha^\beta$ is expressed in terms of the $\delta\gamma_{\alpha\beta}$ just as the four-tensor $\delta R_{ik}$ is expressed in terms of the $\delta g_{ik}$, all tensor operations being done in the three-dimensional space with the metric (115.1); because this metric is euclidean, all the covariant differentiations reduce to simple differentiations with respect to the coordinates $x^\alpha$ (for the contravariant derivatives we must still divide by $a^2$). Taking all this into account (and changing from derivatives with respect to $t$ to derivatives with respect to $\eta$), we get, after some simple calculations:
-\[\begin{aligned}\delta R_\alpha^\beta &= -\frac{1}{2a^2} (h_{\alpha,\gamma}^{\gamma,\beta} + h_{\gamma,\alpha}^{\beta,\gamma} - h_{\alpha,\gamma}^{\beta,\gamma} - h_{\gamma,\alpha}^{\beta,\gamma}) - \frac{1}{2a^2} h_\alpha^{\beta''} - \frac{a'}{a^3} h_\alpha^{\beta'} - \frac{a'}{2a^3} h' \delta_\alpha^\beta, \\ \delta R_0^0 &= -\frac{1}{2a^2} h'' - \frac{a'}{2a^3} h', \\ \delta R_0^\alpha &= \frac{1}{2a^2} (h'^\alpha - h_\beta^\alpha, \beta)',\end{aligned}\tag{115.5}\]
+\[\begin{aligned}\delta R_\alpha^\beta &= -\frac{1}{2a^2} (h_{\alpha,\gamma}^{\gamma,\beta} + h_{\gamma,\alpha}^{\beta,\gamma} - h_{\alpha,\gamma}^{\beta,\gamma} - h_{,\alpha}^{,\beta}) - \frac{1}{2a^2} h_\alpha^{\beta''} - \frac{a'}{a^3} h_\alpha^{\beta'} - \frac{a'}{2a^3} h' \delta_\alpha^\beta, \\ \delta R_0^0 &= -\frac{1}{2a^2} h'' - \frac{a'}{2a^3} h', \\ \delta R_0^\alpha &= \frac{1}{2a^2} (h^{,\alpha} - h_\beta^{\alpha,\beta})',\end{aligned}\tag{115.5}\]
 ($h \equiv h_\alpha^\alpha$). Here both the upper and lower indices following the comma denote simple differentiations with respect to the $x^\alpha$ (we continue to write indices above and below only to retain uniformity of the notation).
 
 We obtain the final equations for the perturbations $h_\alpha^\beta$ by substituting in (115.4) the components $\delta T_i^k$, expressed in terms of the $\delta R_i^k$ according to (115.2). For these equations it is convenient to choose the equations obtained from (115.4) for $\alpha \neq \beta$, and those obtained by contracting on $\alpha, \beta$. They are:
-\[\begin{aligned}(h_{\alpha,\gamma}^{\gamma,\beta} + h_{\gamma,\alpha}^{\beta,\gamma} - h_{\alpha,\gamma}^{\beta,\gamma} + h_{\alpha''}^{\beta''} + \frac{2a'}{a} h_\alpha^{\beta'} &= 0, \quad \alpha \neq \beta, \\ \frac{1}{2} (h_{\gamma,\delta}^{\delta,\gamma} - h_{\gamma,\gamma}^{\gamma,\delta}) \left(1 + 3 \frac{\dd p}{\dd \varepsilon}\right) + h'' + h' \frac{a'}{a} \left(2 + 3 \frac{\dd p}{\dd \varepsilon}\right) &= 0.\end{aligned}\tag{115.6}\]
+\[\begin{aligned}(h_{\alpha,\gamma}^{\gamma,\beta} + h_{\gamma,\alpha}^{\beta,\gamma} - h_{,\alpha}^{,\beta} - h_{\alpha,\gamma}^{\beta,\gamma}) + h_\alpha^{\beta''} + \frac{2a'}{a} h_\alpha^{\beta'} &= 0, \quad \alpha \neq \beta, \\ \frac{1}{2} (h_{\gamma,\delta}^{\delta,\gamma} - h_{,\gamma}^{,\gamma}) \left(1 + 3 \frac{\dd p}{\dd \varepsilon}\right) + h'' + h' \frac{a'}{a} \left(2 + 3 \frac{\dd p}{\dd \varepsilon}\right) &= 0.\end{aligned}\tag{115.6}\]
 The perturbations of the density and matter velocity can be determined from the known $h_\alpha^\beta$ using formulas (115.2--3). Thus we have for the relative change of the density:
-\[\frac{\delta \varepsilon}{\varepsilon} = \frac{c^4}{8\pi k\varepsilon} \left( \delta R_0^0 - \frac{1}{2} \delta R \right) = \frac{c^4}{16\pi k\varepsilon a^2} \left( h_{\alpha,\beta}^{\beta,\alpha} - h_{\alpha,\alpha}^{\beta,\alpha} + \frac{2a'}{a} h' \right).\tag{115.7}\]
+\[\frac{\delta \varepsilon}{\varepsilon} = \frac{c^4}{8\pi k\varepsilon} \left( \delta R_0^0 - \frac{1}{2} \delta R \right) = \frac{c^4}{16\pi k\varepsilon a^2} \left( h_{\alpha,\beta}^{\beta,\alpha} - h_{,\alpha}^{,\alpha} + \frac{2a'}{a} h' \right).\tag{115.7}\]
 Among the solutions of equations (115.6) there are some that can be eliminated by a simple transformation of the reference system (without destroying the condition of synchronism), and so do not represent a real physical change of the metric. The form of such solutions can be established by using formulas (1) and (2) in problem 3 of \S{}97. Substituting the unperturbed values $\gamma_{\alpha\beta} = a^2 \delta_{\alpha\beta}$, we get from them the following expressions for fictitious perturbations of the metric:
-\[h_\alpha^\beta = f_0, \beta_\alpha \int \frac{\dd \eta}{a} + \frac{a'}{a^2} f_0 \delta_\alpha^\beta + (f_\alpha, \beta + f^\beta, \alpha),\tag{115.8}\]
+\[h_\alpha^\beta = f_{0,\alpha}^{,\beta} \int \frac{\dd \eta}{a} + \frac{a'}{a^2} f_0 \delta_\alpha^\beta + (f_\alpha^{,\beta} + f^\beta{}_{,\alpha}),\tag{115.8}\]
 where the $f_0, f_\alpha$ are arbitrary (small) functions of the coordinates $x, y, z$.
 
-Since the metric in the small regions of space we are considering is assumed to be euclidean, an arbitrary perturbation in such a region can be expanded in plane waves. Using $x, y, z$ for cartesian coordinates measured in units of $a$, we can write the periodic space factor for the plane waves in the form $e^{m \cdot t}$, where $m$ is a dimensionless vector, which represents the wave vector measured in units of $1/a$ (the wave vector is $\mathbf{k} = \mathbf{n}/a$). If we have a perturbation over a portion of space of dimensions $\sim l$, the expansion will involve waves of length
+Since the metric in the small regions of space we are considering is assumed to be euclidean, an arbitrary perturbation in such a region can be expanded in plane waves. Using $x, y, z$ for cartesian coordinates measured in units of $a$, we can write the periodic space factor for the plane waves in the form $\e^{\ii\mathbf n\cdot\mathbf r}$, where $\mathbf n$ is a dimensionless vector, which represents the wave vector measured in units of $1/a$ (the wave vector is $\mathbf{k} = \mathbf{n}/a$). If we have a perturbation over a portion of space of dimensions $\sim l$, the expansion will involve waves of length
 % Source PDF 390
 \origpage{378}%
 $\lambda = 2\pi a/n \sim l$. If we restrict the perturbations to regions of size $l \ll a$, we automatically assume the number $n$ to be quite large ($n \gg 2\pi$).
 
 Gravitational perturbations can be divided into three types. This classification reduces to a determination of the possible types of plane waves in terms of which the symmetric tensor $h_{\alpha\beta}$ can be represented. We thus obtain the following classification:
 
-\problem Using the scalar function
+\par\smallskip\noindent\textbf{1.} Using the scalar function
 \[Q = \e^{\ii \mathbf{n} \cdot \mathbf{r}},\tag{115.9}\]
 we can form the vector $\mathbf{P} = \mathbf{n}Q$ and the tensors\fn{We write upper and lower indices on the components of ordinary cartesian tensors only to preserve uniformity of notation.}
 \[Q_\alpha^\beta = \frac{1}{3} \delta_\alpha^\beta Q, \quad P_\alpha^\beta = \left( \frac{1}{3} \delta_\alpha^\beta - \frac{n_\alpha n^\beta}{n^2} \right) Q.\tag{115.10}\]
 These plane waves correspond to perturbations in which, in addition to the gravitational field, there are changes in the velocity and density of the matter, i.e.~we are dealing with perturbations accompanied by condensations or rarefactions of the matter. The perturbation of $h_\alpha^\beta$ is expressed in terms of the tensors $Q_\alpha^\beta$ and $P_\alpha^\beta$, the perturbation of the velocity is expressed in terms of the vector $\mathbf{P}$, and the perturbation of the density, in terms of the scalar $Q$.
 
-\problem Using the transverse vector wave
+\par\smallskip\noindent\textbf{2.} Using the transverse vector wave
 \[\mathbf{S} = \mathbf{s} \e^{\ii \mathbf{n} \cdot \mathbf{r}}, \quad \mathbf{s} \cdot \mathbf{n} = 0,\tag{115.11}\]
 we can form the tensor $(n^\beta S_\alpha + n_\alpha S^\beta)$; the scalar corresponding to this does not exist, since $\mathbf{n} \cdot \mathbf{S} = 0$. These waves correspond to perturbations in which, in addition to the gravitational field, we have a change in velocity but no change of the density of the matter; they may be called rotational perturbations.
 
-\problem The transverse tensor wave
+\par\smallskip\noindent\textbf{3.} The transverse tensor wave
 \[G_\alpha^\beta = g_\alpha^\beta \e^{\ii \mathbf{n} \cdot \mathbf{r}}, \quad g_\alpha^\beta n_\beta = 0.\tag{115.12}\]
 We can construct neither a vector nor a scalar by using it. These waves correspond to perturbations of the gravitational field in which the matter remains at rest and uniformly distributed throughout space. In other words, these are gravitational waves in an isotropic universe.
 
@@ -491,11 +492,11 @@ The constants $C_1$ and $C_2$ must satisfy conditions expressing the smallness o
 In (115.19) there are various terms that increase in the expanding universe like different powers of the radius $a = a_1 \eta$. But this growth does not cause the perturbation to become large: if we apply formula (115.19) for an order of magnitude to $\eta \sim 1/n$, we see that (because of the inequalities found above for $C_1$ and $C_2$) the perturbations remain small even at the upper limit of application of these formulas.
 
 Now suppose that $n$ is so large that $n\eta \gg 1$. Solving (115.18) for this condition, we find that the leading terms in $\lambda$ and $\mu$ are:\fn{The factor $1/\eta^2$ in front of the exponential is the first term in the expansion in powers of $1/n\eta$. To find it we must consider the first two terms in the expansion simultaneously [which is justified within the limits of accuracy of (115.18)].}
-\[\lambda = -\frac{\mu}{2} = \text{const} \cdot \frac{1}{\eta^2} \e^{in/\eta\sqrt{3}}.\]
+\[\lambda = -\frac{\mu}{2} = \text{const} \cdot \frac{1}{\eta^2} \e^{\ii n\eta/\sqrt{3}}.\]
 We then find for the perturbations of the metric and the density:
 % Source PDF 392
 \origpage{380}%
-\[h_a^\beta = \frac{C}{n^2 \eta^2} (P_a^\beta - 2Q_a^\beta) \e^{in\eta/\sqrt{3}}, \quad \frac{\delta \varepsilon}{\varepsilon} = -\frac{C}{9} Q \e^{in\eta/\sqrt{3}}\tag{115.20}\]
+\[h_\alpha^\beta = \frac{C}{n^2 \eta^2} (P_\alpha^\beta - 2Q_\alpha^\beta) \e^{\ii n\eta/\sqrt{3}}, \quad \frac{\delta \varepsilon}{\varepsilon} = -\frac{C}{9} Q \e^{\ii n\eta/\sqrt{3}}\tag{115.20}\]
 \[\text{for } p = \frac{\varepsilon}{3}, \quad \frac{1}{n} \ll \eta \ll 1,\]
 where $C$ is a complex constant satisfying the condition $|C| \ll 1$. The presence of a periodic factor in these expressions is entirely natural. For large $n$ we are dealing with a perturbation whose spatial periodicity is determined by the large wave vector $k = n/a$. Such perturbations must propagate like sound waves with velocity
 \[u = \sqrt{\frac{\dd p}{\dd (\varepsilon/c^2)}} = \frac{c}{\sqrt{3}}.\]
@@ -509,8 +510,8 @@ For $p = 0$ and $\eta \ll 1$, we have $a \approx a_0 \eta^2/2$, and (115.15) tak
 The solution of these equations is
 \[\lambda + \mu = 2C_1, \quad \lambda - \mu = 2n^2 \left( \frac{C_1 \eta^2}{15} + \frac{2C_2}{\eta^3} \right).\]
 Also calculating $\delta \varepsilon/\varepsilon$ by using (115.14) and (112.12), we find:
-\[h_a^\beta = C_1 (P_a^\beta + Q_a^\beta) + \frac{2n^2 C_2}{\eta^3} (P_a^\beta - Q_a^\beta) \quad \text{for } \eta \ll \frac{1}{n},\]
-\[h_a^\beta = \frac{C_1}{15} n^2 \eta^2 (P_a^\beta - Q_a^\beta) + \frac{2n^2 C_2}{\eta^3} (P_a^\beta - Q_a^\beta) \quad \text{for } \frac{1}{n} \ll \eta \ll 1,\tag{115.21}\]
+\[h_\alpha^\beta = C_1 (P_\alpha^\beta + Q_\alpha^\beta) + \frac{2n^2 C_2}{\eta^3} (P_\alpha^\beta - Q_\alpha^\beta) \quad \text{for } \eta \ll \frac{1}{n},\]
+\[h_\alpha^\beta = \frac{C_1}{15} n^2 \eta^2 (P_\alpha^\beta - Q_\alpha^\beta) + \frac{2n^2 C_2}{\eta^3} (P_\alpha^\beta - Q_\alpha^\beta) \quad \text{for } \frac{1}{n} \ll \eta \ll 1,\tag{115.21}\]
 \[\frac{\delta \varepsilon}{\varepsilon} = \left( \frac{C_1 n^2 \eta^2}{30} + \frac{C_2 n^2}{\eta^3} \right) Q.\]
 We see that $\delta \varepsilon/\varepsilon$ contains terms that increase proportionally with $a$.\fn{A more detailed analysis taking into account the small pressure $p(\varepsilon)$ shows that the possibility of neglecting the pressure requires that one satisfy the condition $un\eta/c \ll 1$ (where $u = c\sqrt{\dd p/\dd \varepsilon}$ is the small sound velocity); it is easy to show that in this case also it coincides with the condition $\lambda/L \gg 1$. Thus, growth of the perturbation always occurs if $\lambda/L \gg 1$.} But if $n\eta \ll 1$, then
 % Source PDF 393
@@ -521,7 +522,7 @@ One can similarly treat perturbations of the second and third types listed above
 
 If over a small region of the matter (with linear dimensions $l$) there is a rotational perturbation with velocity $\delta v$, the angular momentum of this region is $\sim (\varepsilon/c^2)l^3 \cdot l \cdot v$. During the expansion of the universe $l$ increases proportionally with $a$, while $\varepsilon$ decreases like $a^{-3}$ (in the case of $p = 0$) or like $a^{-4}$ (for $p = \varepsilon/3$). From the conservation of angular momentum, we have
 \[\delta v = \text{const} \quad \text{for } p = \varepsilon/3, \delta v \sim \frac{1}{a} \text{ for } p = 0.\tag{115.22}\]
-Finally, the energy density of gravitational waves must decrease during the expansion of the universe like $a^{-4}$. On the other hand, this density is expressed in terms of the perturbation of the metric by $\sim k^2(h_a^\theta)^2$, where $k = n/a$ is the wave vector of the perturbation. It then follows that the amplitude of perturbations of the type of gravitational waves decreases with time like $1/a$.
+Finally, the energy density of gravitational waves must decrease during the expansion of the universe like $a^{-4}$. On the other hand, this density is expressed in terms of the perturbation of the metric by $\sim k^2(h_\alpha^\beta)^2$, where $k = n/a$ is the wave vector of the perturbation. It then follows that the amplitude of perturbations of the type of gravitational waves decreases with time like $1/a$.
 
 \section{Homogeneous spaces}
 
@@ -547,18 +548,18 @@ where the Latin index ($a$) labels three independent vectors (coordinate functio
 Using the forms (116.1) we construct a spatial metric invariant under the given group of motions:
 \[\dd l^2 = \eta_{ab}(e_\alpha^{(a)} \dd x^\alpha)(e_\beta^{(b)} \dd x^\beta),\tag{116.2}\]
 i.e.~the metric tensor is
-\[\gamma_{a\beta} = \eta_{ab} e_\alpha^{(a)} e_\beta^{(b)}.\tag{116.3}\]
+\[\gamma_{\alpha\beta} = \eta_{ab} e_\alpha^{(a)} e_\beta^{(b)}.\tag{116.3}\]
 where the coefficients $\eta_{ab}$, which are symmetric in the indices $a$ and $b$, are functions of the time.
 
 Thus we arrive at a ``triad'' representation of the spatial metric using a triple of coordinate vectors; all the formulas obtained in \S{}98 are applicable to this representation. The choice of basis vectors is dictated by the symmetry properties of the space and, in general, these basis vectors are not orthogonal (so that the matrix $\eta_{ab}$ is not diagonal).
 
 As in \S{}98, along with the triple of vectors $e_\alpha^{(a)}$ we introduce the reciprocal triple of vectors $e_{(a)}^\alpha$, for which
-\[e_{(a)}^\alpha e_\alpha^{(b)} = \delta_{ab}^{, \alpha}, \quad e_{(a)}^\alpha e_\beta^{(a)} = \delta_\beta^\alpha.\tag{116.4}\]
+\[e_{(a)}^\alpha e_\alpha^{(b)} = \delta_a^b, \quad e_{(a)}^\alpha e_\beta^{(a)} = \delta_\beta^\alpha.\tag{116.4}\]
 In the three-dimensional case, the relation between the two vector triples can be written explicitly:
 \[\mathbf{e}_{(1)} = \frac{1}{v} \mathbf{e}^{(2)} \times \mathbf{e}^{(3)}, \quad \mathbf{e}_{(2)} = \frac{1}{v} \mathbf{e}^{(3)} \times \mathbf{e}^{(1)}, \quad \mathbf{e}_{(3)} = \frac{1}{v} \mathbf{e}^{(1)} \times \mathbf{e}^{(2)},\tag{116.5}\]
 where
 \[v = |e_\alpha^{(a)}| = \mathbf{e}^{(1)} \cdot \mathbf{e}^{(2)} \times \mathbf{e}^{(3)},\]
-and $\mathbf{e}_{(a)}$ and $\mathbf{e}^{(a)}$ should be regarded as cartesian vectors with components $e_\alpha^\alpha$ and $e_\alpha^{(a)}$ respectively. The determinant of the metric tensor (116.3) is
+and $\mathbf{e}_{(a)}$ and $\mathbf{e}^{(a)}$ should be regarded as cartesian vectors with components $e_{(a)}^\alpha$ and $e_\alpha^{(a)}$ respectively. The determinant of the metric tensor (116.3) is
 \[\gamma = \eta v^2,\tag{116.6}\]
 where $\eta$ is the determinant of the matrix $\eta_{ab}$.
 
@@ -571,13 +572,13 @@ and comparing coefficients of the same differentials $\dd x^\alpha$, we find
 % Source PDF 395
 \origpage{383}%
 These equations are a system of differential equations that determine the functions $x'^\beta(x)$ for a given frame.\fn{For a transformation of the form $x'^\beta = x^\beta + \xi^\beta$, where the $\xi^\beta$ are small quantities, we obtain from (116.8) the equations
-\[\frac{\partial \xi^\beta}{\partial x^\alpha} = \xi^\gamma \frac{\partial e_{(a)}^\beta}{\partial x^\gamma} e_*^{(a)}.\tag{116.8a}\]
-The three linearly independent solutions of these equations, $\xi_b^\beta(b=1, 2, 3)$, determine the infinitesimal transformations of the group of motions of the space. The vectors $\xi_{(b)}^\beta$ are called the \emph{Killing vectors}. (Cf. the footnote on p. 271).} In order to be integrable, the equations (116.8) must satisfy identically the conditions
+\[\frac{\partial \xi^\beta}{\partial x^\alpha} = \xi^\gamma \frac{\partial e_{(a)}^\beta}{\partial x^\gamma} e_\alpha^{(a)}.\tag{116.8a}\]
+The three linearly independent solutions of these equations, $\xi_{(b)}^\beta(b=1, 2, 3)$, determine the infinitesimal transformations of the group of motions of the space. The vectors $\xi_{(b)}^\beta$ are called the \emph{Killing vectors}. (Cf. the footnote on p. 271).} In order to be integrable, the equations (116.8) must satisfy identically the conditions
 \[\frac{\partial^2 x'^\beta}{\partial x^\alpha \partial x^\gamma} = \frac{\partial^2 x'^\beta}{\partial x^\gamma \partial x^\alpha}.\]
 Calculating the derivatives, we find
 \[\left[ \frac{\partial e_{(a)}^\beta(x')}{\partial x'^\delta} e_{(b)}^\delta(x') - \frac{\partial e_{(b)}^\beta(x')}{\partial x'^\delta} e_{(a)}^\delta(x') \right] e_\gamma^{(b)}(x) e_\alpha^{(a)}(x) = e_{(a)}^\beta(x') \left( \frac{\partial e_\gamma^{(a)}(x)}{\partial x^\alpha} - \frac{\partial e_\alpha^{(a)}(x)}{\partial x^\gamma} \right).\]
-Multiplying both sides of the equations by $e_{(a)}^\alpha(x) e_{(c)}^\gamma(x) e_\beta^{(')}(x')$ and shifting the differentiation from one factor to the other by using (116.4), we get for the left side:
-\[e_\beta^{(')}(x') \left[ \frac{\partial e_{(a)}^\beta(x')}{\partial x'^\delta} e_{(c)}^\delta(x') - \frac{\partial e_{(c)}^\beta(x')}{\partial x'^\delta} e_{(a)}^\delta(x') \right] = e_{(c)}^\beta(x') e_{(a)}^\delta(x') \left[ \frac{\partial e_\beta^{(')}(x')}{\partial x'^\delta} - \frac{\partial e_\delta^{(')}(x')}{\partial x'^\beta} \right].\]
+Multiplying both sides of the equations by $e_{(d)}^\alpha(x) e_{(c)}^\gamma(x) e_\beta^{(f)}(x')$ and shifting the differentiation from one factor to the other by using (116.4), we get for the left side:
+\[e_\beta^{(f)}(x') \left[ \frac{\partial e_{(d)}^\beta(x')}{\partial x'^\delta} e_{(c)}^\delta(x') - \frac{\partial e_{(c)}^\beta(x')}{\partial x'^\delta} e_{(d)}^\delta(x') \right] = e_{(c)}^\beta(x') e_{(d)}^\delta(x') \left[ \frac{\partial e_\beta^{(f)}(x')}{\partial x'^\delta} - \frac{\partial e_\delta^{(f)}(x')}{\partial x'^\beta} \right].\]
 and for the right, the same expression in the variable $x$. Since $x$ and $x'$ are arbitrary, these expressions must reduce to constants:
 \[\left( \frac{\partial e_\alpha^{(c)}}{\partial x^\beta} - \frac{\partial e_\beta^{(c)}}{\partial x^\alpha} \right) e_{(a)}^\alpha e_{(b)}^\beta = C_{ab}^c.\tag{116.9}\]
 The constants $C_{ab}^c$ are called the \emph{structure constants} of the group. Multiplying by $e_{(c)}^\gamma$ we can rewrite (116.9) in the form
@@ -598,13 +599,13 @@ Then the condition mentioned above follows from the identity
 (the \emph{Jacobi identity}), and has the form:
 \[C_{ab}^e C_{ec}^d + C_{bc}^e C_{ea}^d + C_{ca}^e C_{eb}^d = 0.\tag{116.14}\]
 It is a definite advantage to use, in place of the three-index constants $C_{ab}^c$ a set of two-index quantities, obtained by the dual transformation
-\[C_{ab}^c = e_{abd} C^{\dd c},\tag{116.15}\]
+\[C_{ab}^c = e_{abd} C^{dc},\tag{116.15}\]
 where $e_{abc} = e^{abc}$ is the unit antisymmetric symbol (with $e_{123} = +1$). With these constants the commutation relations (116.12) are written as
 \[e^{abc} X_b X_c = C^{ad} X_d.\tag{116.16}\]
 The property (116.11) is already taken into account in the definition (116.15), while property (116.14) takes the form
 \[e_{bcd} C^{cd} C^{ba} = 0.\tag{116.17}\]
 We also mention that the definition (116.9) for the quantities $C^{ab}$ can be written in vector form:
-\[C^{ab} = -\frac{1}{v} \mathbf{e}^{(a)} \cdot \nabla \mathbf{x} \mathbf{e}^{(b)},\tag{116.18}\]
+\[C^{ab} = -\frac{1}{v} \mathbf{e}^{(a)} \cdot \nabla \times \mathbf{e}^{(b)},\tag{116.18}\]
 where the vector operations are again carried out as if the coordinates $x^a$ were cartesian.
 
 The choice of the three frame vectors in the differential forms (116.1) (and with them the operators $X_a$) is, of course, not unique. They can be subjected to any linear transformation with constant coefficients:
@@ -622,120 +623,62 @@ By means of the transformations (116.19) the symmetric ``tensor'' $n^{ab}$ can b
 % Source PDF 397
 \origpage{385}%
 Then (116.21) reduces to $an_1 = 0$, i.e.~one of the quantities $a$ or $n_1$ must be zero. The commutation relations (116.12) take the form:
-\[\begin{aligned}[X_1, X_2] &= -aX_2 + n_3 X_3, \\[2.5em][X_2, X_3] &= n_1 X_1, \\[2.5em][X_3, X_1] &= n_2 X_2 + aX_3.\end{aligned}\tag{116.22}\]
+\[\begin{aligned}{}[X_1,X_2]&=-aX_2+n_3X_3,\\{}[X_2,X_3]&=n_1X_1,\\{}[X_3,X_1]&=n_2X_2+aX_3.\end{aligned}\tag{116.22}\]
 The only remaining freedom is a change of sign of the operators $X_a$ and arbitrary scale transformations of them (multiplication by constants). This permits us simultaneously to change the sign of all the $n_a$ and also to make the quantity $a$ positive (if it is different from zero). We can also make all the structure constants equal to $\pm 1$, if at least one of the quantities $a, n_2, n_3$ vanishes. But if all three of these quantities differ from zero, the scale transformations leave invariant the ratio $a^2/n_2n_3$.\fn{Strictly speaking, to conform to the ``tensor'' properties of the $C^{ab}$ we should introduce a factor $\sqrt{-\eta}$ in the definition (116.15) (cf.~the remarks in \S{}83, which describe how the antisymmetric unit tensor must be defined with respect to arbitrary transformations of coordinates). We shall not, however, enter on these details here: for our purpose we can extract the law of transformation of the structure constants directly from eqs. (116.22).}
 
 Thus we arrive at the following list of possible types of homogeneous spaces; in the first column of the table we give the roman numeral by which the type is labelled according to the Bianchi classification (L. Bianchi, 1918):\fn{The parameter $a$ runs through all positive values. The corresponding types are actually one-parameter families of different groups. Their assignment to types VI and VII is a matter of convention.}
 
-Type
-$a$
-$n^{(1)}$
-$n^{(2)}$
-$n^{(2)}$
-
-
-
-
-I
-0
-0
-0
-0
-
-
-II
-0
-1
-0
-0
-
-
-VII\textsubscript{0}
-0
-1
-1
-0
-
-
-VI\textsubscript{0}
-0
-1
--1
-0
-
-
-IX
-0
-1
-1
-1
-
-
-VIII
-0
-1
-1
--1
-
-
-V
-1
-0
-0
-0
-
-
-IV
-1
-0
-0
-1
-
-
-VII\textsubscript{a}
-$a$
-0
-1
-1
-
-
-III ($a = 1$)
-$a$
-0
-1
--1
-
-
-VI\textsubscript{a} ($a \neq 1$)
+\begin{center}
+\renewcommand{\arraystretch}{1.07}
+\setlength{\tabcolsep}{12pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Type & $a$ & $n^{(1)}$ & $n^{(2)}$ & $n^{(3)}$\\
+\midrule
+I & 0&0&0&0\\
+II & 0&1&0&0\\
+VII$_0$ & 0&1&1&0\\
+VI$_0$ & 0&1&$-1$&0\\
+IX & 0&1&1&1\\
+VIII & 0&1&1&$-1$\\
+\addlinespace[3pt]
+V & 1&0&0&0\\
+IV & 1&0&0&1\\
+VII$_a$ & $a$&0&1&1\\
+III ($a=1$) & 1&0&1&$-1$\\
+VI$_a$ ($a\ne 1$) & $a$&0&1&$-1$\\
+\bottomrule
+\end{tabular}
+\end{center}
 
 Type I is euclidean space; all components of the spatial curvature tensor vanish (cf.~formula (116.24) below). In addition to the trivial case of a galilean metric, this also includes the time-dependent metric that will be considered in the next section.
 
 Type IX contains, as a special case, the space of constant positive curvature. It is obtained if, in the line element (116.2), we set $\eta_{ab} = \delta_{ab}/4\lambda$, where $\lambda$ is a positive constant. In fact, calculating from (116.24) with $C^{11} = C^{22} = C^{33} = 1$ (the structure constants for type IX) gives $P_{(a)(b)} = \frac{1}{2}\delta_{ab}$ and so
-\[P_{ab} = P_{(a)(b)} e_a^{(a)} e_b^{(b)} = 2\lambda \gamma_{ab},\]
+\[P_{\alpha\beta}=P_{(a)(b)}e_\alpha^{(a)}e_\beta^{(b)}=2\lambda\gamma_{\alpha\beta},\]
 which just corresponds to such a space [cf.~(111.3)].
 
 In analogous fashion the space of constant negative curvature is contained as a special
 % Source PDF 398
 \origpage{386}%
 case in type V. Setting $\eta_{ab} = \delta_{ab}/\lambda$ and calculating $P_{(a)(b)}$ from (116.24) with $C^{23} = -C^{32} = 1$, we get
-\[P_{(a)(b)} = -2\delta_{ab}, \quad P_{\alpha\beta} = -2\dot{\lambda}\gamma_{\alpha\beta},\]
+\[P_{(a)(b)} = -2\delta_{ab}, \quad P_{\alpha\beta} = -2\lambda\gamma_{\alpha\beta},\]
 which corresponds to a constant negative curvature.
 
 Finally, we show how the Einstein equations for a universe with a homogeneous space reduce to a system of ordinary differential equations containing only functions of the time. To do this we must resolve the spatial components of four-vectors and four-tensors along the triad of basis vectors of the space:
-\[R_{(a)(b)} = R_{\alpha\beta} e_{(a)} e_{(b)}^\beta, \quad R_{0(a)} = R_{0\alpha} e_{(a)}^\alpha, \quad u^{(a)} = u^\alpha e_{(a)}^\alpha,\]
-where all these quantities are now functions of $t$ alone; the scalar quantities, the energy density $\epsilon$ and the pressure of the matter $p$, are also functions of the time.
+\[R_{(a)(b)} = R_{\alpha\beta} e_{(a)}^\alpha e_{(b)}^\beta, \quad R_{0(a)} = R_{0\alpha} e_{(a)}^\alpha, \quad u^{(a)} = u^\alpha e_\alpha^{(a)},\]
+where all these quantities are now functions of $t$ alone; the scalar quantities, the energy density $\varepsilon$ and the pressure of the matter $p$, are also functions of the time.
 
-According to (97.11--13), the Einstein equations in the synchronous frame are expressed in terms of three-dimensional tensors $x_{\alpha\beta}$ and $P_{\alpha\beta}$. For the first we have simply
-\[x_{(a)(b)} = \dot{\eta}_{ab}, \quad x_{(a)}^{(b)} = \dot{\eta}_{ac} \eta^{cb}\tag{116.23}\]
+According to (97.11--13), the Einstein equations in the synchronous frame are expressed in terms of three-dimensional tensors $\kappa_{\alpha\beta}$ and $P_{\alpha\beta}$. For the first we have simply
+\[\kappa_{(a)(b)} = \dot{\eta}_{ab}, \quad \kappa_{(a)}^{(b)} = \dot{\eta}_{ac} \eta^{cb}\tag{116.23}\]
 (the dot denotes differentiation with respect to $t$). The components of $P_{(a)(b)}$ can be expressed in terms of the quantities $\eta_{ab}$ and the structure constants of the group by using (98.14). After replacing the three-index symbols $\lambda_{bc}^a = C_{bc}^a$ by two-index symbols $C^{ab}$ and various transformations\fn{In which we use the formulas
-\[\eta_{aa} \eta_{ba} \eta_{cf} e^{aaf} = \eta_{eabc}, \quad e_{abf} e^{c\,\dd f} = \delta_a^c \delta_b^d - \delta_a^d \delta_b^c.\]} we get:
-\[P_{(a)}^{(b)} = \frac{1}{2\eta} \{ 2C^{bd} C_{ad} + C^{\dd b} C_{ad} + C^{bd} C_{\dd a} - C^\dd  (C^b_a + C_a^b) + \delta_a^b [(C^d_d)^2 - 2C^{\dd f} C_{\dd f}] \}.\tag{116.24}\]
+\[\eta_{ad}\eta_{be}\eta_{cf}e^{def}=\eta e_{abc},\quad e_{abf}e^{cdf}=\delta_a^c\delta_b^d-\delta_a^d\delta_b^c.\]} we get:
+\[P_{(a)}^{(b)}=\frac{1}{2\eta}\{2C^{bd}C_{ad}+C^{db}C_{ad}+C^{bd}C_{da}-C^d_d(C^b{}_a+C_a{}^b)+\delta_a^b[(C^d_d)^2-2C^{df}C_{df}]\}.\tag{116.24}\]
 Here, in accordance with the general rule,
 \[C_a^b = \eta_{ac} C^{cb}, \quad C_{ab} = \eta_{ac} \eta_{bd} C^{cd}.\]
 We also note that the Bianchi identities for the three-dimensional tensor $P_{\alpha\beta}$ in the homogeneous space take the form
 \[P^c_b C^b_{ca} + P^c_a C^b_{cb} = 0.\tag{116.25}\]
-The final expressions for the triad components of the Ricci four-tensor are:\fn{The covariant derivatives $x_{a;\gamma}^\beta$, which enter in $R_a^0$, are transformed using the formulas derived in the footnote on p. 293.}
-\[\begin{aligned} R_0^0 &= -\frac{1}{2} x_{(a)}^{(a)} - \frac{1}{4} x_{(a)}^{(b)} x_{(b)}^{(a)}, \\ R_{(a)}^0 &= -\frac{1}{2} x_{(b)}^{(c)} (C^b_{ca} - \delta_a^b C^d_{\dd c}), \\ R_{(a)}^{(b)} &= -\frac{1}{2\sqrt{\eta}} (\sqrt{\eta} x_{(a)}^{(b)}) - P_{(a)}^{(b)}. \end{aligned}\tag{116.26}\]
+The final expressions for the triad components of the Ricci four-tensor are:\fn{The covariant derivatives $\kappa_{\alpha;\gamma}^\beta$, which enter in $R_\alpha^0$, are transformed using the formulas derived in the footnote on p. 293.}
+\[\begin{aligned}R_0^0&=-\tfrac12\dot\kappa_{(a)}^{(a)}-\tfrac14\kappa_{(a)}^{(b)}\kappa_{(b)}^{(a)},\\R_{(a)}^0&=-\tfrac12\kappa_{(b)}^{(c)}(C^b_{ca}-\delta_a^b C^d_{dc}),\\R_{(a)}^{(b)}&=-\frac1{2\sqrt\eta}(\sqrt\eta\,\kappa_{(a)}^{(b)})^{\boldsymbol\cdot}-P_{(a)}^{(b)}.\end{aligned}\tag{116.26}\]
 We emphasize that in setting up the Einstein equations there is thus no need to use explicit expressions for the basis vectors as functions of the coordinates.
 
 % Source PDF 399
@@ -749,8 +692,8 @@ We shall look for solutions in which, for a suitable choice of reference frame, 
 By a transformation of the variable $t$ according to $\sqrt{g_{00}} \dd t \rightarrow \dd t$, we can then make $g_{00}$ equal to unity, so that we obtain a synchronous reference system, in which
 \[g_{00} = 1, \quad g_{0\alpha} = 0, \quad g_{\alpha\beta} = -\gamma_{\alpha\beta}(t).\tag{117.1}\]
 We can now use the Einstein equations of gravitation in the form (97.11)--(97.13). Since the quantities $\gamma_{\alpha\beta}$, and with them the components of the three-dimensional tensor $\kappa_{\alpha\beta} = \dot{\gamma}_{\alpha\beta}$, do not depend on the coordinates $x^\alpha$, $R_{0\alpha} \equiv 0$. For the same reason, $P_{\alpha\beta} \equiv 0$, and as a result the equations of the gravitational field in vacuum reduce to the following system:
-\[\dot{x}_\alpha^\alpha + \frac{1}{2} \kappa_\alpha^\beta \kappa_\beta^\alpha = 0,\tag{117.2}\]
-\[\frac{1}{\sqrt{\gamma}} (\sqrt{\gamma} \kappa_\alpha^\beta)^* = 0\tag{117.3}\]
+\[\dot{\kappa}_\alpha^\alpha + \frac{1}{2} \kappa_\alpha^\beta \kappa_\beta^\alpha = 0,\tag{117.2}\]
+\[\frac{1}{\sqrt{\gamma}} (\sqrt{\gamma} \kappa_\alpha^\beta)^{\boldsymbol\cdot} = 0\tag{117.3}\]
 From equation (117.3) it follows that
 \[\sqrt{\gamma} \kappa_\alpha^\beta = 2\lambda_\alpha^\beta,\tag{117.4}\]
 where the $\lambda_\alpha^\beta$ are constants. Contracting on the indices $\alpha$ and $\beta$, we then obtain
@@ -760,8 +703,8 @@ from which we see that $\gamma = \text{const} \cdot t^2$. Without loss of genera
 which relates the constants $\lambda_\alpha^\beta$.
 
 Next we lower the index $\beta$ in equations (117.4) and rewrite them as a system of ordinary differential equations:
-\[\dot{\gamma}_{\alpha\beta} = \frac{2}{t} \lambda_\alpha^\alpha \gamma_{\gamma\beta}.\tag{117.6}\]
-The set of coefficients $\lambda_\alpha^\alpha$ may be regarded as the matrix of some linear substitution. By a suitable linear transformation of the coordinates $x^1, x^2, x^3$ (or, what is equivalent, of $g_{1\beta}$),
+\[\dot{\gamma}_{\alpha\beta} = \frac{2}{t} \lambda_\alpha^\gamma \gamma_{\gamma\beta}.\tag{117.6}\]
+The set of coefficients $\lambda_\alpha^\gamma$ may be regarded as the matrix of some linear substitution. By a suitable linear transformation of the coordinates $x^1, x^2, x^3$ (or, what is equivalent, of $g_{1\beta}$),
 % Source PDF 400
 \origpage{388}%
 $g_{2\beta}, g_{3\beta}$), we can in general bring this matrix to diagonal form. We shall denote its principal values (roots of the characteristic equation) by $p_1, p_2, p_3$, and assume that they are all real and distinct (concerning other cases, cf.~below); the unit vectors along the corresponding principal axes are $\mathbf{n}^{(1)}, \mathbf{n}^{(2)}$ and $\mathbf{n}^{(3)}$. Then the solution of equations (117.6) can be written in the form
@@ -777,7 +720,7 @@ The three numbers $p_1, p_2$ and $p_3$ obviously cannot all have the same value.
 Thus the metric (117.8) corresponds to a flat homogeneous but anisotropic space whose total volume increases (with increasing $t$) proportionally to $t$; the linear distances along two of the axes ($y$ and $z$) increase, while they decrease along the third axis ($x$). The moment $t = 0$ is a singular point of the solution; at this point the metric has a singularity which cannot be eliminated by any transformation of the reference system where the invariants of the four-dimensional curvature tensor vanish at infinity.\fn{The only exception is the case where $p_1 = p_2 = 0, p_3 = 1$. For these values we simply have a flat space-time; by the transformation $t \sinh z = \zeta$, $t \cosh z = \tau$ we can bring the metric (117.8) to galilean form. We also make reference to a paper that gives a variety of exact solutions of various types for the Einstein equations in vacuum, depending on a larger number of variables. B. K. Harrison, \emph{Phys. Rev.} 116, 1285 (1959).
 A solution of the type of (117.8) also exists in the case where the parameter is spacelike; we need only make the appropriate changes of sign, for example,
 \[\dd s^2 = x^{2p_1} \dd t^2 - \dd x^2 - x^{2p_2} \dd y^2 - x^{2p_3} \dd z^2.\]
-However, in this case there also exist solutions of another type, which occur when the characteristic equation of the matrix $\lambda_{\mu}^{\mu}$ in equations (117.6) has complex or coincident roots (cf.~problems 1 and 2). For the case of a timelike parameter $t$, these solutions are not possible, since the determinant $g$ in them would not satisfy the necessary condition $g < 0$.}
+However, in this case there also exist solutions of another type, which occur when the characteristic equation of the matrix $\lambda_\alpha^\beta$ in equations (117.6) has complex or coincident roots (cf.~problems 1 and 2). For the case of a timelike parameter $t$, these solutions are not possible, since the determinant $g$ in them would not satisfy the necessary condition $g < 0$.}
 
 The metric (117.8) is an exact solution of the Einstein equations for empty space. But near the singular point, for small $t$, it remains an approximate solution (to terms of highest order in $1/t$) even for the case of matter uniformly distributed in space. How and how fast the matter density changes is then determined simply by its equations of motion in the given gravitational field, while the influence of the matter back on the field is negligible. As $t \rightarrow \infty$, the matter density tends to infinity---in accordance with the physical character of the singularity (cf.~problem 3).
 
@@ -785,7 +728,7 @@ The metric (117.8) is an exact solution of the Einstein equations for empty spac
 \origpage{389}%
 \problems
 
-\problem Find the solution of equations (117.6) corresponding to the case where the characteristic equation of the matrix $\lambda_a^a$ has one real ($p_3$) and two complex ($p_{1,2} = p' \pm ip''$) roots.
+\problem Find the solution of equations (117.6) corresponding to the case where the characteristic equation of the matrix $\lambda_\alpha^\beta$ has one real ($p_3$) and two complex ($p_{1,2} = p' \pm \ii p''$) roots.
 
 \solution In this case the parameter $x^0$, on which all the quantities depend, must have spacelike character; we denote it by $x$. Correspondingly, we must now have $g_{00} = -1$ in (117.1). Equations (117.2--3) are not changed.
 
@@ -798,32 +741,32 @@ where $a$ is a constant (which can no longer be eliminated by a scale change alo
 \solution We know from the general theory of linear differential equations that in this case the system (117.6) can be brought to the following canonical form:
 \[\dot{g}_{11} = \frac{2p_1}{x} g_{11}, \quad \dot{g}_{2a} = \frac{2p_2}{x} g_{2a}, \quad \dot{g}_{3a} = \frac{2p_2}{x} g_{3a} + \frac{\lambda}{x} g_{2a}, \quad a = 2, 3,\]
 where $\lambda$ is a constant. If $\lambda = 0$, we return to (117.8). If $\lambda \neq 0$, we can put $\lambda = 1$; then
-\[g_{11} = -x^{2p_1}, \quad g_{2x} = a_x x^{2p_2}, \quad g_{3x} = b_x x^{2p_2} + a_x x^{2p_2} \ln x.\]
-From the condition $g_{23} = g_{32}$, we find that $a_2 = 0$, $a_3 := b_2$. By an appropriate choice of scale along the $x^2$ and $x^3$ axes, we finally bring the metric to the following form:
+\[g_{11} = -x^{2p_1}, \quad g_{2\alpha} = a_\alpha x^{2p_2}, \quad g_{3\alpha} = b_\alpha x^{2p_2} + a_\alpha x^{2p_2} \ln x.\]
+From the condition $g_{23} = g_{32}$, we find that $a_2 = 0$, $a_3 = b_2$. By an appropriate choice of scale along the $x^2$ and $x^3$ axes, we finally bring the metric to the following form:
 \[\dd s^2 = -\dd x^2 - x^{2p_1} (\dd x^1)^2 \pm 2x^{2p_2} \dd x^2 \dd x^3 + x^{2p_2} \ln x / a (\dd x^3)^2.\]
-The numbers $p_1$, $p_2$ can have the values 1, 0 or $-1.3$, $2/3$.
+The numbers $p_1$, $p_2$ can have the values 1, 0 or $-1/3$, $2/3$.
 
 \problem In the neighborhood of the singular point $t = 0$ find the law of variation with time of the density of matter distributed uniformly in the space with metric (117.8).
 
 \solution Neglecting the back influence of the matter on the field, we start from the hydrodynamic equations of motion
-\[\begin{aligned} \frac{1}{\sqrt{-g}} \frac{\partial}{\partial x'} (\sqrt{-g} \sigma u') &= 0, \\ (p + \epsilon)u^k \left( \frac{\partial u_i}{\partial x^k} - \frac{1}{2}u' \frac{\partial g_{ki}}{\partial x'} \right) &= -\frac{\partial p}{\partial x^i} - u_i u^k \frac{\partial p}{\partial x^k}, \end{aligned}\tag{1}\]
-contained in the equations $T_{i;k}^k = 0$ (cf.~\emph{Fluid Mechanics}, \S{}125). Here $\sigma$ is the entropy density; near the singularity we must use the ultrarelativistic equation of state, $p = \epsilon/3$, and then $\sigma \sim \epsilon^{3/4}$.
+\[\begin{aligned}\frac1{\sqrt{-g}}\frac{\partial}{\partial x^i}(\sqrt{-g}\,\sigma u^i)&=0,\\ (p+\varepsilon)u^k\left(\frac{\partial u_i}{\partial x^k}-\tfrac12u^l\frac{\partial g_{kl}}{\partial x^i}\right)&=-\frac{\partial p}{\partial x^i}-u_i u^k\frac{\partial p}{\partial x^k},\end{aligned}\tag{1}\]
+contained in the equations $T_{i;k}^k = 0$ (cf.~\emph{Fluid Mechanics}, \S{}125). Here $\sigma$ is the entropy density; near the singularity we must use the ultrarelativistic equation of state, $p = \varepsilon/3$, and then $\sigma \sim \varepsilon^{3/4}$.
 
 We denote the time factors in (117.8) by $a = t^{p_1}$, $b = t^{p_2}$, $c = t^{p_3}$. Since all quantities depend only on the time, and $\sqrt{-g} = abc$, eqs. (1) give
-\[\frac{\dd }{\dd t} (abcu_0 \epsilon^{3/4}) = 0, \quad 4\epsilon \frac{\dd u}{\dd t} + u_x \frac{\dd \epsilon}{\dd t} = 0.\]
+\[\frac{\dd }{\dd t} (abcu_0 \varepsilon^{3/4}) = 0, \quad 4\varepsilon \frac{\dd u_\alpha}{\dd t} + u_\alpha \frac{\dd \varepsilon}{\dd t} = 0.\]
 Then
-\[abcu_0 \epsilon^{3/4} = \text{const},\tag{2}\]
-\[u_x \epsilon^{1/4} = \text{const}.\tag{3}\]
-According to (3) all the covariant components $u_x$ are of the same order of magnitude. Of the contravariant components, the largest (for $t \rightarrow 0$) is $u^3 = u_3/c^2$. Keeping only the largest terms in the identity $u_i u' = 1$, we therefore get $u_0^2 \approx u_3 u^3 = (u_3)^2/c^2$, and then, from (2) and (3):
-\[\epsilon \sim \frac{1}{a^2 b^2}, \quad u_x \sim \sqrt{ab},\]
+\[abcu_0 \varepsilon^{3/4} = \text{const},\tag{2}\]
+\[u_\alpha \varepsilon^{1/4} = \text{const}.\tag{3}\]
+According to (3) all the covariant components $u_\alpha$ are of the same order of magnitude. Of the contravariant components, the largest (for $t \rightarrow 0$) is $u^3 = u_3/c^2$. Keeping only the largest terms in the identity $u_i u^i = 1$, we therefore get $u_0^2 \approx u_3 u^3 = (u_3)^2/c^2$, and then, from (2) and (3):
+\[\varepsilon \sim \frac{1}{a^2 b^2}, \quad u_\alpha \sim \sqrt{ab},\]
 or
-\[\epsilon \sim t^{-2(p_1 + p_2)} = t^{-2(1-p_3)}, \quad u_x \sim t^{(1-p_3)/2}.\tag{4}\]
+\[\varepsilon \sim t^{-2(p_1 + p_2)} = t^{-2(1-p_3)}, \quad u_\alpha \sim t^{(1-p_3)/2}.\tag{4}\]
 % Source PDF 402
 \origpage{390}%
-As it should, $\epsilon$ tends to infinity as $t \rightarrow 0$ for all values of $p_3$ except $p_3 = 1$, in accordance with the fact that a singularity in the metric with exponents $(0, 0, 1)$ is not physical.
+As it should, $\varepsilon$ tends to infinity as $t \rightarrow 0$ for all values of $p_3$ except $p_3 = 1$, in accordance with the fact that a singularity in the metric with exponents $(0, 0, 1)$ is not physical.
 
 The validity of the approximations used is verified by estimating the components $T_i^*$ that were dropped on the right sides of Eqs. (117.2-3). Their main terms are:
-\[\begin{aligned} T_0^0 &\sim \epsilon u_0^2 \sim t^{-(1+p_3)}, & T_1^1 &\sim \epsilon \sim t^{-2(1-p_3)}, \\ T_2^2 &\sim \epsilon u_2 u^2 \sim t^{-(1+2p_2-p_3)}, & T_3^3 &\sim \epsilon u_3 u^3 \sim t^{-(1+p_3)}. \end{aligned}\]
+\[\begin{aligned} T_0^0 &\sim \varepsilon u_0^2 \sim t^{-(1+p_3)}, & T_1^1 &\sim \varepsilon \sim t^{-2(1-p_3)}, \\ T_2^2 &\sim \varepsilon u_2 u^2 \sim t^{-(1+2p_2-p_3)}, & T_3^3 &\sim \varepsilon u_3 u^3 \sim t^{-(1+p_3)}. \end{aligned}\]
 They all actually increase more slowly as $t \rightarrow 0$ than the left sides of the equations, which grow like $t^{-2}$.
 
 \section{Oscillating regime of approach to a singular point}
@@ -833,23 +776,23 @@ Using the model of a universe with a homogeneous space of type IX we shall study
 We shall be interested in the behavior of the model near the singularity (which we choose as the time origin $t = 0$). As in the Kasner solution treated in \S{}117, the presence of matter does not affect the qualitative properties of this behavior. For simplicity we shall therefore assume at first that the space is empty.
 
 We take the quantities $\eta_{ab}(t)$ in (116.3) to be diagonal, denoting the diagonal elements by $a^2, b^2, c^2$; we here denote the three frame vectors $\mathbf{e}^1, \mathbf{e}^2, \mathbf{e}^3$ by $\mathbf{l}, \mathbf{m}, \mathbf{n}$. Then the spatial metric is written as:
-\[\gamma_{ab} = a^2 l_\alpha l_\beta + b^2 m_\alpha m_\beta + c^2 n_\alpha n_\beta.\tag{118.1}\]
+\[\gamma_{\alpha\beta} = a^2 l_\alpha l_\beta + b^2 m_\alpha m_\beta + c^2 n_\alpha n_\beta.\tag{118.1}\]
 For a space of type IX the structure constants are:\fn{The frame vectors corresponding to these constants are:
 \[\mathbf{l} = (\sin x^3, -\cos x^3 \sin x^1, 0), \quad \mathbf{m} = (\cos x^3, \sin x^3 \sin x^1, 0), \quad \mathbf{n} = (0, \cos x^1, 1).\]
-The coordinates run through values in the ranges $0 \leq x^1 \leq \pi$, $0 \leq x^2 \leq 2\pi$, $0 \leq x^3 \leq 4\pi$. The space is closed, and its volume
+The coordinates run through values in the ranges $0 < x^1 < \pi$, $0 < x^2 < 2\pi$, $0 < x^3 < 4\pi$. The space is closed, and its volume
 \[V = \int \sqrt{\gamma} \dd x^1 \dd x^2 \dd x^3 = abc \int \sin x^1 \dd x^1 \dd x^2 \dd x^3 = 16\pi^2 abc.\]
 When $a = b = c$ it goes over into a space of constant positive curvature with radius of curvature 2a.}
 \[C^{11} = C^{22} = C^{33} = 1\tag{118.2}\]
-\[(\text{and } C^{1_{23}} = C^{2_{31}} = C^{3_{12}} = 1).\]
+\[(\text{and } C^1_{23}=C^2_{31}=C^3_{12}=1).\]
 From (116.26) it can be seen that for these constants and a diagonal matrix $\eta_{ab}$, the components $R_{(a)}^0$ of the Ricci tensor vanish identically in the synchronous reference system. According to (116.26), the nondiagonal components $P_{(a)(b)}$ also vanish. The remaining components of the Einstein equations give the following system of equations for the functions $a, b, c$:
-\[\begin{aligned} \frac{(\dot{a}bc) \cdot}{abc} &= \frac{1}{2a^2b^2c^2} [(b^2 - c^2)^2 - a^4], \\ \frac{(abc) \cdot}{abc} &= \frac{1}{2a^2b^2c^2} [(a^2 - c^2)^2 - b^4], \\ \frac{(ab\dot{c}) \cdot}{abc} &= \frac{1}{2a^2b^2c^2} [(a^2 - b^2)^2 - c^4], \end{aligned}\tag{118.3}\]
+\[\begin{aligned} \frac{(\dot{a}bc)^{\boldsymbol\cdot}}{abc} &= \frac{1}{2a^2b^2c^2} [(b^2 - c^2)^2 - a^4], \\ \frac{(a\dot b c)^{\boldsymbol\cdot}}{abc} &= \frac{1}{2a^2b^2c^2} [(a^2 - c^2)^2 - b^4], \\ \frac{(ab\dot{c})^{\boldsymbol\cdot}}{abc} &= \frac{1}{2a^2b^2c^2} [(a^2 - b^2)^2 - c^4], \end{aligned}\tag{118.3}\]
 % Source PDF 403
 \origpage{391}%
 \[\frac{\ddot{a}}{a} + \frac{\ddot{b}}{b} + \frac{\ddot{c}}{c} = 0.\tag{118.4}\]
 [Equations (118.3) are the equation set $R_{(1)}^1 = R_{(2)}^2 = R_{(3)}^3 = 0$; equation (118.4) is the equation $R_0^0 = 0$.
 
 The time derivatives in the system (118.3--4) take on a simpler form if we introduce in place of the functions $a$, $b$, $c$, their logarithms $\alpha$, $\beta$, $\gamma$:
-\[a = e^\alpha, \quad b = e^\beta, \quad c = e^\gamma,\tag{118.5}\]
+\[a = \e^\alpha, \quad b = \e^\beta, \quad c = \e^\gamma,\tag{118.5}\]
 and in place of $t$, the variable $\tau$:
 \[\dd t = abc \, \dd \tau.\tag{118.6}\]
 Then:
@@ -862,7 +805,7 @@ This relation contains only first derivatives, and is a first integral of the eq
 Equations (118.3--4) cannot be solved exactly in analytic form, but permit a detailed qualitative study in the neighborhood of the singular point.
 
 We note first that if the right sides of equations (118.3) or (118.7) were absent, the system would have an exact solution, in which
-\[a \sim t^{p_1}, \quad b \sim t^{p_m}, \quad c \sim t^{p_n},\tag{118.10}\]
+\[a \sim t^{p_l}, \quad b \sim t^{p_m}, \quad c \sim t^{p_n},\tag{118.10}\]
 where $p_l$, $p_m$, and $p_n$ are numbers connected by the relations
 \[p_l + p_m + p_n = p_l^2 + p_m^2 + p_n^2 = 1\tag{118.11}\]
 [the analog of the Kasner solution (117.8) for a homogeneous flat space]. We have denoted the exponents by $p_l$, $p_m$, $p_n$, without assuming any order of their size; we shall retain the notation $p_1$, $p_2$, $p_3$ of \S{}117 for the triple of numbers arranged in the order $p_1 < p_2 < p_3$ and taking on values in the intervals (117.10) respectively. These numbers can be written in parametric form as
@@ -877,37 +820,37 @@ Figure 25 shows graphs of $p_1$, $p_2$ and $p_3$ as functions of $1/u$.
   \centering\input{figures/fig025}
   \caption{}\label{fig:25}
 \end{figure}
-We assume that the right sides of (118.7) are small over some time interval, so that they can be neglected and we have a ``Kasner-like'' regime (118.10). Such a situation cannot continue indefinitely as $t \rightarrow 0$, since some of the terms must be increasing. Thus, if the negative exponent belongs to the function $a(t)$ (so that $p_i = p_1 < 0$), then the disruption of the Kasner regime arises from the terms $a^4$; the other terms will drop off as $t$ decreases.
+We assume that the right sides of (118.7) are small over some time interval, so that they can be neglected and we have a ``Kasner-like'' regime (118.10). Such a situation cannot continue indefinitely as $t \rightarrow 0$, since some of the terms must be increasing. Thus, if the negative exponent belongs to the function $a(t)$ (so that $p_l = p_1 < 0$), then the disruption of the Kasner regime arises from the terms $a^4$; the other terms will drop off as $t$ decreases.
 
 Keeping only these terms on the right of (118.7), we get the system of equations
-\[\alpha_{,t,t} = -\frac{1}{2}e^{4\alpha}, \quad \beta_{,t,t} = \gamma_{,t,t} = \frac{1}{2}e^{4\alpha}.\tag{118.14}\]
-The solution of these equations should describe the evolution of the metric from the ``initial'' state,\fn{We recall that we are considering the evolution of the metric as $t \rightarrow 0$, so that the initial conditions correspond to a later, and not to an earlier time.} in which it is described by (118.10) with a definite choice of exponents (with $p_i < 0$); let $p_i = p_1, p_m = p_2, p_n = p_3$, so that
+\[\alpha_{,\tau,\tau} = -\frac{1}{2}\e^{4\alpha}, \quad \beta_{,\tau,\tau} = \gamma_{,\tau,\tau} = \frac{1}{2}\e^{4\alpha}.\tag{118.14}\]
+The solution of these equations should describe the evolution of the metric from the ``initial'' state,\fn{We recall that we are considering the evolution of the metric as $t \rightarrow 0$, so that the initial conditions correspond to a later, and not to an earlier time.} in which it is described by (118.10) with a definite choice of exponents (with $p_l < 0$); let $p_l = p_1, p_m = p_2, p_n = p_3$, so that
 \[a = t^{p_1}, \quad b = t^{p_2}, \quad c = t^{p_3}\]
 (the proportionality coefficients in these expressions can be set equal to unity without any loss of generality in the result obtained below). Since $abc = t$, $\tau = \ln t + \text{const}$, the initial conditions for (118.14) are formulated in the form
-\[\alpha_{,t} = p_1, \quad \beta_{,t} = p_2, \quad \gamma_{,t} = p_3.\]
-The first of equations (118.14) has the form of the equation of one-dimensional motion of a particle in the field of an exponential potential wall, where $\alpha$ plays the role of the coordinate. In this analogy, to the initial Kasner regime there corresponds a free motion with constant velocity $\alpha_{,t} = p_1$. After reflection from the wall, the particle will again move freely with the opposite sign of the velocity: $\alpha_{,t} = -p_1$. We also note that from equations (118.14), $\alpha_{,t} + \beta_{,t} = \text{const}$, and $\alpha_{,t} + \gamma_{,t} = \text{const}$, hence we find that $\beta_{,t}$ and $\gamma_{,t}$ take the values
-\[\beta_{,t} = p_2 + 2p_1, \quad \gamma_{,t} = p_3 + 2p_1.\]
+\[\alpha_{,\tau} = p_1, \quad \beta_{,\tau} = p_2, \quad \gamma_{,\tau} = p_3.\]
+The first of equations (118.14) has the form of the equation of one-dimensional motion of a particle in the field of an exponential potential wall, where $\alpha$ plays the role of the coordinate. In this analogy, to the initial Kasner regime there corresponds a free motion with constant velocity $\alpha_{,\tau} = p_1$. After reflection from the wall, the particle will again move freely with the opposite sign of the velocity: $\alpha_{,\tau} = -p_1$. We also note that from equations (118.14), $\alpha_{,\tau} + \beta_{,\tau} = \text{const}$, and $\alpha_{,\tau} + \gamma_{,\tau} = \text{const}$, hence we find that $\beta_{,\tau}$ and $\gamma_{,\tau}$ take the values
+\[\beta_{,\tau} = p_2 + 2p_1, \quad \gamma_{,\tau} = p_3 + 2p_1.\]
 
 % Source PDF 405
 \origpage{393}%
 Now determining $\alpha$, $\beta$, $\gamma$, and then $t$, using (118.6), we find
-\[e^\alpha \sim e^{-p_1 t}, \quad e^\beta \sim e^{(p_2 + 2p_1)t}, \quad e^\gamma \sim e^{(p_3 + 2p_1)t}\]
-\[t \sim e^{(1 + 2p_1)t},\]
+\[\e^\alpha \sim \e^{-p_1\tau}, \quad \e^\beta \sim \e^{(p_2 + 2p_1)\tau}, \quad \e^\gamma \sim \e^{(p_3 + 2p_1)\tau}\]
+\[t \sim \e^{(1 + 2p_1)\tau},\]
 i.e.
-\[a \sim t^{p'_1}, \quad b \sim t^{p'_m}, \quad c \sim t^{p'_n},\]
+\[a \sim t^{p'_l}, \quad b \sim t^{p'_m}, \quad c \sim t^{p'_n},\]
 where
-\[p'_1 = \frac{|p_1|}{1-2|p_1|}, \quad p'_m = \frac{p_2 - 2|p_1|}{1-2|p_1|}, \quad p'_n = \frac{p_3 - 2|p_1|}{1-2|p_1|}.\tag{118.15}\]
-Thus the action of the perturbation results in the replacement of one Kasner regime by another, with the negative power of $t$ shifting from one direction $\mathbf{l}$ to another $\mathbf{m}$: if we had $p_1 < 0$, then now $p'_m < 0$. In the course of the shift the function $a(t)$ goes through a maximum, and the function $b(t)$ through a minimum: the quantity $b(t)$ which previously decreased, begins to increase, the rising function $a(t)$ starts to drop, while $c(t)$ continues to fall off. The perturbation itself [the terms $a^4$ in (118.7)] which were rising, begin to drop and are damped out. Further evolution of the perturbation leads in an analogous way to increase of the perturbation due to the terms $b^4$ in (118.7), another shift of Kasner regime, etc.
+\[p'_l = \frac{|p_1|}{1-2|p_1|}, \quad p'_m = \frac{p_2 - 2|p_1|}{1-2|p_1|}, \quad p'_n = \frac{p_3 - 2|p_1|}{1-2|p_1|}.\tag{118.15}\]
+Thus the action of the perturbation results in the replacement of one Kasner regime by another, with the negative power of $t$ shifting from one direction $\mathbf{l}$ to another $\mathbf{m}$: if we had $p_l < 0$, then now $p'_m < 0$. In the course of the shift the function $a(t)$ goes through a maximum, and the function $b(t)$ through a minimum: the quantity $b(t)$ which previously decreased, begins to increase, the rising function $a(t)$ starts to drop, while $c(t)$ continues to fall off. The perturbation itself [the terms $a^4$ in (118.7)] which were rising, begin to drop and are damped out. Further evolution of the perturbation leads in an analogous way to increase of the perturbation due to the terms $b^4$ in (118.7), another shift of Kasner regime, etc.
 
 The rule for the shift of exponents (118.15) is conveniently represented by the parametrization (118.12): if
-\[p_1 = p_1(u), \quad p_m = p_2(u), \quad p_n = p_3(u),\]
+\[p_l = p_1(u), \quad p_m = p_2(u), \quad p_n = p_3(u),\]
 then
-\[p'_1 = p_2(u-1), \quad p'_m = p_1(u-1), \quad p'_n = p_3(u-1).\tag{118.16}\]
+\[p'_l = p_2(u-1), \quad p'_m = p_1(u-1), \quad p'_n = p_3(u-1).\tag{118.16}\]
 The larger of the two positive exponents remains positive.
 
 This process of shifting of Kasner regimes is the key to understanding the character of the evolution of the metric as we approach the singularity.
 
-The successive shifts (118.16) with bouncing of the negative exponent between the directions $\mathbf{l}$ and $\mathbf{m}$ continues so long as the integral part of the initial value of $u$ is not exhausted and $u$ becomes less than unity. The value $u < 1$ is transformed into $u > 1$, according to (118.13); at that moment, either $p_1$ or $p_m$ is negative, while $p_n$ becomes the smaller of the two positive numbers ($p_n = p_2$). The following series of shifts will now bounce the negative exponent between the directions $\mathbf{n}$ and $\mathbf{l}$ or between $\mathbf{n}$ and $\mathbf{m}$. For an arbitrary (irrational) initial value of $u$, the process of shifting continues without end.
+The successive shifts (118.16) with bouncing of the negative exponent between the directions $\mathbf{l}$ and $\mathbf{m}$ continues so long as the integral part of the initial value of $u$ is not exhausted and $u$ becomes less than unity. The value $u < 1$ is transformed into $u > 1$, according to (118.13); at that moment, either $p_l$ or $p_m$ is negative, while $p_n$ becomes the smaller of the two positive numbers ($p_n = p_2$). The following series of shifts will now bounce the negative exponent between the directions $\mathbf{n}$ and $\mathbf{l}$ or between $\mathbf{n}$ and $\mathbf{m}$. For an arbitrary (irrational) initial value of $u$, the process of shifting continues without end.
 
 In an exact solution the exponents $p_1$, $p_2$ and $p_3$ will, of course, lose their literal meaning. We note that the smearing that this produces in the definition of these numbers (and with them, the parameter $u$) although small, makes it meaningless to consider any special (e.g.~rational) values of $u$. This is why it is only meaningful to consider those regularities that are typical of the general case with irrational $u$,
 
@@ -915,12 +858,12 @@ Thus the process of evolution of the model toward the singular point is made up 
 % Source PDF 406
 \origpage{394}%
 succession of lengths of successive series of oscillations (i.e.~the number of Kasner epochs in each series)\fn{If the ``initial'' value of the parameter $u$ is $u_0 = k_0 + x_0$ (where $k_0$ is an integer and $x_0 < 1$) the length of the first series of oscillations will be $k_0$, while the initial value for the next series will be $u_1 = 1/x_0 \equiv k_1 + x_1$, etc. From this it is easy to conclude that the lengths of successive series will be given by the elements $k_0, k_1, k_2 \dots$ of the expansion of $u_0$ in an infinite (for irrational $u_0$) continued fraction
-\[\begin{gathered} u_0 = k_0 + \frac{1}{1} \\ k_1 + \frac{1}{1} \\ k_2 + \frac{1}{1} \\ k_3 + \dots \end{gathered}\]
+\[u_0=k_0+\cfrac{1}{k_1+\cfrac{1}{k_2+\cfrac{1}{k_3+\dots}}}.\]
 The succession of values of further elements in such an expansion is distributed according to statistical laws.} also takes on stochastic character.
 
 The successive series of oscillations crowd together as we approach the singularity. An infinite number of oscillations are contained between any finite world time $t$ and the moment $t = 0$. The natural variable for describing the time behavior of this evolution is not the time $t$, but its logarithm, $\ln t$, in terms of which the whole process of approach to the singular point is spread out to $-\infty$.
 
-In the solution described here we simplified the problem from the very start, assuming that the matrix $\eta_{ab}(t)$ in (116.3) is diagonal. The inclusion of nondiagonal components of $\eta_{ab}$ does not change the oscillatory character of the evolution of the metric or the law (118.16) for the shift of the exponents $p_1, p_m, p_n$ of successive Kasner epochs. It leads, however, to the appearance of an additional property: the shifting of the exponents is also accompanied by a change in the directions of the axes to which the exponents apply.\fn{Concerning this and other details of the behavior of homogeneous cosmological models of this type, cf.~V. A. Belinskii, E. M. Lifshitz and I. M. Khalatnikov, \emph{Adv. in Physics} 19, 525 (1970); \emph{Adv. in Physics}. 31, 639 (1982).}
+In the solution described here we simplified the problem from the very start, assuming that the matrix $\eta_{ab}(t)$ in (116.3) is diagonal. The inclusion of nondiagonal components of $\eta_{ab}$ does not change the oscillatory character of the evolution of the metric or the law (118.16) for the shift of the exponents $p_l, p_m, p_n$ of successive Kasner epochs. It leads, however, to the appearance of an additional property: the shifting of the exponents is also accompanied by a change in the directions of the axes to which the exponents apply.\fn{Concerning this and other details of the behavior of homogeneous cosmological models of this type, cf.~V. A. Belinskii, E. M. Lifshitz and I. M. Khalatnikov, \emph{Adv. in Physics} 19, 525 (1970); \emph{Adv. in Physics}. 31, 639 (1982).}
 
 \section{The time singularity in the general cosmological solution of the Einstein equations}
 
@@ -936,14 +879,14 @@ The singularity of the Friedmann solution is characterized by the fact that the 
 
 The singularity of oscillatory type, considered in the preceding section, is general in character---there exists a solution of the Einstein equations with such a singularity and containing the required set of arbitrary functions. We shall briefly describe the way to construct such a solution, without going into the details of the calculation.\fn{They can be found in V. A. Belinskii, E. M. Lifshitz and I. M. Khalatnikov, \emph{Adv. in Physics}. 31, 639 (1982).}
 
-As in the homogeneous model (\S{}118) the regime of approach to the singularity consists of successive series of Kasner epochs replacing one another. In the course of each epoch, the main terms (in $1/t$) in the spatial metric tensor (in the synchronous reference frame) have the form (118.1) with functions of the time $a$, $b$, $c$ from (118.10), but the vectors $l$, $m$, $n$ are now arbitrary functions of the space coordinates (and not definite functions, as in the homogeneous model). Now the $p_l$, $p_m$, $p_n$ are also functions (and not simply numbers), again related by the formulas (118.11). The metric constructed in this way satisfies the equations $R_0^0 = 0$ and $R_2^\theta = 0$ for the vacuum field (at least, their leading terms) over a certain finite time interval. The equations $R_2^0 = 0$ give rise to three relations (not containing the time) that must be imposed on the arbitrary functions of the space coordinates that are contained in the $\gamma_{x\beta}$. These relations connect ten different functions: three components of each of the three vectors $l$, $m$, $n$ and one function of the time exponents (since the functions $p_l$, $p_m$, $p_n$ are connected by two conditions (118.11). In determining the number of physically arbitrary functions we must also consider that the synchronous reference frame still admits transformations of the three spatial coordinates that do not affect the time. Thus the metric contains altogether $10 - 3 - 3 = 4$ arbitrary functions---just the number one should have in the general solution for the field in vacuum.
+As in the homogeneous model (\S{}118) the regime of approach to the singularity consists of successive series of Kasner epochs replacing one another. In the course of each epoch, the main terms (in $1/t$) in the spatial metric tensor (in the synchronous reference frame) have the form (118.1) with functions of the time $a$, $b$, $c$ from (118.10), but the vectors $\mathbf l$, $\mathbf m$, $\mathbf n$ are now arbitrary functions of the space coordinates (and not definite functions, as in the homogeneous model). Now the $p_l$, $p_m$, $p_n$ are also functions (and not simply numbers), again related by the formulas (118.11). The metric constructed in this way satisfies the equations $R_0^0 = 0$ and $R_\alpha^\beta = 0$ for the vacuum field (at least, their leading terms) over a certain finite time interval. The equations $R_\alpha^0 = 0$ give rise to three relations (not containing the time) that must be imposed on the arbitrary functions of the space coordinates that are contained in the $\gamma_{\alpha\beta}$. These relations connect ten different functions: three components of each of the three vectors $\mathbf l$, $\mathbf m$, $\mathbf n$ and one function of the time exponents (since the functions $p_l$, $p_m$, $p_n$ are connected by two conditions (118.11)). In determining the number of physically arbitrary functions we must also consider that the synchronous reference frame still admits transformations of the three spatial coordinates that do not affect the time. Thus the metric contains altogether $10 - 3 - 3 = 4$ arbitrary functions---just the number one should have in the general solution for the field in vacuum.
 
-The replacement of one Kasner regime by another occurs (just as in the homogeneous model) because of the presence in three of the six equations $R_2^\theta = 0$ of terms which, with decreasing $t$, increase more rapidly than the others, thus playing the role of a perturbation destroying the Kasner regime. These equations, in the general case, have a form differing from (118.14) only in a factor depending on the space coordinates ($1 \cdot \nabla\times  l / l \cdot m \times n$) on their right sides (where it is understood that of the three exponents $p_l$, $p_m$, $p_n$, $p_l$ is negative).\fn{For the homogeneous model, this factor coincides with the square of the structure constant $C^{11}$, and is constant by definition.} Since, however, eqs. (118.14) are a system of ordinary differential equations with respect to the time, this difference in no way affects their solution or the law that follows from this solution concerning the shift of Kasner exponents (118.16), or any of the further conclusions presented in \S{}118.\fn{If we impose on the arbitrary functions in the solution the supplementary condition $1 \cdot \nabla\times  l = 0$, the oscillations disappear, and the Kasner regime will continue right up to the point $t = 0$. Such a solution, however, contains one function fewer than is required in the general case.}
+The replacement of one Kasner regime by another occurs (just as in the homogeneous model) because of the presence in three of the six equations $R_\alpha^\beta = 0$ of terms which, with decreasing $t$, increase more rapidly than the others, thus playing the role of a perturbation destroying the Kasner regime. These equations, in the general case, have a form differing from (118.14) only in a factor depending on the space coordinates ($\mathbf l \cdot(\nabla\times\mathbf l) /\mathbf l \cdot(\mathbf m \times\mathbf n)$) on their right sides (where it is understood that of the three exponents $p_l$, $p_m$, $p_n$, $p_l$ is negative).\fn{For the homogeneous model, this factor coincides with the square of the structure constant $C^{11}$, and is constant by definition.} Since, however, eqs. (118.14) are a system of ordinary differential equations with respect to the time, this difference in no way affects their solution or the law that follows from this solution concerning the shift of Kasner exponents (118.16), or any of the further conclusions presented in \S{}118.\fn{If we impose on the arbitrary functions in the solution the supplementary condition $\mathbf l \cdot(\nabla\times\mathbf l) = 0$, the oscillations disappear, and the Kasner regime will continue right up to the point $t = 0$. Such a solution, however, contains one function fewer than is required in the general case.}
 
 The degree of generality of the solution is not reduced if matter is introduced: the matter
 % Source PDF 408
 \origpage{396}%
-``inscribes'' itself on the metric through all of the four new coordinate functions that are needed for assigning the initial distribution of its density and its three velocity components. The energy-momentum tensor $T_i^k$ of the matter introduces terms in the field equations that are of higher order in $1/r$ than the leading terms (in precise analogy to what was shown in problem 3 of \S{}117 for the plane homogeneous model).
+``inscribes'' itself on the metric through all of the four new coordinate functions that are needed for assigning the initial distribution of its density and its three velocity components. The energy-momentum tensor $T_i^k$ of the matter introduces terms in the field equations that are of higher order in $1/t$ than the leading terms (in precise analogy to what was shown in problem 3 of \S{}117 for the plane homogeneous model).
 
 Thus the existence of a singular point in the time is an extremely general property of solutions of the Einstein equations, where the process of approach to the singular point in the general case is oscillatory in character.\fn{The fact that a singular point exists in the general solution of the Einstein equations was first shown by R. Penrose, 1965, by topological methods, which, however, do not enable one to establish the specific analytic character of the singularity. A presentation of these methods and the theorems obtained using them is given in R. Penrose, \emph{Structure of Space-Time}, W. A. Benjamin, N.Y., 1968.} We emphasize that this character is not related to the presence of matter (and therefore not related to its equation of state), and is already typical of the empty space-time itself. The singularity of the monotonic, isotropic type, typical of the Friedmann solution, and dependent on the presence of matter, has only special significance. When we speak of singularities in the cosmological sense, we have in mind a singular point that is reached over all the space and not just over some limited part, as in the gravitational collapse of a finite body. But the generality of the oscillatory solution gives one a basis for assuming that the singularity reached by a finite body in its collapse below the event horizon in the comoving reference frame has this same character.
 
@@ -951,6 +894,7 @@ We have continually spoken of the direction of approach to the singular point as
 
 Concerning the question of the type of singularity in the past, an investigation based solely on some equations of gravitation can hardly give a general answer. It is natural to think that the choice of solution corresponding to the real world is related to some profound physical requirements, whose establishment on the basis of the existing theory of gravitation alone is impossible, and whose explanation will come only as the result of a further synthesis of physical theories. In this sense it could in principle turn out that this choice corresponds to some particular (e.g.~isotropic) type of singularity.
 
+\Needspace{18\baselineskip}
 Finally, it is necessary still to make the following remark. The domain of applicability of the Einstein equations in themselves is in no way limited in the region of small distances or large densities of matter in the sense that the equations in this limit do not lead to any internal contradictions (in contrast, for example, to the classical equations of electrodynamics). In this sense, the investigation of the singularity of the space-time metric on the basis of the Einstein equations is entirely correct. There is no doubt, however, that in this limit quantum phenomena become important, and we can say nothing about them in the present state of the theory. Only in a future synthesis of the theory of gravitation and quantum theory will it become clear which of the results of classical theory remain meaningful. At the same time there is no doubt that the very fact of the appearance of a
 % Source PDF 409
 \origpage{397}%

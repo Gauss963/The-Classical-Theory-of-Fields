@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\foreach \x/\y/\p/\col/\a in {0/0//BodyBlue/4.9,1.74/.67/'/FieldTeal/3.16}{
+\begin{scope}[shift={(\x,\y)}]
+\draw[\col,thick,->](0,0)--(0,\a*.67)node[above]{$Z\p$};
+\draw[\col,thick,->](0,0)--(\a,0)node[right]{$X\p$};
+\draw[\col,thick,->](0,0)--(-\a*.49,-\a*.39)node[below]{$Y\p$};
+\end{scope}}
+\foreach \x/\l in {2.46/B,3.42/A,4.38/C}{
+\draw[FieldTeal](\x,.59)--(\x,.77)node[above=1pt,black]{$\l$};}
+\draw[vec](3.18,1.02)--(2.7,1.02);
+\draw[vec](3.66,1.02)--(4.14,1.02);
+\end{tikzpicture}

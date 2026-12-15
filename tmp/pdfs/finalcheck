@@ -1,0 +1,22 @@
+set -e
+P=/opt/homebrew/Caskroom/miniconda/base/envs/General/bin/python
+Q=tmp/pdfs
+for i in 9 11 12 14;do $P $Q/part.py $i;done | tee $Q/revised
+$P - <<'PY'
+from pathlib import Path
+q=Path('tmp/pdfs')
+a=(q/'allchapters').read_text().splitlines()
+for l in (q/'revised').read_text().splitlines():
+ if l[0].isdigit():a[int(l.split()[0])-1]=l
+Path('proof/chapters.txt').write_text('\n'.join(a)+'\n')
+PY
+zsh $Q/build final
+$P $Q/map.py
+$P $Q/strict.py >$Q/strict
+cp $Q/strict.tsv proof/content.tsv
+$P $Q/render.py >$Q/render.log
+$P $Q/finalfigs.py
+$P $Q/layout.py >$Q/layout
+cp $Q/plate{1,21}.png proof/
+cp -R $Q/render/{new,old} proof/
+date

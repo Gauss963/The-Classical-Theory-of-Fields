@@ -1,0 +1,23 @@
+\begin{tikzpicture}[mechanics]
+\foreach \x/\d/\a/\b/\lab in {0/4.29/16.25/35.75/a,7.73/1.14/31.75/35.75/b}{
+\begin{scope}[xshift=\x cm]
+\coordinate(A)at(-\d,0);\coordinate(B)at(2.78,0);\coordinate(C)at({2.78*cos(70)},{1.76*sin(70)});
+\draw[track](0,0)ellipse(2.78 and 1.76);
+\draw[Guide,thick,motion=.76](A)--(B)node[pos=.54,above]{$\mathbf p_1$};
+\draw[ForceRed,thick,motion=.6](A)--(C)node[pos=.5,above=-1pt,sloped]{$\mathbf p'_1$};
+\draw[FieldTeal,thick,motion=.57](C)--(B)node[pos=.2,below left]{$\mathbf p'_2$};
+\fill (0,0)circle(1.65pt);
+\node[below]at(A){$A$};\node[right]at(B){$B$};\node[above right]at(C){$C$};
+\ifdim\d pt>3pt
+ \node at(-3.19,1.98){(a)\quad $m_1>m_2$};
+ \draw[ang]($(A)+(1.12,0)$)arc(0:17.51:1.12);
+ \node at(-1.43,.39){$\Theta_1$};
+\else
+ \node at(-1.73,1.98){(b)\quad $m_1<m_2$};
+ \draw[ang]($(A)+(.61,0)$)arc(0:38.32:.61);
+ \node at(.03,.34){$\Theta_1$};
+\fi
+\draw[ang](1.94,0)arc(180:137.86:.84);
+\node at(1.57,.32){$\Theta_2$};
+\end{scope}}
+\end{tikzpicture}

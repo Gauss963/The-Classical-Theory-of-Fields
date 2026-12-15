@@ -1,0 +1,15 @@
+\begin{tikzpicture}[mechanics]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (4.8,1.6);
+  \coordinate (C) at (2.7,2.76);
+  \draw[track,fill=BodyBlue!6] (A) .. controls (1.4,-.54) and (3.35,.15) .. (B)
+    .. controls (4.28,2.21) and (3.6,2.65) .. (C)
+    .. controls (1.41,2.15) and (.05,1.01) .. cycle;
+  \draw[guide] (-.44,-.26)--(2.7,1.6)--(5.86,1.6) (2.7,1.6)--(2.7,3.28);
+  \draw[vec] (A)--++(1,-.49) node[right] {$1$};
+  \draw[vec] (B)--++(.55,.86) node[right] {$2$};
+  \draw[vec] (C)--++(.93,.44) node[right] {$3$};
+  \draw[alt] (A)--++(0,1.05) node[above] {$1'$};
+  \foreach \p/\pos in {A/below,B/below right,C/above left}
+    \node[pt,label=\pos:{$\p$}] at (\p) {};
+\end{tikzpicture}

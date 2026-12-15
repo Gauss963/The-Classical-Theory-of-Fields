@@ -37,7 +37,7 @@ We derive the formulas for the spectral resolution of the field of the waves rad
 % Source PDF 185
 \origpage{173}%
 $\e^{-\ii \omega t}$, we find
-\[\mathbf{H}_\omega = \ii \mathbf{k} \times \mathbf{A}_\omega, \quad \mathbf{E}_\omega = \frac{ic}{\omega} (\mathbf{k} \times \mathbf{A}_\omega) \times \mathbf{k}.\tag{66.8}\]
+\[\mathbf{H}_\omega = \ii \mathbf{k} \times \mathbf{A}_\omega, \quad \mathbf{E}_\omega = \frac{\ii c}{\omega} (\mathbf{k} \times \mathbf{A}_\omega) \times \mathbf{k}.\tag{66.8}\]
 When speaking of the spectral distribution of the intensity of radiation, we must distinguish between expansions in Fourier series and Fourier integrals. We deal with the expansion into a Fourier integral in the case of the radiation accompanying the collision of charged particles. In this case the quantity of interest is the total amount of energy radiated during the time of the collision (and correspondingly lost by the colliding particles). Suppose $\dd \mathcal{E}_{\mathbf{n}\omega}$ is the energy radiated into the element of solid angle $\dd o$ in the form of waves with frequencies in the interval $\dd \omega$. According to the general formula (49.8), the part of the total radiation lying in the frequency interval $\dd \omega/2\pi$ is obtained from the usual formula for the intensity by replacing the square of the field by the square modulus of its Fourier component and multiplying by 2. Therefore we have in place of (66.6):
 \[\dd \mathcal{E}_{\mathbf{n}\omega} = \frac{c}{2\pi} |\mathbf{H}_\omega|^2 R_0^2 \dd o \frac{\dd \omega}{2\pi}.\tag{66.9}\]
 If the charges carry out a periodic motion, then the radiation field must be expanded in a Fourier series. According to the general formula (49.4) the intensities of the various components of the Fourier resolution are obtained from the usual formula for the intensity by replacing the field by the Fourier components and then multiplying by two. Thus the intensity of the radiation into the element of solid angle $\dd o$, with frequency $\omega = n\omega_0$ equals
@@ -45,7 +45,7 @@ If the charges carry out a periodic motion, then the radiation field must be exp
 Finally, we give the formulas for determining the Fourier components of the radiation field directly from the given motion of the radiating charges. For the Fourier integral expansion, we have:
 \[\mathbf{j}_\omega = \int_{-\infty}^{\infty} \mathbf{j} \e^{\ii \omega t} \dd t.\]
 Substituting this in (66.7) and changing from the continuous distribution of currents to a point charge moving along a trajectory $\mathbf{r}_0 = \mathbf{r}_0(t)$ (see \S{}64), we obtain:
-\[\mathbf{A}_\omega = \frac{\e^{\ii kR_0}}{cR_0} \int_{-\infty}^{+\infty} e\mathbf{v}(t) \e^{i[\omega t - \mathbf{k} \cdot \mathbf{r}_0(t)]} \dd t,\tag{66.11}\]
+\[\mathbf{A}_\omega = \frac{\e^{\ii kR_0}}{cR_0} \int_{-\infty}^{+\infty} e\mathbf{v}(t) \e^{\ii [\omega t - \mathbf{k} \cdot \mathbf{r}_0(t)]} \dd t,\tag{66.11}\]
 Since $\mathbf{v} = \dd \mathbf{r}_0/\dd t$, $\mathbf{v} \dd t = \dd \mathbf{r}_0$ and this formula can also be written in the form of a line integral taken along the trajectory of the charge:
 \[\mathbf{A}_\omega = e \frac{\e^{\ii kR_0}}{cR_0} \int \e^{\ii (\omega t - \mathbf{k} \cdot \mathbf{r}_0)} \dd \mathbf{r}_0.\tag{66.12}\]
 According to (66.8), the Fourier components of the magnetic field have the form:
@@ -54,7 +54,7 @@ If the charge carries out a periodic motion in a closed trajectory, then the fie
 % Source PDF 186
 \origpage{174}%
 the period $T$ of the motion (see \S{}49). For the Fourier component of the magnetic field with frequency $\omega = n\omega_0 = n(2\pi/T)$, we have
-\[\begin{aligned} \mathbf{H}_n &= e \frac{2\pi i n \e^{ikR_0}}{c^2 T^2 R_0} \int_0^T \e^{i[n\omega_0 t - \mathbf{k} \cdot \mathbf{r}_0(t)]} \mathbf{n} \times \mathbf{v}(t) \dd t \\ &= e \frac{2\pi i n \e^{ikR_0}}{c^2 T^2 R_0} \oint \e^{i(n\omega_0 t - \mathbf{k} \cdot \mathbf{r}_0)} \mathbf{n} \times \dd \mathbf{r}_0. \end{aligned}\tag{66.14}\]
+\[\begin{aligned} \mathbf{H}_n &= e \frac{2\pi \ii  n \e^{\ii kR_0}}{c^2 T^2 R_0} \int_0^T \e^{\ii [n\omega_0 t - \mathbf{k} \cdot \mathbf{r}_0(t)]} \mathbf{n} \times \mathbf{v}(t) \dd t \\ &= e \frac{2\pi \ii  n \e^{\ii kR_0}}{c^2 T^2 R_0} \oint \e^{\ii (n\omega_0 t - \mathbf{k} \cdot \mathbf{r}_0)} \mathbf{n} \times \dd \mathbf{r}_0. \end{aligned}\tag{66.14}\]
 In the second integral, the integration goes over the closed orbit of the particle.
 
 \par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
@@ -66,7 +66,7 @@ Find the four-dimensional expression for the spectral resolution of the four-mom
 Representing the four-potential $A_{i\omega}$ in a form analogous to (66.12), we get:
 \[\dd \mathcal{E}_{\mathbf{n}\omega} = -\frac{k^2 e^2}{4\pi^2} \chi_l \chi^{l*} \dd o \dd k,\]
 where $\chi^i$ denotes the four-vector
-\[\chi^i = \int \exp(-ik_l x^l) \dd x^i\]
+\[\chi^i = \int \exp(-\ii k_l x^l) \dd x^i\]
 and the integration is performed along the world line of the trajectory of the particle. Finally, changing to four-dimensional notation [including the four-dimensional ``volume element'' in $k$-space, as in (10.1a)], we find for the radiated four-momentum:
 \[\dd P^i = \frac{e^2 k^i}{2\pi^2 c} \chi_l \chi^{l*} \delta(k_m k^m) \dd ^4 k.\]
 \section{Dipole radiation}
@@ -271,15 +271,15 @@ parametric equations
 Here we have introduced the frequency
 \[\omega_0 = 2\pi/T = \sqrt{\alpha/\mu a^3} = \frac{(2|\mathcal{E}|)^{\frac{3}{2}}}{\alpha \mu^{1/2}}.\]
 Instead of the Fourier components of the coordinates, it is more convenient to calculate the Fourier components of the velocities, using the fact that $\dot{x}_n = -\ii \omega_0 nx_n$; $\dot{y}_n = -\ii \omega_0 ny_n$. We have
-\[x_n = \frac{\dot{x}_n}{-\ii \omega_0 n} = \frac{i}{\omega_0 n T} \int_0^T \e^{\ii \omega_0 n t} \dot{x} \dd t.\]
+\[x_n = \frac{\dot{x}_n}{-\ii \omega_0 n} = \frac{\ii }{\omega_0 n T} \int_0^T \e^{\ii \omega_0 n t} \dot{x} \dd t.\]
 But $\dot{x} \dd t = \dd x = -a \sin \xi \dd \xi$; transforming from an integral over $t$ to one over $\xi$, we have
-\[x_n = -\frac{ia}{2\pi n} \int_0^{2\pi} \e^{in(\xi - \varepsilon \sin \xi)} \sin \xi \dd \xi.\]
+\[x_n = -\frac{\ii a}{2\pi n} \int_0^{2\pi} \e^{\ii n(\xi - \varepsilon \sin \xi)} \sin \xi \dd \xi.\]
 Similarly, we find
-\[y_n = \frac{ia\sqrt{1-\varepsilon^2}}{2\pi n} \int_0^{2\pi} \e^{in(\xi - \varepsilon \sin \xi)} \cos \xi \dd \xi = \frac{ia\sqrt{1-\varepsilon^2}}{2\pi n\varepsilon} \int_0^{2\pi} \e^{in(\xi - \varepsilon \sin \xi)} \dd \xi\]
+\[y_n = \frac{\ii a\sqrt{1-\varepsilon^2}}{2\pi n} \int_0^{2\pi} \e^{\ii n(\xi - \varepsilon \sin \xi)} \cos \xi \dd \xi = \frac{\ii a\sqrt{1-\varepsilon^2}}{2\pi n\varepsilon} \int_0^{2\pi} \e^{\ii n(\xi - \varepsilon \sin \xi)} \dd \xi\]
 (in going from the first to the second integral, we write the integrand as $\cos \xi \equiv (\cos \xi - 1/\varepsilon) + 1/\varepsilon$; then the integral with $\cos \xi - 1/\varepsilon$ can be done, and gives identically zero). Finally, we use a formula of the theory of Bessel functions,
-\[\frac{1}{2\pi} \int_0^{2\pi} \e^{i(n\xi - x \sin \xi)} \dd \xi = \frac{1}{\pi} \int_0^\pi \cos(n\xi - x \sin \xi) \dd \xi = J_n(x),\tag{70.6}\]
+\[\frac{1}{2\pi} \int_0^{2\pi} \e^{\ii (n\xi - x \sin \xi)} \dd \xi = \frac{1}{\pi} \int_0^\pi \cos(n\xi - x \sin \xi) \dd \xi = J_n(x),\tag{70.6}\]
 where $J_n(x)$ is the Bessel function of integral order $n$. As a final result, we obtain the following expression for the required Fourier components:
-\[x_n = \frac{a}{n} J_n'(n\varepsilon), \quad y_n = \frac{ia\sqrt{1-\varepsilon^2}}{n\varepsilon} J_n(n\varepsilon)\tag{70.7}\]
+\[x_n = \frac{a}{n} J_n'(n\varepsilon), \quad y_n = \frac{\ii a\sqrt{1-\varepsilon^2}}{n\varepsilon} J_n(n\varepsilon)\tag{70.7}\]
 (the prime on the Bessel function means differentiation with respect to its argument).
 
 The expression for the intensity of the monochromatic components of the radiation is obtained by substituting $x_n$ and $y_n$ into the formula
@@ -290,67 +290,67 @@ In particular, we shall give the asymptotic formula for the intensity of very hi
 % Source PDF 196
 \origpage{184}%
 we use the formula
-\[J_n(n\epsilon) \cong \frac{1}{\sqrt{\pi}} \left(\frac{2}{n}\right)^{1/3} \Phi \left[ \left(\frac{n}{2}\right)^{2/3} (1-\epsilon^2) \right]\tag{70.9}\]
-\[n \gg 1, \quad 1-\epsilon \ll 1,\]
+\[J_n(n\varepsilon) \cong \frac{1}{\sqrt{\pi}} \left(\frac{2}{n}\right)^{1/3} \Phi \left[ \left(\frac{n}{2}\right)^{2/3} (1-\varepsilon^2) \right]\tag{70.9}\]
+\[n \gg 1, \quad 1-\varepsilon \ll 1,\]
 where $\Phi$ is the Airy function defined on p. 149.\fn{For $n \gg 1$, the main contributions to the integral
-\[J_n(n\epsilon) = \frac{1}{\pi} \int_0^\pi \cos [n(\xi - \epsilon \sin \xi)] \dd \xi\]
+\[J_n(n\varepsilon) = \frac{1}{\pi} \int_0^\pi \cos [n(\xi - \varepsilon \sin \xi)] \dd \xi\]
 come from small values of $\xi$ (for larger values of $\xi$, the integrand oscillates rapidly). In accordance with this, we expand the argument of the cosine in powers of $\xi$:
-\[J_n(n\epsilon) = \frac{1}{\pi} \int_0^\infty \cos \left[ n \left( \frac{1-\epsilon^2}{2} \xi + \frac{\xi^3}{6} \right) \right] \dd \xi;\]
-because of the rapid convergence of the integral, the upper limit has been replaced by $\infty$; the term in $\xi^3$ must be kept because the first order term contains the small coefficient $1-\epsilon \cong (1-\epsilon^2)/2$. The integral above is reduced to the form (70.9) by an obvious substitution.}
+\[J_n(n\varepsilon) = \frac{1}{\pi} \int_0^\infty \cos \left[ n \left( \frac{1-\varepsilon^2}{2} \xi + \frac{\xi^3}{6} \right) \right] \dd \xi;\]
+because of the rapid convergence of the integral, the upper limit has been replaced by $\infty$; the term in $\xi^3$ must be kept because the first order term contains the small coefficient $1-\varepsilon \cong (1-\varepsilon^2)/2$. The integral above is reduced to the form (70.9) by an obvious substitution.}
 
 Substituting in (70.8) gives:
-\[\begin{aligned} I_n &=  \frac{64 \cdot 2^{2/3}}{3\pi} \frac{n^{4/3} \mathcal{E}^4}{c^3 \alpha^2} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \\ &\quad{}\times\left\{ (1-\epsilon^2) \Phi^2 \left[ \left(\frac{n}{2}\right)^{2/3} (1-\epsilon^2) \right] + \left(\frac{2}{n}\right)^{2/3} \Phi'^2 \left[ \left(\frac{n}{2}\right)^{2/3} (1-\epsilon^2) \right] \right\}.\end{aligned}\tag{70.10}\]
-This result can also be expressed in terms of the MacDonald function $K_y$:
-\[I_n = (1-\epsilon^2)^2 \frac{64}{9\pi^2} \frac{n^2 \mathcal{E}^4}{c^3 \alpha^2} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \left\{ K_{1/3}^2 \left[ \frac{n}{3} (1-\epsilon^2)^{3/2} \right] + K_{2/3}^2 \left[ \frac{n}{3} (1-\epsilon^2)^{3/2} \right] \right\}\]
+\[\begin{aligned} I_n &=  \frac{64 \cdot 2^{2/3}}{3\pi} \frac{n^{4/3} \mathcal{E}^4}{c^3 \alpha^2} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \\ &\quad{}\times\left\{ (1-\varepsilon^2) \Phi^2 \left[ \left(\frac{n}{2}\right)^{2/3} (1-\varepsilon^2) \right] + \left(\frac{2}{n}\right)^{2/3} \Phi'^2 \left[ \left(\frac{n}{2}\right)^{2/3} (1-\varepsilon^2) \right] \right\}.\end{aligned}\tag{70.10}\]
+This result can also be expressed in terms of the MacDonald function $K_\nu$:
+\[I_n = (1-\varepsilon^2)^2 \frac{64}{9\pi^2} \frac{n^2 \mathcal{E}^4}{c^3 \alpha^2} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \left\{ K_{1/3}^2 \left[ \frac{n}{3} (1-\varepsilon^2)^{3/2} \right] + K_{2/3}^2 \left[ \frac{n}{3} (1-\varepsilon^2)^{3/2} \right] \right\}\]
 (the necessary formulas are given in the footnote on p. 202).
 
 Next, we consider the collision of two attracting charged particles. Their relative motion is described as the motion of a particle with mass $\mu$ in the hyperbola
-\[1 + \epsilon \cos \phi = -\frac{a(\epsilon^2 - 1)}{r},\tag{70.11}\]
+\[1 + \varepsilon \cos \phi = -\frac{a(\varepsilon^2 - 1)}{r},\tag{70.11}\]
 where
-\[a = \frac{\alpha}{2\mathcal{E}}, \quad \epsilon = \sqrt{1 + \frac{2\mathcal{E}M^2}{\mu \alpha^2}}\tag{70.12}\]
+\[a = \frac{\alpha}{2\mathcal{E}}, \quad \varepsilon = \sqrt{1 + \frac{2\mathcal{E}M^2}{\mu \alpha^2}}\tag{70.12}\]
 (now $\mathcal{E} > 0$). The time dependence of $r$ is given by the parametric equations
-\[r = a(\epsilon \cosh \xi - 1), \quad t = \sqrt{\frac{\mu a^3}{\alpha}} (\epsilon \sinh \xi - \xi),\tag{70.13}\]
+\[r = a(\varepsilon \cosh \xi - 1), \quad t = \sqrt{\frac{\mu a^3}{\alpha}} (\varepsilon \sinh \xi - \xi),\tag{70.13}\]
 where the parameter $\xi$ runs through values from $-\infty$ to $+\infty$. For the coordinates $x, y$, we have
-\[x = a(\epsilon - \cosh \xi), \quad y = a\sqrt{\epsilon^2 - 1} \sinh \xi.\tag{70.14}\]
+\[x = a(\varepsilon - \cosh \xi), \quad y = a\sqrt{\varepsilon^2 - 1} \sinh \xi.\tag{70.14}\]
 % Source PDF 197
 \origpage{185}%
 The calculation of the Fourier components (we are now dealing with expansion in a Fourier integral) proceeds in complete analogy to the preceding case. We find the result:
-\[x_\omega = \frac{\pi a}{\omega} H_{i\nu }^{(1)'}(i\nu \epsilon), \quad y_\omega = -\frac{\pi a\sqrt{\epsilon^2-1}}{\omega\epsilon} H_{i\nu }^{(1)}(i\nu \epsilon).\tag{70.15}\]
-where $H_{i\nu }^{(1)}$ is the Hankel function of the first kind, of order $i\nu $, and we have introduced the notation
+\[x_\omega = \frac{\pi a}{\omega} H_{\ii \nu }^{(1)'}(\ii \nu \varepsilon), \quad y_\omega = -\frac{\pi a\sqrt{\varepsilon^2-1}}{\omega\varepsilon} H_{\ii \nu }^{(1)}(\ii \nu \varepsilon).\tag{70.15}\]
+where $H_{\ii \nu }^{(1)}$ is the Hankel function of the first kind, of order $\ii \nu $, and we have introduced the notation
 \[\nu  = \frac{\omega}{\sqrt{\frac{\alpha}{\mu a^3}}} = \frac{\omega\alpha}{\mu v_0^3}\tag{70.16}\]
-($v_0$ is the relative velocity of the particles at infinity; the energy $\mathcal{E} = \mu v_0^2/2$).\fn{Note that the function $H_{i\nu }^{(1)}(i\nu \epsilon)$ is purely imaginary, while its derivative $H_{i\nu }^{(1)'}(i\nu \epsilon)$ is real.} In the calculation we have used the formula from the theory of Bessel functions:
-\[\int_{-\infty}^{+\infty} e^{p\zeta - ix \sinh \zeta} \dd \zeta = \ii \pi H_p^{(1)}(ix).\tag{70.17}\]
+($v_0$ is the relative velocity of the particles at infinity; the energy $\mathcal{E} = \mu v_0^2/2$).\fn{Note that the function $H_{\ii \nu }^{(1)}(\ii \nu \varepsilon)$ is purely imaginary, while its derivative $H_{\ii \nu }^{(1)'}(\ii \nu \varepsilon)$ is real.} In the calculation we have used the formula from the theory of Bessel functions:
+\[\int_{-\infty}^{+\infty} \e^{p\zeta - \ii x \sinh \zeta} \dd \zeta = \ii \pi H_p^{(1)}(\ii x).\tag{70.17}\]
 Substituting (70.15) in the formula
 \[\dd \mathcal{E}_\omega = \frac{4\omega^4\mu^2}{3c^3} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 (|x_\omega|^2 + |y_\omega|^2) \frac{\dd \omega}{2\pi}\]
 [see (67.10)], we get:
-\[\dd \mathcal{E}_\omega = \frac{\pi\mu^2\alpha^2\omega^2}{6c^3\mathcal{E}^2} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \left\{ [H_{i\nu }^{(1)'}(i\nu \epsilon)]^2 + \frac{\epsilon^2-1}{\epsilon^2} [H_{i\nu }^{(1)}(i\nu \epsilon)]^2 \right\} \dd \omega.\tag{70.18}\]
-A quantity of greater interest is the ``effective radiation'' during the scattering of a parallel beam of particles (see \S{}68). To calculate it, we multiply $\dd \mathcal{E}_\omega$ by $2\pi\rho \dd \rho$ and integrate over all $\rho$ from zero to infinity. We transform from an integral over $\rho$ to one over $\epsilon$ (between the limits 1 and $\infty$) using the fact that $2\pi\rho \dd \rho = 2\pi a^2\epsilon \dd \epsilon$; this relation follows from the definition (70.12), in which the angular momentum $M$ and the energy $\mathcal{E}$ are related to the impact parameter $\rho$ and the velocity $v_0$ by
+\[\dd \mathcal{E}_\omega = \frac{\pi\mu^2\alpha^2\omega^2}{6c^3\mathcal{E}^2} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \left\{ [H_{\ii \nu }^{(1)'}(\ii \nu \varepsilon)]^2 + \frac{\varepsilon^2-1}{\varepsilon^2} [H_{\ii \nu }^{(1)}(\ii \nu \varepsilon)]^2 \right\} \dd \omega.\tag{70.18}\]
+A quantity of greater interest is the ``effective radiation'' during the scattering of a parallel beam of particles (see \S{}68). To calculate it, we multiply $\dd \mathcal{E}_\omega$ by $2\pi\rho \dd \rho$ and integrate over all $\rho$ from zero to infinity. We transform from an integral over $\rho$ to one over $\varepsilon$ (between the limits 1 and $\infty$) using the fact that $2\pi\rho \dd \rho = 2\pi a^2\varepsilon \dd \varepsilon$; this relation follows from the definition (70.12), in which the angular momentum $M$ and the energy $\mathcal{E}$ are related to the impact parameter $\rho$ and the velocity $v_0$ by
 \[M = \mu\rho v_0, \quad \mathcal{E} = \mu \frac{v_0^2}{2}.\]
 The resultant integral can be directly integrated with the aid of the formula
 \[z \left[ Z_p'^2 + \left( \frac{p^2}{z^2} - 1 \right) Z_p^2 \right] = \frac{\dd }{\dd z} (zZ_p Z_p'),\]
 where $Z_p(z)$ is an arbitrary solution of the Bessel equation of order $p$.\fn{This formula is a direct consequence of the Bessel equation
-\[Z'' + \frac{1}{z} Z' + \left( 1 - \frac{p^2}{z^2} \right) Z = 0.\]} Keeping in mind that for $\epsilon \rightarrow \infty$, the Hankel function $H_{i\nu }^{(1)}(i\nu \epsilon)$ goes to zero, we get as our result the following formula:
-\[\dd \kappa_\omega = \frac{4\pi^2\alpha^3\omega}{3c^3\mu v_0^5} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 |H_{i\nu }^{(1)}(i\nu )| H_{i\nu }^{(1)'}(i\nu ) \dd \omega.\tag{70.19}\]
+\[Z'' + \frac{1}{z} Z' + \left( 1 - \frac{p^2}{z^2} \right) Z = 0.\]} Keeping in mind that for $\varepsilon \rightarrow \infty$, the Hankel function $H_{\ii \nu }^{(1)}(\ii \nu \varepsilon)$ goes to zero, we get as our result the following formula:
+\[\dd \kappa_\omega = \frac{4\pi^2\alpha^3\omega}{3c^3\mu v_0^5} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 |H_{\ii \nu }^{(1)}(\ii \nu )| H_{\ii \nu }^{(1)'}(\ii \nu ) \dd \omega.\tag{70.19}\]
 % Source PDF 198
 \origpage{186}%
 Let us consider the limiting cases of low and high frequencies. In the integral
-\[\int_{-\infty}^{+\infty} \e^{i\nu (\xi - \sinh \xi)} \dd \xi = \ii \pi H_{i\nu }^{(1)}(i\nu )\tag{70.20}\]
+\[\int_{-\infty}^{+\infty} \e^{\ii \nu (\xi - \sinh \xi)} \dd \xi = \ii \pi H_{\ii \nu }^{(1)}(\ii \nu )\tag{70.20}\]
 defining the Hankel function, the only important range of the integration parameter $\xi$ is that in which the exponent is of order unity. For low frequencies ($\nu  \ll 1$), only the region of large $\xi$ is important. But for large $\xi$ we have $\sinh \xi \gg \xi$. Thus, approximately,
-\[H_{i\nu }^{(1)}(i\nu ) \cong -\frac{i}{\pi} \int_{-\infty}^{+\infty} \e^{-i\nu  \sinh \xi} \dd \xi = H_0^{(1)}(i\nu ).\]
+\[H_{\ii \nu }^{(1)}(\ii \nu ) \cong -\frac{\ii }{\pi} \int_{-\infty}^{+\infty} \e^{-\ii \nu  \sinh \xi} \dd \xi = H_0^{(1)}(\ii \nu ).\]
 Similarly, we find that
-\[H_{i\nu }^{(1)'}(i\nu ) \cong H_0^{(1)'}(i\nu ).\]
+\[H_{\ii \nu }^{(1)'}(\ii \nu ) \cong H_0^{(1)'}(\ii \nu ).\]
 Using the approximate expression (for small $x$) from the theory of Bessel functions:
-\[iH_0^{(1)}(ix) \cong \frac{2}{\pi} \ln \frac{2}{\gamma x}\]
-($\gamma = e^C$, where $C$ is the Euler constant; $\gamma = 1.781\dots$), we get the following expression for the effective radiation at low frequencies:
+\[\ii H_0^{(1)}(\ii x) \cong \frac{2}{\pi} \ln \frac{2}{\gamma x}\]
+($\gamma = \e^C$, where $C$ is the Euler constant; $\gamma = 1.781\dots$), we get the following expression for the effective radiation at low frequencies:
 \[\dd \kappa_\omega = \frac{16\alpha^2}{3v_0^2 c^3} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \ln \left( \frac{2\mu v_0^3}{\gamma \omega \alpha} \right) \dd \omega \quad \text{for } \omega \ll \frac{\mu v_0^3}{\alpha}.\tag{70.21}\]
 It depends logarithmically on the frequency.
 
 For high frequencies ($\nu  \gg 1$), on the other hand, the region of small $\xi$ is important in the integral (70.20). In accordance with this, we expand the exponent of the integrand in powers of $\xi$ and get, approximately,
-\[H_{i\nu }^{(1)}(i\nu ) \cong -\frac{i}{\pi} \int_{-\infty}^{+\infty} e^{-\frac{i\nu \xi^3}{6}} \dd \xi = -\frac{2i}{\pi} \operatorname{Re} \left( \int_0^\infty e^{-\frac{i\nu \xi^3}{6}} \dd \xi \right).\]
-By the substitution $i\nu \xi^3/6 = \eta$, the integral goes over into the $\Gamma$-function, and we obtain the result:
-\[H_{i\nu }^{(1)}(i\nu ) \cong -\frac{i}{\pi\sqrt{3}} \left(\frac 6\nu \right)^{1/3} \Gamma\left(\frac{1}{3}\right).\]
+\[H_{\ii \nu }^{(1)}(\ii \nu ) \cong -\frac{\ii }{\pi} \int_{-\infty}^{+\infty} \e^{-\frac{\ii \nu \xi^3}{6}} \dd \xi = -\frac{2\ii }{\pi} \operatorname{Re} \left( \int_0^\infty \e^{-\frac{\ii \nu \xi^3}{6}} \dd \xi \right).\]
+By the substitution $\ii \nu \xi^3/6 = \eta$, the integral goes over into the $\Gamma$-function, and we obtain the result:
+\[H_{\ii \nu }^{(1)}(\ii \nu ) \cong -\frac{\ii }{\pi\sqrt{3}} \left(\frac 6\nu \right)^{1/3} \Gamma\left(\frac{1}{3}\right).\]
 Similarly, we find
-\[H_{i\nu }^{(1)'}(i\nu ) \cong \frac{1}{\pi\sqrt{3}} \left(\frac 6\nu \right)^{2/3} \Gamma\left(\frac{2}{3}\right).\]
+\[H_{\ii \nu }^{(1)'}(\ii \nu ) \cong \frac{1}{\pi\sqrt{3}} \left(\frac 6\nu \right)^{2/3} \Gamma\left(\frac{2}{3}\right).\]
 Next, using the formula of the theory of the $\Gamma$-function,
 \[\Gamma(x)\Gamma(1-x) = \frac{\pi}{\sin \pi x},\]
 we obtain for the effective radiation at high frequencies:
@@ -361,14 +361,14 @@ We now proceed to the radiation accompanying the collision of two particles repe
 % Source PDF 199
 \origpage{187}%
 each other according to the Coulomb law $U = \alpha/r(\alpha > 0)$. The motion occurs in a hyperbola,
-\[-1 + \epsilon \cos \phi = \frac{a(\epsilon^2 - 1)}{r},\tag{70.23}\]
-\[x = a(\epsilon + \cosh \xi), \quad y = a\sqrt{\epsilon^2 - 1} \sinh \xi,\]
-\[t = \sqrt{\frac{\mu a^3}{\alpha}} (\epsilon \sinh \xi + \xi)\tag{70.24}\]
-[$a$ and $\epsilon$ as in (70.12)]. All the calculations for this case reduce immediately to those given above, so it is not necessary to present them. Namely, the integral
-\[x_\omega = \frac{ia}{\omega} \int_{-\infty}^{+\infty} \e^{i\nu (\epsilon \sinh \xi + \xi)} \sinh \xi \dd \xi\]
-for the Fourier component of the coordinate $x$ reduces, by making the substitution $\xi \rightarrow \ii \pi - \xi$, to the integral for the case of attraction, multiplied by $-e^{-\pi \nu }$; the same holds for $y_\omega$.
+\[-1 + \varepsilon \cos \phi = \frac{a(\varepsilon^2 - 1)}{r},\tag{70.23}\]
+\[x = a(\varepsilon + \cosh \xi), \quad y = a\sqrt{\varepsilon^2 - 1} \sinh \xi,\]
+\[t = \sqrt{\frac{\mu a^3}{\alpha}} (\varepsilon \sinh \xi + \xi)\tag{70.24}\]
+[$a$ and $\varepsilon$ as in (70.12)]. All the calculations for this case reduce immediately to those given above, so it is not necessary to present them. Namely, the integral
+\[x_\omega = \frac{\ii a}{\omega} \int_{-\infty}^{+\infty} \e^{\ii \nu (\varepsilon \sinh \xi + \xi)} \sinh \xi \dd \xi\]
+for the Fourier component of the coordinate $x$ reduces, by making the substitution $\xi \rightarrow \ii \pi - \xi$, to the integral for the case of attraction, multiplied by $-\e^{-\pi \nu }$; the same holds for $y_\omega$.
 
-Thus the expressions for the Fourier components $x_\omega, y_\omega$ in the case of repulsion differ from the corresponding expressions for the case of attraction by the factor $e^{-\pi \nu }$. So the only change in the formulas for the radiation is an additional factor $e^{-2\pi \nu }$. In particular, for low frequencies we get the previous formula (70.21) (since for $\nu  \ll 1$, $e^{-2\pi \nu } \cong 1$). For high frequencies, the effective radiation has the form
+Thus the expressions for the Fourier components $x_\omega, y_\omega$ in the case of repulsion differ from the corresponding expressions for the case of attraction by the factor $\e^{-\pi \nu }$. So the only change in the formulas for the radiation is an additional factor $\e^{-2\pi \nu }$. In particular, for low frequencies we get the previous formula (70.21) (since for $\nu  \ll 1$, $\e^{-2\pi \nu } \cong 1$). For high frequencies, the effective radiation has the form
 \[\dd \kappa_\omega = \frac{16\pi\alpha^2}{3^{3/2}v_0^2c^3} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \exp \left( -\frac{2\pi\omega\alpha}{\mu v_0^3} \right) \dd \omega, \quad \text{for } \omega \gg \frac{\mu v_0^3}{\alpha}.\tag{70.25}\]
 It drops exponentially with increasing frequency.
 
@@ -382,7 +382,7 @@ where we have used the equation of motion $\mu \ddot{\mathbf r} = -\alpha \mathb
 \[\bar I = \frac{1}{T} \int_0^T I \dd t = \frac{2^{3/2}}{3c^3} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \frac{\mu^{5/2} \alpha^3 |\mathcal{E}|^{3/2}}{M^5} \left( 3 - \frac{2|\mathcal{E}|M^2}{\mu \alpha^2} \right).\]
 \problem Calculate the total radiation $\Delta \mathcal{E}$ for the collision of two charged particles.
 
-\solution In the case of attraction the trajectory is the hyperbola (70.11) and in the case of repulsion, (70.23). The angle between the asymptotes of the hyperbola and its axis is $\phi_0$, determined from $\pm \cos \phi_0 = 1/\epsilon$, and the angle of deflection of the particles (in the system of coordinates in which the center of mass is at rest) is $\chi = |\pi - 2\phi_0|$. The calculation proceeds the same as in Problem
+\solution In the case of attraction the trajectory is the hyperbola (70.11) and in the case of repulsion, (70.23). The angle between the asymptotes of the hyperbola and its axis is $\phi_0$, determined from $\pm \cos \phi_0 = 1/\varepsilon$, and the angle of deflection of the particles (in the system of coordinates in which the center of mass is at rest) is $\chi = |\pi - 2\phi_0|$. The calculation proceeds the same as in Problem
 % Source PDF 200
 \origpage{188}%
 1 (the integral over $\phi$ is taken between the limits $-\phi_0$ and $+\phi_0$). The result for the case of attraction is
@@ -511,20 +511,20 @@ The results obtained determine the field at distances of the order of the wavele
 understood that in all these formulas it is not permissible to take $1/R_0$ out from under the differentiation sign, since the ratio of terms containing $1/R_0^2$ to terms with $1/R_0$ is just of the same order as $\lambda/R_0$.
 
 Finally, we give the formulas for the Fourier components of the field. To determine $\mathbf{H}_\omega$, we substitute in (72.3) for $\mathbf{H}$ and $\mathbf{d}$ their monochromatic components $\mathbf{H}_\omega \e^{-\ii \omega t}$ and $\mathbf{d}_\omega \e^{-\ii \omega t}$, respectively. However, we must remember that the quantities on the right sides of equations (72.1) to (72.5) refer to the time $t' = t - (R_0/c)$. Therefore we must substitute in place of $\mathbf{d}$ the expression
-\[\mathbf{d}_\omega \e^{-\ii \omega \left( t - \frac{R_0}{c} \right)} = \mathbf{d}_\omega \e^{-\ii \omega t + ikR_0}.\]
+\[\mathbf{d}_\omega \e^{-\ii \omega \left( t - \frac{R_0}{c} \right)} = \mathbf{d}_\omega \e^{-\ii \omega t + \ii kR_0}.\]
 Making the substitution and dividing by $\e^{-\ii \omega t}$, we get
-\[\mathbf{H}_\omega = -ik \nabla\times  \left( \mathbf{d}_\omega \frac{\e^{ikR_0}}{R_0} \right) = ik \mathbf{d}_\omega \times \nabla \frac{\e^{ikR_0}}{R_0}.\]
+\[\mathbf{H}_\omega = -\ii k \nabla\times  \left( \mathbf{d}_\omega \frac{\e^{\ii kR_0}}{R_0} \right) = \ii k \mathbf{d}_\omega \times \nabla \frac{\e^{\ii kR_0}}{R_0}.\]
 or, performing the differentiation,
-\[\mathbf{H}_\omega = ik \mathbf{d}_\omega \times \mathbf{n} \left( \frac{ik}{R_0} - \frac{1}{R_0^2} \right) \e^{ikR_0},\tag{72.6}\]
+\[\mathbf{H}_\omega = \ii k \mathbf{d}_\omega \times \mathbf{n} \left( \frac{\ii k}{R_0} - \frac{1}{R_0^2} \right) \e^{\ii kR_0},\tag{72.6}\]
 where $\mathbf{n}$ is a unit vector along $\mathbf{R}_0$.
 
 In similar fashion, we find from (72.4):
-\[\mathbf{E}_\omega = k^2 \mathbf{d}_\omega \frac{\e^{ikR_0}}{R_0} + (\mathbf{d}_\omega \cdot \nabla) \nabla \frac{\e^{ikR_0}}{R_0},\]
+\[\mathbf{E}_\omega = k^2 \mathbf{d}_\omega \frac{\e^{\ii kR_0}}{R_0} + (\mathbf{d}_\omega \cdot \nabla) \nabla \frac{\e^{\ii kR_0}}{R_0},\]
 and differentiation gives
-\[\mathbf{E}_\omega = \mathbf{d}_\omega \left( \frac{k^2}{R_0} + \frac{ik}{R_0^2} - \frac{1}{R_0^3} \right) \e^{ikR_0} + \mathbf{n}(\mathbf{n} \cdot \mathbf{d}_\omega) \left( -\frac{k^2}{R_0} - \frac{3ik}{R_0^2} + \frac{3}{R_0^3} \right) \e^{ikR_0}.\tag{72.7}\]
+\[\mathbf{E}_\omega = \mathbf{d}_\omega \left( \frac{k^2}{R_0} + \frac{\ii k}{R_0^2} - \frac{1}{R_0^3} \right) \e^{\ii kR_0} + \mathbf{n}(\mathbf{n} \cdot \mathbf{d}_\omega) \left( -\frac{k^2}{R_0} - \frac{3\ii k}{R_0^2} + \frac{3}{R_0^3} \right) \e^{\ii kR_0}.\tag{72.7}\]
 At distances large compared to the wave length ($kR_0 \gg 1$), we can neglect the terms in $1/R_0^2$ and $1/R_0^3$ in formulas (72.7) and (72.6), and we arrive at the field in the ``wave zone'',
-\[\mathbf{E}_\omega = \frac{k^2}{R_0} \mathbf{n} \times (\mathbf{d}_\omega \times \mathbf{n}) \e^{ikR_0}, \quad \mathbf{H}_\omega = -\frac{k^2}{R_0} \mathbf{d}_\omega \times \mathbf{n} \e^{ikR_0}.\]
-At distances which are small compared to the wave length ($kR_0 \ll 1$), we neglect the terms in $1/R_0$ and $1/R_0^2$ and set $\e^{ikR_0} \cong 1$; then
+\[\mathbf{E}_\omega = \frac{k^2}{R_0} \mathbf{n} \times (\mathbf{d}_\omega \times \mathbf{n}) \e^{\ii kR_0}, \quad \mathbf{H}_\omega = -\frac{k^2}{R_0} \mathbf{d}_\omega \times \mathbf{n} \e^{\ii kR_0}.\]
+At distances which are small compared to the wave length ($kR_0 \ll 1$), we neglect the terms in $1/R_0$ and $1/R_0^2$ and set $\e^{\ii kR_0} \cong 1$; then
 \[\mathbf{E}_\omega = \frac{1}{R_0^3} \{ 3\mathbf{n}(\mathbf{d}_\omega \cdot \mathbf{n}) - \mathbf{d}_\omega \},\]
 which corresponds to the static field of an electric dipole (\S{}40); in this approximation, the magnetic field vanishes.
 
@@ -552,7 +552,7 @@ The field intensities for magnetic dipole radiation are:
 Comparing with (72.3), (72.5), we see that in the magnetic dipole case, $\mathbf{E}$ and $\mathbf{H}$ are expressed in terms of $m$ in the same way as---$\mathbf{H}$ and $\mathbf{E}$ are expressed in terms of $d$ for the electric dipole case.
 
 The spectral components of the potentials of the quadrupole radiation are:
-\[A_\alpha^{(\omega)} = \frac{ik}{6} D_{\alpha\beta}^{(\omega)} \frac{\partial}{\partial X_\beta} \frac{\e^{ikR_0}}{R_0}, \quad \phi^{(\omega)} = \frac{1}{6} D_{\alpha\beta}^{(\omega)} \frac{\partial^2}{\partial X_\alpha \partial X_\beta} \frac{\e^{ikR_0}}{R_0}.\]
+\[A_\alpha^{(\omega)} = \frac{\ii k}{6} D_{\alpha\beta}^{(\omega)} \frac{\partial}{\partial X_\beta} \frac{\e^{\ii kR_0}}{R_0}, \quad \phi^{(\omega)} = \frac{1}{6} D_{\alpha\beta}^{(\omega)} \frac{\partial^2}{\partial X_\alpha \partial X_\beta} \frac{\e^{\ii kR_0}}{R_0}.\]
 Because of their complexity, we shall not give the expressions for the field.
 
 \problem Find the rate of loss of angular momentum of a system of charges through dipole radiation of electromagnetic waves.
@@ -706,15 +706,15 @@ to the intensity for $\theta = 0$ (in the plane of the orbit) is
 As $v \rightarrow 0$, this ratio approaches $\frac{1}{2}$, but for velocities close to the velocity of light, it becomes very large.
 
 Next we consider the spectral distribution of the radiation. Since the motion of the charge is periodic, we are dealing with expansion in a Fourier series. The calculation starts conveniently with the vector potential. For the Fourier components of the vector potential we have the formula [see (66.12)]:
-\[\mathbf{A}_n = e \frac{\e^{ikR_0}}{cR_0T} \oint \e^{\ii (\omega_H nt - \mathbf{k} \cdot \mathbf{r})} \dd \mathbf{r},\]
+\[\mathbf{A}_n = e \frac{\e^{\ii kR_0}}{cR_0T} \oint \e^{\ii (\omega_H nt - \mathbf{k} \cdot \mathbf{r})} \dd \mathbf{r},\]
 where the integration is taken along the trajectory of the particle (the circle). For the coordinates of the particle we have $x = r \cos \omega_H t$, $y = r \sin \omega_H t$. As integration variable we choose the angle $\phi = \omega_H t$. Noting that
 \[\mathbf{k} \cdot \mathbf{r} = kr \cos \theta \sin \phi = (nv/c) \cos \theta \sin \phi\]
 ($k = n\omega_H/c = nv/cr$), we find for the Fourier components of the $x$-component of the vector potential:
-\[A_{xn} = - \frac{ev}{2\pi cR_0} \e^{ikR_0} \int_0^{2\pi} \e^{in\left(\phi - \frac{v}{c} \cos \theta \sin \phi\right)} \sin \phi \dd \phi.\]
+\[A_{xn} = - \frac{ev}{2\pi cR_0} \e^{\ii kR_0} \int_0^{2\pi} \e^{\ii n\left(\phi - \frac{v}{c} \cos \theta \sin \phi\right)} \sin \phi \dd \phi.\]
 We have already had to deal with such an integral in \S{}70. It can be expressed in terms of the derivative of a Bessel function:
-\[A_{xn} = - \frac{iev}{cR_0} \e^{ikR_0} J_n' \left( \frac{nv}{c} \cos \theta \right).\tag{74.6}\]
+\[A_{xn} = - \frac{\ii ev}{cR_0} \e^{\ii kR_0} J_n' \left( \frac{nv}{c} \cos \theta \right).\tag{74.6}\]
 Similarly, one calculates $A_{yn}$:
-\[A_{yn} = \frac{e}{R_0 \cos \theta} \e^{ikR_0} J_n \left( \frac{nv}{c} \cos \theta \right).\tag{74.7}\]
+\[A_{yn} = \frac{e}{R_0 \cos \theta} \e^{\ii kR_0} J_n \left( \frac{nv}{c} \cos \theta \right).\tag{74.7}\]
 The component along the $Z$ axis obviously vanishes.
 
 From the formulas of \S{}66 we have for the intensity of radiation with frequency $\omega = n\omega_H$, in the element of solid angle $\dd o$:
@@ -793,17 +793,17 @@ As $t$ increases, the energy decreases monotonically, approaching the value $\ma
 \problem Find the asymptotic formula for the spectral distribution of the radiation at large values of $n$ for a particle moving in a circle with a velocity which is not close to the velocity of light.
 
 \solution We use the well known asymptotic formula of the theory of Bessel functions
-\[J_n(n\epsilon) = \frac{1}{\sqrt{2\pi n}(1-\epsilon^2)^{1/4}} \left[ \frac{\mathcal{E}}{1 + \sqrt{1-\epsilon^2}} e^{\sqrt{1-\epsilon^2}} \right]^n,\]
-which is valid for $n(1-\epsilon^2)^{3/2} \gg 1$. Using this formula, we find from (74.9):
+\[J_n(n\varepsilon) = \frac{1}{\sqrt{2\pi n}(1-\varepsilon^2)^{1/4}} \left[ \frac{\varepsilon}{1 + \sqrt{1-\varepsilon^2}} \e^{\sqrt{1-\varepsilon^2}} \right]^n,\]
+which is valid for $n(1-\varepsilon^2)^{3/2} \gg 1$. Using this formula, we find from (74.9):
 \[I_n=\frac{e^4H^2n^{1/2}}{2\sqrt{\pi}\,m^2c^3}\left(1-\frac{v^2}{c^2}\right)^{5/4}\left[\frac{v/c}{1+\sqrt{1-v^2/c^2}}\,\e^{\sqrt{1-v^2/c^2}}\right]^{2n}.\]
 This formula is applicable for $n[1-(v^2/c^2)]^{3/2} \gg 1$; if in addition $1-(v^2/c^2)$ is small, the formula goes over into (74.15).
 
 \problem Find the polarization of the synchrotron radiation.
 
 \solution The electric field $\mathbf{E}_n$ is calculated from the vector potential $\mathbf{A}_n$ (74.6-7) according to the formula
-\[\mathbf{E}_n = \frac{i}{k} (\mathbf{k} \times \mathbf{A}_n) \times \mathbf{k} = -\frac{i}{k} \mathbf{k} (\mathbf{k} \cdot \mathbf{A}_n) + ik \mathbf{A}_n.\]
+\[\mathbf{E}_n = \frac{\ii }{k} (\mathbf{k} \times \mathbf{A}_n) \times \mathbf{k} = -\frac{\ii }{k} \mathbf{k} (\mathbf{k} \cdot \mathbf{A}_n) + \ii k \mathbf{A}_n.\]
 Let $\mathbf{e}_1, \mathbf{e}_2$ be unit vectors in the plane perpendicular to $\mathbf{k}$, where $\mathbf{e}_1$ is parallel to the $x$ axis and $\mathbf{e}_2$ lies in the $yz$ plane (their components are $\mathbf{e}_1 = (1, 0, 0)$, $\mathbf{e}_2 = (0, \sin \theta, -\cos \theta)$); the vectors $\mathbf{e}_1, \mathbf{e}_2$ and $\mathbf{k}$ form a right-hand system. Then the electric field will be:
-\[\mathbf{E}_n = ik A_{xn} \mathbf{e}_1 + ik \sin \theta A_{yn} \mathbf{e}_2,\]
+\[\mathbf{E}_n = \ii k A_{xn} \mathbf{e}_1 + \ii k \sin \theta A_{yn} \mathbf{e}_2,\]
 or, dropping the unimportant common factors:
 \[\mathbf{E}_n \sim \frac{v}{c} J_n' \left( \frac{nv}{c} \cos \theta \right) \mathbf{e}_1 + \tan \theta J_n \left( \frac{nv}{c} \cos \theta \right) \ii \mathbf{e}_2.\]
 The wave is elliptically polarized (see \S{}48).
@@ -917,7 +917,7 @@ The constant of integration is chosen so that for $M = M_0$, we have $\mathcal{E
 
 The ``falling in'' of the particles toward one another corresponds to $M \rightarrow 0$. From (3) we see that then $\mathcal{E} \rightarrow -\infty$.
 
-We note that the product $|\mathcal{E}|M^2$ tends toward $\mu\alpha^2/2$, and from formula (70.3) it is clear that the eccentricity $\epsilon \rightarrow 0$, i.e.~as the particles approach one another, the orbit approaches a circle. Substituting (3) in (2), we determine the derivative $\dd t/\dd M$ expressed as a function of $M$, after which integration with respect to $M$ between the limits $M_0$ and 0 gives the time of fall:
+We note that the product $|\mathcal{E}|M^2$ tends toward $\mu\alpha^2/2$, and from formula (70.3) it is clear that the eccentricity $\varepsilon \rightarrow 0$, i.e.~as the particles approach one another, the orbit approaches a circle. Substituting (3) in (2), we determine the derivative $\dd t/\dd M$ expressed as a function of $M$, after which integration with respect to $M$ between the limits $M_0$ and 0 gives the time of fall:
 \[t_{\text{fall}} = \frac{c^3M_0^5}{\alpha\sqrt{2|\mathcal{E}_0|\mu^3}} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^{-2} (\sqrt{\mu\alpha^2} + \sqrt{2M_0^2|\mathcal{E}_0|})^{-2}.\]
 \section{Radiation damping in the relativistic case}
 
@@ -1021,11 +1021,11 @@ The expression on the right of formula (73.8) is a function of the retarded time
 We replace the $t$ integration by an integration over $t'$, by setting
 \[\dd t = \dd t' \left( 1 - \frac{\mathbf{n} \cdot \mathbf{v}}{c} \right),\]
 and obtain:
-\[\mathbf{E}_\omega = \frac{e}{c^2} \frac{\e^{ikR_0}}{R_0 \left( 1 - \frac{\mathbf{n} \cdot \mathbf{v}}{c} \right)^2} \int_{-\infty}^{\infty} \mathbf{n} \times \left\{ \left( \mathbf{n} - \frac{\mathbf{v}}{c} \right) \times \mathbf{w}(t') \right\} \e^{\ii\omega t'(1-\mathbf n\cdot\mathbf v/c)} \dd t'.\]
+\[\mathbf{E}_\omega = \frac{e}{c^2} \frac{\e^{\ii kR_0}}{R_0 \left( 1 - \frac{\mathbf{n} \cdot \mathbf{v}}{c} \right)^2} \int_{-\infty}^{\infty} \mathbf{n} \times \left\{ \left( \mathbf{n} - \frac{\mathbf{v}}{c} \right) \times \mathbf{w}(t') \right\} \e^{\ii\omega t'(1-\mathbf n\cdot\mathbf v/c)} \dd t'.\]
 We treat the velocity $\mathbf{v}$ as constant; only the acceleration $\mathbf{w}(t')$ is variable. Introducing the notation
 \[\omega' = \omega \left( 1 - \frac{\mathbf{n} \cdot \mathbf{v}}{c} \right),\tag{77.5}\]
 and the corresponding frequency component of the acceleration, we write $\mathbf{E}_\omega$ in the form
-\[\mathbf{E}_\omega = \frac{e}{c^2} \frac{\e^{ikR_0}}{R_0} \left( \frac{\omega}{\omega'} \right)^2 \mathbf{n} \times \left\{ \left( \mathbf{n} - \frac{\mathbf{v}}{c} \right) \times \mathbf{w}_{\omega'} \right\}.\]
+\[\mathbf{E}_\omega = \frac{e}{c^2} \frac{\e^{\ii kR_0}}{R_0} \left( \frac{\omega}{\omega'} \right)^2 \mathbf{n} \times \left\{ \left( \mathbf{n} - \frac{\mathbf{v}}{c} \right) \times \mathbf{w}_{\omega'} \right\}.\]
 Finally from (66.9) we get for the energy radiated into solid angle $\dd o$, with frequency in $\dd \omega$:
 \[\dd \mathcal{E}_{\mathbf{n}\omega} = \frac{e^2}{2\pi c^3} \left( \frac{\omega}{\omega'} \right)^4 \left| \mathbf{n} \times \left\{ \left( \mathbf{n} - \frac{\mathbf{v}}{c} \right) \times \mathbf{w}_{\omega'} \right\} \right|^2 \dd o \frac{\dd \omega}{2\pi}.\tag{77.6}\]
 An estimate of the order of magnitude of the frequencies in which the radiation is mainly concentrated in the case of (77.4) is easily made by noting that the Fourier component $\mathbf{w}_{\omega'}$ is significantly different from zero only if the time $1/\omega'$, or
@@ -1230,7 +1230,7 @@ where $\mathbf{k} = (\omega/c)\mathbf{n}$ is the wave vector of the incident wav
 For the vector potential of the scattered wave (at large distances from the system), we have from (79.1):
 \[\mathbf A'=\frac{1}{cR_0}\sum(e\mathbf v')_{t-R_0/c+\mathbf r\cdot\mathbf n'/c},\]
 where the sum goes over all the charges of the system. Substituting (80.2), we find
-\[\mathbf{A}' = -\frac{1}{icR_0\omega} \e^{-\ii \omega(t - \frac{R_0}{c})} \mathbf{E}_0 \sum \frac{e^2}{m} \e^{-\ii \mathbf{q} \cdot \mathbf{r}},\tag{80.3}\]
+\[\mathbf{A}' = -\frac{1}{\ii cR_0\omega} \e^{-\ii \omega(t - \frac{R_0}{c})} \mathbf{E}_0 \sum \frac{e^2}{m} \e^{-\ii \mathbf{q} \cdot \mathbf{r}},\tag{80.3}\]
 where $\mathbf{q} = \mathbf{k}' - \mathbf{k}$ is the difference between the wave vector $\mathbf{k} = (\omega/c)\mathbf{n}$ of the incident wave, and the wave vector $\mathbf{k}' = (\omega/c)\mathbf{n}'$ of the scattered wave.\fn{Strictly speaking, the wave vector $\mathbf{k}' = \omega \mathbf{n}'/c$, where the frequency $\omega'$ of the scattered wave may differ from $\omega$. However, in the present case of high frequencies the difference $\omega' - \omega \sim \omega_0$ can be neglected.} The value of the sum in (80.3) must be taken at the time $t' = t - (R_0/c)$ (for brevity as usual, we omit the index $t'$ on $\mathbf{r}$); the change of $\mathbf{r}$ in the time $\mathbf{r} \cdot \mathbf{n}'/c$ can be neglected in view of our assumption that the velocities of the particles are small. The absolute value of the vector $\mathbf{q}$ is
 \[q = 2 \frac{\omega}{c} \sin \frac{\Theta}{2},\tag{80.4}\]
 where $\Theta$ is the scattering angle.

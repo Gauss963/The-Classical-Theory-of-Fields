@@ -217,7 +217,7 @@ and finally,
 \problem Calculate the components of the tensors $R_{iklm}$ and $R_{ik}$ for a metric in which $g_{ik} = 0$ for $i \neq k$.
 
 \solution We represent the nonzero components of the metric tensor in the form
-\[g_{ii} = e_i e^{2F_i}, \quad e_0 = 1, \quad e_\alpha = -1.\]
+\[g_{ii} = e_i \e^{2F_i}, \quad e_0 = 1, \quad e_\alpha = -1.\]
 The calculation according to formula (92.4) gives the following expressions for the nonzero components of the curvature tensor:
 \[R_{lilk}=e_l\e^{2F_l}[F_{l,k}F_{k,i}+F_{i,k}F_{l,i}-F_{l,i}F_{l,k}-F_{l,i,k}],\quad i\ne k\ne l;\]
 \[\begin{aligned}
@@ -452,9 +452,9 @@ Thus the equation (95.10) is essentially contained in the field equations (95.6)
 
 We call attention to the difference in principle between the present situation and the one we had in the case of the electromagnetic field. The equations of that field (the Maxwell equations) contain only the equation of conservation of the total charge (the continuity equation), but not the equations of motion of the charges themselves. Therefore the distribution and motion of the charges can be assigned arbitrarily, so long as the total charge is constant. Assignment of this charge distribution then determines, through Maxwell's equations, the electromagnetic field produced by the charges.
 
-We must, however, make it clear that for a complete determination of the distribution and motion of the matter in the case of the Einstein equations one must still add to them the equation of state of the matter, i.e.~an equation relating the pressure and density. This equation must be given along with the field equations.\fn{Actually the equation of state relates to one another not two but three thermodynamic quantities, for example the pressure, density and temperature of the matter. In applications in the theory of gravitation, this point is however not important, since the approximate equations of state used here actually do not depend on the temperature (as, for example, the equation $p = 0$ for rarefied matter, the limiting extreme-relativistic equation $p = \epsilon/3$ for highly compressed matter, etc.).}
+We must, however, make it clear that for a complete determination of the distribution and motion of the matter in the case of the Einstein equations one must still add to them the equation of state of the matter, i.e.~an equation relating the pressure and density. This equation must be given along with the field equations.\fn{Actually the equation of state relates to one another not two but three thermodynamic quantities, for example the pressure, density and temperature of the matter. In applications in the theory of gravitation, this point is however not important, since the approximate equations of state used here actually do not depend on the temperature (as, for example, the equation $p = 0$ for rarefied matter, the limiting extreme-relativistic equation $p = \varepsilon/3$ for highly compressed matter, etc.).}
 
-The four coordinates $x^i$ can be subjected to an arbitrary transformation. By means of these transformations we can arbitrarily assign four of the ten components of the tensor $g_{ik}$. Therefore there are only six independent quantities $g_{ik}$. Furthermore, the four components of the four-velocity $u^i$, which appear in the energy-momentum tensor of the matter, are related to one another by $u^i u_i = 1$, so that only three of them are independent. Thus we have ten field equations (95.5) for ten unknowns, namely, six components of $g_{ik}$, three components of $u^i$, and the density $\epsilon/c^2$ of the matter (or its pressure $p$).
+The four coordinates $x^i$ can be subjected to an arbitrary transformation. By means of these transformations we can arbitrarily assign four of the ten components of the tensor $g_{ik}$. Therefore there are only six independent quantities $g_{ik}$. Furthermore, the four components of the four-velocity $u^i$, which appear in the energy-momentum tensor of the matter, are related to one another by $u^i u_i = 1$, so that only three of them are independent. Thus we have ten field equations (95.5) for ten unknowns, namely, six components of $g_{ik}$, three components of $u^i$, and the density $\varepsilon/c^2$ of the matter (or its pressure $p$).
 
 For the gravitational field in vacuum there remain a total of six unknown quantities (components of $g_{ik}$) and the number of independent field equations is reduced correspondingly: the ten equations $R_{ik} = 0$ are connected by the four identities (92.10).
 
@@ -684,7 +684,7 @@ To prove this we note that the expression on the right side of this equation is 
 % Source PDF 301
 \origpage{289}%
 for any distribution of the matter. In fact, in a synchronous reference system we have for the energy-momentum tensor (94.9):
-\[T_0^0 - \frac{1}{2}T = \frac{1}{2}(\epsilon + 3p) + \frac{(p + \epsilon)v^2}{1 - v^2}\]
+\[T_0^0 - \frac{1}{2}T = \frac{1}{2}(\varepsilon + 3p) + \frac{(p + \varepsilon)v^2}{1 - v^2}\]
 [the components of the four-velocity are given by (88.14)]; this quantity is clearly positive. The same statement is also true for the energy-momentum tensor of the electromagnetic field ($T = 0$, $T_0^0$ is the positive energy density of the field). Thus we have from (97.11):
 \[-R_0^0 = \frac{1}{2} \frac{\partial}{\partial t} \chi_\alpha^\alpha + \frac{1}{4} \chi_\alpha^\beta \chi_\beta^\alpha \leq 0\tag{97.14}\]
 (where the equality sign applies in empty space).

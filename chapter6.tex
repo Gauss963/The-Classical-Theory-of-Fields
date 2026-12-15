@@ -188,8 +188,8 @@ is called the \emph{wavelength}; it is the period of variation of the field with
 The vector
 \[\mathbf{k} = \frac{\omega}{c} \mathbf{n}\tag{48.4}\]
 (where $\mathbf{n}$ is a unit vector along the direction of propagation of the wave) is called the \emph{wave vector}. In terms of it we can write (48.2) in the form
-\[\mathbf{A} = \text{Re} \{ \mathbf{A}_0 \e^{i(\mathbf{k} \cdot \mathbf{r} - \omega t)} \},\tag{48.5}\]
-which is independent of the choice of coordinate axes. The quantity which appears multiplied by $i$ in the exponent is called the \emph{phase} of the wave.
+\[\mathbf{A} = \text{Re} \{ \mathbf{A}_0 \e^{\ii (\mathbf{k} \cdot \mathbf{r} - \omega t)} \},\tag{48.5}\]
+which is independent of the choice of coordinate axes. The quantity which appears multiplied by $\ii $ in the exponent is called the \emph{phase} of the wave.
 
 % Source PDF 128
 \origpage{116}%
@@ -199,17 +199,17 @@ then in forming their product we must first, of course, separate out the real pa
 \[\frac{1}{2} \text{Re}\{\mathbf{A} \cdot \mathbf{B}^*\}.\]
 In fact, we have:
 \[\text{Re} \mathbf{A} \cdot \text{Re} \mathbf{B} = \frac{1}{4}(\mathbf{A}_0 \e^{-\ii \omega t} + \mathbf{A}_0^* \e^{\ii \omega t}) \cdot (\mathbf{B}_0 \e^{-\ii \omega t} + \mathbf{B}_0^* \e^{\ii \omega t}).\]
-When we average, the terms containing factors $e^{\pm 2\ii \omega t}$ vanish, so that we are left with
+When we average, the terms containing factors $\e^{\pm 2\ii \omega t}$ vanish, so that we are left with
 \[\overline{\text{Re} \mathbf{A} \cdot \text{Re} \mathbf{B}} = \frac{1}{4}(\mathbf{A}_0 \cdot \mathbf{B}_0^* + \mathbf{A}_0^* \cdot \mathbf{B}_0) = \frac{1}{2} \text{Re}\{\mathbf{A} \cdot \mathbf{B}^*\}.\]} Thus, substituting
-\[\mathbf{A} = \mathbf{A}_0 \e^{i(\mathbf{k} \cdot \mathbf{r} - \omega t)}\]
+\[\mathbf{A} = \mathbf{A}_0 \e^{\ii (\mathbf{k} \cdot \mathbf{r} - \omega t)}\]
 in (47.3), we find the relation between the intensities and the vector potential of a plane monochromatic wave in the form
-\[\mathbf{E} = ik\mathbf{A}, \quad \mathbf{H} = \ii \mathbf{k} \times \mathbf{A}.\tag{48.6}\]
+\[\mathbf{E} = \ii k\mathbf{A}, \quad \mathbf{H} = \ii \mathbf{k} \times \mathbf{A}.\tag{48.6}\]
 We now treat in more detail the direction of the field of a monochromatic wave. To be specific, we shall talk of the electric field
-\[\mathbf{E} = \text{Re}\{\mathbf{E}_0 \e^{i(\mathbf{k} \cdot \mathbf{r} - \omega t)}\}\]
-(everything stated below applies equally well, of course, to the magnetic field). The quantity $\mathbf{E}_0$ is a certain complex vector. Its square $\mathbf{E}_0^2$ is (in general) a complex number. If the argument of this number is $-2\alpha$ (i.e.~$\mathbf{E}_0^2 = |\mathbf{E}_0^2|e^{-2i\alpha}$), the vector $\mathbf{b}$ defined by
-\[\mathbf{E}_0 = \mathbf{b}\e^{-i\alpha}\tag{48.7}\]
+\[\mathbf{E} = \text{Re}\{\mathbf{E}_0 \e^{\ii (\mathbf{k} \cdot \mathbf{r} - \omega t)}\}\]
+(everything stated below applies equally well, of course, to the magnetic field). The quantity $\mathbf{E}_0$ is a certain complex vector. Its square $\mathbf{E}_0^2$ is (in general) a complex number. If the argument of this number is $-2\alpha$ (i.e.~$\mathbf{E}_0^2 = |\mathbf{E}_0^2|\e^{-2\ii \alpha}$), the vector $\mathbf{b}$ defined by
+\[\mathbf{E}_0 = \mathbf{b}\e^{-\ii \alpha}\tag{48.7}\]
 will have its square real, $\mathbf{b}^2 = |\mathbf{E}_0|^2$. With this definition, we write:
-\[\mathbf{E} = \text{Re}\{\mathbf{b}\e^{i(\mathbf{k} \cdot \mathbf{r} - \omega t - \alpha)}\}.\tag{48.8}\]
+\[\mathbf{E} = \text{Re}\{\mathbf{b}\e^{\ii (\mathbf{k} \cdot \mathbf{r} - \omega t - \alpha)}\}.\tag{48.8}\]
 We write $\mathbf{b}$ in the form
 \[\mathbf{b} = \mathbf{b}_1 + \ii \mathbf{b}_2,\]
 where $\mathbf{b}_1$ and $\mathbf{b}_2$ are real vectors. Since $\mathbf{b}^2 = \mathbf{b}_1^2 - \mathbf{b}_2^2 + 2\ii \mathbf{b}_1 \cdot \mathbf{b}_2$ must be a real quantity, $\mathbf{b}_1 \cdot \mathbf{b}_2 = 0$, i.e.~the vectors $\mathbf{b}_1$ and $\mathbf{b}_2$ are mutually perpendicular. We choose the direction of $\mathbf{b}_1$ as the $y$ axis (and the $x$ axis along the direction of propagation of the wave). We then have from (48.8):
@@ -222,7 +222,7 @@ If $b_1 = b_2$, the ellipse (48.10) reduces to a circle, i.e.~the vector $\mathb
 % Source PDF 129
 \origpage{117}%
 the ratio of the $y$ and $z$ components of the complex amplitude $E_0$ is
-\[\frac{E_{0z}}{E_{0y}} = \pm i\tag{48.11}\]
+\[\frac{E_{0z}}{E_{0y}} = \pm \ii \tag{48.11}\]
 for rotation in the same (opposite) direction as that of a right-hand screw (\emph{right} and \emph{left} polarizations).\fn{We assume that the coordinate axes form a right-handed system.}
 
 Finally, if $b_1$ or $b_2$ equals zero, the field of the wave is everywhere and always parallel (or antiparallel) to one and the same direction. In this case the wave is said to be \emph{linearly polarized}, or plane polarized. An elliptically polarized wave can clearly be treated as the superposition of two plane polarized waves.
@@ -234,7 +234,7 @@ That these quantities actually form a four-vector is obvious from the fact that 
 From the definitions (48.4) and (48.12) we see that the square of the wave four-vector is zero:
 \[k^i k_i = 0.\tag{48.14}\]
 This relation also follows directly from the fact that the expression
-\[\mathbf{A} = \mathbf{A}_0 \e^{-ik_i x^i}\]
+\[\mathbf{A} = \mathbf{A}_0 \e^{-\ii k_i x^i}\]
 must be a solution of the wave equation (46.10).
 
 As is the case for every plane wave, in a monochromatic wave propagating along the $x$ axis only the following components of the energy-momentum tensor are different from zero (see \S{}47):
@@ -265,17 +265,17 @@ in this case the relative change in frequency is proportional to the square of t
 or
 \[b_1^2 + b_2^2 = A^2 + B^2, \quad b_1 b_2 = AB \sin \delta,\]
 where we have introduced the notation
-\[|E_{0y}| = A, \quad |E_{0z}| = B, \quad \frac{E_{0z}}{B} = \frac{E_{0y}}{A} \e^{i\delta}\]
+\[|E_{0y}| = A, \quad |E_{0z}| = B, \quad \frac{E_{0z}}{B} = \frac{E_{0y}}{A} \e^{\ii \delta}\]
 for the absolute values of $E_{0y}$ and $E_{0z}$ and for the phase difference $\delta$ between them. Then
 \[2b_{1,2} = \sqrt{A^2 + B^2 + 2AB \sin \delta} \pm \sqrt{A^2 + B^2 - 2AB \sin \delta},\tag{2}\]
 from which we get the magnitudes of the semiaxes of the polarization ellipse.
 
 To determine their directions (relative to the arbitrary initial axes $y$ and $z$) we start from the equality
 \[\text{Re} \{ (\mathbf{E}_0 \cdot \mathbf{b}_1)(\mathbf{E}_0^* \cdot \mathbf{b}_2) \} = 0,\]
-which is easily verified by substituting $E_0 = (\mathbf{b}_1 + \ii \mathbf{b}_2)\e^{-i\alpha}$. Writing out this equality in the $y$, $z$ coordinates, we get for the angle $\theta$ between the direction of $\mathbf{b}_1$ and the $y$ axis:
+which is easily verified by substituting $E_0 = (\mathbf{b}_1 + \ii \mathbf{b}_2)\e^{-\ii \alpha}$. Writing out this equality in the $y$, $z$ coordinates, we get for the angle $\theta$ between the direction of $\mathbf{b}_1$ and the $y$ axis:
 \[\tan 2\theta = \frac{2AB \cos \delta}{A^2 - B^2}.\tag{3}\]
 The direction of rotation of the field is determined by the sign of the $x$ component of the vector $\mathbf{b}_1 \times \mathbf{b}_2$. Taking its expression from (1)
-\[2i(\mathbf{b}_1 \times \mathbf{b}_2)_x = E_{0z} E_{0y}^* - E_{0z}^* E_{0y} = |E_{0y}|^2 \left\{ \left( \frac{E_{0z}}{E_{0y}} \right) - \left( \frac{E_{0z}}{E_{0y}} \right)^* \right\},\]
+\[2\ii (\mathbf{b}_1 \times \mathbf{b}_2)_x = E_{0z} E_{0y}^* - E_{0z}^* E_{0y} = |E_{0y}|^2 \left\{ \left( \frac{E_{0z}}{E_{0y}} \right) - \left( \frac{E_{0z}}{E_{0y}} \right)^* \right\},\]
 we see that the direction of $\mathbf{b}_1 \times \mathbf{b}_2$ (whether it is along or opposite to the positive direction of the $x$ axis), and the sign of the rotation (whether in the same direction, or opposite to the direction of a right-hand screw along the $x$ axis) are given by the sign of the imaginary part of the ratio $E_{0z}/E_{0y}$ (plus for the first case and minus for the second). This is a generalization of the rule (48.11) for the case of circular polarization.
 
 % Source PDF 131
@@ -337,8 +337,8 @@ where the complex amplitude $\mathbf{E}_0(t)$ is some slowly varying function of
 The polarization properties of electromagnetic waves, and of light in particular, are observed experimentally by passing the light to be investigated through various bodies\fn{For example, through a Nicol prism.} and then observing the intensity of the transmitted light. From the mathematical point of view this means that we draw conclusions concerning the polarization properties of the light from the values of certain quadratic functions of its field. Here of course we are considering the time averages of such functions.
 
 Quadratic functions of the field are made up of terms proportional to the products $E_\alpha E_\beta$, $E_\alpha^* E_\beta^*$ or $E_\alpha E_\beta^*$. Products of the form
-\[E_\alpha E_\beta = E_{0\alpha} E_{0\beta} e^{-2\ii \omega t}, \quad E_\alpha^* E_\beta^* = E_{0\alpha}^* E_{0\beta}^* e^{2\ii \omega t},\]
-which contain the rapidly oscillating factors $e^{\pm 2\ii \omega t}$ give zero when the time average is taken. The products $E_\alpha E_\beta^* = E_{0\alpha} E_{0\beta}^*$ do not contain such factors, and so their averages are not zero. Thus we see that the polarization properties of the light are completely characterized by the tensor
+\[E_\alpha E_\beta = E_{0\alpha} E_{0\beta} \e^{-2\ii \omega t}, \quad E_\alpha^* E_\beta^* = E_{0\alpha}^* E_{0\beta}^* \e^{2\ii \omega t},\]
+which contain the rapidly oscillating factors $\e^{\pm 2\ii \omega t}$ give zero when the time average is taken. The products $E_\alpha E_\beta^* = E_{0\alpha} E_{0\beta}^*$ do not contain such factors, and so their averages are not zero. Thus we see that the polarization properties of the light are completely characterized by the tensor
 \[J_{\alpha\beta} = \overline{E_{0\alpha} E_{0\beta}^*}.\tag{50.1}\]
 Since the vector $\mathbf{E}_0$ always lies in a plane perpendicular to the direction of the wave, the tensor $J_{\alpha\beta}$ has altogether four components (in this section the indices $\alpha, \beta$ are understood to take on only two values: $\alpha, \beta = 1, 2$, corresponding to the $y$ and $z$ axes; the $x$ axis is along the direction of propagation of the wave).
 
@@ -369,13 +369,13 @@ It runs from the value 0 for unpolarized to 1 for polarized light.
 An arbitrary tensor $\rho_{\alpha\beta}$ can be split into two parts---a symmetric and an antisymmetric part. Of these, the first
 \[S_{\alpha\beta} = \frac{1}{2}(\rho_{\alpha\beta} + \rho_{\beta\alpha})\]
 is real because of the hermiticity of $\rho_{\alpha\beta}$. The antisymmetric part is pure imaginary. Like any antisymmetric tensor of rank equal to the number of dimensions, it reduces to a pseudoscalar (see the footnote on p. 17):
-\[\frac{1}{2}(\rho_{\alpha\beta} - \rho_{\beta\alpha}) = -\frac{i}{2} e_{\alpha\beta} A,\]
+\[\frac{1}{2}(\rho_{\alpha\beta} - \rho_{\beta\alpha}) = -\frac{\ii }{2} e_{\alpha\beta} A,\]
 where $A$ is a real pseudoscalar. $e_{\alpha\beta}$ is the unit antisymmetric tensor (with components $e_{12} = -e_{21} = 1$). Thus the polarization tensor has the form:
-\[\rho_{\alpha\beta} = S_{\alpha\beta} - \frac{i}{2} e_{\alpha\beta} A, \quad S_{\alpha\beta} = S_{\beta\alpha},\tag{50.9}\]
+\[\rho_{\alpha\beta} = S_{\alpha\beta} - \frac{\ii }{2} e_{\alpha\beta} A, \quad S_{\alpha\beta} = S_{\beta\alpha},\tag{50.9}\]
 i.e.~it reduces to one real symmetric tensor and one pseudoscalar.
 
 For a circularly polarized wave, the vector $E_0 = \text{const}$, where
-\[E_{02} = \pm i E_{01}.\]
+\[E_{02} = \pm \ii  E_{01}.\]
 It is easy to see that then $S_{\alpha\beta} = \frac{1}{2}\delta_{\alpha\beta}$, while $A = \pm 1$. On the other hand, for a linearly polarized wave the constant vector $E_0$ can be chosen to be real, so that $A = 0$. In the general case the quantity $A$ may be called the degree of circular polarization; it runs through values from $+1$ to $-1$, where the limiting values correspond to right- and left-circularly polarized waves, respectively.
 
 The real symmetric tensor $S_{\alpha\beta}$, like any symmetric tensor, can be brought to principal axes, with different principal values which we denote by $\lambda_1$ and $\lambda_2$. The directions of the principal axes are mutually perpendicular. Denoting the unit vectors along these directions by $\mathbf{n}^{(1)}$ and $\mathbf{n}^{(2)}$, we can write $S_{\alpha\beta}$ in the form:
@@ -398,7 +398,7 @@ Thus, for an arbitrary choice of the axes $y$ and $z$, the polarization properti
 In place of these parameters one can choose another set of three parameters:
 \[\xi_1 = l \sin 2\phi, \quad \xi_2 = A, \quad \xi_3 = l \cos 2\phi\tag{50.12}\]
 (the \emph{Stokes parameters}). The polarization tensor is expressed in terms of them as
-\[\rho_{\alpha\beta} = \frac{1}{2} \begin{pmatrix} 1 + \xi_3 & \xi_1 - i\xi_2 \\ \xi_1 + i\xi_2 & 1 - \xi_3 \end{pmatrix}.\tag{50.13}\]
+\[\rho_{\alpha\beta} = \frac{1}{2} \begin{pmatrix} 1 + \xi_3 & \xi_1 - \ii \xi_2 \\ \xi_1 + \ii \xi_2 & 1 - \xi_3 \end{pmatrix}.\tag{50.13}\]
 All three parameters run through values from $-1$ to $+1$. The parameter $\xi_3$ characterizes the linear polarization along the $y$ and $z$ axes: the value $\xi_3 = 1$ corresponds to complete linear polarization along the $y$ axis, and $\xi_3 = -1$ to complete polarization along the $z$ axis. The parameter $\xi_1$ characterizes the linear polarization along directions making an angle of $45^\circ$ with the $y$ axis: the value $\xi_1 = 1$ means complete polarization at an angle $\phi = \pi/4$, while $\xi_1 = -1$ means complete polarization at $\phi = -\pi/4$.\fn{For a completely elliptically polarized wave with axes of the ellipse $\mathbf{b}_1$ and $\mathbf{b}_2$ (see \S{}48), the Stokes parameters are:
 \[\xi_1 = 0, \quad \xi_2 = \pm 2b_1 b_2, \quad \xi_3 = b_1^2 - b_2^2.\]
 Here the $y$ axis is along $\mathbf{b}_1$, while the two signs in $\xi_2$ correspond to directions of $\mathbf{b}_2$ along and opposite to the direction of the $z$ axis.}
@@ -446,9 +446,9 @@ It then follows that $\mathbf{n}^{(1)} \cdot \mathbf{n}^{(2)*} = 0$, i.e.~the un
 The expansion of the wave is provided by the formula
 \[\rho_{\alpha\beta} = \lambda_1 n_\alpha^{(1)} n_\beta^{(1)*} + \lambda_2 n_\alpha^{(2)} n_\beta^{(2)*}.\]
 One can always choose the complex amplitude so that, of the two mutually perpendicular components, one is real and the other imaginary (compare \S{}48). Setting
-\[n_1^{(1)} = b_1, \quad n_2^{(1)} = ib_2\]
+\[n_1^{(1)} = b_1, \quad n_2^{(1)} = \ii b_2\]
 (where now $b_1$ and $b_2$ are understood to be normalized by the condition $b_1^2 + b_2^2 = 1$), we get from the equation $\mathbf{n}^{(1)} \cdot \mathbf{n}^{(2)*} = 0$:
-\[n_1^{(2)} = ib_2, \quad n_2^{(2)} = b_1.\]
+\[n_1^{(2)} = \ii b_2, \quad n_2^{(2)} = b_1.\]
 We then see that the ellipses of the two elliptically polarized vibrations are similar (have equal axis ratio), and one of them is turned through $90^\circ$ relative to the other.
 
 \problem Find the law of transformation of the Stokes parameters for a rotation of the $y, z$ axes through an angle $\phi$.
@@ -482,7 +482,7 @@ Just as for the potential $\phi$, we can expand the field
 With the aid of (51.2), we have
 \[\mathbf{E} = -\nabla  \int_{-\infty}^{+\infty} \phi_{\mathbf{k}} \e^{\ii \mathbf{k}\cdot\mathbf{r}} \frac{\dd ^3k}{(2\pi)^3} = - \int \ii \mathbf{k}\phi_{\mathbf{k}} \e^{\ii \mathbf{k}\cdot\mathbf{r}} \frac{\dd ^3k}{(2\pi)^3}.\]
 Comparing with (51.4), we obtain
-\[\mathbf{E}_{\mathbf{k}} = -\ii \mathbf{k}\phi_{\mathbf{k}} = -i \frac{4\pi e\mathbf{k}}{k^2}.\tag{51.5}\]
+\[\mathbf{E}_{\mathbf{k}} = -\ii \mathbf{k}\phi_{\mathbf{k}} = -\ii  \frac{4\pi e\mathbf{k}}{k^2}.\tag{51.5}\]
 From this we see that the field of the waves, into which we have resolved the Coulomb field, is directed along the wave vector. Therefore these waves can be said to be \emph{longitudinal}.
 
 \section{Characteristic vibrations of the field}
@@ -511,9 +511,9 @@ Replacing $\Delta o$ by $4\pi$, we find the number of possible values of $\mathb
 We calculate the total energy
 \[\mathcal{E} = \frac{1}{8\pi} \int (\mathbf{E}^2 + \mathbf{H}^2) \dd V\]
 of the field, expressing it in terms of the quantities $\mathbf{A}_{\mathbf{k}}$. For the electric and magnetic fields we have
-\[\begin{aligned} \mathbf{E} &= -\frac{1}{c} \dot{\mathbf{A}} = -\frac{1}{c} \sum_{\mathbf{k}} \dot{\mathbf{A}}_{\mathbf{k}} \e^{\ii \mathbf{k} \cdot \mathbf{r}}, \\ \mathbf{H} &= \nabla\times  \mathbf{A} = i \sum_{\mathbf{k}} (\mathbf{k} \times \mathbf{A}_{\mathbf{k}}) \e^{\ii \mathbf{k} \cdot \mathbf{r}}. \end{aligned}\tag{52.7}\]
-When calculating the squares of these sums, we must keep in mind that all products of terms with wave vectors $\mathbf{k}$ and $\mathbf{k}'$ such that $\mathbf{k} \neq \mathbf{k}'$ give zero on integration over the whole volume. In fact, such terms contain factors of the form $\e^{i(\mathbf{k} + \mathbf{k}') \cdot \mathbf{r}}$, and the integral, e.g.~of
-\[\int_0^A \e^{i \frac{2\pi}{A} n_x x} \dd x,\]
+\[\begin{aligned} \mathbf{E} &= -\frac{1}{c} \dot{\mathbf{A}} = -\frac{1}{c} \sum_{\mathbf{k}} \dot{\mathbf{A}}_{\mathbf{k}} \e^{\ii \mathbf{k} \cdot \mathbf{r}}, \\ \mathbf{H} &= \nabla\times  \mathbf{A} = \ii  \sum_{\mathbf{k}} (\mathbf{k} \times \mathbf{A}_{\mathbf{k}}) \e^{\ii \mathbf{k} \cdot \mathbf{r}}. \end{aligned}\tag{52.7}\]
+When calculating the squares of these sums, we must keep in mind that all products of terms with wave vectors $\mathbf{k}$ and $\mathbf{k}'$ such that $\mathbf{k} \neq \mathbf{k}'$ give zero on integration over the whole volume. In fact, such terms contain factors of the form $\e^{\ii (\mathbf{k} + \mathbf{k}') \cdot \mathbf{r}}$, and the integral, e.g.~of
+\[\int_0^A \e^{\ii  \frac{2\pi}{A} n_x x} \dd x,\]
 with integer $n_x$ different from zero, gives zero. In those terms with $\mathbf{k}' = -\mathbf{k}$, the exponentials drop out and integration over $\dd V$ gives just the volume $V$.
 
 As a result, we obtain
@@ -536,7 +536,7 @@ Then each individual term in the sum (52.9) will be a function only of the diffe
 Comparing the expansions (52.9) and (52.1), we find that their coefficients are related by the formulas
 \[\mathbf{A}_{\mathbf{k}} = \mathbf{a}_{\mathbf{k}} + \mathbf{a}_{-\mathbf{k}}^*,\]
 and from (52.10) the time derivatives are related by
-\[\dot{\mathbf{A}}_{\mathbf{k}} = -ick(\mathbf{a}_{\mathbf{k}} - \mathbf{a}_{-\mathbf{k}}^*).\]
+\[\dot{\mathbf{A}}_{\mathbf{k}} = -\ii ck(\mathbf{a}_{\mathbf{k}} - \mathbf{a}_{-\mathbf{k}}^*).\]
 Substituting in (52.8), we express the field energy in terms of the coefficients of the expansion (52.9). Terms with products of the form $\mathbf{a}_{\mathbf{k}} \cdot \mathbf{a}_{-\mathbf{k}}$ or $\mathbf{a}_{\mathbf{k}}^* \cdot \mathbf{a}_{-\mathbf{k}}^*$ cancel one another; also noting that the sums $\sum \mathbf{a}_{\mathbf{k}} \cdot \mathbf{a}_{\mathbf{k}}^*$ and $\sum \mathbf{a}_{-\mathbf{k}} \cdot \mathbf{a}_{-\mathbf{k}}^*$ differ only in the labeling of the summation index, and therefore coincide, we finally obtain:
 \[\mathcal{E} = \sum_{\mathbf{k}} \mathcal{E}_{\mathbf{k}}, \quad \mathcal{E}_{\mathbf{k}} = \frac{k^2 V}{2\pi} \mathbf{a}_{\mathbf{k}} \cdot \mathbf{a}_{\mathbf{k}}^*.\tag{52.11}\]
 Thus the total energy of the field is expressed as a sum of the energies $\mathcal{E}_{\mathbf{k}}$, associated with each of the plane waves individually.
@@ -568,7 +568,7 @@ and similarly for $\mathbf{P}_{\mathbf{k}}$. Then
 We see that the Hamiltonian splits into a sum of independent terms $\mathcal{H}_{\mathbf{k}j}$, each of which contains only one pair of the quantities $Q_{\mathbf{k}j}$, $P_{\mathbf{k}j}$. Each such term corresponds to a traveling wave with a definite wave vector and polarization. The quantity $\mathcal{H}_{\mathbf{k}j}$ has the form of the Hamiltonian of a one-dimensional ``oscillator'', performing a simple harmonic vibration. For this reason, one sometimes refers to this result as the expansion of the field in terms of oscillators.
 
 We give the formulas which express the field explicitly in terms of the variables $\mathbf{P}_{\mathbf{k}}$, $\mathbf{Q}_{\mathbf{k}}$. From (52.13), we have
-\[\mathbf{a}_{\mathbf{k}} = \frac{i}{k} \sqrt{\frac{\pi}{V}} (\mathbf{P}_{\mathbf{k}} - \ii \omega_k \mathbf{Q}_{\mathbf{k}}), \quad \mathbf{a}_{\mathbf{k}}^* = -\frac{i}{k} \sqrt{\frac{\pi}{V}} (\mathbf{P}_{\mathbf{k}} + \ii \omega_k \mathbf{Q}_{\mathbf{k}}).\tag{52.17}\]
+\[\mathbf{a}_{\mathbf{k}} = \frac{\ii }{k} \sqrt{\frac{\pi}{V}} (\mathbf{P}_{\mathbf{k}} - \ii \omega_k \mathbf{Q}_{\mathbf{k}}), \quad \mathbf{a}_{\mathbf{k}}^* = -\frac{\ii }{k} \sqrt{\frac{\pi}{V}} (\mathbf{P}_{\mathbf{k}} + \ii \omega_k \mathbf{Q}_{\mathbf{k}}).\tag{52.17}\]
 Substituting these expressions in (52.1), we obtain for the vector potential of the field:
 \[\mathbf{A} = 2 \sqrt{\frac{\pi}{V}} \sum_{\mathbf{k}} \frac{1}{k} (ck \mathbf{Q}_{\mathbf{k}} \cos \mathbf{k} \cdot \mathbf{r} - \mathbf{P}_{\mathbf{k}} \sin \mathbf{k} \cdot \mathbf{r}).\tag{52.18}\]
 For the electric and magnetic fields, we find

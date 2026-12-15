@@ -1,0 +1,8 @@
+\begin{tikzpicture}[mechanics]
+\draw[track](-.85,2.65)--(-.85,1.61) (-.85,-1.61)--(-.85,-2.65);
+\draw[BodyBlue,dashed](-.85,1.61)..controls(.28,.85)and(.28,-.85)..(-.85,-1.61);
+\draw[FieldTeal,line width=2.1pt](0,.17)--(0,-.17);
+\node[left=2pt]at(0,0){$\dd f$};
+\draw[vec](0,0)--(1.88,0)node[right]{$\mathbf n$};
+\draw[track,motion=.42](0,0)--(3.65,1.93)node[pos=.61,above]{$\mathbf R$}node[pt]{}node[right]{$P$};
+\end{tikzpicture}

@@ -12,7 +12,7 @@ We now take up the derivation of the fundamental equation of geometrical optics-
 (we omit the Re; it is understood that we take the real part of all expressions).
 
 We write the expression for the field in the form
-\[f = ae^{i\psi}.\tag{53.2}\]
+\[f = a\e^{\ii \psi}.\tag{53.2}\]
 In case the wave is not plane, but geometrical optics is applicable, the amplitude $\alpha$ is, generally speaking, a function of the coordinates and time, and the phase $\psi$, which is called the \emph{eikonal}, does not have a simple form, as in (53.1). It is essential, however, that $\psi$ be a large quantity. This is clear immediately from the fact that it changes by $2\pi$ when we move through one wavelength, and geometrical optics corresponds to the limit $\lambda \rightarrow 0$.
 
 Over small space regions and time intervals the eikonal $\psi$ can be expanded in series; to
@@ -32,8 +32,8 @@ This equation, the \emph{eikonal equation}, is the fundamental equation of geome
 
 The eikonal equation can also be derived by direct transition to the limit $\lambda \rightarrow 0$ in the wave equation. The field $f$ satisfies the wave equation
 \[\frac{\partial^2 f}{\partial x_i \partial x^i} = 0.\]
-Substituting $f = ae^{i\psi}$, we obtain
-\[\frac{\partial^2 a}{\partial x_i \partial x^i} \e^{i\psi} + 2i \frac{\partial a}{\partial x_i} \frac{\partial \psi}{\partial x^i} \e^{i\psi} + if \frac{\partial^2 \psi}{\partial x_i \partial x^i} - \frac{\partial \psi}{\partial x_i} \cdot \frac{\partial \psi}{\partial x^i} f = 0.\tag{53.6}\]
+Substituting $f = a\e^{\ii \psi}$, we obtain
+\[\frac{\partial^2 a}{\partial x_i \partial x^i} \e^{\ii \psi} + 2\ii  \frac{\partial a}{\partial x_i} \frac{\partial \psi}{\partial x^i} \e^{\ii \psi} + \ii f \frac{\partial^2 \psi}{\partial x_i \partial x^i} - \frac{\partial \psi}{\partial x_i} \cdot \frac{\partial \psi}{\partial x^i} f = 0.\tag{53.6}\]
 But the eikonal $\psi$, as we pointed out above, is a large quantity; therefore we can neglect the first three terms compared with the fourth, and we arrive once more at equation (53.5).
 
 We shall give certain relations which, in their application to the propagation of light in vacuum, lead only to completely obvious results. Nevertheless, they are important because, in their general form, these derivations apply also to the propagation of light in material media.
@@ -97,11 +97,11 @@ On the other hand, the intensity, i.e.~the energy flux density, is inversely pro
 This formula must be understood as follows. On each ray ($AB$ in Fig.~7) there are definite points $O_1$ and $O_2$, which are the centers of curvature of all the wave surfaces intersecting the given ray. The distances $OO_1$ and $OO_2$ from the point $O$ where the wave surface intersects the ray, to the points $O_1$ and $O_2$, are the radii of curvature $R_1$ and $R_2$ of the wave surface at the point $O$. Thus formula (54.1) determines the change in intensity of the light along a given ray as a function of the distances from definite points on this ray. We emphasize that this formula cannot be used to compare intensities at different points on a single wave surface.
 
 Since the intensity is determined by the square modulus of the field, we can write for the change of the field itself along the ray
-\[f = \frac{\text{const}}{\sqrt{R_1 R_2}} \e^{ikR},\tag{54.2}\]
-where in the phase factor $\e^{ikR}$ we can write either $\e^{ikR_1}$ or $\e^{ikR_2}$. The quantities $\e^{ikR_1}$ and $\e^{ikR_2}$ (for a given ray) differ from each other only by a constant factor, since the difference $R_1 - R_2$, the distance between the two centers of curvature, is a constant.
+\[f = \frac{\text{const}}{\sqrt{R_1 R_2}} \e^{\ii kR},\tag{54.2}\]
+where in the phase factor $\e^{\ii kR}$ we can write either $\e^{\ii kR_1}$ or $\e^{\ii kR_2}$. The quantities $\e^{\ii kR_1}$ and $\e^{\ii kR_2}$ (for a given ray) differ from each other only by a constant factor, since the difference $R_1 - R_2$, the distance between the two centers of curvature, is a constant.
 
 If the two radii of curvature of the wave surface coincide, then (54.1) and (54.2) have the form:
-\[I = \frac{\text{const}}{R^2}, \quad f = \frac{\text{const}}{R} \e^{ikR}.\tag{54.3}\]
+\[I = \frac{\text{const}}{R^2}, \quad f = \frac{\text{const}}{R} \e^{\ii kR}.\tag{54.3}\]
 This happens always when the light is emitted from a point source (the wave surfaces are then concentric spheres and $R$ is the distance from the light source).
 
 From (54.1) we see that the intensity becomes infinite at the points $R_1 = 0$, $R_2 = 0$, i.e.~at the centers of curvature of the wave surface. Applying this to all the rays in a bundle, we find that the intensity of the light in the given bundle becomes infinite, generally, on two surfaces---the geometrical loci of all the centers of curvature of the wave surfaces. These surfaces are called \emph{caustics}. In the special case of a beam of rays with spherical wave surfaces, the two caustics fuse into a single point (\emph{focus}).
@@ -113,7 +113,7 @@ It is necessary to keep in mind that (for convex wave surfaces) the centers of c
 As for the increase of intensity to infinity, in actuality we must understand that the intensity does become large at points on the caustic, but it remains finite (see the problem in \S{}59). The formal increase to infinity means that the approximation of geometrical optics is never applicable in the neighborhood of the caustic. To this is related the fact that the
 % Source PDF 147
 \origpage{135}%
-change in phase along the ray can be determined from formula (54.2) only over sections of the ray which do not include its point of tangency to the caustic. Later (in \S{}59), we shall show that actually in passing through the caustic the phase of the field decreases by $\pi/2$. This means that if, on the section of the ray before its first intersection with the caustic, the field is proportional to the factor $e^{\ii kx}$ ($x$ is the coordinate along the ray), then after passage through the caustic the field will be proportional to $\e^{i(kx - (\pi/2))}$. The same thing occurs in the neighborhood of the point of tangency to the second caustic, and beyond that point the field is proportional to $\e^{i(kx - \pi)}$.\fn{Although formula (54.2) itself is not valid near the caustic, the change in phase of the field corresponds formally to a change in sign (i.e.~multiplication by $\e^{\ii \pi}$) of $R_1$ or $R_2$ in this formula.}
+change in phase along the ray can be determined from formula (54.2) only over sections of the ray which do not include its point of tangency to the caustic. Later (in \S{}59), we shall show that actually in passing through the caustic the phase of the field decreases by $\pi/2$. This means that if, on the section of the ray before its first intersection with the caustic, the field is proportional to the factor $\e^{\ii kx}$ ($x$ is the coordinate along the ray), then after passage through the caustic the field will be proportional to $\e^{\ii (kx - (\pi/2))}$. The same thing occurs in the neighborhood of the point of tangency to the second caustic, and beyond that point the field is proportional to $\e^{\ii (kx - \pi)}$.\fn{Although formula (54.2) itself is not valid near the caustic, the change in phase of the field corresponds formally to a change in sign (i.e.~multiplication by $\e^{\ii \pi}$) of $R_1$ or $R_2$ in this formula.}
 
 \section{The angular eikonal}
 
@@ -380,27 +380,27 @@ We introduce some surface which covers the aperture in the screen and is bounded
 
 The field produced at the point $P$ by the section $\dd f$ is obviously proportional to the value $u$ of the field at the section $\dd f$ itself (we recall that the field at $\dd f$ is assumed to be the same as it would have been in the absence of the screen). In addition, it is proportional to the projection $\dd f_n$ of the area $\dd f$ on the plane perpendicular to the direction $\mathbf n$ of the ray coming from the light source to $\dd f$. This follows from the fact that no matter what shape the element $\dd f$ has, the same rays will pass through it provided its projection $\dd f_n$ remain fixed, and therefore its effect on the field at $P$ will be the same.
 
-Thus the field produced at the point $P$ by the section $\dd f$ is proportional to $u \dd f_n$. Furthermore, we must still take into account the change in the amplitude and phase of the wave during its propagation from $\dd f$ to $P$. The law of this change is determined by formula (54.3). Therefore $u \dd f_n$ must be multiplied by $(1/R)\e^{ikR}$ (where $R$ is the distance from $\dd f$ to $P$, and $k$ is the absolute value of the wave vector of the light), and we find that the required field is
-\[au \frac{\e^{ikR}}{R} \dd f_n,\]
+Thus the field produced at the point $P$ by the section $\dd f$ is proportional to $u \dd f_n$. Furthermore, we must still take into account the change in the amplitude and phase of the wave during its propagation from $\dd f$ to $P$. The law of this change is determined by formula (54.3). Therefore $u \dd f_n$ must be multiplied by $(1/R)\e^{\ii kR}$ (where $R$ is the distance from $\dd f$ to $P$, and $k$ is the absolute value of the wave vector of the light), and we find that the required field is
+\[au \frac{\e^{\ii kR}}{R} \dd f_n,\]
 where $a$ is an as yet unknown constant. The field at the point $P$, being the result of the addition of the fields produced by all the elements $\dd f$, is consequently equal to
-\[u_p = a \int u \frac{\e^{ikR}}{R} \dd f_n,\tag{59.1}\]
+\[u_p = a \int u \frac{\e^{\ii kR}}{R} \dd f_n,\tag{59.1}\]
 where the integral extends over the surface bounded by the edge of the aperture. In the approximation we are considering, this integral cannot, of course, depend on the form of this surface. Formula (59.1) is, obviously, applicable not only to diffraction by an aperture
 % Source PDF 160
 \origpage{148}%
 in a screen, but also to diffraction by a screen around which the light passes freely. In that case the surface of integration in (59.1) extends on all sides from the edge of the screen.
 
-To determine the constant $a$, we consider a plane wave propagating along the $X$ axis; the wave surfaces are parallel to the plane $YZ$. Let $u$ be the value of the field in the $YZ$ plane. Then at the point $P$, which we choose on the $X$ axis, the field is equal to $u_p = ue^{\ii kx}$. On the other hand, the field at the point $P$ can be determined starting from formula (59.1), choosing as surface of integration, for example, the $YZ$ plane. In doing this, because of the smallness of the angle of diffraction, only those points of the $YZ$ plane are important in the integral which lie close to the origin, i.e.~the points for which $y, z \ll x$ ($x$ is the coordinate of the point $P$). Then
+To determine the constant $a$, we consider a plane wave propagating along the $X$ axis; the wave surfaces are parallel to the plane $YZ$. Let $u$ be the value of the field in the $YZ$ plane. Then at the point $P$, which we choose on the $X$ axis, the field is equal to $u_p = u\e^{\ii kx}$. On the other hand, the field at the point $P$ can be determined starting from formula (59.1), choosing as surface of integration, for example, the $YZ$ plane. In doing this, because of the smallness of the angle of diffraction, only those points of the $YZ$ plane are important in the integral which lie close to the origin, i.e.~the points for which $y, z \ll x$ ($x$ is the coordinate of the point $P$). Then
 \[R = \sqrt{x^2 + y^2 + z^2} \approx x + \frac{y^2 + z^2}{2x},\]
 and (59.1) gives
-\[u_p = au \frac{e^{\ii kx}}{x} \int_{-\infty}^{+\infty} \e^{i\frac{ky^2}{2x}} \dd y \int_{-\infty}^{+\infty} \e^{i\frac{kz^2}{2x}} \dd z,\]
+\[u_p = au \frac{\e^{\ii kx}}{x} \int_{-\infty}^{+\infty} \e^{\ii \frac{ky^2}{2x}} \dd y \int_{-\infty}^{+\infty} \e^{\ii \frac{kz^2}{2x}} \dd z,\]
 where $u$ is a constant (the field in the $YZ$ plane); in the factor $1/R$, we can put $R \simeq x = \text{const}$. By the substitution $y = \xi\sqrt{2x/k}$ these two integrals can be transformed to the integral
-\[\int_{-\infty}^{+\infty} \e^{i\xi^2} \dd \xi = \int_{-\infty}^{+\infty} \cos \xi^2 \dd \xi + i \int_{-\infty}^{+\infty} \sin \xi^2 \dd \xi = \sqrt{\frac{\pi}{2}} (1+i),\]
+\[\int_{-\infty}^{+\infty} \e^{\ii \xi^2} \dd \xi = \int_{-\infty}^{+\infty} \cos \xi^2 \dd \xi + \ii  \int_{-\infty}^{+\infty} \sin \xi^2 \dd \xi = \sqrt{\frac{\pi}{2}} (1+\ii ),\]
 and we get
 \[u_p = aue^{\ii kx} \frac{2\ii \pi}{k}.\]
-On the other hand, $u_p = ue^{\ii kx}$, and consequently
-\[a = \frac{k}{2\pi i}.\]
+On the other hand, $u_p = u\e^{\ii kx}$, and consequently
+\[a = \frac{k}{2\pi \ii }.\]
 Substituting in (59.1), we obtain the solution to our problem in the form
-\[u_p = \int \frac{ku}{2\pi iR} \e^{ikR} \dd f_n.\tag{59.2}\]
+\[u_p = \int \frac{ku}{2\pi \ii R} \e^{\ii kR} \dd f_n.\tag{59.2}\]
 In deriving formula (59.2), the light source was assumed to be essentially a point, and the light was assumed to be strictly monochromatic. The case of a real, extended source, which emits non-monochromatic light, does not, however, require special treatment. Because of the complete independence (incoherence) of the light emitted by different points of the source, and the incoherence of the different spectral components of the emitted light, the total diffraction pattern is simply the sum of the intensity distributions obtained from the diffraction of the independent components of the light.
 
 Let us apply formula (59.2) to the solution of the problem of the change in phase of a ray on passing through its point of tangency to the caustic (see the end of \S{}54). We choose as our surface of integration in (59.2) any wave surface, and determine the field $u_p$ at a point $P$, lying on some given ray at a distance $x$ from its point of intersection with the wave surface we have chosen (we choose this point as coordinate origin $O$, and as $YZ$ plane the plane tangent to the wave surface at the point $O$). In the integration of (59.2) only a small area of the wave surface in the neighborhood of $O$ is important. If the $XY$ and $XZ$ planes are chosen
@@ -417,7 +417,7 @@ u_p &\sim \frac{1}{\ii}\int\e^{\ii kR}\dd f_n\\
 \int_{-\infty}^{+\infty}\dd y\,\e^{\ii k\frac{y^2}{2}(\frac1x-\frac1{R_1})}
 \int_{-\infty}^{+\infty}\dd z\,\e^{\ii k\frac{z^2}{2}(\frac1x-\frac1{R_2})}.
 \end{aligned}\tag{59.3}\]
-The centers of curvature of the wave surface lie on the ray we are considering, at the points $x = R_1$ and $x = R_2$; these are the points where the ray is tangent to the caustic. Suppose $R_2 < R_1$. For $x < R_2$, the coefficients of $i$ in the exponentials appearing in the two integrands are positive, and each of these integrals is proportional to $(1+i)$. Therefore on the part of the ray before its first tangency to the caustic, we have $u_p \sim e^{\ii kx}$. For $R_2 < x < R_1$, that is, on the segment of the ray between its two points of tangency, the integral over $y$ is proportional to $1+i$, but the integral over $z$ is proportional to $1-i$, so that their product does not contain $i$. Thus we have here $u_p \sim -ie^{\ii kx} = \e^{i(kx - (\pi/2))}$, that is, as the ray passes in the neighborhood of the first caustic, its phase undergoes an additional change of $-\pi/2$. Finally, for $x > R_1$, we have $u_p \sim -e^{\ii kx} = \e^{i(kx - \pi)}$, that is, on passing in the neighborhood of the second caustic, the phase once more changes by $-\pi/2$.
+The centers of curvature of the wave surface lie on the ray we are considering, at the points $x = R_1$ and $x = R_2$; these are the points where the ray is tangent to the caustic. Suppose $R_2 < R_1$. For $x < R_2$, the coefficients of $\ii $ in the exponentials appearing in the two integrands are positive, and each of these integrals is proportional to $(1+\ii )$. Therefore on the part of the ray before its first tangency to the caustic, we have $u_p \sim \e^{\ii kx}$. For $R_2 < x < R_1$, that is, on the segment of the ray between its two points of tangency, the integral over $y$ is proportional to $1+\ii $, but the integral over $z$ is proportional to $1-\ii $, so that their product does not contain $\ii $. Thus we have here $u_p \sim -\ii \e^{\ii kx} = \e^{\ii (kx - (\pi/2))}$, that is, as the ray passes in the neighborhood of the first caustic, its phase undergoes an additional change of $-\pi/2$. Finally, for $x > R_1$, we have $u_p \sim -\e^{\ii kx} = \e^{\ii (kx - \pi)}$, that is, on passing in the neighborhood of the second caustic, the phase once more changes by $-\pi/2$.
 
 \par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
 
@@ -451,7 +451,7 @@ that is, $\Phi(t)$ goes exponentially to zero. For large negative values of $t$,
 The Airy function is related to the MacDonald function (modified Hankel function) of order $1/3$:
 \[\Phi(t) = \sqrt{t/3\pi} K_{1/3}(\frac{2}{3}t^{3/2}).\tag{4}\]
 Formula (2) corresponds to the asymptotic expansion of $K_\nu(t)$:
-\[K_\nu(t) \approx \sqrt{\frac{\pi}{2t}} e^{-t}.\]}
+\[K_\nu(t) \approx \sqrt{\frac{\pi}{2t}} \e^{-t}.\]}
 
 For the intensity $I \sim |u_p|^2$, we write:
 \[I = 2A\left(\frac{2k^2}{\rho}\right)^{1/6}\Phi^2\left(x\left(\frac{2k^2}{\rho}\right)^{1/3}\right)\]
@@ -492,34 +492,34 @@ Let the distance from the light source $Q$ to the origin be $D_q$. We denote the
 
 We now determine the distribution of light intensity on the screen near the edge of the geometrical shadow, i.e.~for values of $d$ small compared with $D_p$ and $D_q$. A negative $d$ means that the point $P$ is located within the geometrical shadow.
 
-As the surface of integration in (59.2) we choose the half-plane passing through the line of the edge of the screen and perpendicular to the $XY$ plane. The coordinates $x$ and $y$ of points on this surface are related by the equation $x = y \tan \alpha$ ($\alpha$ is the angle between the line of the edge of the screen and the $Y$ axis), and the $z$-coordinate is positive. The field of the wave produced by the source $Q$, at the distance $R_q$ from it, is proportional to the factor $\e^{ikR_q}$. Therefore the field $u$ on the surface of integration is proportional to
-\[u \sim \exp \{ik\sqrt{y^2 + z^2 + (D_q + y \tan \alpha)^2}\}.\]
+As the surface of integration in (59.2) we choose the half-plane passing through the line of the edge of the screen and perpendicular to the $XY$ plane. The coordinates $x$ and $y$ of points on this surface are related by the equation $x = y \tan \alpha$ ($\alpha$ is the angle between the line of the edge of the screen and the $Y$ axis), and the $z$-coordinate is positive. The field of the wave produced by the source $Q$, at the distance $R_q$ from it, is proportional to the factor $\e^{\ii kR_q}$. Therefore the field $u$ on the surface of integration is proportional to
+\[u \sim \exp \{\ii k\sqrt{y^2 + z^2 + (D_q + y \tan \alpha)^2}\}.\]
 In the integral (59.2) we must now substitute for $R$,
 \[R = \sqrt{y^2 + (z - d)^2 + (D_p - y \tan \alpha)^2}.\]
 The slowly varying factors in the integrand are unimportant compared with the exponential. Therefore we may consider $1/R$ constant, and write $\dd y \dd z$ in place of $\dd f_n$. We then find that the field at the point $P$ is
-\[u_p \sim \int_{-\infty}^{+\infty} \int_0^\infty \exp \{ik(\sqrt{(D_q + y \tan \alpha)^2 + y^2 + z^2} + \sqrt{(D_p - y \tan \alpha)^2 + (z - d)^2 + y^2})\} \dd y \dd z.\tag{60.1}\]
+\[u_p \sim \int_{-\infty}^{+\infty} \int_0^\infty \exp \{\ii k(\sqrt{(D_q + y \tan \alpha)^2 + y^2 + z^2} + \sqrt{(D_p - y \tan \alpha)^2 + (z - d)^2 + y^2})\} \dd y \dd z.\tag{60.1}\]
 As we have already said, the light passing through the point $P$ comes mainly from points of the plane of integration which are in the neighborhood of $O$. Therefore in the integral (60.1) only values of $y$ and $z$ which are small (compared with $D_q$ and $D_p$) are important. For this reason we can write
 \[\begin{aligned} \sqrt{(D_q + y \tan \alpha)^2 + y^2 + z^2} &\simeq D_q + \frac{y^2 + z^2}{2D_q} + y \tan \alpha, \\ \sqrt{(D_p - y \tan \alpha)^2 + (z - d)^2 + y^2} &\simeq D_p + \frac{(z - d)^2 + y^2}{2D_p} - y \tan \alpha. \end{aligned}\]
-We substitute this in (60.1). Since we are interested only in the field as a function of the distance $d$, the constant factor $\exp \{ik(D_p + D_q)\}$ can be omitted; the integral over $y$ also gives an expression not containing $d$, so we omit it also. We then find
-\[u_p \sim \int_0^\infty \exp \left\{ ik \left( \frac{1}{2D_q} z^2 + \frac{1}{2D_p} (z - d)^2 \right) \right\} \dd z.\]
+We substitute this in (60.1). Since we are interested only in the field as a function of the distance $d$, the constant factor $\exp \{\ii k(D_p + D_q)\}$ can be omitted; the integral over $y$ also gives an expression not containing $d$, so we omit it also. We then find
+\[u_p \sim \int_0^\infty \exp \left\{ \ii k \left( \frac{1}{2D_q} z^2 + \frac{1}{2D_p} (z - d)^2 \right) \right\} \dd z.\]
 This expression can also be written in the form
-\[u_p \sim \exp \left\{ ik \frac{d^2}{2(D_p + D_q)} \right\} \int_0^\infty \exp \left\{ ik \frac{\frac{1}{2} \left[ \left( \frac{1}{D_p} + \frac{1}{D_q} \right) z - \frac{d}{D_p} \right]^2}{\frac{1}{D_p} + \frac{1}{D_q}} \right\} \dd z.\tag{60.2}\]
+\[u_p \sim \exp \left\{ \ii k \frac{d^2}{2(D_p + D_q)} \right\} \int_0^\infty \exp \left\{ \ii k \frac{\frac{1}{2} \left[ \left( \frac{1}{D_p} + \frac{1}{D_q} \right) z - \frac{d}{D_p} \right]^2}{\frac{1}{D_p} + \frac{1}{D_q}} \right\} \dd z.\tag{60.2}\]
 % Source PDF 165
 \origpage{153}%
 The light intensity is determined by the square of the field, that is, by the square modulus $|u_p|^2$. Therefore, when calculating the intensity, the factor standing in front of the integral is irrelevant, since when multiplied by the complex conjugate expression it gives unity. An obvious substitution reduces the integral to
-\[u_p \sim \int_{-w}^{\infty} \e^{i\eta^2} \dd \eta,\tag{60.3}\]
+\[u_p \sim \int_{-w}^{\infty} \e^{\ii \eta^2} \dd \eta,\tag{60.3}\]
 where
 \[w = d \sqrt{\frac{kD_q}{2D_p(D_q + D_p)}}.\tag{60.4}\]
 Thus, the intensity $I$ at the point $P$ is:
-\[I = \frac{I_0}{2} \left| \sqrt{\frac{2}{\pi}} \int_{-w}^{\infty} \e^{i\eta^2} \dd \eta \right|^2 = \frac{I_0}{2} \left\{ \left( C(w^2) + \frac{1}{2} \right)^2 + \left( S(w^2) + \frac{1}{2} \right)^2 \right\},\tag{60.5}\]
+\[I = \frac{I_0}{2} \left| \sqrt{\frac{2}{\pi}} \int_{-w}^{\infty} \e^{\ii \eta^2} \dd \eta \right|^2 = \frac{I_0}{2} \left\{ \left( C(w^2) + \frac{1}{2} \right)^2 + \left( S(w^2) + \frac{1}{2} \right)^2 \right\},\tag{60.5}\]
 where
 \[C(z) = \sqrt{\frac{2}{\pi}} \int_0^{\sqrt{z}} \cos \eta^2 \dd \eta, \quad S(z) = \sqrt{\frac{2}{\pi}} \int_0^{\sqrt{z}} \sin \eta^2 \dd \eta\]
 are called the \emph{Fresnel integrals}. Formula (60.5) solves our problem of determining the light intensity as a function of $d$. The quantity $I_0$ is the intensity in the illuminated region at points not too near the edge of the shadow; more precisely, at those points with $w \gg 1$ ($C(\infty) = S(\infty) = \frac{1}{2}$ in the limit $w \rightarrow \infty$).
 
 The region of geometrical shadow corresponds to negative $w$. It is easy to find the asymptotic form of the function $I(w)$ for large negative values of $w$. To do this we proceed as follows. Integrating by parts, we have
-\[\int_{|w|}^{\infty} \e^{i\eta^2} \dd \eta = -\frac{1}{2i|w|} \e^{iw^2} + \frac{1}{2i} \int_{|w|}^{\infty} \e^{i\eta^2} \frac{\dd \eta}{\eta^2}.\]
+\[\int_{|w|}^{\infty} \e^{\ii \eta^2} \dd \eta = -\frac{1}{2\ii |w|} \e^{\ii w^2} + \frac{1}{2\ii } \int_{|w|}^{\infty} \e^{\ii \eta^2} \frac{\dd \eta}{\eta^2}.\]
 Integrating by parts once more on the right side of the equation and repeating this process, we obtain an expansion in powers of $1/|w|$:
-\[\int_{|w|}^{\infty} \e^{i\eta^2} \dd \eta = \e^{iw^2} \left[ -\frac{1}{2i|w|} + \frac{1}{4|w|^3} - \dots \right].\tag{60.6}\]
+\[\int_{|w|}^{\infty} \e^{\ii \eta^2} \dd \eta = \e^{\ii w^2} \left[ -\frac{1}{2\ii |w|} + \frac{1}{4|w|^3} - \dots \right].\tag{60.6}\]
 Although an infinite series of this type does not converge, nevertheless, because the successive terms decrease very rapidly for large values of $|w|$, the first term already gives a good representation of the function on the left for sufficiently large $|w|$ (such a series is said to be \emph{asymptotic}). Thus, for the intensity $I(w)$, (60.5), we obtain the following asymptotic formula, valid for large negative values of $w$:
 \[I = \frac{I_0}{4\pi w^2}.\tag{60.7}\]
 We see that in the region of geometric shadow, far from its edge, the intensity goes to zero as the inverse square of the distance from the edge of the shadow.
@@ -527,9 +527,9 @@ We see that in the region of geometric shadow, far from its edge, the intensity 
 % Source PDF 166
 \origpage{154}%
 We now consider positive values of $w$, that is, the region above the $XY$ plane. We write
-\[\int_{-w}^{\infty} \e^{i\eta^2} \dd \eta = \int_{-\infty}^{+\infty} \e^{i\eta^2} \dd \eta - \int_{-\infty}^{-w} \e^{i\eta^2} \dd \eta = (1+i) \sqrt{\frac{\pi}{2}} - \int_w^{\infty} \e^{i\eta^2} \dd \eta.\]
+\[\int_{-w}^{\infty} \e^{\ii \eta^2} \dd \eta = \int_{-\infty}^{+\infty} \e^{\ii \eta^2} \dd \eta - \int_{-\infty}^{-w} \e^{\ii \eta^2} \dd \eta = (1+\ii ) \sqrt{\frac{\pi}{2}} - \int_w^{\infty} \e^{\ii \eta^2} \dd \eta.\]
 For sufficiently large $w$, we can use an asymptotic representation for the integral standing on the right side of the equation, and we have
-\[\int_{-w}^{\infty} \e^{i\eta^2} \dd \eta \cong (1+i) \sqrt{\frac{\pi}{2}} + \frac{1}{2iw} \e^{iw^2}.\tag{60.8}\]
+\[\int_{-w}^{\infty} \e^{\ii \eta^2} \dd \eta \cong (1+\ii ) \sqrt{\frac{\pi}{2}} + \frac{1}{2\ii w} \e^{\ii w^2}.\tag{60.8}\]
 Substituting this expression in (60.5), we obtain
 \[I = I_0 \left( 1 + \sqrt{\frac{1}{\pi}} \frac{\sin\left(w^2 - \frac{\pi}{4}\right)}{w} \right).\tag{60.9}\]
 Thus in the illuminated region, far from the edge of the shadow, the intensity has an infinite sequence of maxima and minima, so that the ratio $I/I_0$ oscillates on both sides of unity. With increasing $w$, the amplitude of these oscillations decreases inversely with the distance from the edge of the geometric shadow, and the positions of the maxima and minima steadily approach one another.
@@ -601,7 +601,7 @@ $\dd I/\dd \theta$ as a function of diffraction angle has the form shown in Fig.
 \problem Calculate the Fraunhofer diffraction by a diffraction grating---a plane screen in which are cut a series of identical parallel slits (the width of the slits is $2a$, the width of opaque screen between neighboring slits is $2b$, and the number of slits is $N$).
 
 \solution We choose the plane of the grating as the $yz$ plane, with the $z$ axis parallel to the slits. Diffraction occurs only in the $xy$ plane, and integration of (61.1) gives:
-\[u_q = u_q' \sum_{n=0}^{N-1} e^{-2inqd} = u_q' \frac{1 - e^{-2iNqd}}{1 - e^{-2iqd}},\]
+\[u_q = u_q' \sum_{n=0}^{N-1} \e^{-2\ii nqd} = u_q' \frac{1 - \e^{-2\ii Nqd}}{1 - \e^{-2\ii qd}},\]
 where $d = a + b$, and $u_q'$ is the result of the integration over a single slit. Using the results of problem 1, we get:
 \[\dd I = \frac{I_0 a}{N\pi} \left( \frac{\sin Nqd}{\sin qd} \right)^2 \left( \frac{\sin qa}{qa} \right)^2 \dd q = \frac{I_0}{N\pi a k} \left( \frac{\sin Nk\theta d}{\sin k\theta d} \right)^2 \frac{\sin^2 ka\theta}{\theta^2} \dd \theta\]
 ($I_0$ is the total intensity of the light passing through all the slits).
@@ -620,7 +620,7 @@ i.e., in the limit the widths of the maxima are infinitely narrow and the total 
 \problem Find the distribution of intensity over direction for the diffraction of light which is incident normal to the plane of a circular aperture of radius $a$.
 
 \solution We introduce cylindrical coordinates $z$, $r$, $\phi$ with the $z$ axis passing through the center of the aperture and perpendicular to its plane. It is obvious that the diffraction is symmetric about the $z$ axis, so that the vector $\mathbf{q}$ has only a radial component $q$, $= q = k\theta$. Measuring the angle $\phi$ from the direction $\mathbf{q}$, and integrating in (61.1) over the plane of the aperture, we find:
-\[u_q = u_0 \int_0^a \int_0^{2\pi} e^{-iqr \cos \phi} r \dd \phi \dd r = 2\pi u_0 \int_0^a J_0(qr) r \dd r,\]
+\[u_q = u_0 \int_0^a \int_0^{2\pi} \e^{-\ii qr \cos \phi} r \dd \phi \dd r = 2\pi u_0 \int_0^a J_0(qr) r \dd r,\]
 where $J_0$ is the zero'th order Bessel function. Using the well-known formula
 \[\int_0^a J_0(qr) r \dd r = \frac{a}{q} J_1(aq),\]
 we then have

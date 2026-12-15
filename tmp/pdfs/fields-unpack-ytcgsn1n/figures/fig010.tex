@@ -1,0 +1,28 @@
+\begin{tikzpicture}[mechanics]
+% Circular caustic of radius r and its involute. The free length
+% of the tangent at angle u is D + r (u-u0), in radians.
+\def\radc{2.78}\def\dist{7.1}
+\foreach \u/\name/\mark in {-64/O/Q,-101/B/C}{
+ \coordinate (\name) at (\u:\radc);
+ \coordinate (\mark) at ($(\name)+({\u-90}:{\dist+\radc*rad(\u+64)})$);
+}
+\coordinate (P) at (-64:1.8);
+\draw[track]plot[domain=-57:-111,samples=68]
+ ({\radc*cos(\x)+(\dist+\radc*rad(\x+64))*sin(\x)},
+  {\radc*sin(\x)-(\dist+\radc*rad(\x+64))*cos(\x)})
+ node[above]{$b$};
+\draw[FieldTeal,thick](-150:\radc)node[left]{$a'$}arc(-150:-6:\radc)node[right]{$b'$};
+\draw[ForceRed,name path=rayone](Q)--(O)node[pos=.52,below=3pt]{$D$};
+\draw[ForceRed,name path=raytwo](C)--(B)--($(B)+(-11:1.1)$);
+\draw[guide](0,0)--(B);
+\draw[Guide](0,0)--(O)node[pos=.41,right=2pt]{$\rho$}node[pos=.82,left=2pt]{$x$};
+\draw[ang](-101:.85)arc(-101:-64:.85);
+\node at(-83:1.23){$\theta$};
+\path[name intersections={of=rayone and raytwo,by=T}];
+\draw[ang]($(T)+(169:2.14)$)arc(169:206:2.14);
+\node at($(T)+(187.5:1.68)$){$\theta$};
+\fill(P)circle(1.6pt)node[right=3pt]{$P$};
+\node[below right]at(O){$O$};\node[above right=2pt]at(B){$O'$};
+\node[left]at(Q){$Q$};\node[left]at(C){$Q'$};
+\node[below]at({\radc*cos(-57)+(\dist+\radc*rad(7))*sin(-57)},{\radc*sin(-57)-(\dist+\radc*rad(7))*cos(-57)}){$a$};
+\end{tikzpicture}

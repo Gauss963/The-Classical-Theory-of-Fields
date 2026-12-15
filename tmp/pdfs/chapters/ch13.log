@@ -885,8 +885,7 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 \Hy@SectionHShift=\skip66
 )
 \c@problem=\count358
-
-No file ch13.aux.
+ (ch13.aux)
 \openout1 = `ch13.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 137.
@@ -900,7 +899,7 @@ LaTeX Font Info:    ... okay on input line 137.
 LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 137.
 LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 1
 37.
-(ts1cmr.fd
+ (ts1cmr.fd
 File: ts1cmr.fd 2019/12/16 v2.5j Standard LaTeX font definitions
 )
 LaTeX Font Info:    ... okay on input line 137.
@@ -983,12 +982,10 @@ Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 LaTeX Info: Redefining \ref on input line 137.
 LaTeX Info: Redefining \pageref on input line 137.
 LaTeX Info: Redefining \nameref on input line 137.
+ (ch13.out) (ch13.out)
 \@outlinefile=\write4
 \openout4 = `ch13.out'.
 
-
-
-Package hyperref Warning: Rerun to get /PageLabels entry.
 
 (chapter13
 Chapter XIII.
@@ -1038,8 +1035,22 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 
 
 
-] [2]
-! Double subscript.
-l.80 ... (h_{l;k;l}^i + h_{k;l;i}^i - h_{ik}^{ii}_
-                                                  {;l} - h_{;i;k}^{ii}).\tag...
-Output written on ch13.xdv (2 pages, 51084 bytes).
+]
+LaTeX Font Info:    Trying to load font information for U+euf on input line 45.
+
+ (ueuf.fd
+File: ueuf.fd 2013/01/14 v3.01 Euler Fraktur
+) (mt-euf.cfg
+File: mt-euf.cfg 2006/07/03 v1.1 microtype config. file: AMS Euler Fraktur (RS)
+
+) [2] [3] [4] [5]
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <9> on input line 158.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <5> on input line 158.
+ [6] [7]
+[8] [9] [10] [11]) [12] (ch13.aux)
+Package rerunfilecheck Info: File `ch13.out' has not changed.
+(rerunfilecheck)             Checksum: C01A59FD32D146715B4A99520F5A0B60;1017.
+ )
+Output written on ch13.xdv (12 pages, 298040 bytes).

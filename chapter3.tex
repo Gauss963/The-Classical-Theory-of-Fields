@@ -18,7 +18,7 @@ occur. Therefore the total length of the radius as measured by the observer at r
 
 The impossibility of the existence of rigid bodies can be demonstrated in another way. Suppose some solid body is set in motion by an external force acting at one of its points. If the body were rigid, all of its points would have to be set in motion at the same time as the point to which the force is applied; if this were not so the body would be deformed. However, the theory of relativity makes this impossible, since the force at the particular point is transmitted to the others with a finite velocity, so that all the points cannot begin moving simultaneously.
 
-From this discussion we can draw certain conclusions concerning the treatment of ``\emph{elementary}'' particles, i.e., particles whose state we assume to be described completely by giving its three coordinates and the three components of its velocity as a whole. It is obvious that if an elementary particle had finite dimensions, i.e.~if it were extended in space, it could not be deformable, since the concept of deformability is related to the possibility of independent motion of individual parts of the body. But, as we have seen, the theory of relativity shows that it is impossible for absolutely rigid bodies to exist.
+\begingroup\setlength{\spaceskip}{.328em plus .18em minus .1em}From this discussion we can draw certain conclusions concerning the treatment of ``\emph{el\-e\-men\-ta\-ry}'' particles, i.e., particles whose state we assume to be described completely by giving its three coordinates and the three components of its velocity as a whole. It is obvious that if an elementary particle had finite dimensions, i.e.~if it were extended in space, it could not be deformable, since the concept of deformability is related to the possibility of independent motion of individual parts of the body. But, as we have seen, the theory of relativity shows that it is impossible for absolutely rigid bodies to exist.\par\endgroup
 
 Thus we come to the conclusion that in classical (non-quantum) relativistic mechanics, we cannot ascribe finite dimensions to particles which we regard as elementary. In other words, within the framework of classical theory elementary particles must be treated as points.\fn{Quantum mechanics makes a fundamental change in this situation, but here again relativity theory makes it extremely difficult to introduce anything other than point interactions.}
 
@@ -252,12 +252,12 @@ or, expressed in terms of components,
 \[\dot{v}_x = \omega v_y, \quad \dot{v}_y = -\omega v_x, \quad \dot{v}_z = 0,\tag{21.2}\]
 where we have introduced the notation
 \[\omega = \frac{ecH}{\mathcal{E}}.\tag{21.3}\]
-We multiply the second equation of (21.2) by $i$, and add it to the first:
-\[\frac{\dd }{\dd t} (v_x + iv_y) = -\ii \omega(v_x + iv_y),\]
+We multiply the second equation of (21.2) by $\ii $, and add it to the first:
+\[\frac{\dd }{\dd t} (v_x + \ii v_y) = -\ii \omega(v_x + \ii v_y),\]
 so that
-\[v_x + iv_y = ae^{-\ii \omega t},\]
-where $a$ is a complex constant. This can be written in the form $a = v_{0t}\e^{-i\alpha}$ where $v_{0t}$ and $\alpha$ are real. Then
-\[v_x + iv_y = v_{0t}\e^{-\ii (\omega t + \alpha)}\]
+\[v_x + \ii v_y = a\e^{-\ii \omega t},\]
+where $a$ is a complex constant. This can be written in the form $a = v_{0t}\e^{-\ii \alpha}$ where $v_{0t}$ and $\alpha$ are real. Then
+\[v_x + \ii v_y = v_{0t}\e^{-\ii (\omega t + \alpha)}\]
 and, separating real and imaginary parts, we find
 \[v_x = v_{0t}\cos(\omega t + \alpha), \quad v_y = -v_{0t}\sin(\omega t + \alpha).\tag{21.4}\]
 The constants $v_{0t}$ and $\alpha$ are determined by the initial conditions; $\alpha$ is the initial phase, and as for $v_{0t}$, from (21.4) it is clear that
@@ -304,9 +304,9 @@ Determine the frequency of vibration of a charged spatial oscillator, placed in 
 
 \solution The equations of forced vibration of the oscillator in a magnetic field (directed along the $z$ axis) are:
 \[\ddot{x} + \omega_0^2 x = \frac{eH}{mc} \dot{y}, \quad \ddot{y} + \omega_0^2 y = -\frac{eH}{mc} \dot{x}, \quad \ddot{z} + \omega_0^2 z = 0.\]
-Multiplying the second equation by $i$ and combining with the first, we find
-\[\ddot\zeta + \omega_0^2 \zeta = -i \frac{eH}{mc} \dot\zeta,\]
-where $\zeta = x + iy$. From this we find that the frequency of vibration of the oscillator in a plane perpendicular to the field is
+Multiplying the second equation by $\ii $ and combining with the first, we find
+\[\ddot\zeta + \omega_0^2 \zeta = -\ii  \frac{eH}{mc} \dot\zeta,\]
+where $\zeta = x + \ii y$. From this we find that the frequency of vibration of the oscillator in a plane perpendicular to the field is
 \[\omega = \sqrt{\omega_0^2 + \frac{1}{4} \left(\frac{eH}{mc}\right)^2} \pm \frac{eH}{2mc}.\]
 If the field $H$ is weak, this formula goes over into
 \[\omega = \omega_0 \pm eH/2mc.\]
@@ -324,11 +324,11 @@ can be written in the form
 \[m\ddot{x} = \frac{e}{c} \dot{y}H, \quad m\ddot{y} = eE_y - \frac{e}{c} \dot{x}H, \quad m\ddot{z} = eE_z.\tag{22.1}\]
 From the third equation we see that the charge moves with uniform acceleration in the $Z$ direction, that is,
 \[z = \frac{eE_z}{2m} t^2 + v_{0z}t.\tag{22.2}\]
-Multiplying the second equation of (22.1) by $i$ and combining with the first, we find
-\[\frac{\dd }{\dd t}(\dot{x} + i\dot{y}) + \ii \omega(\dot{x} + i\dot{y}) = i \frac{e}{m} E_y\]
-($\omega = eH/mc$). The integral of this equation, where $\dot{x} + i\dot{y}$ is considered as the unknown, is equal to the sum of the integral of the same equation without the right-hand term and a particular integral of the equation with the right-hand term. The first of these is $ae^{-\ii \omega t}$, the second is $eE_y/m\omega = cE_y/H$. Thus
-\[\dot{x} + i\dot{y} = ae^{-\ii \omega t} + \frac{cE_y}{H}.\]
-The constant $a$ is in general complex. Writing it in the form $a = be^{i\alpha}$, with real $b$ and $\alpha$, we see that since $a$ is multiplied by $\e^{-\ii \omega t}$, we can, by a suitable choice of the time origin, give the phase $\alpha$ any arbitrary value. We choose this so that $a$ is real. Then breaking up $\dot{x} + i\dot{y}$ into real and imaginary parts, we find
+Multiplying the second equation of (22.1) by $\ii $ and combining with the first, we find
+\[\frac{\dd }{\dd t}(\dot{x} + \ii \dot{y}) + \ii \omega(\dot{x} + \ii \dot{y}) = \ii  \frac{e}{m} E_y\]
+($\omega = eH/mc$). The integral of this equation, where $\dot{x} + \ii \dot{y}$ is considered as the unknown, is equal to the sum of the integral of the same equation without the right-hand term and a particular integral of the equation with the right-hand term. The first of these is $a\e^{-\ii \omega t}$, the second is $eE_y/m\omega = cE_y/H$. Thus
+\[\dot{x} + \ii \dot{y} = a\e^{-\ii \omega t} + \frac{cE_y}{H}.\]
+The constant $a$ is in general complex. Writing it in the form $a = b\e^{\ii \alpha}$, with real $b$ and $\alpha$, we see that since $a$ is multiplied by $\e^{-\ii \omega t}$, we can, by a suitable choice of the time origin, give the phase $\alpha$ any arbitrary value. We choose this so that $a$ is real. Then breaking up $\dot{x} + \ii \dot{y}$ into real and imaginary parts, we find
 \[\dot{x} = a \cos \omega t + \frac{cE_y}{H}, \quad \dot{y} = -a \sin \omega t.\tag{22.3}\]
 At $t = 0$ the velocity is along the $X$ axis.
 
@@ -365,15 +365,15 @@ For the motion in the $xy$ plane we have the equation
 % Source PDF 70
 \origpage{58}%
 or
-\[\frac{\dd }{\dd t}(p_x + ip_y) = -i \frac{eH}{c}(v_x + iv_y) = -\frac{ieHc}{\mathcal{E}_{\text{kin}}}(p_x + ip_y).\]
+\[\frac{\dd }{\dd t}(p_x + \ii p_y) = -\ii  \frac{eH}{c}(v_x + \ii v_y) = -\frac{\ii eHc}{\mathcal{E}_{\text{kin}}}(p_x + \ii p_y).\]
 Consequently
-\[p_x + ip_y = p_t \e^{-\ii \phi},\]
+\[p_x + \ii p_y = p_t \e^{-\ii \phi},\]
 where $p_t$ is the constant value of the projection of the momentum on the $xy$ plane, and the auxiliary quantity $\phi$ is defined by the relation
 \[\dd \phi = eHc \frac{\dd t}{\mathcal{E}_{\text{kin}}},\]
 from which
 \[ct = \frac{\mathcal{E}_0}{eE} \sinh \frac{E}{H} \phi.\tag{1}\]
 Furthermore we have:
-\[p_x + ip_y = p_t \e^{-\ii \phi} = \frac{\mathcal{E}_{\text{kin}}}{c^2} (\dot{x} + i\dot{y}) = \frac{eH}{c} \frac{\dd (x+iy)}{\dd \phi},\]
+\[p_x + \ii p_y = p_t \e^{-\ii \phi} = \frac{\mathcal{E}_{\text{kin}}}{c^2} (\dot{x} + \ii \dot{y}) = \frac{eH}{c} \frac{\dd (x+\ii y)}{\dd \phi},\]
 so that
 \[x = \frac{cp_t}{eH} \sin \phi, \quad y = \frac{cp_t}{eH} \cos \phi.\tag{2}\]
 Formulas (1), (2) together with the formula
@@ -545,15 +545,15 @@ We shall give still another approach to the problem of finding the invariants of
 Let us consider the complex vector
 \[\mathbf{F} = \mathbf{E} + \ii \mathbf{H}.\tag{25.5}\]
 Using formulas (24.2-3), it is easy to see that a Lorentz transformation (along the $x$ axis) for this vector has the form
-\[F_x = F'_x, F_y = F'_y \cosh \phi - iF'_z \sinh \phi = F'_y \cos \ii \phi - F'_z \sin \ii \phi.\]
+\[F_x = F'_x, F_y = F'_y \cosh \phi - \ii F'_z \sinh \phi = F'_y \cos \ii \phi - F'_z \sin \ii \phi.\]
 \[F_z = F'_z \cos \ii \phi + F'_y \sin \ii \phi, \tanh \phi = \frac{V}{c}.\tag{25.6}\]
 We see that a rotation in the $x, t$ plane in four-space (which is what this Lorentz transformation is) for the vector $\mathbf{F}$ is equivalent to a rotation in the $y, z$ plane through an imaginary angle in three-dimensional space. The set of all possible rotations in four-space (including also the simple rotations around the $x, y$, and $z$ axes) is equivalent to the set of all possible rotations, through complex angles in three-dimensional space (where the six angles of rotation in four-space correspond to the three complex angles of rotation of the three-dimensional system).
 
-The only invariant of a vector with respect to rotation is its square: $\mathbf{F}^2 = E^2 - H^2 + 2i \mathbf{E} \cdot \mathbf{H}$; thus the real quantities $E^2 - H^2$ and $\mathbf{E} \cdot \mathbf{H}$ are the only two independent invariants of the tensor $F_{ik}$.
+The only invariant of a vector with respect to rotation is its square: $\mathbf{F}^2 = E^2 - H^2 + 2\ii  \mathbf{E} \cdot \mathbf{H}$; thus the real quantities $E^2 - H^2$ and $\mathbf{E} \cdot \mathbf{H}$ are the only two independent invariants of the tensor $F_{ik}$.
 
 % Source PDF 77
 \origpage{65}%
-If $\mathbf{F}^2 \neq 0$, the vector $\mathbf{F}$ can be written as $\mathbf{F} = a \mathbf{n}$, where $\mathbf{n}$ is a complex unit vector ($\mathbf{n}^2 = 1$). By a suitable complex rotation we can point $\mathbf{n}$ along one of the coordinate axes; it is clear that then $\mathbf{n}$ becomes real and determines the directions of the two vectors $\mathbf{E}$ and $\mathbf{H}$: $\mathbf{F} = (E + iH)\mathbf{n}$; in other words we get the result that $\mathbf{E}$ and $\mathbf{H}$ become parallel to one another.
+If $\mathbf{F}^2 \neq 0$, the vector $\mathbf{F}$ can be written as $\mathbf{F} = a \mathbf{n}$, where $\mathbf{n}$ is a complex unit vector ($\mathbf{n}^2 = 1$). By a suitable complex rotation we can point $\mathbf{n}$ along one of the coordinate axes; it is clear that then $\mathbf{n}$ becomes real and determines the directions of the two vectors $\mathbf{E}$ and $\mathbf{H}$: $\mathbf{F} = (E + \ii H)\mathbf{n}$; in other words we get the result that $\mathbf{E}$ and $\mathbf{H}$ become parallel to one another.
 
 \par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
 

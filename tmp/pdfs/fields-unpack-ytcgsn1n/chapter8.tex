@@ -1,0 +1,274 @@
+% Source PDF 171
+\chapter{The Field of Moving Charges}
+\origpage{159}%
+\section{The retarded potentials}
+
+In Chapter 5 we studied the constant field, produced by charges at rest, and in Chapter 6, the variable field in the absence of charges. Now we take up the study of varying fields in the presence of arbitrarily moving charges.
+
+We derive equations determining the potentials for arbitrarily moving charges. This derivation is most conveniently done in four-dimensional form, repeating the derivation at the end of \S{}46, with the one change that we use the second pair of Maxwell equations in the form (30.2)
+\[\frac{\partial F^{ik}}{\partial x^k} = -\frac{4\pi}{c} j^i.\]
+The same right-hand side also appears in (46.8), and after imposing the Lorentz condition
+\[\frac{\partial A^i}{\partial x^i} = 0, \quad \text{i.e.} \quad \frac{1}{c} \frac{\partial \phi}{\partial t} + \nabla\cdot \mathbf{A} = 0,\tag{62.1}\]
+on the potentials, we get
+\[\frac{\partial^2 A^i}{\partial x_k \partial x^k} = \frac{4\pi}{c} j^i.\tag{62.2}\]
+This is the equation which determines the potentials of an arbitrary electromagnetic field. In three-dimensional form it is written as two equations, for $\mathbf{A}$ and for $\phi$:
+\[\Delta \mathbf{A} - \frac{1}{c^2} \frac{\partial^2 \mathbf{A}}{\partial t^2} = -\frac{4\pi}{c} \mathbf{j},\tag{62.3}\]
+\[\Delta \phi - \frac{1}{c^2} \frac{\partial^2 \phi}{\partial t^2} = -4\pi \rho.\tag{62.4}\]
+For constant fields, these reduce to the already familiar equations (36.4) and (43.4), and for variable fields without charges, to the homogeneous wave equation.
+
+As we know, the solution of the inhomogeneous linear equations (62.3) and (62.4) can be represented as the sum of the solution of these equations without the right-hand side, and a particular integral of these equations with the right-hand side. To find the particular solution, we divide the whole space into infinitely small regions and determine the field produced by the charges located in one of these volume elements. Because of the linearity of the field equations, the actual field will be the sum of the fields produced by all such elements.
+
+The charge $\dd e$ in a given volume element is, generally speaking, a function of the time. If we choose the origin of coordinates in the volume element under consideration, then the
+% Source PDF 172
+\origpage{160}%
+charge density is $\rho = \dd e(t) \delta(\mathbf{R})$, where $\mathbf{R}$ is the distance from the origin. Thus we must solve the equation
+\[\Delta\phi - \frac{1}{c^2} \frac{\partial^2 \phi}{\partial t^2} = -4\pi \dd e(t) \delta(\mathbf{R}).\tag{62.5}\]
+Everywhere, except at the origin, $\delta(\mathbf{R}) = 0$, and we have the equation
+\[\Delta\phi - \frac{1}{c^2} \frac{\partial^2 \phi}{\partial t^2} = 0.\tag{62.6}\]
+It is clear that in the case we are considering $\phi$ has central symmetry, i.e., $\phi$ is a function only of $R$. Therefore if we write the Laplace operator in spherical coordinates, (62.6) reduces to
+\[\frac{1}{R^2} \frac{\partial}{\partial R} \left( R^2 \frac{\partial \phi}{\partial R} \right) - \frac{1}{c^2} \frac{\partial^2 \phi}{\partial t^2} = 0.\]
+To solve this equation, we make the substitution $\phi = \chi(R, t)/R$. Then, we find for $\chi$
+\[\frac{\partial^2 \chi}{\partial R^2} - \frac{1}{c^2} \frac{\partial^2 \chi}{\partial t^2} = 0.\]
+But this is the equation of plane waves, whose solution has the form (see \S{}47):
+\[\chi = f_1 \left( t - \frac{R}{c} \right) + f_2 \left( t + \frac{R}{c} \right).\]
+Since we only want a particular solution of the equation, it is sufficient to choose only one of the functions $f_1$ and $f_2$. Usually it turns out to be convenient to take $f_2 = 0$ (concerning this, see below). Then, everywhere except at the origin, $\phi$ has the form
+\[\phi = \frac{\chi \left( t - \frac{R}{c} \right)}{R}.\tag{62.7}\]
+So far the function $\chi$ is arbitrary; we now choose it so that we also obtain the correct value for the potential at the origin. In other words, we must select $\chi$ so that at the origin equation (62.5) is satisfied. This is easily done noting that as $R \rightarrow 0$, the potential increases to infinity, and therefore its derivatives with respect to the coordinates increase more rapidly than its time derivative. Consequently as $R \rightarrow 0$, we can, in equation (62.5), neglect the term $(1/c^2)(\partial^2 \phi / \partial t^2)$ compared with $\Delta\phi$. Then (62.5) goes over into the familiar equation (36.9) leading to the Coulomb law. Thus, near the origin, (62.7) must go over into the Coulomb law, from which it follows that $\chi(t) = \dd e(t)$, that is,
+\[\phi = \frac{\dd e \left( t - \frac{R}{c} \right)}{R}.\]
+From this it is easy to get to the solution of equation (62.4) for an arbitrary distribution of charges $\rho(x, y, z, t)$. To do this, it is sufficient to write $\dd e = \rho \dd V$ ($\dd V$ is the volume element) and integrate over the whole space. To this solution of the inhomogeneous equation (62.4) we can still add the solution $\phi_0$ of the same equation without the right-hand side. Thus,
+% Source PDF 173
+\origpage{161}%
+the general solution has the form:
+\[\phi(\mathbf{r}, t) = \int \frac{1}{R} \rho \left( \mathbf{r}', t - \frac{R}{c} \right) \dd V' + \phi_0,\tag{62.8}\]
+\[\mathbf{R} = \mathbf{r} - \mathbf{r}', \quad \dd V' = \dd x' \dd y' \dd z'\]
+where
+\[\mathbf{r} = (x, y, z), \quad \mathbf{r}' = (x', y', z');\]
+$R$ is the distance from the volume element $\dd V$ to the ``field point'' at which we determine the potential. We shall write this expression briefly as
+\[\phi = \int \frac{\rho_{t-(R/c)}}{R} \dd V + \phi_0,\tag{62.9}\]
+where the subscript means that the quantity $\rho$ is to be taken at the time $t-(R/c)$, and the prime on $\dd V$ has been omitted.
+
+Similarly we have for the vector potential:
+\[\mathbf{A} = \frac{1}{c} \int \frac{\mathbf{j}_{t-(R/c)}}{R} \dd V + \mathbf{A}_0,\tag{62.10}\]
+where $\mathbf{A}_0$ is the solution of equation (62.3) without the right-hand term.
+
+The potentials (62.9) and (62.10) (without $\phi_0$ and $\mathbf{A}_0$) are called the retarded potentials.
+
+In case the charges are at rest (i.e.~density $\rho$ independent of the time), formula (62.9) goes over into the well-known formula (36.8) for the electrostatic field; for the case of stationary motion of the charges, formula (62.10), after averaging, goes over into formula (43.5) for the vector potential of a constant magnetic field.
+
+The quantities $\mathbf{A}_0$ and $\phi_0$ in (62.9) and 62.10) are to be determined so that the conditions of the problem are fulfilled. To do this it is clearly sufficient to impose initial conditions, that is, to fix the values of the field at the initial time. However we do not usually have to deal with such initial conditions. Instead we are usually given conditions at large distances from the system of charges throughout all of time. Thus, we may be told that radiation is incident on the system from outside. Corresponding to this, the field which is developed as a result of the interaction of this radiation with the system can differ from the external field only by the radiation originating from the system. This radiation emitted by the system must, at large distances, have the form of waves spreading out from the system, that is, in the direction of increasing $R$. But precisely this condition is satisfied by the retarded potentials. Thus these solutions represent the field produced by the system, while $\phi_0$ and $\mathbf{A}_0$ must be set equal to the external field acting on the system.
+
+\section{The Liénard--Wiechert potentials}
+
+Let us determine the potentials for the field produced by a charge carrying out an assigned motion along a trajectory $\mathbf{r} = \mathbf{r}_0(t)$.
+
+According to the formulas for the retarded potentials, the field at the point of observation $P(x, y, z)$ at time $t$ is determined by the state of motion of the charge at the earlier time $t'$, for which the time of propagation of the light signal from the point $\mathbf{r}_0(t')$, where the charge was located, to the field point $P$ just coincides with the difference $t-t'$. Let $\mathbf{R}(t) = \mathbf{r} - \mathbf{r}_0(t)$ be the radius vector from the charge $e$ to the point $P$; like $\mathbf{r}_0(t)$ it is a given function of the
+% Source PDF 174
+\origpage{162}%
+time. Then the time $t'$ is determined by the equation
+\[t' + \frac{R(t')}{c} = t.\tag{63.1}\]
+For each value of $t$ this equation has just one root $t'$.\fn{This point is obvious but it can be verified directly. To do this we choose the field point $P$ and the time of observation $t$ as the origin $O$ of the four-dimensional coordinate system and construct the light cone (\S{}2) with its vertex at $O$. The lower half of the cone, containing the absolute past (with respect to the event $O$), is the geometrical locus of world points such that signals sent from them reach $O$. The points in which this hypersurface intersects the world line of the charge are precisely the roots of (63.1). But since the velocity of a particle is always less than the velocity of light, the inclination of its world line relative to the time axis is everywhere less than the slope of the light cone. It then follows that the world line of the particle can intersect the lower half of the light cone in only one point.}
+
+In the system of reference in which the particle is at rest at time $t'$, the potential at the point of observation at time $t$ is just the Coulomb potential,
+\[\phi = \frac{e}{R(t')}, \quad \mathbf{A} = 0.\tag{63.2}\]
+The expressions for the potentials in an arbitrary reference system can be found directly by finding a four-vector which for $\mathbf{v} = 0$ coincides with the expressions just given for $\phi$ and $\mathbf{A}$. Noting that, according to (63.1), $\phi$ in (63.2) can also be written in the form
+\[\phi = \frac{e}{c(t-t')},\]
+we find that the required four-vector is:
+\[A^i = e \frac{u^i}{R_k u^k},\tag{63.3}\]
+where $u^k$ is the four-velocity of the charge, $R^k = [c(t-t'), \mathbf{r} - \mathbf{r}']$, where $x'$, $y'$, $z'$, $t'$ are related by the equation (63.1), which in four-dimensional form is
+\[R_k R^k = 0.\tag{63.4}\]
+Now once more transforming to three-dimensional notation, we obtain, for the potentials of the field produced by an arbitrarily moving point charge, the following expressions:
+\[\phi = \frac{e}{\left( R - \frac{\mathbf{v} \cdot \mathbf{R}}{c} \right)}, \quad \mathbf{A} = \frac{e\mathbf{v}}{c \left( R - \frac{\mathbf{v} \cdot \mathbf{R}}{c} \right)},\tag{63.5}\]
+where $\mathbf{R}$ is the radius vector, taken from the point where the charge is located to the point of observation $P$, and all the quantities on the right sides of the equations must be evaluated at the time $t'$, determined from (63.1). The potentials of the field, in the form (63.5), are called the \emph{Lienard--Wiechert potentials}.
+
+To calculate the intensities of the electric and magnetic fields from the formulas
+\[\mathbf{E} = -\frac{1}{c} \frac{\partial \mathbf{A}}{\partial t} - \nabla  \phi, \quad \mathbf{H} = \nabla\times  \mathbf{A},\]
+we must differentiate $\phi$ and $\mathbf{A}$ with respect to the coordinates $x$, $y$, $z$ of the point, and the time $t$ of observation. But the formulas (63.5) express the potentials as functions of $t'$, and only through the relation (63.1) as implicit functions of $x$, $y$, $z$, $t$. Therefore to calculate the
+% Source PDF 175
+\origpage{163}%
+required derivatives we must first calculate the derivatives of $t'$. Differentiating the relation $R(t') = c(t-t')$ with respect to $t$, we get
+\[\frac{\partial R}{\partial t} = \frac{\partial R}{\partial t'} \frac{\partial t'}{\partial t} = -\frac{\mathbf{R} \cdot \mathbf{v}}{R} \frac{\partial t'}{\partial t} = c \left( 1 - \frac{\partial t'}{\partial t} \right).\]
+(The value of $\partial R/\partial t'$ is obtained by differentiating the identity $R^2 = \mathbf{R}^2$ and substituting $\partial \mathbf{R}(t')/\partial t' = -\mathbf{v}(t')$. The minus sign is present because $\mathbf{R}$ is the radius vector from the charge $e$ to the point $P$, and not the reverse.)
+
+Thus,
+\[\frac{\partial t'}{\partial t} = \frac{1}{1 - \frac{\mathbf{v} \cdot \mathbf{R}}{Rc}}.\tag{63.6}\]
+Similarly, differentiating the same relation with respect to the coordinates, we find
+\[\nabla  t' = -\frac{1}{c} \nabla  R(t') = -\frac{1}{c} \left( \frac{\partial R}{\partial t'} \nabla  t' + \frac{\mathbf{R}}{R} \right),\]
+so that
+\[\nabla  t' = -\frac{\mathbf{R}}{c \left( R - \frac{\mathbf{R} \cdot \mathbf{v}}{c} \right)}.\tag{63.7}\]
+With the aid of these formulas, there is no difficulty in carrying out the calculation of the fields $\mathbf{E}$ and $\mathbf{H}$. Omitting the intermediate calculations, we give the final results:
+\[\mathbf{E} = e \frac{1 - \frac{\mathbf{v}^2}{c^2}}{\left( R - \frac{\mathbf{R} \cdot \mathbf{v}}{c} \right)^3} \left( \mathbf{R} - \frac{\mathbf{v}}{c} R \right) + \frac{e}{c^2 \left( R - \frac{\mathbf{R} \cdot \mathbf{v}}{c} \right)^3} \mathbf{R} \times \left\{ \left( \mathbf{R} - \frac{\mathbf{v}}{c} R \right) \times \dot{\mathbf{v}} \right\},\tag{63.8}\]
+\[\mathbf{H} = \frac{1}{R} \mathbf{R} \times \mathbf{E}.\tag{63.9}\]
+Here, $\dot{\mathbf{v}} = \partial \mathbf{v}/\partial t'$; all quantities on the right sides of the equations refer to the time $t'$. It is interesting to note that the magnetic field turns out to be everywhere perpendicular to the electric.
+
+The electric field (63.8) consists of two parts of different type. The first term depends only on the velocity of the particle (and not on its acceleration) and varies at large distances like $1/R^2$. The second term depends on the acceleration, and for large $R$ it varies like $1/R$. Later (\S{}66) we shall see that this latter term is related to the electromagnetic waves radiated by the particle.
+
+As for the first term, since it is independent of the acceleration it must correspond to the field produced by a uniformly moving charge. In fact, for constant velocity the difference
+\[\mathbf{R}_{t'} - \frac{\mathbf{v}}{c} R_{t'} = \mathbf{R}_{t'} - \mathbf{v}(t-t')\]
+is the distance $\mathbf{R}_t$ from the charge to the point of observation at precisely the moment of observation. It is also easy to show directly that
+\[R_{t'} - \frac{1}{c} \mathbf{R}_{t'} \cdot \mathbf{v} = \sqrt{R_t^2 - \frac{1}{c^2} (\mathbf{v} \times \mathbf{R}_t)^2} = R_t \sqrt{1 - \frac{\mathbf{v}^2}{c^2} \sin^2 \theta_t},\]
+% Source PDF 176
+\origpage{164}%
+where $\theta_t$ is the angle between $\mathbf{R}_t$ and $\mathbf{v}$. Consequently the first term in (63.8) is identical with the expression (38.8).
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Derive the Lienard--Wiechert potentials by integrating (62.9--10).
+
+\solution We write formula (62.8) in the form:
+\[\phi(\mathbf{r}, t) = \iint \frac{\rho(\mathbf{r}', \tau)}{|\mathbf{r} - \mathbf{r}'|} \delta\left(\tau - t + \frac{1}{c} |\mathbf{r} - \mathbf{r}'|\right) \dd \tau \dd V'\]
+(and similarly for $\mathbf{A}(\mathbf{r}, t)$), introducing the additional delta function and thus eliminating the implicit arguments in the function $\rho$. For a point charge, moving in a trajectory $\mathbf{r} = \mathbf{r}_0(t)$, we have:
+\[\rho(\mathbf{r}', \tau) = e \delta[\mathbf{r}' - \mathbf{r}_0(\tau)].\]
+Substituting this expression and integrating over $\dd V'$, we get:
+\[\phi(\mathbf{r}, t) = e \int \frac{\dd \tau}{|\mathbf{r} - \mathbf{r}_0(\tau)|} \delta\left[\tau - t + \frac{1}{c} |\mathbf{r} - \mathbf{r}_0(\tau)|\right].\]
+The $\tau$ integration is done using the formula
+\[\delta[F(\tau)] = \frac{\delta(\tau - t')}{F'(t')}\]
+[where $t'$ is the root of $F(t') = 0$], and gives formula (63.5).
+
+\section{Spectral resolution of the retarded potentials}
+
+The field produced by moving charges can be expanded into monochromatic waves. The potentials of the different monochromatic components of the field have the form $\phi_\omega \e^{-\ii \omega t}$, $\mathbf{A}_\omega \e^{-\ii \omega t}$. The charge and current densities of the system of charges producing the field can also be expanded in a Fourier series or integral. It is clear that each Fourier component of $\rho$ and $\mathbf{j}$ is responsible for the creation of the corresponding monochromatic component of the field.
+
+In order to express the Fourier components of the field in terms of the Fourier components of the charge density and current, we substitute in (62.9) for $\phi$ and $\rho$ respectively, $\phi_\omega \e^{-\ii \omega t}$ and $\rho_\omega \e^{-\ii \omega t}$. We then obtain
+\[\phi_\omega \e^{-\ii \omega t} = \int \rho_\omega \frac{\e^{-\ii \omega(t - \frac{R}{c})}}{R} \dd V.\]
+Factoring $\e^{-\ii \omega t}$ and introducing the absolute value of the wave vector $k = \omega/c$, we have:
+\[\phi_\omega = \int \rho_\omega \frac{\e^{ikR}}{R} \dd V.\tag{64.1}\]
+Similarly, for $\mathbf{A}_\omega$ we get
+\[\mathbf{A}_\omega = \int \mathbf{j}_\omega \frac{\e^{ikR}}{cR} \dd V.\tag{64.2}\]
+% Source PDF 177
+\origpage{165}%
+We note that formula (64.1) represents a generalization of the solution of the Poisson equation to a more general equation of the form
+\[\Delta\phi_\omega + k^2\phi_\omega = -4\pi\rho_\omega\tag{64.3}\]
+(obtained from equations (62.4) for $\rho$, $\phi$ depending on the time through the factor $\e^{-\ii \omega t}$).
+
+If we were dealing with expansion into a Fourier integral, then the Fourier components of the charge density would be
+\[\rho_\omega = \int_{-\infty}^{+\infty} \rho \e^{\ii \omega t} \dd t.\]
+Substituting this expression in (64.1), we get
+\[\phi_\omega = \int_{-\infty}^{+\infty} \int \frac{\rho}{R} \e^{\ii (\omega t + kR)} \dd V \dd t.\tag{64.4}\]
+We must still go over from the continuous distribution of charge density to the point charges whose motion we are actually considering. Thus, if there is just one point charge, we set
+\[\rho = e \delta[\mathbf{r} - \mathbf{r}_0(t)],\]
+where $\mathbf{r}_0(t)$ is the radius vector of the charge, and is a given function of the time. Substituting this expression in (64.4) and carrying out the space integration [which reduces to replacing $\mathbf{r}$ by $\mathbf{r}_0(t)$], we get:
+\[\phi_\omega = e \int_{-\infty}^{\infty} \frac{1}{R(t)} \e^{\ii \omega[t + R(t)/c]} \dd t,\tag{64.5}\]
+where now $R(t)$ is the distance from the moving particle to the point of observation. Similarly we find for the vector potential:
+\[\mathbf{A}_\omega = \frac{e}{c} \int_{-\infty}^{\infty} \frac{\mathbf{v}(t)}{R(t)} \e^{\ii \omega[t + R(t)/c]} \dd t,\tag{64.6}\]
+where $\mathbf{v} = \dot{\mathbf{r}}_0(t)$ is the velocity of the particle.
+
+Formulas analogous to (64.5), (64.6) can also be written for the case where the spectral resolution of the charge and current densities contains a discrete series of frequencies. Thus, for a periodic motion of a point charge (with period $T = 2\pi/\omega_0$) the spectral resolution of the field contains only frequencies of the form $n\omega_0$, and the corresponding components of the vector potential are
+\[\mathbf{A}_n = \frac{e}{cT} \int_0^T \frac{\mathbf{v}(t)}{R(t)} \e^{in\omega_0[t + R(t)/c]} \dd t\tag{64.7}\]
+(and similarly for $\phi_n$). In both (64.6) and (64.7) the Fourier components are defined in accordance with \S{}49.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the expansion in plane waves of the field of a charge in uniform rectilinear motion.
+
+\solution We proceed in similar fashion to that used in \S{}51. We write the charge density in the form $\rho = e \delta(\mathbf{r} - \mathbf{v}t)$, where $\mathbf{v}$ is the velocity of the particle. Taking Fourier components of the equation $\square\phi = -4\pi e \delta(\mathbf{r} - \mathbf{v}t)$, we find $(\square\phi)_{\mathbf{k}} = -4\pi e \e^{-i(\mathbf{v} \cdot \mathbf{k})t}$.
+
+% Source PDF 178
+\origpage{166}%
+On the other hand, from
+\[\phi = \int \e^{\ii \mathbf k \cdot \mathbf r} \phi_{\mathbf{k}} \frac{\dd ^3 k}{(2\pi)^3}\]
+we have
+\[(\square \phi)_{\mathbf{k}} = -k^2 \phi_{\mathbf{k}} - \frac{1}{c^2} \frac{\partial^2 \phi_{\mathbf{k}}}{\partial t^2}.\]
+Thus,
+\[\frac{1}{c^2} \frac{\partial^2 \phi_{\mathbf{k}}}{\partial t^2} + k^2 \phi_{\mathbf{k}} = 4\pi e \e^{-i(\mathbf k \cdot \mathbf v)t},\]
+from which, finally
+\[\phi_{\mathbf{k}} = 4\pi e \frac{\e^{-i(\mathbf k \cdot \mathbf v)t}}{k^2 - \left(\frac{\mathbf k \cdot \mathbf v}{c}\right)^2}.\]
+From this it follows that the wave with wave vector $\mathbf k$ has the frequency $\omega = \mathbf k \cdot \mathbf v$. Similarly, we obtain for the vector potential,
+\[\mathbf{A}_{\mathbf{k}} = 4\pi e \frac{\mathbf{v} \e^{-i(\mathbf k \cdot \mathbf v)t}}{k^2 - \left(\frac{\mathbf k \cdot \mathbf v}{c}\right)^2}.\]
+Finally, we have for the fields,
+\[\mathbf{E}_{\mathbf{k}} = -\ii \mathbf k \phi_{\mathbf{k}} - i \frac{\mathbf k \cdot \mathbf v}{c} \mathbf{A}_{\mathbf{k}} = 4\pi e i \frac{-\mathbf k + \frac{(\mathbf k \cdot \mathbf v)}{c^2}\mathbf{v}}{k^2 - \left(\frac{\mathbf k \cdot \mathbf v}{c}\right)^2} \e^{-i(\mathbf k \cdot \mathbf v)t},\]
+\[\mathbf{H}_{\mathbf{k}} = \ii \mathbf k \times \mathbf{A}_{\mathbf{k}} = \frac{4\pi e}{c} i \frac{\mathbf k \times \mathbf v}{k^2 - \left(\frac{\mathbf k \cdot \mathbf v}{c}\right)^2} \e^{-i(\mathbf k \cdot \mathbf v)t}.\]
+\section{The Lagrangian to terms of second order}
+
+In ordinary classical mechanics, we can describe a system of particles interacting with each other with the aid of a Lagrangian which depends only on the coordinates and velocities of these particles (at one and the same time). The possibility of doing this is, in the last analysis, dependent on the fact that in mechanics the velocity of propagation of interactions is assumed to be infinite.
+
+We already know that because of the finite velocity of propagation, the field must be considered as an independent system with its own ``degrees of freedom''. From this it follows that if we have a system of interacting particles (charges), then to describe it we must consider the system consisting of these particles and the field. Therefore, when we take into account the finite velocity of propagation of interactions, it is impossible to describe the system of interacting particles rigorously with the aid of a Lagrangian, depending only on the coordinates and velocities of the particles and containing no quantities related to the internal ``degrees of freedom'' of the field.
+
+However, if the velocity $v$ of all the particles is small compared with the velocity of light, then the system can be described by a certain approximate Lagrangian. It turns out to be possible to introduce a Lagrangian describing the system, not only when all powers of $v/c$ are neglected (classical Lagrangian), but also to terms of second order, $v^2/c^2$. This last
+% Source PDF 179
+\origpage{167}%
+remark is related to the fact that the radiation of electromagnetic waves by moving charges (and consequently, the appearance of a ``self''-field) occurs only in the third approximation in $v/c$ (see later, in \S{}67).\fn{For systems consisting of particles with the same charge-to-mass ratio, the appearance of radiation is put off to the fifth approximation in $v/c$; in such a case there is a Lagrangian to terms of fourth order in $v/c$. [See B. M. Barker and R. F. O'Connell, \emph{Can. J. Phys.} 58, 1659 (1980).]}
+
+As a preliminary, we note that in zero'th approximation, that is, when we completely neglect the retardation of the potentials, the Lagrangian for a system of charges has the form
+\[L^{(0)} = \sum_a \frac{1}{2} m_a v_a^2 - \sum_{a>b} \frac{e_a e_b}{R_{ab}}\tag{65.1}\]
+(the summation extends over the charges which make up the system). The second term is the potential energy of interaction as it would be for charges at rest.
+
+To get the next approximation, we proceed in the following fashion. The Lagrangian for a charge $e_a$ in an external field is
+\[L_a = -m_a c^2 \sqrt{1 - \frac{v_a^2}{c^2}} - e_a \phi + \frac{e_a}{c} \mathbf{A} \cdot \mathbf{v}_a.\tag{65.2}\]
+Choosing any one of the charges of the system, we determine the potentials of the field produced by all the other charges at the position of the first, and express them in terms of the coordinates and velocities of the charges which produce this field (this can be done only approximately---for $\phi$, to terms of order $v^2/c^2$, and for $\mathbf{A}$, to terms in $v/c$). Substituting the expressions for the potentials obtained in this way in (65.2), we get the Lagrangian for one of the charges of the system (for a given motion of the other charges). From this, one can then easily find the Lagrangian for the whole system.
+
+We start from the expressions for the retarded potentials
+\[\phi = \int \frac{\rho_{t-R/c}}{R} \dd V, \quad \mathbf{A} = \frac{1}{c} \int \frac{\mathbf{j}_{t-R/c}}{R} \dd V.\]
+If the velocities of all the charges are small compared with the velocity of light, then the charge distribution does not change significantly during the time $R/c$. Therefore we can expand $\rho_{t-R/c}$ and $\mathbf{j}_{t-R/c}$ in series of powers of $R/c$. For the scalar potential we thus find, to terms of second order:
+\[\phi = \int \frac{\rho \dd V}{R} - \frac{1}{c} \frac{\partial}{\partial t} \int \rho \dd V + \frac{1}{2c^2} \frac{\partial^2}{\partial t^2} \int R \rho \dd V\]
+($\rho$ without indices is the value of $\rho$ at time $t$; the time differentiations can clearly be taken out from under the integral sign). But $\int \rho \dd V$ is the constant total charge of the system. Therefore the second term in our expression is zero, so that
+\[\phi = \int \frac{\rho \dd V}{R} + \frac{1}{2c^2} \frac{\partial^2}{\partial t^2} \int R \rho \dd V.\tag{65.3}\]
+We can proceed similarly with $\mathbf{A}$. But the expression for the vector potential in terms of the current density already contains $1/c$, and when substituted in the Lagrangian is multiplied once more by $1/c$. Since we are looking for a Lagrangian which is correct only to terms of second order, we can limit ourselves to the first term in the expansion of $\mathbf{A}$, that is,
+\[\mathbf{A} = \frac{1}{c} \int \frac{\rho \mathbf{v}}{R} \dd V\tag{65.4}\]
+(we have substituted $\mathbf{j} = \rho \mathbf{v}$).
+
+% Source PDF 180
+\origpage{168}%
+Let us first assume that there is only a single point charge $e$. Then we obtain from (65.3) and (65.4),
+\[\phi = \frac{e}{R} + \frac{e}{2c^2} \frac{\partial^2 R}{\partial t^2}, \quad \mathbf{A} = \frac{e\mathbf{v}}{cR},\tag{65.5}\]
+where $R$ is the distance from the charge.
+
+We choose in place of $\phi$ and $\mathbf{A}$ other potentials $\phi'$ and $\mathbf{A}'$, making the transformation (see \S{}18):
+\[\phi' = \phi - \frac{1}{c} \frac{\partial f}{\partial t}, \quad \mathbf{A}' = \mathbf{A} + \nabla  f,\]
+in which we choose for $f$ the function
+\[f = \frac{e}{2c} \frac{\partial R}{\partial t}.\]
+Then we get\fn{These potentials no longer satisfy the Lorentz condition (62.1), nor the equations (62.3--4).}
+\[\phi' = \frac{e}{R}, \quad \mathbf{A}' = \frac{e\mathbf{v}}{cR} + \frac{e}{2c} \nabla \frac{\partial R}{\partial t}.\]
+To calculate $\mathbf{A}'$ we note first of all that $\nabla(\partial R/\partial t) = (\partial/\partial t)\nabla R$. The $\nabla$ operator here means differentiation with respect to the coordinates of the field point at which we seek the value of $\mathbf{A}'$. Therefore $\nabla R$ is the unit vector $\mathbf{n}$, directed from the charge $e$ to the field point, so that
+\[\mathbf{A}' = \frac{e\mathbf{v}}{cR} + \frac{e}{2c} \dot{\mathbf{n}}.\]
+We also write:
+\[\dot{\mathbf{n}} = \frac{\partial}{\partial t} \left( \frac{\mathbf{R}}{R} \right) = \frac{\dot{\mathbf{R}}}{R} - \frac{\mathbf{R}\dot R}{R^2}.\]
+But the derivative $-\dot{\mathbf{R}}$ for a given field point is the velocity $\mathbf{v}$ of the charge, and the derivative $\dot R$ is easily determined by differentiating $R^2 = \mathbf{R}^2$, that is, by writing
+\[R\dot R = \mathbf{R} \cdot \dot{\mathbf{R}} = -\mathbf{R} \cdot \mathbf{v}.\]
+Thus,
+\[\dot{\mathbf{n}} = \frac{-\mathbf{v} + \mathbf{n}(\mathbf{n} \cdot \mathbf{v})}{R}.\]
+Substituting this in the expression for $\mathbf{A}'$, we get finally:
+\[\phi' = \frac{e}{R}, \quad \mathbf{A}' = \frac{e[\mathbf{v} + (\mathbf{v} \cdot \mathbf{n})\mathbf{n}]}{2cR}.\tag{65.6}\]
+If there are several charges then we must, clearly, sum these expressions over all the charges.
+
+Substituting these expressions in (65.2), we obtain the Lagrangian $L_a$ for the charge $e_a$ (for a fixed motion of the other charges). In doing this we must also expand the first term in (65.2) in powers of $v_a/c$, retaining terms up to the second order. Thus we find:
+\[L_a = \frac{m_a v_a^2}{2} + \frac{1}{8} \frac{m_a v_a^4}{c^2} - e_a \sum_b \frac{e_b}{R_{ab}} + \frac{e_a}{2c^2} \sum_b \frac{e_b}{R_{ab}} [\mathbf{v}_a \cdot \mathbf{v}_b + (\mathbf{v}_a \cdot \mathbf{n}_{ab})(\mathbf{v}_b \cdot \mathbf{n}_{ab})]\]
+(the summation goes over all the charges except $e_a$; $\mathbf{n}_{ab}$ is the unit vector from $e_b$ to $e_a$).
+
+% Source PDF 181
+\origpage{169}%
+From this, it is no longer difficult to get the Lagrangian for the whole system. It is easy to convince oneself that this function is not the sum of the $L_a$ for all the charges, but has the form
+\[L = \sum_a \frac{m_a v_a^2}{2} + \sum_a \frac{m_a v_a^4}{8c^2} - \sum_{a>b} \frac{e_a e_b}{R_{ab}} + \sum_{a>b} \frac{e_a e_b}{2c^2 R_{ab}} [\mathbf{v}_a \cdot \mathbf{v}_b + (\mathbf{v}_a \cdot \mathbf{n}_{ab})(\mathbf{v}_b \cdot \mathbf{n}_{ab})].\tag{65.7}\]
+Actually, for each of the charges under a given motion of all the others, this function $L$ goes over into $L_a$ as given above. The expression (65.7) determines the Lagrangian of a system of charges correctly to terms of second order. (It was first obtained by C. G. Darwin, 1922.)
+
+Finally we find the Hamiltonian of a system of charges in this same approximation. This could be done by the general rule for calculating $\mathcal{H}$ from $L$; however it is simpler to proceed as follows. The second and fourth terms in (65.7) are small corrections to $L^{(0)}$ (65.1). On the other hand, we know from mechanics that for small changes of $L$ and $\mathcal{H}$, the additions to them are equal in magnitude and opposite in sign (here the variations of $L$ are considered for constant coordinates and velocities, while the changes in $\mathcal{H}$ refer to constant coordinates and momenta).\fn{See \emph{Mechanics}, \S{}40.}
+
+Therefore we can at once write $\mathcal{H}$, subtracting from
+\[\mathcal{H}^{(0)} = \sum_a \frac{p_a^2}{2m_a} + \sum_{a>b} \frac{e_a e_b}{R_{ab}}\]
+the second and fourth terms of (65.7), replacing the velocities in them by the first approximation $\mathbf{v}_a = \mathbf{p}_a/m_a$. Thus,
+\[\begin{aligned} \mathcal{H} = & \sum_a \frac{p_a^2}{2m_a} - \sum_a \frac{p_a^4}{8c^2 m_a^3} + \sum_{a>b} \frac{e_a e_b}{R_{ab}} \\ & - \sum_{a>b} \frac{e_a e_b}{2c^2 m_a m_b R_{ab}} [\mathbf{p}_a \cdot \mathbf{p}_b + (\mathbf{p}_a \cdot \mathbf{n}_{ab})(\mathbf{p}_b \cdot \mathbf{n}_{ab})] \end{aligned}\tag{65.8}\]
+\problems
+
+\problem Determine (correctly to terms of second order) the center of inertia of a system of interacting particles.
+
+\solution The problem is solved most simply by using the formula
+\[\mathbf{R} = \frac{\sum \mathcal{E}_a \mathbf{r}_a + \int W \mathbf{r} \dd V}{\sum \mathcal{E}_a + \int W \dd V}\]
+[see (14.6)], where $\mathcal{E}_a$ is the kinetic energy of the particle (including its rest energy), and $W$ is the energy density of the field produced by the particles. Since the $\mathcal{E}_a$ contain the large quantities $m_a c^2$, it is sufficient, in obtaining the next approximation, to consider only those terms in $\mathcal{E}_a$ and $W$ which do not contain $c$, i.e.~we need consider only the nonrelativistic kinetic energy of the particles and the energy of the electrostatic field. We then have:
+\[\begin{aligned} \int W \mathbf{r} \dd V &= \frac{1}{8\pi} \int E^2 \mathbf{r} \dd V \\ &= \frac{1}{8\pi} \int (\nabla \varphi)^2 \mathbf{r} \dd V \\ &= \frac{1}{8\pi} \int \left( \dd \mathbf{f} \cdot \nabla \frac{\varphi^2}{2} \right) \mathbf{r} - \frac{1}{8\pi} \int \nabla \frac{\varphi^2}{2} \dd V - \frac{1}{8\pi} \int \varphi \Delta \varphi \cdot \mathbf{r} \dd V; \end{aligned}\]
+% Source PDF 182
+\origpage{170}%
+the integral over the infinitely distant surface vanishes; the second integral also is transformed into a surface integral and vanishes, while we substitute $\Delta\varphi = -4\pi\rho$ in the third integral and obtain:
+\[\int W \mathbf{r} \, \dd V = \frac{1}{2} \int \rho \varphi \mathbf{r} \, \dd V = \frac{1}{2} \sum_a e_a \varphi_a \mathbf{r}_a,\]
+where $\varphi_a$ is the potential produced at the point $\mathbf{r}_a$ by all the charges other than $e_a$.\fn{The elimination of the self-field of the particles corresponds to the mass ``renormalization'' mentioned in the footnote on p. 90).}
+
+Finally, we get:
+\[\mathbf{R} = \frac{1}{\mathcal E} \sum_a \mathbf{r}_a \left( m_a c^2 + \frac{p_a^2}{2m_a} + \frac{e_a}{2} \sum_b' \frac{e_b}{R_{ab}} \right)\]
+(with a summation over all $b$ except $b = a$), where
+\[\mathcal E = \sum_a \left( m_a c^2 + \frac{p_a^2}{2m_a} + \sum_{a>b} \frac{e_a e_b}{R_{ab}} \right)\]
+is the total energy of the system. Thus in this approximation the coordinates of the center of inertia can actually be expressed in terms of quantities referring only to the particles.
+
+\problem Write the Hamiltonian in second approximation for a system of two particles, omitting the motion of the system as a whole.
+
+\solution We choose a system of reference in which the total momentum of the two particles is zero. Expressing the momenta as derivatives of the action, we have
+\[\mathbf{p}_1 + \mathbf{p}_2 = \partial S / \partial \mathbf{r}_1 + \partial S / \partial \mathbf{r}_2 = 0.\]
+From this it is clear that in the reference system chosen the action is a function of $\mathbf{r} = \mathbf{r}_2 - \mathbf{r}_1$, the difference of the radius vectors of the two particles. Therefore we have $\mathbf{p}_2 = -\mathbf{p}_1 = \mathbf{p}$, where $\mathbf{p} = \partial S / \partial \mathbf{r}$ is the momentum of the relative motion of the particles. The Hamiltonian is
+\[\mathcal{H} = \frac{1}{2} \left( \frac{1}{m_1} + \frac{1}{m_2} \right) p^2 - \frac{1}{8c^2} \left( \frac{1}{m_1^3} + \frac{1}{m_2^3} \right) p^4 + \frac{e_1 e_2}{r} + \frac{e_1 e_2}{2m_1 m_2 c^2 r} [p^2 + (\mathbf{p} \cdot \mathbf{n})^2].\]

@@ -885,8 +885,7 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 \Hy@SectionHShift=\skip66
 )
 \c@problem=\count358
-
-No file main.aux.
+ (main.aux (cover.aux))
 \openout1 = `main.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 137.
@@ -900,7 +899,7 @@ LaTeX Font Info:    ... okay on input line 137.
 LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 137.
 LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 1
 37.
-(ts1cmr.fd
+ (ts1cmr.fd
 File: ts1cmr.fd 2019/12/16 v2.5j Standard LaTeX font definitions
 )
 LaTeX Font Info:    ... okay on input line 137.
@@ -983,15 +982,13 @@ Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 LaTeX Info: Redefining \ref on input line 137.
 LaTeX Info: Redefining \pageref on input line 137.
 LaTeX Info: Redefining \nameref on input line 137.
+ (main.out) (main.out)
 \@outlinefile=\write4
 \openout4 = `main.out'.
 
-
-
-Package hyperref Warning: Rerun to get /PageLabels entry.
-
 Package hyperref Info: Option `pageanchor' set `false' on input line 142.
 \openout2 = `cover.aux'.
+
 
 (cover.tex
 
@@ -1193,7 +1190,8 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 ) [2
 
-] (figures/imprint
+]
+(figures/monogram) (figures/imprint
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `lmss' (encoding: TU).
 (microtype)             For optimal results, create family-specific settings.
@@ -1202,20 +1200,21 @@ Package microtype Info: Loading generic protrusion settings for font family
 
 ] (figures/reed) [4
 
-])
+]) (main.toc [5
+
+
+]
+[6] [7])
 \tf@toc=\write5
 \openout5 = `main.toc'.
 
- (preface [5
+ (preface [8] [9
 
+] [10
 
-] [6
+]) (notation [11
 
-] [7
-
-]) (notation [8
-
-]) [9
+]) [12
 
 ] (chapter1
 Chapter I.
@@ -1243,13 +1242,7 @@ Chapter II.
 Chapter III.
 [40
 
-]
-Underfull \hbox (badness 1286) in paragraph at lines 21--22
-[]\TU/lmr/m/n/10.95 From this discussion we can draw certain conclusions concer
-ning the treatment of
- []
-
-[41] [42] [43] [44] [45] [46] [47] [48] [49] [50] [51] (figures/fig006)
+] [41] [42] [43] [44] [45] [46] [47] [48] [49] [50] [51] (figures/fig006)
 [52] [53] [54] [55] [56] [57] [58] [59] [60]) (chapter4 [61]
 Chapter IV.
 [62
@@ -1281,17 +1274,66 @@ Chapter VIII.
 Chapter IX.
 [161
 
-] [162] [163] [164] [165] [166] [167] [168] [169] [170] [171]
-Overfull \hbox (34.75531pt too wide) detected at line 302
-\OML/lmm/m/it/10.95 I[] \OT1/lmr/m/n/10.95 = [][] [][] [] \OML/lmm/m/it/10.95 :
+] [162] [163] [164] [165] [166] [167] [168] [169] [170] [171] [172]
+[173] [174] [175] [176] [177] [178] [179] [180] [181] [182] [183] [184]
+[185] (figures/fig015) [186] (figures/fig016) [187] [188] [189] [190]
+(figures/fig017) [191] [192] [193] [194] [195] [196] [197] [198]
+LaTeX Font Info:    Trying to load font information for U+euf on input line 971
+.
+ (ueuf.fd
+File: ueuf.fd 2013/01/14 v3.01 Euler Fraktur
+)
+(mt-euf.cfg
+File: mt-euf.cfg 2006/07/03 v1.1 microtype config. file: AMS Euler Fraktur (RS)
 
- []
+) [199] [200] [201] [202] [203] [204] [205] [206] [207] [208]
+[209] [210]) (chapter10 [211]
+Chapter X.
+[212
 
-[172] [173] [174] [175] [176] [177] [178] [179] [180] [181] [182] [183]
-[184] [185]
-! ! LaTeX Error: File `figures/fig015.tex' not found..
-\@missingfileerror ...or: File `#1.#2' not found.}
-                                                  
-l.656   \centering\input{figures/fig015}
-                                        
-Output written on main.xdv (196 pages, 4735840 bytes).
+] [213] [214] [215] [216] [217] [218] [219] (figures/fig018) [220] [221]
+[222] [223] [224] [225] [226] [227] [228] [229] [230] [231] [232] [233]
+[234] [235] [236] [237] [238] [239] [240]) (chapter11 [241]
+Chapter XI.
+(figures/fig019) [242
+
+] [243] [244] [245] [246] [247] [248] [249] [250] [251]
+[252] [253] [254] [255] [256] [257] [258] [259] [260] [261] [262] [263]
+[264] [265] [266] [267] [268] [269] [270] [271] [272] [273] [274]) (chapter12
+[275]
+Chapter XII.
+[276
+
+] [277] [278] [279] [280] [281] [282] [283] [284] [285] [286] [287]
+[288] [289] (figures/fig020) [290] [291] [292] (figures/fig021) [293]
+(figures/fig022) [294] (figures/fig023) [295] [296] [297] (figures/fig024)
+[298] [299] [300] [301] [302] [303] [304] [305] [306] [307] [308] [309]
+[310] [311] [312] [313] [314] [315] [316] [317] [318] [319] [320]) (chapter13
+[321] [322]
+Chapter XIII.
+[323
+
+] [324] [325] [326] [327] [328] [329] [330] [331] [332] [333]) (chapter14
+[334]
+Chapter XIV.
+[335
+
+] [336] [337] [338] [339] [340] [341] [342] [343] [344] [345] [346]
+[347] [348] [349] [350] [351] [352] [353] [354] [355] [356] [357] [358]
+[359] [360] [361] [362] [363] [364] [365] (figures/fig025) [366] [367] [368]
+[369] [370]) [371] (index [372
+
+] [373
+
+
+] [374] [375]) (backcover [376]
+LaTeX Font Info:    Font shape `TU/lmss/m/it' in size <10.95> not available
+(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 15.
+
+(figures/imprint)) [377
+
+] (main.aux (cover.aux))
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: 710932BE9BC5E1AB7163486118993B2A;31291.
+ )
+Output written on main.xdv (391 pages, 10143988 bytes).
