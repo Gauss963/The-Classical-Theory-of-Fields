@@ -1,0 +1,9 @@
+\begin{tikzpicture}[mechanics]
+  \draw[track] (0,4.55)--(0,0) node[below,black]{A};
+  \draw[track] (2.15,4.55)--(2.15,0) node[below,black]{B};
+  \draw[dashed,FieldTeal,thick,motion=.5] (2.15,.84)--(0,2.15);
+  \draw[dashed,ForceRed,thick,motion=.5] (0,2.15)--(2.15,3.46);
+  \node[left] at (0,2.15) {$x^0$};
+  \node[right] at (2.15,.84) {$x^0+\dd x^{0(1)}$};
+  \node[right] at (2.15,3.46) {$x^0+\dd x^{0(2)}$};
+\end{tikzpicture}

@@ -1,0 +1,470 @@
+% Source PDF 36
+\chapter{Relativistic Mechanics}
+\origpage{24}%
+\section{The principle of least action}
+
+In studying the motion of material particles, we shall start from the Principle of Least Action. The \emph{principle of least action} is defined, as we know, by the statement that for each mechanical system there exists a certain integral $S$, called the \emph{action}, which has a minimum value for the actual motion, so that its variation $\delta S$ is zero.\fn{Strictly speaking, the principle of least action asserts that the integral $S$ must be a minimum only for infinitesimal lengths of the path of integration. For paths of arbitrary length we can say only that $S$ must be an extremum, not necessarily a minimum. (See \emph{Mechanics}, \S{}2.)}
+
+To determine the action integral for a free material particle (a particle not under the influence of any external force), we note that this integral must not depend on our choice of reference system, that is, it must be invariant under Lorentz transformations. Then it follows that it must depend on a scalar. Furthermore, it is clear that the integrand must be a differential of the first order. But the only scalar of this kind that one can construct for a free particle is the interval $\dd s$, or $\alpha \dd s$, where $\alpha$ is some constant. So for a free particle the action must have the form
+\[S = -\alpha \int_a^b \dd s,\]
+where $a$ is an integral along the world line of the particle between the two particular events of the arrival of the particle at the initial position and at the final position at definite times $t_1$ and $t_2$, i.e.~between two given world points; and $\alpha$ is some constant characterizing the particle. It is easy to see that $\alpha$ must be a positive quantity for all particles. In fact, as we saw in \S{}3, $a$ is a free particle has its maximum value along a straight world line; by integrating along a curved world line we can make the integral arbitrarily small. Thus the integral $a$ is a free particle with the positive sign cannot have a minimum; with the opposite sign it clearly has a minimum, along the straight world line.
+
+The action integral can be represented as an integral with respect to the time
+\[S = \int_{t_1}^{t_2} L \dd t.\]
+The coefficient $L$ of $\dd t$ represents the \emph{Lagrange function} of the mechanical system. With the aid of (3.1), we find:
+\[S = - \int_{t_1}^{t_2} \alpha c \sqrt{1 - \frac{v^2}{c^2}} \dd t,\]
+% Source PDF 37
+\origpage{25}%
+where $v$ is the velocity of the material particle. Consequently the Lagrangian for the particle is
+\[L = -\alpha c \sqrt{1 - v^2/c^2}.\]
+The quantity $\alpha$, as already mentioned, characterizes the particle. In classical mechanics each particle is characterized by its mass $m$. Let us find the relation between $\alpha$ and $m$. It can be determined from the fact that in the limit as $c \rightarrow \infty$, our expression for $L$ must go over into the classical expression $L = mv^2/2$. To carry out this transition we expand $L$ in powers of $v/c$. Then, neglecting terms of higher order, we find
+\[L = -\alpha c \sqrt{1 - \frac{v^2}{c^2}} \approx -\alpha c + \frac{\alpha v^2}{2c}.\]
+Constant terms in the Lagrangian do not affect the equation of motion and can be omitted. Omitting the constant $\alpha c$ in $L$ and comparing with the classical expression $L = mv^2/2$, we find that $\alpha = mc$.
+
+Thus the action for a free material point is
+\[S = -mc \int_a^b \dd s\tag{8.1}\]
+and the Lagrangian is
+\[L = -mc^2 \sqrt{1 - \frac{v^2}{c^2}}.\tag{8.2}\]
+\section{Energy and momentum}
+
+By the \emph{momentum} of a particle we can mean the vector $\mathbf{p} = \partial L / \partial \mathbf{v}$ ($\partial L / \partial \mathbf{v}$ is the symbolic representation of the vector whose components are the derivatives of $L$ with respect to the corresponding components of $\mathbf{v}$). Using (8.2), we find:
+\[\mathbf{p} = \frac{m\mathbf{v}}{\sqrt{1 - \frac{v^2}{c^2}}}.\tag{9.1}\]
+For small velocities ($v \ll c$) or, in the limit as $c \rightarrow \infty$, this expression goes over into the classical $\mathbf{p} = m\mathbf{v}$. For $v = c$, the momentum becomes infinite.
+
+The time derivative of the momentum is the force acting on the particle. Suppose the velocity of the particle changes only in direction, that is, suppose the force is directed perpendicular to the velocity. Then
+\[\frac{\dd \mathbf{p}}{\dd t} = \frac{m}{\sqrt{1 - \frac{v^2}{c^2}}} \frac{\dd \mathbf{v}}{\dd t}.\tag{9.2}\]
+If the velocity changes only in magnitude, that is, if the force is parallel to the velocity, then
+\[\frac{\dd \mathbf{p}}{\dd t} = \frac{m}{\left(1 - \frac{v^2}{c^2}\right)^{\frac{1}{2}}} \frac{\dd \mathbf{v}}{\dd t}.\tag{9.3}\]
+We see that the ratio of force to acceleration is different in the two cases.
+
+% Source PDF 38
+\origpage{26}%
+The \emph{energy} $\mathcal{E}$ of the particle is defined as the quantity\fn{See \emph{Mechanics}, \S{}6.}
+\[\mathcal{E} = \mathbf{p} \cdot \mathbf{v} - L.\]
+Substituting the expressions (8.2) and (9.1) for $L$ and $\mathbf{p}$, we find
+\[\mathcal{E} = \frac{mc^2}{\sqrt{1 - \frac{v^2}{c^2}}}.\tag{9.4}\]
+This very important formula shows, in particular, that in relativistic mechanics the energy of a free particle does not go to zero for $v = 0$, but rather takes on a finite value
+\[\mathcal{E} = mc^2.\tag{9.5}\]
+This quantity is called the \emph{rest energy} of the particle.
+
+For small velocities ($v/c \ll 1$), we have, expanding (9.4) in series in powers of $v/c$,
+\[\mathcal{E} \approx mc^2 + \frac{mv^2}{2},\]
+which, except for the rest energy, is the classical expression for the kinetic energy of a particle.
+
+We emphasize that, although we speak of a ``particle'', we have nowhere made use of the fact that it is ``elementary''. Thus the formulas are equally applicable to any composite body consisting of many particles, where by $m$ we mean the total mass of the body and by $v$ the velocity of its motion as a whole. In particular, formula (9.5) is valid for any body which is at rest as a whole. We call attention to the fact that in relativistic mechanics the energy of a free body (i.e.~the energy of any closed system) is a completely definite quantity which is always positive and is directly related to the mass of the body. In this connection we recall that in classical mechanics the energy of a body is defined only to within an arbitrary constant, and can be either positive or negative.
+
+The energy of a body at rest contains, in addition to the rest energies of its constituent particles, the kinetic energy of the particles and the energy of their interactions with one another. In other words, $mc^2$ is not equal to $\Sigma m_a c^2$ (where $m_a$ are the masses of the particles), and so $m$ is not equal to $\Sigma m_a$. Thus in relativistic mechanics the law of conservation of mass does not hold: the mass of a composite body is not equal to the sum of the masses of its parts. Instead only the law of conservation of energy, in which the rest energies of the particles are included, is valid.
+
+Squaring (9.1) and (9.4) and comparing the results, we get the following relation between the energy and momentum of a particle:
+\[\frac{\mathcal{E}^2}{c^2} = p^2 + m^2 c^2.\tag{9.6}\]
+The energy expressed in terms of the momentum is called the Hamiltonian function $\mathcal{H}$:
+\[\mathcal{H} = c\sqrt{p^2 + m^2 c^2}.\tag{9.7}\]
+For low velocities, $p \ll mc$, and we have approximately
+\[\mathcal{H} \approx mc^2 + \frac{p^2}{2m},\]
+i.e., except for the rest energy we get the familiar classical expression for the Hamiltonian.
+
+% Source PDF 39
+\origpage{27}%
+From (9.1) and (9.4) we get the following relation between the energy, momentum, and velocity of a free particle:
+\[\mathbf{p} = \mathcal{E} \frac{\mathbf{v}}{c^2}.\tag{9.8}\]
+For $v = c$, the momentum and energy of the particle become infinite. This means that a particle with mass $m$ different from zero cannot move with the velocity of light. Nevertheless, in relativistic mechanics, particles of zero mass moving with the velocity of light can exist.\fn{For example, light quanta and neutrinos.} From (9.8) we have for such particles:
+\[p = \frac{\mathcal{E}}{c}.\tag{9.9}\]
+The same formula also holds approximately for particles with nonzero mass in the so-called \emph{ultrarelativistic} case, when the particle energy $\mathcal{E}$ is large compared to its rest energy $mc^2$.
+
+We now write all our formulas in four-dimensional form. According to the principle of least action,
+\[\delta S = -mc\delta \int_a^b \dd s = 0.\]
+To set up the expression for $\delta S$, we note that $\dd s = \sqrt{\dd x_i \dd x^i}$ and therefore
+\[\delta S = -mc \int_a^b \frac{\dd x_i \delta \dd x^i}{\dd s} = -mc \int_a^b u_i \dd \delta x^i.\]
+Integrating by parts, we obtain
+\[\delta S = -mc u_i \delta x^i \Big|_a^b + mc \int_a^b \delta x^i \frac{\dd u_i}{\dd s} \dd s.\tag{9.10}\]
+As we know, to get the equations of motion we compare different trajectories between the same two points, i.e.~at the limits $(\delta x^i)_a = (\delta x^i)_b = 0$. The actual trajectory is then determined from the condition $\delta S = 0$. From (9.10) we thus obtain the equations $\dd u_i/\dd s = 0$; that is, a constant velocity for the free particle in four-dimensional form.
+
+To determine the variation of the action as a function of the coordinates, one must consider the point $a$ as fixed, so that $(\delta x^i)_a = 0$. The second point is to be considered as variable, but only actual trajectories are admissible, i.e., those which satisfy the equations of motion. Therefore the integral in expression (9.10) for $\delta S$ is zero. In place of $(\delta x^i)_b$ we may write simply $\delta x^i$, and thus obtain
+\[\delta S = -mc u_i \delta x^i.\tag{9.11}\]
+The four-vector
+\[p_i = - \frac{\partial S}{\partial x^i}\tag{9.12}\]
+is called the \emph{momentum four-vector}. As we know from mechanics, the derivatives $\partial S/\partial x$, $\partial S/\partial y$, $\partial S/\partial z$ are the three components of the momentum vector $\mathbf{p}$ of the particle, while the derivative $-\partial S/\partial t$ is the particle energy $\mathcal{E}$. Thus the covariant components of the four%
+% Source PDF 40
+\origpage{28}%
+momentum are $p_i = (\mathcal{E}/c, -\mathbf{p})$, while the contravariant components are\fn{We call attention to a mnemonic for remembering the definition of the physical four-vectors: the \emph{contravariant} components are related to the corresponding three-dimensional vectors ($\mathbf{r}$ for $x^i$, $\mathbf{p}$ for $p^i$) with the ``right'', positive sign.}
+\[p^i = (\mathcal{E}/c, \mathbf{p}).\tag{9.13}\]
+From (9.11) we see that the components of the four-momentum of a free particle are:
+\[p^i = mcu^i.\tag{9.14}\]
+Substituting the components of the four-velocity from (7.2), we see that we actually get expressions (9.1) and (9.4) for $\mathbf{p}$ and $\mathcal{E}$.
+
+Thus, in relativistic mechanics, momentum and energy are the components of a single four-vector. From this we immediately get the formulas for transformation of momentum and energy from one inertial system to another. Substituting (9.13) in the general formulas (6.1) for transformation of four-vectors, we find:
+\[p_x = \frac{p'_x + \frac{V}{c^2} \mathcal{E}'}{\sqrt{1 - \frac{V^2}{c^2}}}, \quad p_y = p'_y, \quad p_z = p'_z, \quad \mathcal{E} = \frac{\mathcal{E}' + V p'_x}{\sqrt{1 - \frac{V^2}{c^2}}},\tag{9.15}\]
+where $p_x, p_y, p_z$ are the components of the three-dimensional vector $\mathbf{p}$.
+
+From the definition (9.14) of the four-momentum, and the identity $u^i u_i = 1$, we have, for the square of the four-momentum of a free particle:
+\[p_i p^i = m^2 c^2.\tag{9.16}\]
+Substituting the expressions (9.13), we get back (9.6).
+
+By analogy with the usual definition of the force, the force four-vector is defined as the derivative:
+\[g^i = \frac{\dd p^i}{\dd s} = mc \frac{\dd u^i}{\dd s}.\tag{9.17}\]
+Its components satisfy the identity $g_i u^i = 0$. The components of this four-vector are expressed in terms of the usual three-dimensional force vector $\mathbf{f} = \dd \mathbf{p}/\dd t$:
+\[g^i = \left( \frac{\mathbf{f} \cdot \mathbf{v}}{c^2 \sqrt{1 - \frac{v^2}{c^2}}}, \frac{\mathbf{f}}{c \sqrt{1 - \frac{v^2}{c^2}}} \right).\tag{9.18}\]
+The time component is related to the work done by the force.
+
+The relativistic Hamilton-Jacobi equation is obtained by substituting the derivatives $-\partial S / \partial x^i$ for $p_i$ in (9.16):
+\[\frac{\partial S}{\partial x_i} \frac{\partial S}{\partial x^i} \equiv g^{ik} \frac{\partial S}{\partial x^i} \frac{\partial S}{\partial x^k} = m^2 c^2,\tag{9.19}\]
+or, writing the sum explicitly:
+\[\frac{1}{c^2} \left( \frac{\partial S}{\partial t} \right)^2 - \left( \frac{\partial S}{\partial x} \right)^2 - \left( \frac{\partial S}{\partial y} \right)^2 - \left( \frac{\partial S}{\partial z} \right)^2 = m^2 c^2.\tag{9.20}\]
+% Source PDF 41
+\origpage{29}%
+The transition to the limiting case of classical mechanics in equation (9.19) is made as follows. First of all we must notice that just as in the corresponding transition with (9.7), the energy of a particle in relativistic mechanics contains the term $mc^2$, which it does not in classical mechanics. Inasmuch as the action $S$ is related to the energy by $\mathcal{E} = -(\partial S/\partial t)$, in making the transition to classical mechanics we must in place of $S$ substitute a new action $S'$ according to the relation:
+\[S = S' - mc^2 t.\]
+Substituting this in (9.20), we find
+\[\frac{1}{2m} \left[ \left( \frac{\partial S'}{\partial x} \right)^2 + \left( \frac{\partial S'}{\partial y} \right)^2 + \left( \frac{\partial S'}{\partial z} \right)^2 \right] - \frac{1}{2mc^2} \left( \frac{\partial S'}{\partial t} \right)^2 + \frac{\partial S'}{\partial t} = 0.\]
+In the limit as $c \rightarrow \infty$, this equation goes over into the classical Hamilton-Jacobi equation.
+
+\section{Transformation of distribution functions}
+
+In various physical problems we have to deal with distribution functions for the momenta of particles: $f(\mathbf{p}) \dd p_x \dd p_y \dd p_z$ is the number of particles having momenta with components in given intervals $\dd p_x, \dd p_y, \dd p_z$ (or, as we say for brevity, the number of particles in a given volume element $\dd ^3p \equiv \dd p_x \dd p_y \dd p_z$ in ``momentum space''). We are then faced with the problem of finding the law of transformation of the distribution function $f(\mathbf{p})$ when we transform from one reference system to another.
+
+To solve this problem, we first determine the properties of the ``volume element'' $\dd p_x \dd p_y \dd p_z$ with respect to Lorentz transformations. If we introduce a four-dimensional coordinate system, on whose axes are marked the components of the four-momentum of a particle, then $\dd p_x \dd p_y \dd p_z$ can be considered as the zeroth component of an element of the hypersurface defined by the equation $p^i p_i = m^2 c^2$. The element of hypersurface is a four-vector directed along the normal to the hypersurface; in our case the direction of the normal obviously coincides with the direction of the four-vector $p_i$. From this it follows that the ratio
+\[\frac{\dd p_x \dd p_y \dd p_z}{\mathcal{E}}\tag{10.1}\]
+is an invariant quantity, since it is the ratio of corresponding components of two parallel four-vectors.\fn{The integration with respect to the element (10.1) can be expressed in four-dimensional form by means of the $\delta$-function (cf.~the footnote on p. 70) as an integration with respect to
+\[\frac{2}{c} \delta(p_i p' - m^2 c^2) \dd ^4 p, \quad \dd ^4 p = \dd p^0 \dd p^1 \dd p^2 \dd p^3.\tag{10.1a}\]
+The four components $p^i$ are treated as independent variables (with $p^0$ taking on only positive values). Formula (10.1a) is obvious from the following representation of the delta function appearing in it:
+\[\delta(p' p_i - m^2 c^2) = \delta\left((p_0)^2 - \frac{\mathcal{E}^2}{c^2}\right) = \frac{c}{2\mathcal{E}} \left[ \delta\left(p_0 + \frac{\mathcal{E}}{c}\right) + \delta\left(p_0 - \frac{\mathcal{E}}{c}\right) \right],\tag{10.1b}\]
+where $\mathcal{E} = c\sqrt{p^2 + m^2 c^2}$. This formula in turn follows from formula (v) of the footnote on p. 70.}
+
+The number of particles, $f \dd p_x \dd p_y \dd p_z$, is also obviously an invariant, since it does not
+% Source PDF 42
+\origpage{30}%
+depend on the choice of reference frame. Writing it in the form
+\[f(\mathbf{p})\mathcal{E} \frac{\dd p_x \dd p_y \dd p_z}{\mathcal{E}}\]
+and using the invariance of the ratio (10.1), we conclude that the product $f(\mathbf{p})\mathcal{E}$ is invariant. Thus the distribution function in the $K'$ system is related to the distribution function in the $K$ system by the formula
+\[f'(\mathbf{p}') = \frac{f(\mathbf{p})\mathcal{E}}{\mathcal{E}'},\tag{10.2}\]
+where $\mathbf{p}$ and $\mathcal{E}$ must be expressed in terms of $\mathbf{p}'$ and $\mathcal{E}'$ by using the transformation formulas (9.15).
+
+Let us now return to the invariant expression (10.1). If we introduce ``spherical coordinates'' in momentum space, the volume element $\dd p_x \dd p_y \dd p_z$ becomes $p^2 \dd p \dd o$, where $\dd o$ is the element of solid angle around the direction of the vector $\mathbf{p}$. Noting that $p \dd p = \mathcal{E} \dd \mathcal{E} / c^2$ [from (9.6)], we have:
+\[\frac{p^2 \dd p \dd o}{\mathcal{E}} = \frac{p \dd \mathcal{E} \dd o}{c^2}.\]
+Thus we find that the expression
+\[p \dd \mathcal{E} \dd o\tag{10.3}\]
+is also invariant.
+
+The notion of a distribution function appears in a different aspect in the kinetic theory of gases: the product $f(\mathbf{r}, \mathbf{p}) \dd p_x \dd p_y \dd p_z \dd V$ is the number of particles lying in a given volume element $\dd V$ and having momenta in definite intervals $\dd p_x, \dd p_y, \dd p_z$. The function $f(\mathbf{r}, \mathbf{p})$ is called the distribution function in \emph{phase space} (the space of the coordinates and momenta of the particle), and the product of differentials $\dd \tau = \dd ^3p \dd V$ is the element of volume of this space. We shall find the law of transformation of this function.
+
+In addition to the two reference systems $K$ and $K'$, we also introduce the frame $K_0$ in which the particles with the given momentum are at rest; the proper volume $\dd V_0$ of the element occupied by the particles is defined relative to this system. The velocities of the systems $K$ and $K'$ relative to the system $K_0$ coincide, by definition, with the velocities $v$ and $v'$ which these particles have in the systems $K$ and $K'$. Thus, according to (4.6), we have
+\[\dd V = \dd V_0 \sqrt{1 - \frac{v^2}{c^2}}, \quad \dd V' = \dd V_0 \sqrt{1 - \frac{v'^2}{c^2}},\]
+from which
+\[\frac{\dd V}{\dd V'} = \frac{\mathcal{E}'}{\mathcal{E}}.\]
+Multiplying this equation by the equation $\dd ^3p/\dd ^3p' = \mathcal{E}/\mathcal{E}'$, we find that
+\[\dd \tau = \dd \tau',\tag{10.4}\]
+i.e.~the element of phase volume is invariant. Since the number of particles $f \dd \tau$ is also invariant, by definition, we conclude that the distribution function in phase space is an invariant:
+\[f'(\mathbf{r}', \mathbf{p}') = f(\mathbf{r}, \mathbf{p}),\tag{10.5}\]
+where $\mathbf{r}', \mathbf{p}'$ are related to $\mathbf{r}, \mathbf{p}$ by the formulas for the Lorentz transformation.
+
+% Source PDF 43
+\origpage{31}%
+\section{Decay of particles}
+
+Let us consider the spontaneous decay of a body of mass $M$ into two parts with masses $m_1$ and $m_2$. The law of conservation of energy in the decay, applied in the system of reference in which the body is at rest, gives.\fn{In \S{}\S{}11--13 we set $c = 1$. In other words the velocity of light is taken as the unit of velocity (so that the dimensions of length and time become the same). This choice is a natural one in relativistic mechanics and greatly simplifies the writing of formulas. However, in this book (which also contains a considerable amount of nonrelativistic theory) we shall not usually use this system of units, and will explicitly indicate when we do.
+If $c$ has been set equal to unity in formulas, it is easy to convert back to ordinary units: the velocity is introduced to assure correct dimensions.}
+\[M = \mathcal{E}_{10} + \mathcal{E}_{20}.\tag{11.1}\]
+where $\mathcal{E}_{10}$ and $\mathcal{E}_{20}$ are the energies of the emerging particles. Since $\mathcal{E}_{10} > m_1$ and $\mathcal{E}_{20} > m_2$, the equality (11.1) can be satisfied only if $M > m_1 + m_2$, i.e.~a body can disintegrate spontaneously into parts the sum of whose masses is less than the mass of the body. On the other hand, if $M < m_1 + m_2$, the body is stable (with respect to the particular decay) and does not decay spontaneously. To cause the decay in this case, we would have to supply to the body from outside an amount of energy at least equal to its ``binding energy'' $(m_1 + m_2 - M)$.
+
+Momentum as well as energy must be conserved in the decay process. Since the initial momentum of the body was zero, the sum of the momenta of the emerging particles must be zero: $\mathbf{p}_{10} + \mathbf{p}_{20} = 0$. Consequently $p_{10}^2 = p_{20}^2$, or
+\[\mathcal{E}_{10}^2 - m_1^2 = \mathcal{E}_{20}^2 - m_2^2.\tag{11.2}\]
+The two equations (11.1) and (11.2) uniquely determine the energies of the emerging particles:
+\[\mathcal{E}_{10} = \frac{M^2 + m_1^2 - m_2^2}{2M}, \quad \mathcal{E}_{20} = \frac{M^2 - m_1^2 + m_2^2}{2M}.\tag{11.3}\]
+In a certain sense the inverse of this problem is the calculation of the total energy $M$ of two colliding particles in the system of reference in which their total momentum is zero. (This is abbreviated as the ``system of the center of inertia'' or the ``C-system''.) The computation of this quantity gives a criterion for the possible occurrence of various inelastic collision processes, accompanied by a change in state of the colliding particles, or the ``creation'' of new particles. A process of this type can occur only if the sum of the masses of the ``reaction products'' does not exceed $M$.
+
+Suppose that in the initial reference system (the ``laboratory'' system) a particle with mass $m_1$ and energy $\mathcal{E}_1$ collides with a particle of mass $m_2$ which is at rest. The total energy of the two particles is
+\[\mathcal{E} = \mathcal{E}_1 + \mathcal{E}_2 = \mathcal{E}_1 + m_2,\]
+and their total momentum is $\mathbf{p} = \mathbf{p}_1 + \mathbf{p}_2 = \mathbf{p}_1$. Considering the two particles together as a single composite system, we find the velocity of its motion as a whole from (9.8):
+\[\mathbf{V} = \frac{\mathbf{p}}{\mathcal{E}} = \frac{\mathbf{p}_1}{\mathcal{E}_1 + m_2}.\tag{11.4}\]
+This quantity is the velocity of the C-system with respect to the laboratory system (the L-system).
+
+However, in determining the mass $M$, there is no need to transform from one reference
+% Source PDF 44
+\origpage{32}%
+frame to the other. Instead we can make direct use of formula (9.6), which is applicable to the composite system just as it is to each particle individually. We thus have
+\[M^2 = \mathcal{E}^2 - p^2 = (\mathcal{E}_1 + m_2)^2 - (\mathcal{E}_1^2 - m_1^2),\]
+from which
+\[M^2 = m_1^2 + m_2^2 + 2m_2\mathcal{E}_1.\tag{11.5}\]
+\problems
+
+\problem A particle moving with velocity $V$ dissociates ``in flight'' into two particles. Determine the relation between the angles of emergence of these particles and their energies.
+
+\solution Let $\mathcal{E}_0$ be the energy of one of the decay particles in the C-system [i.e.~$\mathcal{E}_{10}$ or $\mathcal{E}_{20}$ in (11.3)], $\mathcal{E}$ the energy of this same particle in the L-system, and $\theta$ its angle of emergence in the L-system (with respect to the direction of V). By using the transformation formulas we find:
+\[\mathcal{E}_0 = \frac{\mathcal{E} - Vp \cos \theta}{\sqrt{1 - V^2}},\]
+so that
+\[\cos \theta = \frac{\mathcal{E} - \mathcal{E}_0 \sqrt{1 - V^2}}{V \sqrt{\mathcal{E}^2 - m^2}}.\tag{1}\]
+For the determination of $\mathcal{E}$ from $\cos \theta$ we then get the quadratic equation
+\[\mathcal{E}^2(1 - V^2 \cos^2 \theta) - 2\mathcal{E}\mathcal{E}_0\sqrt{1 - V^2} + \mathcal{E}_0^2(1 - V^2) + V^2m^2 \cos^2 \theta = 0,\tag{2}\]
+which has one positive root (if the velocity $v_0$ of the decay particle in the C-system satisfies $v_0 > V$) or two positive roots (if $v_0 < V$).
+
+The source of this ambiguity is clear from the following graphical construction. According to (9.15), the momentum components in the L-system are expressed in terms of quantities referring to the C-system by the formulas
+\[p_x = \frac{p_0 \cos \theta_0 + \mathcal{E}_0 V}{\sqrt{1 - V^2}}, \quad p_y = p_0 \sin \theta_0.\]
+Eliminating $\theta_0$, we get
+\[p_y^2 + (p_x \sqrt{1 - V^2} - \mathcal{E}_0 V)^2 = p_x^2.\]
+\begin{figure}[htbp]
+  \centering\input{figures/fig003}
+  \caption{}\label{fig:3}
+\end{figure}
+With respect to the variables $p_x, p_y$, this is the equation of an ellipse with semiaxes $p_0/\sqrt{1 - V^2}, p_0$, whose center (the point $O$ in Fig.~3) has been shifted a distance $\mathcal{E}_0 V/\sqrt{1 - V^2}$ from the point $\mathbf{p} = 0$ (point $A$ in Fig.~3).\fn{In the classical limit, the ellipse reduces to a circle. (See \emph{Mechanics}, \S{}16.)}
+
+If $V > p_0/\mathcal{E}_0 = v_0$, the point $A$ lies outside the ellipse (Fig.~3b), so that for a fixed angle $\theta$ the vector $\mathbf{p}$ (and consequently the energy $\mathcal{E}$) can have two different values. It is also clear from the construction that in this case the angle $\theta$ cannot exceed a definite value $\theta_{\max}$ (corresponding to the position of the vector $\mathbf{p}$ in which it is tangent to the ellipse). The value of $\theta_{\max}$ is most easily
+% Source PDF 45
+\origpage{33}%
+determined analytically from the condition that the discriminant of the quadratic equation (2) go to zero:
+\[\sin \theta_{\max} = \frac{p_0 \sqrt{1-V^2}}{mV}.\]
+\problem Find the energy distribution of the decay particles in the L-system.
+
+\solution In the C-system the decay particles are distributed isotropically in direction, i.e.~the number of particles within the element of solid angle $\dd o_0 = 2\pi \sin \theta_0 \dd \theta_0$ is
+\[\dd N = \frac{1}{4\pi} \dd o_0 = \frac{1}{2} |d \cos \theta_0|.\tag{1}\]
+The energy in the L-system is given in terms of quantities referring to the C-system by
+\[\mathcal{E} = \frac{\mathcal{E}_0 + p_0 V \cos \theta_0}{\sqrt{1-V^2}}\]
+and runs through the range of values from
+\[\frac{\mathcal{E}_0 - Vp_0}{\sqrt{1-V^2}} \quad \text{to} \quad \frac{\mathcal{E}_0 + Vp_0}{\sqrt{1-V^2}}.\]
+Expressing $\dd |\cos \theta_0|$ in terms of $\dd \mathcal{E}$, we obtain the normalized energy distribution (for each of the two types of decay particles):
+\[\dd N = \frac{1}{2Vp_0} \sqrt{1-V^2} \dd \mathcal{E}.\]
+\problem Determine the range of values in the L-system for the angle between the two decay particles (their separation angle) for the case of decay into two identical particles.
+
+\solution In the C-system, the particles fly off in opposite directions, so that $\theta_{10} = \pi - \theta_{20} \equiv \theta_0$. According to (5.4), the connection between angles in the C- and L-systems is given by the formulas:
+\[\cot \theta_1 = \frac{v_0 \cos \theta_0 + V}{v_0 \sin \theta_0 \sqrt{1-V^2}}, \quad \cot \theta_2 = \frac{-v_0 \cos \theta_0 + V}{v_0 \sin \theta_0 \sqrt{1-V^2}}\]
+(since $v_{10} = v_{20} = v_0$ in the present case). The required separation angle is $\Theta = \theta_1 + \theta_2$, and a simple calculation gives:
+\[\cot \Theta = \frac{V^2 - v_0^2 + V^2 v_0^2 \sin^2 \theta_0}{2Vv_0 \sqrt{1-V^2} \sin \theta_0}.\]
+An examination of the extreme for this expression gives the following ranges of possible values of $\Theta$:
+\[\text{for } V < v_0: 2 \tan^{-1} \left( \frac{v_0}{V} \sqrt{1-V^2} \right) < \Theta < \pi;\]
+\[\text{for } v_0 < V < \frac{v_0}{\sqrt{1-v_0^2}}: 0 < \Theta < \sin^{-1} \sqrt{\frac{1-V^2}{1-v_0^2}} < \frac{\pi}{2};\]
+\[\text{for } V > \frac{v_0}{\sqrt{1-v_0^2}}: 0 < \Theta < 2 \tan^{-1} \left( \frac{v_0}{V} \sqrt{1-V^2} \right) < \frac{\pi}{2}.\]
+\problem Find the angular distribution in the L-system for decay particles of zero mass.
+
+\solution According to (5.6) the connection between the angles of emergence in the C- and L-systems for particles with $m = 0$ is
+\[\cos \theta_0 = \frac{\cos \theta - V}{1 - V \cos \theta}.\]
+Substituting this expression in formula (1) of Problem 2, we find:
+\[\dd N = \frac{(1-V^2)\dd o}{4\pi(1-V \cos \theta)^2}.\]
+
+% Source PDF 46
+\origpage{34}%
+\problem Find the distribution of separation angles in the $L$-system for a decay into two particles of zero mass.
+
+\solution The relation between the angles of emergence, $\theta_1$, $\theta_2$ in the $L$-system and the angles $\theta_{10} \equiv \theta_0$, $\theta_{20} = \pi - \theta_0$ in the $C$-system is given by (5.6), so that we have for the separation angle $\Theta = \theta_1 + \theta_2$:
+\[\cos \Theta = \frac{2V^2 - 1 - V^2 \cos^2 \theta_0}{1 - V^2 \cos^2 \theta_0}\]
+and conversely,
+\[\cos \theta_0 = \sqrt{1 - \frac{1 - V^2}{V^2} \cot^2 \frac{\Theta}{2}}.\]
+Substituting this expression in formula (1) of problem 2, we find:
+\[\dd N = \frac{1 - V^2}{16\pi V \sin^3 \frac{\Theta}{2} \sqrt{V^2 - \cos^2 \frac{\Theta}{2}}} \dd o\]
+The angle $\Theta$ takes on values from $\pi$ to $\Theta_{min} = 2 \cos^{-1} V$.
+
+\problem Determine the maximum energy which can be carried off by one of the decay particles, when a particle of mass $M$ at rest decays into three particles with masses $m_1$, $m_2$, and $m_3$.
+
+\solution The particle $m_1$ has its maximum energy if the system of the other two particles $m_2$ and $m_3$ has the least possible mass; the latter is equal to the sum $m_2 + m_3$ (and corresponds to the case where the two particles move together with the same velocity). Having thus reduced the problem to the decay of a body into two parts, we obtain from (11.3):
+\[\mathcal{E}_{1 \text{ max}} = \frac{M^2 + m_1^2 - (m_2 + m_3)^2}{2M}.\]
+\section{Invariant cross-section}
+
+Collision processes are characterized by their \emph{invariant cross-sections}, which determine the number of collisions (of the particular type) occurring between beams of colliding particles.
+
+Suppose that we have two colliding beams; we denote by $n_1$ and $n_2$ the particle densities in them (i.e.~the numbers of particles per unit volume) and by $v_1$ and $v_2$ the velocities of the particles. In the reference system in which particle 2 is at rest (or, as one says, in the \emph{rest frame} of particle 2), we are dealing with the collision of the beam of particles 1 with a stationary target. Then according to the usual definition of the cross-section $\sigma$, the number of collisions occurring in volume $\dd V$ in time $\dd t$ is
+\[\dd v = \sigma v_{rel} n_1 n_2 \dd V \dd t,\]
+where $v_{rel}$ is the velocity of particle 1 in the rest system of particle 2 (which is just the definition of the relative velocity of two particles in relativistic mechanics).
+
+The number $\dd v$ is by its very nature an invariant quantity. Let us try to express it in a form which is applicable in any reference system:
+\[\dd v = A n_1 n_2 \dd V \dd t,\tag{12.1}\]
+where $A$ is a number to be determined, for which we know that its value in the rest frame of
+% Source PDF 47
+\origpage{35}%
+one of the particles is $v_{rel}\sigma$. We shall always mean by $\sigma$ precisely the cross-section in the rest frame of one of the particles, i.e.~by definition, an invariant quantity. From its definition, the relative velocity $v_{rel}$ is also invariant.
+
+In the expression (12.1) the product $dVdt$ is an invariant. Therefore the product $An_1n_2$ must also be an invariant.
+
+The law of transformation of the particle density $n$ is easily found by noting that the number of particles in a given volume element $\dd V$, $ndV$, is invariant. Writing $ndV = n_0\dd V_0$ (the index 0 refers to the rest frame of the particles) and using formula (4.6) for the transformation of the volume, we find:
+\[n = \frac{n_0}{\sqrt{1-v^2}}\tag{12.2}\]
+or $n = n_0 \mathcal{E}/m$, where $\mathcal{E}$ is the energy and $m$ the mass of the particles.
+
+Thus the statement that $An_1n_2$ is invariant is equivalent to the invariance of the expression $A\mathcal{E}_1\mathcal{E}_2$. This condition is more conveniently represented in the form
+\[A \frac{\mathcal{E}_1\mathcal{E}_2}{p_{1i}p_2^i} = A \frac{\mathcal{E}_1\mathcal{E}_2}{\mathcal{E}_1\mathcal{E}_2 - \mathbf{p}_1 \cdot \mathbf{p}_2} = \text{inv},\tag{12.3}\]
+where the denominator is an invariant---the product of the four-momenta of the two particles.
+
+In the rest frame of particle 2, we have $\mathcal{E}_2 = m_2$, $\mathbf{p}_2 = 0$, so that the invariant quantity (12.3) reduces to $A$. On the other hand, in this frame $A = \sigma v_{rel}$. Thus in an arbitrary reference system,
+\[A = \sigma v_{rel} \frac{p_{1i}p_2^i}{\mathcal{E}_1\mathcal{E}_2}.\tag{12.4}\]
+To give this expression its final form, we express $v_{rel}$ in terms of the momenta or velocities of the particles in an arbitrary reference frame. To do this we note that in the rest frame of particle 2,
+\[p_{1i}p_2^i = \frac{m_1}{\sqrt{1-v_{rel}^2}} m_2.\]
+Then
+\[v_{rel} = \sqrt{1 - \frac{m_1^2 m_2^2}{(p_{1i}p_2^i)^2}}.\tag{12.5}\]
+Expressing the quantity $p_{1i}p_2^i = \mathcal{E}_1\mathcal{E}_2 - \mathbf{p}_1 \cdot \mathbf{p}_2$ in terms of the velocities $\mathbf{v}_1$ and $\mathbf{v}_2$ by using formulas (9.1) and (9.4):
+\[p_{1i}p_2^i = m_1 m_2 \frac{1 - \mathbf{v}_1 \cdot \mathbf{v}_2}{\sqrt{(1-v_1^2)(1-v_2^2)}},\]
+and substituting in (12.5), after some simple transformations we get the following expression for the relative velocity:
+\[v_{rel} = \frac{\sqrt{(\mathbf{v}_1 - \mathbf{v}_2)^2 - (\mathbf{v}_1 \times \mathbf{v}_2)^2}}{1 - \mathbf{v}_1 \cdot \mathbf{v}_2}\tag{12.6}\]
+(we note that this expression is symmetric in $\mathbf{v}_1$ and $\mathbf{v}_2$, i.e.~the magnitude of the relative velocity is independent of the choice of particle used in defining it).
+
+% Source PDF 48
+\origpage{36}%
+Substituting (12.5) or (12.6) in (12.4) and then in (12.1), we get the final formulas for solving our problem:
+\[\dd v = \sigma \frac{\sqrt{(p_{11}p_2^i)^2 - m_1^2 m_2^2}}{\mathcal{E}_1 \mathcal{E}_2} n_1 n_2 \dd V \dd t\tag{12.7}\]
+or
+\[\dd v = \sigma \sqrt{(v_1 - v_2)^2 - (v_1 \times v_2)^2} n_1 n_2 \dd V \dd t\tag{12.8}\]
+(W. Pauli, 1933).
+
+If the velocities $v_1$ and $v_2$ are collinear, then $v_1 \times v_2 = 0$, so that formula (12.8) takes the form:
+\[\dd v = \sigma |v_1 - v_2| n_1 n_2 \dd V \dd t.\tag{12.9}\]
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the ``element of length'' in relativistic ``velocity space''.
+
+\solution The required line element $\dd l_v$ is the relative velocity of two points with velocities $v$ and $v + \dd v$. We therefore find from (12.6)
+\[\dd l_v^2 = \frac{(\dd v)^2 - (v \times \dd v)^2}{(1 - v^2)^2} = \frac{\dd v^2}{(1 - v^2)^2} + \frac{v^2}{1 - v^2} (\dd \theta^2 + \sin^2 \theta \cdot \dd \phi^2),\]
+where $\theta, \phi$ are the polar angle and azimuth of the direction of $v$. If in place of $v$ we introduce the new variable $\chi$ through the equation $v = \tanh \chi$, the line element is expressed as:
+\[\dd l_v^2 = \dd \chi^2 + \sin^2 \chi (\dd \theta^2 + \sin^2 \theta \cdot \dd \phi^2).\]
+From the geometrical point of view this is the line element in three-dimensional Lobachevskii space---the space of constant negative curvature (see (111.12)).
+
+\section{Elastic collisions of particles}
+
+Let us consider, from the point of view of relativistic mechanics, the \emph{elastic collision} of particles. We denote the momenta and energies of the two colliding particles (with masses $m_1$ and $m_2$) by $p_1, \mathcal{E}_1$ and $p_2, \mathcal{E}_2$; we use primes for the corresponding quantities after collision. The laws of conservation of momentum and energy in the collision can be written together as the equation for conservation of the four-momentum:
+\[p_1^i + p_2^i = p_1'^i + p_2'^i.\tag{13.1}\]
+From this four-vector equation we construct invariant relations which will be helpful in further computations. To do this we rewrite (13.1) in the form:
+\[p_1^i + p_2^i - p_1'^i = p_2'^i.\]
+and square both sides (i.e.~we write the scalar product of each side with itself). Noting that the squares of the four-momenta $p_1^i$ and $p_1'^i$ are equal to $m_1^2$, and the squares of $p_2^i$ and $p_2'^i$ are equal to $m_2^2$, we get:
+\[m_1^2 + p_{11}p_2^i - p_{11}p_1'^i - p_{21}p_1'^i = 0.\tag{13.2}\]
+Similarly, squaring the equation $p_1^i + p_2^i - p_2'^i = p_1'^i$, we get:
+\[m_2^2 + p_{11}p_2^i - p_2^i p_2'^i - p_{11}p_2'^i = 0.\tag{13.3}\]
+% Source PDF 49
+\origpage{37}%
+Let us consider the collision in a reference system (the $L$-system) in which one of the particles ($m_2$) was at rest before the collision. Then $\mathbf{p}_2 = 0$, $\mathcal{E}_2 = m_2$, and the scalar products appearing in (13.2) are:
+\[\begin{aligned} p_{1i}p_2^i &= \mathcal{E}_1 m_2, \\ p_{2i}p_1'^i &= m_2 \mathcal{E}_1', \\ p_{1i}p_1'^i &= \mathcal{E}_1 \mathcal{E}_1' - \mathbf{p}_1 \cdot \mathbf{p}_1' = \mathcal{E}_1 \mathcal{E}_1' - p_1 p_1' \cos \theta_1, \end{aligned}\tag{13.4}\]
+where $\theta_1$ is the angle of scattering of the incident particle $m_1$. Substituting these expressions in (13.2) we get:
+\[\cos \theta_1 = \frac{\mathcal{E}_1'(\mathcal{E}_1 + m_2) - \mathcal{E}_1 m_2 - m_1^2}{p_1 p_1'}\tag{13.5}\]
+Similarly, we find from (13.3):
+\[\cos \theta_2 = \frac{(\mathcal{E}_1 + m_2)(\mathcal{E}_2' - m_2)}{p_1 p_2'},\tag{13.6}\]
+where $\theta_2$ is the angle between the transferred momentum $\mathbf{p}_2'$ and the momentum of the incident particle $\mathbf{p}_1$.
+
+The formulas (13.5--6) relate the angles of scattering of the two particles in the $L$-system to the changes in their energy in the collision. Inverting these formulas, we can express the energies $\mathcal{E}_1'$, $\mathcal{E}_2'$ in terms of the angles $\theta_1$ or $\theta_2$. Thus, substituting in (13.6) $p_1 = \sqrt{\mathcal{E}_1^2 - m_1^2}$, $p_2' = \sqrt{(\mathcal{E}_2')^2 - m_2^2}$ and squaring both sides, we find after a simple computation:
+\[\mathcal{E}_2' = m_2 \frac{(\mathcal{E}_1 + m_2)^2 + (\mathcal{E}_1^2 - m_1^2) \cos^2 \theta_2}{(\mathcal{E}_1 + m_2)^2 - (\mathcal{E}_1^2 - m_1^2) \cos^2 \theta_2}.\tag{13.7}\]
+Inversion of formula (13.5) leads in the general case to a very complicated formula for $\mathcal{E}_1'$ in terms of $\theta_1$.
+
+We note that if $m_1 > m_2$, i.e.~if the incident particle is heavier than the target particle, the scattering angle $\theta_1$ cannot exceed a certain maximum value. It is easy to find by elementary computations that this value is given by the equation
+\[\sin \theta_1 \max = \frac{m_2}{m_1},\tag{13.8}\]
+which coincides with the familiar classical result.
+
+Formulas (13.5--6) simplify in the case when the incident particle has zero mass: $m_1 = 0$, and correspondingly $p_1 = \mathcal{E}_1$, $p_1' = \mathcal{E}_1'$. For this case let us write the formula for the energy of the incident particle after the collision, expressed in terms of its angle of deflection:
+\[\mathcal{E}_1' = \frac{m_2}{1 - \cos \theta_1 + \frac{m_2}{\mathcal{E}_1}}.\tag{13.9}\]
+Let us now turn once again to the general case of collision of particles of arbitrary mass. The collision is most simply treated in the $C$-system. Designating quantities in this system by the additional subscript 0, we have $\mathbf{p}_{10} = -\mathbf{p}_{20} \equiv \mathbf{p}_0$. From the conservation of momentum, during the collision the momenta of the two particles merely rotate, remaining equal in magnitude and opposite in direction. From the conservation of energy, the value of each of the momenta remains unchanged.
+
+% Source PDF 50
+\origpage{38}%
+Let $\chi$ be the angle of scattering in the $C$-system---the angle through which the momenta $\mathbf{p}_{10}$ and $\mathbf{p}_{20}$ are rotated by the collision. This quantity completely determines the scattering process in the $C$-system, and therefore also in any other reference system. It is also convenient in describing the collision in the $L$-system and serves as the single parameter which remains undetermined after the conservation of momentum and energy are applied.
+
+We express the final energies of the two particles in the $L$-system in terms of this parameter. To do this we return to (13.2), but this time write out the product $p_{1i}p_{1'}'$ in the $C$-system:
+\[p_{1i}p_{1'}' = \mathcal{E}_{10}\mathcal{E}_{10}' - \mathbf{p}_{10} \cdot \mathbf{p}_{10}' = \mathcal{E}_{10}^2 - p_0^2 \cos \chi = p_0^2(1 - \cos \chi) + m_1^2\]
+(in the $C$-system the energies of the particles do not change in the collision: $\mathcal{E}_{10}' = \mathcal{E}_{10}$). We write out the other two products in the $L$-system, i.e.~we use (13.4). As a result we get: $\mathcal{E}_1' - \mathcal{E}_1 = -(p_0^2/m_2)(1 - \cos \chi)$. We must still express $p_0^2$ in terms of quantities referring to the $L$-system. This is easily done by equating the values of the invariant $p_{1i}p_{2i}^j$ in the $L$- and $C$-systems:
+\[\mathcal{E}_{10}\mathcal{E}_{20} - \mathbf{p}_{10} \cdot \mathbf{p}_{20} = \mathcal{E}_1 m_2,\]
+or
+\[\sqrt{(p_0^2 + m_1^2)(p_0^2 + m_2^2)} = \mathcal{E}_1 m_2 - p_0^2.\]
+Solving the equation for $p_0^2$, we get:
+\[p_0^2 = \frac{m_2^2(\mathcal{E}_1^2 - m_1^2)}{m_1^2 + m_2^2 + 2m_2\mathcal{E}_1}.\tag{13.10}\]
+Thus, we finally have:
+\[\mathcal{E}_1' = \mathcal{E}_1 - \frac{m_2(\mathcal{E}_1^2 - m_1^2)}{m_1^2 + m_2^2 + 2m_2\mathcal{E}_1} (1 - \cos \chi).\tag{13.11}\]
+The energy of the second particle is obtained from the conservation law: $\mathcal{E}_1 + m_2 = \mathcal{E}_1' + \mathcal{E}_2'$. Therefore
+\[\mathcal{E}_2' = m_2 + \frac{m_2(\mathcal{E}_1^2 - m_1^2)}{m_1^2 + m_2^2 + 2m_2\mathcal{E}_1} (1 - \cos \chi).\tag{13.12}\]
+The second terms in these formulas represent the energy lost by the first particle and transferred to the second particle. The maximum energy transfer occurs for $\chi = \pi$, and is equal to
+\[\mathcal{E}_2'_{\max} - m_2 = \mathcal{E}_1 - \mathcal{E}_1'_{\min} = \frac{2m_2(\mathcal{E}_1^2 - m_1^2)}{m_1^2 + m_2^2 + 2m_2\mathcal{E}_1}.\tag{13.13}\]
+The ratio of the minimum kinetic energy of the incident particle after collision to its initial energy is:
+\[\frac{\mathcal{E}_1'_{\min} - m_1}{\mathcal{E}_1 - m_1} = \frac{(m_1 - m_2)^2}{m_1^2 + m_2^2 + 2m_2\mathcal{E}_1}.\tag{13.14}\]
+In the limiting case of low velocities (when $\mathcal{E} \approx m + mv^2/2$), this relation tends to a constant limit, equal to
+\[\left( \frac{m_1 - m_2}{m_1 + m_2} \right)^2.\]
+In the opposite limit of large energies $\mathcal{E}_1$, relation (13.14) tends to zero; the quantity $\mathcal{E}_1'_{\min}$ tends to a constant limit. This limit is
+\[\mathcal{E}_1'_{\min} = \frac{m_1^2 + m_2^2}{2m_2}.\]
+
+% Source PDF 51
+\origpage{39}%
+Let us assume that $m_2 \gg m_1$, i.e.~the mass of the incident particle is small compared to the mass of the particle at rest. According to classical mechanics the light particle could transfer only a negligible part of its energy (see \emph{Mechanics}, \S{}17). This is not the case in relativistic mechanics. From formula (13.14) we see that for sufficiently large energies $\mathcal{E}_1$ the fraction of the energy transferred can reach the order of unity. For this it is not sufficient that the velocity of $m_1$ be of order 1, but one must have $\mathcal{E}_1 \sim m_2$, i.e.~the light particle must have an energy of the order of the rest energy of the heavy particle.
+
+A similar situation occurs for $m_2 \ll m_1$, i.e.~when a heavy particle is incident on a light one. Here too, according to classical mechanics, the energy transfer would be insignificant. The fraction of the energy transferred begins to be significant only for energies $\mathcal{E}_1 \sim m_1^2/m_2$. We note that we are not talking simply of velocities of the order of the light velocity, but of energies large compared to $m_1$, i.e.~we are dealing with the ultrarelativistic case.
+
+\problems
+
+\problem The triangle $ABC$ in Fig.~4 is formed by the momentum vector $\mathbf{p}$ of the impinging particle and the momenta $\mathbf{p}'_1, \mathbf{p}'_2$ of the two particles after the collision. Find the locus of the points $C$ corresponding to all possible values of $\mathbf{p}'_1, \mathbf{p}'_2$.
+
+\solution The required curve is an ellipse whose semiaxes can be found by using the formulas obtained in problem 1 of \S{}11. In fact, the construction given there determined the locus of the vectors $\mathbf{p}$ in the $L$-system which are obtained from arbitrarily directed vectors $\mathbf{p}_0$ with given length $p_0$ in the $C$-system.
+\begin{figure}[htbp]
+  \centering\input{figures/fig004}
+  \caption{}\label{fig:4}
+\end{figure}
+Since the absolute values of the momenta of the colliding particles are identical in the $C$-system, and do not change in the collision, we are dealing with a similar construction for the vector $\mathbf{p}'_1$, for which
+\[p_0 \equiv p_{10} = p_{20} = \frac{m_2 V}{\sqrt{1 - V^2}}\]
+in the $C$-system where $V$ is the velocity of particle $m_2$ in the $C$-system, coincides in magnitude with the velocity of the center of inertia, and is equal to $V = p_1/(\mathcal{E}_1 + m_2)$ (see (11.4)). As a result we find that the minor and major semiaxes of the ellipse are
+\[p_0 = \frac{m_2 p_1}{\sqrt{m_1^2 + m_2^2 + 2m_2\mathcal{E}_1}}, \quad \frac{p_0}{\sqrt{1 - V^2}} = \frac{m_2 p_1 (\mathcal{E}_1 + m_2)}{m_1^2 + m_2^2 + 2m_2\mathcal{E}_1}\]
+(the first of these is, of course, the same as (13.10)).
+
+For $\theta_1 = 0$, the vector $\mathbf{p}'_1$ coincides with $\mathbf{p}_1$, so that the distance $AB$ is equal to $p_1$. Comparing $p_1$ with the length of the major axis of the ellipse, it is easily shown that the point $A$ lies outside the ellipse if $m_1 > m_2$ (Fig.~4a), and inside it if $m_1 < m_2$ (Fig.~4b).
+
+\problem Determine the minimum separation angle $\theta_{\min}$ of two particles after collision if the masses of the two particles are the same ($m_1 = m_2 \equiv m$).
+
+\solution If $m_1 = m_2$, the point $A$ of the diagram lies on the ellipse, while the minimum separation
+% Source PDF 52
+\origpage{40}%
+angle corresponds to the situation where point $C$ is at the end of the minor axis (Fig.~5). From the construction it is clear that $\tan(\Theta_{\min}/2)$ is the ratio of the lengths of the semiaxes, and we find:
+\[\tan \frac{\Theta_{\min}}{2} = \sqrt{\frac{2m}{\epsilon_1 + m}},\]
+or
+\[\cos \Theta_{\min} = \frac{\epsilon_1 - m}{\epsilon_1 + 3m}.\]
+\begin{figure}[htbp]
+  \centering\input{figures/fig005}
+  \caption{}\label{fig:5}
+\end{figure}
+\problem For the collision of two particles of equal mass $m$, express $\epsilon'_1$, $\epsilon'_2$, $\chi$ in terms of the angle $\theta_1$ of scattering in the $L$-system.
+
+\solution Inversion of formula (13.5) in this case gives:
+\[\epsilon'_1 = m \frac{(\epsilon_1 + m) + (\epsilon_1 - m) \cos^2 \theta_1}{(\epsilon_1 + m) - (\epsilon_1 - m) \cos^2 \theta_1}, \quad \epsilon'_2 = m + \frac{(\epsilon_1^2 - m^2) \sin^2 \theta_1}{2m + (\epsilon_1 - m) \sin^2 \theta_1}.\]
+Comparing with the expression for $\epsilon'_1$ in terms of $\chi$:
+\[\epsilon'_1 = \epsilon_1 - \frac{\epsilon_1 - m}{2} (1 - \cos \chi),\]
+we find the angle of scattering in the $C$-system:
+\[\cos \chi = \frac{2m - (\epsilon_1 + 3m) \sin^2 \theta_1}{2m + (\epsilon_1 - m) \sin^2 \theta_1}.\]
+\section{Angular momentum}
+
+As is well known from classical mechanics, for a closed system, in addition to conservation of energy and momentum, there is conservation of angular momentum, that is, of the vector
+\[\mathbf{M} = \sum \mathbf{r} \times \mathbf{p}\]
+where $\mathbf{r}$ and $\mathbf{p}$ are the radius vector and momentum of the particle; the summation runs over all the particles making up the system. The conservation of angular momentum is a consequence of the fact that because of the isotropy of space, the Lagrangian of a closed system does not change under a rotation of the system as a whole.
+
+By carrying through a similar derivation in four-dimensional form, we obtain the relativistic expression for the angular momentum. Let $x^i$ be the coordinates of one of the particles of the system. We make an infinitesimal rotation in the four-dimensional space. Under such a transformation, the coordinates $x^i$ take on new values $x^i$ such that the
+% Source PDF 53
+\origpage{41}%
+differences $x'^i - x^i$ are linear functions
+\[x'^i - x^i = x_k \delta \Omega^{ik}\tag{14.1}\]
+with infinitesimal coefficients $\delta \Omega_{ik}$. The components of the four-tensor $\delta \Omega_{ik}$ are connected to one another by the relations resulting from the requirement that, under a rotation, the length of the radius vector must remain unchanged, that is, $x'_i x'^i = x_i x^i$. Substituting for $x'^i$ from (14.1) and dropping terms quadratic in $\delta \Omega_{ik}$, as infinitesimals of higher order, we find
+\[x^i x^k \delta \Omega_{ik} = 0.\]
+This equation must be fulfilled for arbitrary $x^i$. Since $x^i x^k$ is a symmetric tensor, $\delta \Omega_{ik}$ must be an antisymmetric tensor (the product of a symmetrical and an antisymmetrical tensor is clearly identically zero). Thus we find that
+\[\delta \Omega_{ki} = -\delta \Omega_{ik}.\tag{14.2}\]
+The change in the action for an infinitesimal change of coordinates of the initial point $a$ and the final point $b$ of the trajectory has the form (see 9.11):
+\[\delta S = - \sum p^i \delta x_i \Big|_a^b\]
+(the summation extends over all the particles of the system). In the case of rotation which we are now considering, $\delta x_i = \delta \Omega_{ik} x^k$, and so
+\[\delta S = -\delta \Omega_{ik} \sum p^i x^k \Big|_a^b.\]
+If we resolve the tensor $\sum p^i x^k$ into symmetric and antisymmetric parts, then the first of these when multiplied by an antisymmetric tensor gives identically zero. Therefore, taking the antisymmetric part of $\sum p^i x^k$, we can write the preceding equality in the form
+\[\delta S = -\delta \Omega_{ik} \frac{1}{2} \sum (p^i x^k - p^k x^i) \Big|_a^b.\tag{14.3}\]
+For a closed system the action, being an invariant, is not changed by a rotation in 4-space. This means that the coefficients of $\delta \Omega_{ik}$ in (14.3) must vanish:
+\[\sum (p^i x^k - p^k x^i)_b = \sum (p^i x^k - p^k x^i)_a.\]
+Consequently we see that for a closed system the tensor
+\[M^{ik} = \sum (x^i p^k - x^k p^i)\tag{14.4}\]
+This antisymmetric tensor is called the \emph{four-tensor of angular momentum}. The space components of this tensor are the components of the three-dimensional angular momentum vector $\mathbf{M} = \Sigma \mathbf{r} \times \mathbf{p}$:
+\[M^{23} = M_x, \quad -M^{13} = M_y, \quad M^{12} = M_z.\]
+The components $M^{01}$, $M^{02}$, $M^{03}$ form a vector $\Sigma (t\mathbf{p} - \mathcal{E}\mathbf{r}/c^2)$. Thus, we can write the components of the tensor $M^{ik}$ in the form:
+\[M^{ik} = \left[ c \sum \left( t\mathbf{p} - \frac{\mathcal{E}\mathbf{r}}{c^2} \right), -\mathbf{M} \right].\tag{14.5}\]
+(Compare (6.10).)
+
+Because of the conservation of $M^{ik}$ for a closed system, we have, in particular,
+\[\sum \left( t\mathbf{p} - \frac{\mathcal{E}\mathbf{r}}{c^2} \right) = \text{const.}\]
+% Source PDF 54
+\origpage{42}%
+Since, on the other hand, the total energy $\Sigma \mathcal{E}$ is also conserved, this equality can be written in the form
+\[\frac{\sum \mathcal{E} \mathbf{r}}{\sum \mathcal{E}} - \frac{c^2 \sum \mathbf{p}}{\sum \mathcal{E}} t = \text{const.}\]
+(Quantities referring to different particles are taken at the same time $t$).
+
+From this we see that the point with the radius vector
+\[\mathbf{R} = \frac{\sum \mathcal{E} \mathbf{r}}{\sum \mathcal{E}}\tag{14.6}\]
+moves uniformly with the velocity
+\[\mathbf{V} = \frac{c^2 \sum \mathbf{p}}{\sum \mathcal{E}},\tag{14.7}\]
+which is none other than the velocity of motion of the system as a whole. [It relates the total energy and momentum, according to formula (9.8).] Formula (14.6) gives the relativistic definition of the coordinates of the \emph{center of inertia} of the system. If the velocities of all the particles are small compared to $c$, we can approximately set $\mathcal{E} \approx mc^2$ so that (14.6) goes over into the usual classical expression
+\[\mathbf{R} = \frac{\sum m\mathbf{r}}{\sum m}. \dagger\]
+We note that the components of the vector (14.6) do not constitute the space components of any four-vector, and therefore under a transformation of reference frame they do not transform like the coordinates of a point. Thus we get different points for the center of inertia of a given system with respect to different reference frames.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the connection between the angular momentum $\mathbf{M}$ of a body (system of particles) in the reference frame $K$ in which the body moves with velocity $\mathbf{V}$, and its angular momentum $\mathbf{M}^{(0)}$ in the frame $K_0$ in which the body is at rest as a whole; in both cases the angular momentum is defined with respect to the same point---the center of inertia of the body in the system $K_0$.\fn{We note that whereas the classical formula for the center of inertia applies equally well to interacting and non-interacting particles, formula (14.6) is valid only if we neglect interaction. In relativistic mechanics, the definition of the center of inertia of a system of interacting particles requires us to include explicitly the momentum and energy of the field produced by the particles.}
+
+\solution The $K_0$ system moves relative to the $K$ system with velocity $\mathbf{V}$; we choose its direction for the $x$ axis. The components of $\mathbf{M}^{(k)}$ that we want transform according to the formulas (see problem 2 in \S{}6):
+\[M^{12} = \frac{M^{(0)12} + \frac{V}{c} M^{(0)02}}{\sqrt{1 - \frac{V^2}{c^2}}}, \quad M^{13} = \frac{M^{(0)13} + \frac{V}{c} M^{(0)03}}{\sqrt{1 - \frac{V^2}{c^2}}}, \quad M^{23} = M^{(0)23}.\]
+Since the origin of coordinates was chosen at the center of inertia of the body (in the $K_0$ system), in that system $\Sigma \mathcal{E} \mathbf{r} = 0$, and since in that system $\Sigma \mathbf{p} = 0$, $M^{(0)02} = M^{(0)03} = 0$. Using the connection between the components of $M^{(k)}$ and the vector $\mathbf{M}$, we find for the latter:
+\[M_z = M_z^{(0)}, \quad M_y = \frac{M_y^{(0)}}{\sqrt{1 - \frac{V^2}{c^2}}}, \quad M_z = \frac{M_z^{(0)}}{\sqrt{1 - \frac{V^2}{c^2}}}.\]\fn{We remind the reader that although in the system $K_0$ (in which $\Sigma \mathbf{p} = 0$) the angular momentum is independent of the choice of the point with respect to which it is defined, in the $K$ system (in which $\Sigma \mathbf{p} \neq 0$) the angular momentum does depend on this choice (see \emph{Mechanics}, \S{}9).}

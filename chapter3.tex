@@ -1,0 +1,564 @@
+% Source PDF 55
+\chapter{Charges in Electromagnetic Fields}
+\origpage{43}%
+\section{Elementary particles in the theory of relativity}
+
+The interaction of particles can be described with the help of the concept of a \emph{field} of force. Namely, instead of saying that one particle acts on another, we may say that the particle creates a field around itself; a certain force then acts on every other particle located in this field. In classical mechanics, the field is merely a mode of description of the physical phenomenon---the interaction of particles. In the theory of relativity, because of the finite velocity of propagation of interactions, the situation is changed fundamentally. The forces acting on a particle at a given moment are not determined by the positions at that same moment. A change in the position of one of the particles influences other particles only after the lapse of a certain time interval. This means that the field itself acquires physical reality. We cannot speak of a direct interaction of particles located at a distance from one another. Interactions can occur at any one moment only between neighboring points in space (contact interaction). Therefore we must speak of the interaction of the one particle with the field, and of the subsequent interaction of the field with the second particle.
+
+We shall consider two types of fields, gravitational and electromagnetic. The study of gravitational fields is left to Chapters 10 to 14 and in the other chapters we consider only electromagnetic fields.
+
+Before considering the interactions of particles with the electromagnetic field, we shall make some remarks concerning the concept of a ``particle'' in relativistic mechanics.
+
+In classical mechanics one can introduce the concept of a rigid body, i.e., a body which is not deformable under any conditions. In the theory of relativity it should follow similarly that we would consider as rigid those bodies whose dimensions all remain unchanged in the reference system in which they are at rest. However, it is easy to see that the theory of relativity makes the existence of rigid bodies impossible in general.
+
+Consider, for example, a circular disk rotating around its axis, and let us assume that it is rigid. A reference frame fixed in the disk is clearly not inertial. It is possible, however, to introduce for each of the infinitesimal elements of the disk an inertial system in which this element would be at rest at the moment; for different elements of the disk, having different velocities, these systems will, of course, also be different. Let us consider a series of line elements, lying along a particular radius vector. Because of the rigidity of the disk, the length of each of these segments (in the corresponding inertial system of reference) will be the same as it was when the disk was at rest. This same length would be measured by an observer at rest, past whom this radius swings at the given moment, since each of its segments is perpendicular to its velocity and consequently a Lorentz contraction does not
+% Source PDF 56
+\origpage{44}%
+occur. Therefore the total length of the radius as measured by the observer at rest, being the sum of its segments, will be the same as when the disk was at rest. On the other hand, the length of each element of the circumference of the disk, passing by the observer at rest at a given moment, undergoes a Lorentz contraction, so that the length of the whole circumference (measured by the observer at rest as the sum of the lengths of its various segments) turns out to be smaller than the length of the circumference of the disk at rest. Thus we arrive at the result that due to the rotation of the disk, the ratio of circumference to radius (as measured by an observer at rest) must change, and not remain equal to $2\pi$. The absurdity of this result shows that actually the disk cannot be rigid, and that in rotation it must necessarily undergo some complex deformation depending on the elastic properties of the material of the disk.
+
+The impossibility of the existence of rigid bodies can be demonstrated in another way. Suppose some solid body is set in motion by an external force acting at one of its points. If the body were rigid, all of its points would have to be set in motion at the same time as the point to which the force is applied; if this were not so the body would be deformed. However, the theory of relativity makes this impossible, since the force at the particular point is transmitted to the others with a finite velocity, so that all the points cannot begin moving simultaneously.
+
+From this discussion we can draw certain conclusions concerning the treatment of ``\emph{elementary}'' particles, i.e., particles whose state we assume to be described completely by giving its three coordinates and the three components of its velocity as a whole. It is obvious that if an elementary particle had finite dimensions, i.e.~if it were extended in space, it could not be deformable, since the concept of deformability is related to the possibility of independent motion of individual parts of the body. But, as we have seen, the theory of relativity shows that it is impossible for absolutely rigid bodies to exist.
+
+Thus we come to the conclusion that in classical (non-quantum) relativistic mechanics, we cannot ascribe finite dimensions to particles which we regard as elementary. In other words, within the framework of classical theory elementary particles must be treated as points.\fn{Quantum mechanics makes a fundamental change in this situation, but here again relativity theory makes it extremely difficult to introduce anything other than point interactions.}
+
+\section{Four-potential of a field}
+
+For a particle moving in a given electromagnetic field, the action is made up of two parts: the action (8.1) for the free particle, and a term describing the interaction of the particle with the field. The latter term must contain quantities characterizing the particle and quantities characterizing the field.
+
+It turns out\fn{The assertions which follow should be regarded as being, to a certain extent, the consequence of experimental data. The form of the action for a particle in an electromagnetic field cannot be fixed on the basis of general considerations alone (such as, for example, the requirement of relativistic invariance). The latter would permit the occurrence in formula (16.1) of terms of the form $\int A \dd s$, where $A$ is a scalar function.
+To avoid any misunderstanding, we repeat that we are considering classical (and not quantum) theory, and therefore do not include effects which are related to the spins of particles.} that the properties of a particle with respect to interaction with the electromagnetic field are determined by a single parameter---the \emph{charge $e$} of the particle, which can be either positive or negative (or equal to zero). The properties of the field are characterized
+% Source PDF 57
+\origpage{45}%
+by a four-vector $A_i$, the \emph{four-potential}, whose components are functions of the coordinates and time. These quantities appear in the action function in the term
+\[-\frac{e}{c} \int_a^b A_i \dd x^i,\]
+where the functions $A_i$ are taken at points on the world line of the particle. The factor $1/c$ has been introduced for convenience. It should be pointed out that, so long as we have no formulas relating the charge or the potentials with already known quantities, the units for measuring these new quantities can be chosen arbitrarily.\fn{Concerning the establishment of these units, see \S{}27.}
+
+Thus the action function for a charge in an electromagnetic field has the form
+\[S = \int_a^b \left( -mcds - \frac{e}{c} A_i \dd x^i \right).\tag{16.1}\]
+The three space components of the four-vector $A^i$ form a three-dimensional vector $\mathbf{A}$ called the \emph{vector potential} of the field. The time component is called the \emph{scalar potential}; we denote it by $A^0 = \phi$. Thus
+\[A^i = (\phi, \mathbf{A}).\tag{16.2}\]
+Therefore the action integral can be written in the form
+\[S = \int_a^b \left( -mcds + \frac{e}{c} \mathbf{A} \cdot \dd \mathbf{r} - e\phi \dd t \right).\]
+Introducing $\dd \mathbf{r}/\dd t = \mathbf{v}$, and changing to an integration over $t$,
+\[S = \int_{t_1}^{t_2} \left( -mc^2 \sqrt{1 - \frac{v^2}{c^2}} + \frac{e}{c} \mathbf{A} \cdot \mathbf{v} - e\phi \right) \dd t.\tag{16.3}\]
+The integrand is just the Lagrangian for a charge in an electromagnetic field:
+\[L = -mc^2 \sqrt{1 - \frac{v^2}{c^2}} + \frac{e}{c} \mathbf{A} \cdot \mathbf{v} - e\phi.\tag{16.4}\]
+This function differs from the Lagrangian for a free particle (8.2) by the terms $(e/c) \mathbf{A} \cdot \mathbf{v} - e\phi$, which describe the interaction of the charge with the field.
+
+The derivative $\partial L / \partial \mathbf{v}$ is the generalized momentum of the particle; we denote it by $\mathbf{P}$. Carrying out the differentiation, we find
+\[\mathbf{P} = \frac{m\mathbf{v}}{\sqrt{1 - \frac{v^2}{c^2}}} + \frac{e}{c} \mathbf{A} = \mathbf{p} + \frac{e}{c} \mathbf{A}.\tag{16.5}\]
+Here we have denoted by $\mathbf{p}$ the ordinary momentum of the particle, which we shall refer to simply as its momentum.
+
+From the Lagrangian we can find the Hamiltonian function for a particle in a field from the general formula
+\[\mathcal{H} = \mathbf{v} \cdot \frac{\partial L}{\partial \mathbf{v}} - L.\]
+
+% Source PDF 58
+\origpage{46}%
+Substituting (16.4), we get
+\[\mathcal{H} = \frac{mc^2}{\sqrt{1 - \frac{v^2}{c^2}}} + e\phi.\tag{16.6}\]
+However, the Hamiltonian must be expressed not in terms of the velocity, but rather in terms of the generalized momentum of the particle.
+
+From (16.5) and (16.6) it is clear that the relation between $\mathcal{H} - e\phi$ and $\mathbf{P} - (e/c)\mathbf{A}$ is the same as the relation between $\mathcal{H}$ and $\mathbf{p}$ in the absence of the field, i.e.
+\[\left(\frac{\mathcal{H} - e\phi}{c}\right)^2 = m^2 c^2 + \left(\mathbf{P} - \frac{e}{c} \mathbf{A}\right)^2,\tag{16.7}\]
+or else
+\[\mathcal{H} = \sqrt{m^2 c^4 + c^2 \left(\mathbf{P} - \frac{e}{c} \mathbf{A}\right)^2} + e\phi.\tag{16.8}\]
+For low velocities, i.e.~for classical mechanics, the Lagrangian (16.4) goes over into
+\[L = \frac{mv^2}{2} + \frac{e}{c} \mathbf{A} \cdot \mathbf{v} - e\phi.\tag{16.9}\]
+In this approximation
+\[\mathbf{p} = m\mathbf{v} = \mathbf{P} - \frac{e}{c} \mathbf{A},\]
+and we find the following expression for the Hamiltonian:
+\[\mathcal{H} = \frac{1}{2mc} \left(\mathbf{P} - \frac{e}{c} \mathbf{A}\right)^2 + e\phi.\tag{16.10}\]
+Finally we write the Hamilton-Jacobi equation for a particle in an electromagnetic field. It is obtained by replacing, in the equation for the Hamiltonian, $\mathbf{P}$ by $\partial S/\partial \mathbf{r}$, and $\mathcal{H}$ by $-(\partial S/\partial t)$. Thus we get from (16.7)
+\[\left(\nabla S - \frac{e}{c} \mathbf{A}\right)^2 + \frac{1}{c^2} \left(\frac{\partial S}{\partial t} + e\phi\right)^2 + m^2 c^2 = 0.\tag{16.11}\]
+\section{Equations of motion of a charge in a field}
+
+A charge located in a field not only is subjected to a force exerted by the field, but also in turn acts on the field, changing it. However, if the charge $e$ is not large, the action of the charge on the field can be neglected. In this case, when considering the motion of the charge in a given field, we may assume that the field itself does not depend on the coordinates or the velocity of the charge. The precise conditions which the charge must fulfil in order to be considered as small in the present sense, will be clarified later on (see \S{}75). In what follows we shall assume that this condition is fulfilled.
+
+So we must find the equations of motion of a charge in a given electromagnetic field. These equations are obtained by varying the action, i.e.~they are given by the Lagrange
+% Source PDF 59
+\origpage{47}%
+equations
+\[\frac{\dd }{\dd t} \left( \frac{\partial L}{\partial \mathbf{v}} \right) = \frac{\partial L}{\partial \mathbf{r}},\tag{17.1}\]
+where $L$ is given by formula (16.4).
+
+The derivative $\partial L / \partial \mathbf{v}$ is the generalized momentum of the particle (16.5). Further, we write
+\[\frac{\partial L}{\partial \mathbf{r}} = \nabla L = \frac{e}{c} \nabla (\mathbf{A} \cdot \mathbf{v}) - e \nabla  \phi.\]
+But from a formula of vector analysis.
+\[\nabla  (\mathbf{a} \cdot \mathbf{b}) = (\mathbf{a} \cdot \nabla) \mathbf{b} + (\mathbf{b} \cdot \nabla) \mathbf{a} + \mathbf{b} \times \nabla\times  \mathbf{a} + \mathbf{a} \times \nabla\times  \mathbf{b},\]
+where $\mathbf{a}$ and $\mathbf{b}$ are two arbitrary vectors. Applying this formula to $\mathbf{A} \cdot \mathbf{v}$, and remembering that differentiation with respect to $\mathbf{r}$ is carried out for constant $\mathbf{v}$, we find
+\[\frac{\partial L}{\partial \mathbf{r}} = \frac{e}{c} (\mathbf{v} \cdot \nabla) \mathbf{A} + \frac{e}{c} \mathbf{v} \times \nabla\times  \mathbf{A} - e \nabla  \phi.\]
+So the Lagrange equation has the form:
+\[\frac{\dd }{\dd t} \left( \mathbf{p} + \frac{e}{c} \mathbf{A} \right) = \frac{e}{c} (\mathbf{v} \cdot \nabla) \mathbf{A} + \frac{e}{c} \mathbf{v} \times \nabla\times  \mathbf{A} - e \nabla  \phi.\]
+But the total differential $(\dd \mathbf{A}/\dd t)\dd t$ consists of two parts: the change $(\partial \mathbf{A} / \partial t)\dd t$ of the vector potential with time at a fixed point in space, and the change due to motion from one point in space to another at distance $\dd \mathbf{r}$. This second part is equal to $(\dd \mathbf{r} \cdot \nabla) \mathbf{A}$. Thus
+\[\frac{\dd \mathbf{A}}{\dd t} = \frac{\partial \mathbf{A}}{\partial t} + (\mathbf{v} \cdot \nabla) \mathbf{A}.\]
+Substituting this in the previous equation, we find
+\[\frac{\dd \mathbf{p}}{\dd t} = -\frac{e}{c} \frac{\partial \mathbf{A}}{\partial t} - e \nabla  \phi + \frac{e}{c} \mathbf{v} \times \nabla\times  \mathbf{A}.\tag{17.2}\]
+This is the equation of motion of a particle in an electromagnetic field. On the left side stands the derivative of the particle's momentum with respect to the time. Therefore the expression on the right of (17.2) is the force exerted on the charge in an electromagnetic field. We see that this force consists of two parts. The first part (first and second terms on the right side of 17.2) does not depend on the velocity of the particle. The second part (third term) depends on the velocity, being proportional to the velocity and perpendicular to it.
+
+The force of the first type, per unit charge, is called the \emph{electric field intensity}; we denote it by $\mathbf{E}$. So by definition,
+\[\mathbf{E} = -\frac{1}{c} \frac{\partial \mathbf{A}}{\partial t} - \nabla  \phi.\tag{17.3}\]
+The factor of $\mathbf{v}/c$ in the force of the second type, per unit charge, is called the \emph{magnetic field intensity}. We designate it by $\mathbf{H}$. So by definition,
+\[\mathbf{H} = \nabla\times  \mathbf{A}.\tag{17.4}\]
+If in an electromagnetic field, $\mathbf{E} \neq 0$ but $\mathbf{H} = 0$, then we speak of an electric field; if $\mathbf{E} = 0$ but $\mathbf{H} \neq 0$, then the field is said to be magnetic. In general, the electromagnetic field is a superposition of electric and magnetic fields.
+
+We note that $\mathbf{E}$ is a polar vector while $\mathbf{H}$ is an axial vector.
+
+% Source PDF 60
+\origpage{48}%
+The equation of motion of a charge in an electromagnetic field can now be written as
+\[\frac{\dd \mathbf{p}}{\dd t} = e\mathbf{E} + \frac{e}{c} \mathbf{v} \times \mathbf{H}.\tag{17.5}\]
+The expression on the right is called the \emph{Lorentz force}. The first term (the force which the electric field exerts on the charge) does not depend on the velocity of the charge, and is along the direction of $\mathbf{E}$. The second part (the force exerted by the magnetic field on the charge) is proportional to the velocity of the charge and is directed perpendicular to the velocity and to the magnetic field $\mathbf{H}$.
+
+For velocities small compared with the velocity of light, the momentum $\mathbf{p}$ is approximately equal to its classical expression $m\mathbf{v}$, and the equation of motion (17.5) becomes
+\[m \frac{\dd \mathbf{v}}{\dd t} = e\mathbf{E} + \frac{e}{c} \mathbf{v} \times \mathbf{H},\tag{17.6}\]
+Next we derive the equation for the rate of change of the kinetic energy of the particle\fn{By ``kinetic'' we mean the energy (9.4), which includes the rest energy.} with time, i.e.~the derivative
+\[\frac{\dd \mathcal{E}_{\text{kin}}}{\dd t} = \frac{\dd }{\dd t} \left( \frac{mc^2}{\sqrt{1 - \frac{v^2}{c^2}}} \right).\]
+It is easy to check that
+\[\frac{\dd \mathcal{E}_{\text{kin}}}{\dd t} = \mathbf{v} \cdot \frac{\dd \mathbf{p}}{\dd t}.\]
+Substituting $\dd \mathbf{p}/\dd t$ from (17.5) and noting that $\mathbf{v} \times \mathbf{H} \cdot \mathbf{v} = 0$, we have
+\[\frac{\dd \mathcal{E}_{\text{kin}}}{\dd t} = e\mathbf{E} \cdot \mathbf{v}.\tag{17.7}\]
+The rate of change of the kinetic energy is the work done by the field on the particle per unit time. From (17.7) we see that this work is equal to the product of the velocity by the force which the electric field exerts on the charge. The work done by the field during a time $\dd t$, i.e.~during a displacement of the charge by $\dd \mathbf{r}$, is clearly equal to $e\mathbf{E} \cdot \dd \mathbf{r}$.
+
+We emphasize the fact that work is done on the charge only by the electric field; the magnetic field does no work on a charge moving in it. This is connected with the fact that the force which the magnetic field exerts on a charge is always perpendicular to the velocity of the charge.
+
+The equations of mechanics are invariant with respect to a change in sign of the time, that is, with respect to interchange of future and past. In other words, in mechanics the two time directions are equivalent. This means that if a certain motion is possible according to the equations of mechanics, then the reverse motion is also possible, in which the system passes through the same states in reverse order.
+
+It is easy to see that this is also valid for the electromagnetic field in the theory of relativity. In this case, however, in addition to changing $t$ into $-t$, we must reverse the sign of the magnetic field. In fact it is easy to see that the equations of motion (17.5) are not altered if we make the changes
+\[t \rightarrow -t, \quad \mathbf{E} \rightarrow \mathbf{E}, \quad \mathbf{H} \rightarrow -\mathbf{H}.\tag{17.8}\]
+
+% Source PDF 61
+\origpage{49}%
+According to (17.3) and (17.4), this does not change the scalar potential, while the vector potential changes sign:
+\[\phi \rightarrow \phi, \quad \mathbf{A} \rightarrow -\mathbf{A},\tag{17.9}\]
+Thus, if a certain motion is possible in an electromagnetic field, then the reversed motion is possible in a field in which the direction of $\mathbf{H}$ is reversed.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Express the acceleration of a particle in terms of its velocity and the electric and magnetic field intensities.
+
+\solution Substitute in the equation of motion (17.5) $\mathbf{p} = \mathbf{v} \mathcal{E}_{\text{kin}}/c^2$, and take the expression for $\dd \mathcal{E}_{\text{kin}}/\dd t$ from (17.7). As a result, we get
+\[\dot{\mathbf{v}} = \frac{e}{m} \sqrt{1 - \frac{v^2}{c^2}} \left\{ \mathbf{E} + \frac{1}{c} \mathbf{v} \times \mathbf{H} - \frac{1}{c^2} \mathbf{v}(\mathbf{v} \cdot \mathbf{E}) \right\}.\]
+\section{Gauge invariance}
+
+Let us consider to what extent the potentials are uniquely determined. First of all we call attention to the fact that the field is characterized by the effect which it produces on the motion of a charge located in it. But in the equation of motion (17.5) there appear not the potentials, but the field intensities $\mathbf{E}$ and $\mathbf{H}$. Therefore two fields are physically identical if they are characterized by the same vectors $\mathbf{E}$ and $\mathbf{H}$.
+
+If we are given potentials $\mathbf{A}$ and $\phi$, then these uniquely determine (according to (17.3) and (17.4)) the fields $\mathbf{E}$ and $\mathbf{H}$. However, to one and the same field there can correspond different potentials. To show this, let us add to each component of the potential the quantity $-\partial f / \partial x^k$, where $f$ is an arbitrary function of the coordinates and the time. Then the potential $A_k$ goes over into
+\[A'_k = A_k - \frac{\partial f}{\partial x^k}.\tag{18.1}\]
+As a result of this change there appears in the action integral (16.1) the additional term
+\[\frac{e}{c} \frac{\partial f}{\partial x^k} \dd x^k = d \left( \frac{e}{c} f \right),\tag{18.2}\]
+which is a total differential and has no effect on the equations of motion. (See \emph{Mechanics}, \S{}2.)
+
+If in place of the four-potential we introduce the scalar and vector potentials, and in place of $x^i$, the coordinates $ct$, $x$, $y$, $z$, then the four equations (18.1) can be written in the form
+\[\mathbf{A}' = \mathbf{A} + \nabla  f, \quad \phi' = \phi - \frac{1}{c} \frac{\partial f}{\partial t}.\tag{18.3}\]
+It is easy to check that electric and magnetic fields determined from equations (17.3) and (17.4) actually do not change upon replacement of $\mathbf{A}$ and $\phi$ by $\mathbf{A}'$ and $\phi'$, defined by (18.3). Thus the transformation of potentials (18.1) does not change the fields. The potentials are therefore not uniquely defined; the vector potential is determined to within the gradient of an arbitrary function, and the scalar potential to within the time derivative of the same function.
+
+% Source PDF 62
+\origpage{50}%
+In particular, we see that we can add an arbitrary constant vector to the vector potential, and an arbitrary constant to the scalar potential. This is also clear directly from the fact that the definitions of $\mathbf{E}$ and $\mathbf{H}$ contain only derivatives of $\mathbf{A}$ and $\phi$, and therefore the addition of constants to the latter does not affect the field intensities.
+
+Only those quantities have physical meaning which are invariant with respect to the transformation (18.3) of the potentials; in particular all equations must be invariant under this transformation. This invariance is called \emph{gauge invariance} (in German, \emph{eichinvarianz}).\fn{We emphasize that this is related to the assumed constancy of $e$ in (18.2). Thus the gauge invariance of the equations of electrodynamics (see below) and the conservation of charge are closely related to one another.}
+
+This nonuniqueness of the potentials gives us the possibility of choosing them so that they fulfill one auxiliary condition chosen by us. We emphasize that we can set one condition, since we may choose the function $f$ in (18.3) arbitrarily. In particular, it is always possible to choose the potentials so that the scalar potential $\phi$ is zero. If the vector potential is not zero, then it is not generally possible to make it zero, since the condition $\mathbf{A} = 0$ represents three auxiliary conditions (for the three components of $\mathbf{A}$).
+
+\section{Constant electromagnetic field}
+
+By a constant electromagnetic field we mean a field which does not depend on the time. Clearly the potentials of a constant field can be chosen so that they are functions only of the coordinates and not of the time. A constant magnetic field is equal, as before, to $\mathbf{H} = \nabla\times  \mathbf{A}$. A constant electric field is equal to
+\[\mathbf{E} = - \nabla  \phi.\tag{19.1}\]
+Thus a constant electric field is determined only by the scalar potential and a constant magnetic field only by the vector potential.
+
+We saw in the preceding section that the potentials are not uniquely determined. However, it is easy to convince oneself that if we describe the constant electromagnetic field in terms of potentials which do not depend on the time, then we can add to the scalar potential, without changing the fields, only an arbitrary constant (not depending on either the coordinates or the time). Usually $\phi$ is subjected to the additional requirement that it have a definite value at some particular point in space; most frequently $\phi$ is chosen to be zero at infinity. Thus the arbitrary constant previously mentioned is determined, and the scalar potential of the constant field is thus determined uniquely.
+
+On the other hand, just as before, the vector potential is not uniquely determined even for the constant electromagnetic field; namely, we can add to it the gradient of an arbitrary function of the coordinates.
+
+We now determine the energy of a charge in a constant electromagnetic field. If the field is constant, then the Lagrangian for the charge also does not depend explicitly on the time. As we know, in this case the energy is conserved and coincides with the Hamiltonian.
+
+According to (16.6), we have
+\[\mathcal{E} = \frac{mc^2}{\sqrt{1 - \frac{v^2}{c^2}}} + e\phi.\tag{19.2}\]
+% Source PDF 63
+\origpage{51}%
+Thus the presence of the field adds to the energy of the particle the term $e\phi$, the potential energy of the charge in the field. We note the important fact that the energy depends only on the scalar and not on the vector potential. This means that the magnetic field does not affect the energy of the charge. Only the electric field can change the energy of the particle. This is related to the fact that the magnetic field, unlike the electric field, does no work on the charge.
+
+If the field intensities are the same at all points in space, then the field is said to be uniform. The scalar potential of a uniform electric field can be expressed in terms of the field intensity as
+\[\phi = -\mathbf{E} \cdot \mathbf{r}.\tag{19.3}\]
+In fact, since $\mathbf{E} = \text{const}$, $\nabla(\mathbf{E} \cdot \mathbf{r}) = (\mathbf{E} \cdot \nabla)\mathbf{r} = \mathbf{E}$.
+
+The vector potential of a uniform magnetic field can be expressed in terms of its field intensity as
+\[\mathbf{A} = \frac{1}{2}\mathbf{H} \times \mathbf{r}.\tag{19.4}\]
+In fact, recalling that $\mathbf{H} = \text{const}$, we obtain with the aid of well-known formulas of vector analysis:
+\[\nabla\times (\mathbf{H} \times \mathbf{r}) = \mathbf{H} \nabla\cdot \mathbf{r} - (\mathbf{H} \cdot \nabla)\mathbf{r} = 2\mathbf{H}\]
+(noting that $\nabla\cdot \mathbf{r} = 3$).
+
+The vector potential of a uniform magnetic field can also be chosen in the form
+\[A_x = -Hy, \quad A_y = A_z = 0\tag{19.5}\]
+(the $z$ axis is along the direction of $\mathbf{H}$). It is easily verified that with this choice for $\mathbf{A}$ we have $\mathbf{H} = \nabla\times  \mathbf{A}$. In accordance with the transformation formulas (18.3), the potentials (19.4) and (19.5) differ from one another by the gradient of some function: formula (19.5) is obtained from (19.4) by adding $\nabla f$, where $f = -xyH/2$.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Give the variational principle for the trajectory of a particle (Maupertuis' principle) in a constant electromagnetic field in relativistic mechanics.
+
+\solution Maupertuis' principle consists in the statement that if the energy of a particle is conserved (motion in a constant field), then its trajectory can be determined from the variational equation
+\[\delta \int \mathbf{P} \cdot \dd \mathbf{r} = 0,\]
+where $\mathbf{P}$ is the generalized momentum of the particle, expressed in terms of the energy and the coordinate differentials, and the integral is taken along the trajectory of the particle.\fn{See Mechanics, \S{}44.} Substituting $\mathbf{P} = \mathbf{p} + (e/c)\mathbf{A}$ and noting that the directions of $\mathbf{p}$ and $\dd \mathbf{r}$ coincide, we have
+\[\delta \int \left( p \dd l + \frac{e}{c} \mathbf{A} \cdot \dd \mathbf{r} \right) = 0,\]
+where $\dd l = \sqrt{\dd \mathbf{r}^2}$ is the element of arc. Determining $p$ from
+\[p^2 + m^2 c^2 = \left( \frac{\mathcal{E} - e\phi}{c} \right)^2,\]
+we obtain finally
+\[\delta \int \left\{ \sqrt{\left( \frac{\mathcal{E} - e\phi}{c} \right)^2 - m^2 c^2} \dd l + \frac{e}{c} \mathbf{A} \cdot \dd \mathbf{r} \right\} = 0.\]
+
+% Source PDF 64
+\origpage{52}%
+\section{Motion in a constant uniform electric field}
+
+Let us consider the motion of a charge $e$ in a uniform constant electric field $\mathbf{E}$. We take the direction of the field as the $X$ axis. The motion will obviously proceed in a plane, which we choose as the $XY$ plane. Then the equations of motion (17.5) become
+\[\dot{p}_x = eE, \quad \dot{p}_y = 0\]
+(where the dot denotes differentiation with respect to $t$), so that
+\[p_x = eEt, \quad p_y = p_0.\tag{20.1}\]
+The time reference point has been chosen at the moment when $p_x = 0$; $p_0$ is the momentum of the particle at that moment.
+
+The kinetic energy of the particle (the energy omitting the potential energy in the field) is $\mathcal{E}_{\text{kin}} = c\sqrt{m^2c^2 + p^2}$. Substituting (20.1), we find in our case
+\[\mathcal{E}_{\text{kin}} = \sqrt{m^2c^4 + c^2p_0^2 + (ceEt)^2} = \sqrt{\mathcal{E}_0^2 + (ceEt)^2},\tag{20.2}\]
+where $\mathcal{E}_0$ is the energy at $t = 0$.
+
+According to (9.8) the velocity of the particle is $\mathbf{v} = \mathbf{p}c^2/\mathcal{E}_{\text{kin}}$. For the velocity $v_x = \dot{x}$ we have therefore
+\[\frac{\dd x}{\dd t} = \frac{p_x c^2}{\mathcal{E}_{\text{kin}}} = \frac{c^2 eEt}{\sqrt{\mathcal{E}_0^2 + (ceEt)^2}}.\]
+Integrating, we find
+\[x = \frac{1}{eE} \sqrt{\mathcal{E}_0^2 + (ceEt)^2}.\tag{20.3}\]
+The constant of integration we set equal to zero.\fn{This result (for $p_0 = 0$) coincides with the solution of the problem of relativistic motion with constant ``proper acceleration'' $w_0 = eE/m$ (see the problem in \S{}7). For the present case, the constancy of the acceleration is related to the fact that the electric field does not change for Lorentz transformations having velocities $\mathbf{V}$ along the direction of the field (see \S{}24).}
+
+For determining $y$, we have
+\[\frac{\dd y}{\dd t} = \frac{p_y c^2}{\mathcal{E}_{\text{kin}}} = \frac{p_0 c^2}{\sqrt{\mathcal{E}_0^2 + (ceEt)^2}},\]
+from which
+\[y = \frac{p_0 c}{eE} \sinh^{-1} \left( \frac{ceEt}{\mathcal{E}_0} \right).\tag{20.4}\]
+We obtain the equation of the trajectory by expressing $t$ in terms of $y$ from (20.4) and substituting in (20.3). This gives:
+\[x = \frac{\mathcal{E}_0}{eE} \cosh \frac{eEy}{p_0 c}.\tag{20.5}\]
+Thus in a uniform electric field a charge moves along a catenary curve.
+
+If the velocity of the particle is $v \ll c$, then we can set $p_0 = mv_0$, $\mathcal{E}_0 = mc^2$, and expand (20.5) in series in powers of $1/c$. Then we get, to within terms of higher order,
+\[x = \frac{eE}{2mv_0^2} y^2 + \text{const},\]
+that is, the charge moves along a parabola, a result well known from classical mechanics.
+
+% Source PDF 65
+\origpage{53}%
+\section{Motion in a constant uniform magnetic field}
+
+We now consider the motion of a charge $e$ in a uniform magnetic field $\mathbf{H}$. We choose the direction of the field as the $Z$ axis. We rewrite the equation of motion
+\[\dot{\mathbf{p}} = \frac{e}{c} \mathbf{v} \times \mathbf{H}\]
+in another form, by substituting for the momentum, from (9.8),
+\[\mathbf{p} = \frac{\mathcal{E}\mathbf{v}}{c^2},\]
+where $\mathcal{E}$ is the energy of the particle, which is constant in the magnetic field. The equation of motion then goes over into the form
+\[\frac{\mathcal{E}}{c^2} \frac{\dd \mathbf{v}}{\dd t} = \frac{e}{c} \mathbf{v} \times \mathbf{H}\tag{21.1}\]
+or, expressed in terms of components,
+\[\dot{v}_x = \omega v_y, \quad \dot{v}_y = -\omega v_x, \quad \dot{v}_z = 0,\tag{21.2}\]
+where we have introduced the notation
+\[\omega = \frac{ecH}{\mathcal{E}}.\tag{21.3}\]
+We multiply the second equation of (21.2) by $i$, and add it to the first:
+\[\frac{\dd }{\dd t} (v_x + iv_y) = -\ii \omega(v_x + iv_y),\]
+so that
+\[v_x + iv_y = ae^{-\ii \omega t},\]
+where $a$ is a complex constant. This can be written in the form $a = v_{0t}\e^{-i\alpha}$ where $v_{0t}$ and $\alpha$ are real. Then
+\[v_x + iv_y = v_{0t}\e^{-\ii (\omega t + \alpha)}\]
+and, separating real and imaginary parts, we find
+\[v_x = v_{0t}\cos(\omega t + \alpha), \quad v_y = -v_{0t}\sin(\omega t + \alpha).\tag{21.4}\]
+The constants $v_{0t}$ and $\alpha$ are determined by the initial conditions; $\alpha$ is the initial phase, and as for $v_{0t}$, from (21.4) it is clear that
+\[v_{0t} = \sqrt{v_x^2 + v_y^2},\]
+that is, $v_{0t}$ is the velocity of the particle in the $XY$ plane, and stays constant throughout the motion.
+
+From (21.4) we find, integrating once more,
+\[x = x_0 + r \sin(\omega t + \alpha), \quad y = y_0 + r \cos(\omega t + \alpha),\tag{21.5}\]
+where
+\[r = \frac{v_{0t}}{\omega} = \frac{v_{0t}\mathcal{E}}{ecH} = \frac{cp_t}{eH}\tag{21.6}\]
+($p_t$ is the projection of the momentum on the $XY$ plane). From the third equation of (21.2), we find $v_z = v_{0z}$ and
+\[z = z_0 + v_{0z}t.\tag{21.7}\]
+% Source PDF 66
+\origpage{54}%
+From (21.5) and (21.7), it is clear that the charge moves in a uniform magnetic field along a helix having its axis along the direction of the magnetic field and with a radius $r$ given by (21.6). The velocity of the particle is constant. In the special case where $v_{0z} = 0$, that is, the charge has no velocity component along the field, it moves along a circle in the plane perpendicular to the field.
+
+The quantity $\omega$, as we see from the formulas, is the angular frequency of rotation of the particle in the plane perpendicular to the field.
+
+If the velocity of the particle is low, then we can approximately set $\mathcal{E} = mc^2$. Then the frequency $\omega$ is changed to
+\[\omega = \frac{eH}{mc}.\tag{21.8}\]
+We shall now assume that the magnetic field remains uniform but varies slowly in magnitude and direction. Let us see how the motion of a charged particle changes in this case.
+
+We know that when the conditions of the motion are changed slowly, certain quantities called adiabatic invariants remain constant. Since the motion in the plane perpendicular to the magnetic field is periodic, the adiabatic invariant is the integral
+\[I = \frac{1}{2\pi} \oint \mathbf{P}_t \cdot \dd \mathbf{r},\]
+taken over a complete period of the motion, i.e.~over the circumference of a circle in the present case ($\mathbf{P}_t$ is the projection of the generalized momentum on the plane perpendicular to $\mathbf{H}$\fn{See \emph{Mechanics}, \S{}49. In general the integrals $\oint p \dd q$, taken over a period of the particular coordinate $q$, are adiabatic invariants. In the present case the periods for the two coordinates in the plane perpendicular to $\mathbf{H}$ coincide, and the integral $I$ which we have written is the sum of the two corresponding adiabatic invariants. However, each of these invariants individually has no special significance, since it depends on the (non-unique) choice of the vector potential of the field. The nonuniqueness of the adiabatic invariants which results from this is a reflection of the fact that, when we regard the magnetic field as uniform over all of space, we cannot in principle determine the electric field which results from changes in $\mathbf{H}$, since it will actually depend on the specific conditions at infinity.}). Substituting $\mathbf{P}_t = \mathbf{p}_t + (e/c)\mathbf{A}$, we have:
+\[I = \frac{1}{2\pi} \oint \mathbf{P}_t \cdot \dd \mathbf{r} = \frac{1}{2\pi} \oint \mathbf{p}_t \cdot \dd \mathbf{r} + \frac{e}{2\pi c} \oint \mathbf{A} \cdot \dd \mathbf{r}.\]
+In the first term we note that $\mathbf{p}_t$ is constant in magnitude and directed along $\dd \mathbf{r}$; we apply Stokes' theorem to the second term and write $\nabla\times  \mathbf{A} = \mathbf{H}$\fn{By inspecting the direction of motion of a charge along the orbit for a given direction of $\mathbf{H}$, we observe that it is counterclockwise if we look along $\mathbf{H}$. Hence the negative sign in the second term.}:
+\[I = rp_t - \frac{e}{2c} Hr^2 = \frac{cp_t^2}{2eH}.\tag{21.9}\]
+From this we see that, for slow variation of $H$, the tangential momentum $p_t$ varies proportionally to $\sqrt{H}$.
+
+This result can also be applied to another case, when the particle moves along a helical path in a magnetic field that is not strictly homogeneous (so that the field varies little over distances comparable with the radius and step of the helix). Such a motion can be considered as a motion in a circular orbit that shifts in the course of time, while relative to the orbit the
+
+% Source PDF 67
+\origpage{55}%
+field appears to change in time but remain uniform. One can then state that the component of the momentum transverse to the direction of the field varies according to the law: $p_t = \sqrt{CH}$, where $C$ is a constant and $H$ is a given function of the coordinates. On the other hand, just as for the motion in any constant magnetic field, the energy of the particle (and consequently the square of its momentum $p^2$) remains constant. Therefore the longitudinal component of the momentum varies according to the formula:
+\[p_l^2 = p^2 - p_t^2 = p^2 - CH(x, y, z).\tag{21.10}\]
+Since we should always have $p_l^2 \geq 0$, we see that penetration of the particle into regions of sufficiently high field ($CH > p^2$) is impossible. During motion in the direction of increasing field, the radius of the helical trajectory decreases proportionally to $p_t/H$ (i.e.~proportionally to $1/\sqrt{H}$), and the step proportionally to $p_l$. On reaching the boundary where $p_l$ vanishes, the particle is reflected: while continuing to rotate in the same direction it begins to move opposite to the gradient of the field.
+
+Inhomogeneity of the field also leads to another phenomenon---a slow transverse shift (\emph{drift}) of the \emph{guiding center} of the helical trajectory of the particle (the name given to the center of the circular orbit); problem 3 of the next section deals with this question.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the frequency of vibration of a charged spatial oscillator, placed in a constant, uniform magnetic field; the proper frequency of vibration of the oscillator (in the absence of the field) is $\omega_0$.
+
+\solution The equations of forced vibration of the oscillator in a magnetic field (directed along the $z$ axis) are:
+\[\ddot{x} + \omega_0^2 x = \frac{eH}{mc} \dot{y}, \quad \ddot{y} + \omega_0^2 y = -\frac{eH}{mc} \dot{x}, \quad \ddot{z} + \omega_0^2 z = 0.\]
+Multiplying the second equation by $i$ and combining with the first, we find
+\[\ddot\zeta + \omega_0^2 \zeta = -i \frac{eH}{mc} \dot\zeta,\]
+where $\zeta = x + iy$. From this we find that the frequency of vibration of the oscillator in a plane perpendicular to the field is
+\[\omega = \sqrt{\omega_0^2 + \frac{1}{4} \left(\frac{eH}{mc}\right)^2} \pm \frac{eH}{2mc}.\]
+If the field $H$ is weak, this formula goes over into
+\[\omega = \omega_0 \pm eH/2mc.\]
+The vibration along the direction of the field remains unchanged.
+
+\section{Motion of a charge in constant uniform electric and magnetic fields}
+
+Finally we consider the motion of a charge in the case where there are present both electric and magnetic fields, constant and uniform. We limit ourselves to the case where the velocity of the charge $v \ll c$, so that its momentum $\mathbf{p} = m\mathbf{v}$; as we shall see later, it is necessary for this that the electric field be small compared to the magnetic.
+
+% Source PDF 68
+\origpage{56}%
+We choose the direction of $\mathbf{H}$ as the $Z$ axis, and the plane passing through $\mathbf{H}$ and $\mathbf{E}$ as the $YZ$ plane. Then the equation of motion
+\[m\dot{\mathbf{v}} = e\mathbf{E} + \frac{e}{c} \mathbf{v} \times \mathbf{H}\]
+can be written in the form
+\[m\ddot{x} = \frac{e}{c} \dot{y}H, \quad m\ddot{y} = eE_y - \frac{e}{c} \dot{x}H, \quad m\ddot{z} = eE_z.\tag{22.1}\]
+From the third equation we see that the charge moves with uniform acceleration in the $Z$ direction, that is,
+\[z = \frac{eE_z}{2m} t^2 + v_{0z}t.\tag{22.2}\]
+Multiplying the second equation of (22.1) by $i$ and combining with the first, we find
+\[\frac{\dd }{\dd t}(\dot{x} + i\dot{y}) + \ii \omega(\dot{x} + i\dot{y}) = i \frac{e}{m} E_y\]
+($\omega = eH/mc$). The integral of this equation, where $\dot{x} + i\dot{y}$ is considered as the unknown, is equal to the sum of the integral of the same equation without the right-hand term and a particular integral of the equation with the right-hand term. The first of these is $ae^{-\ii \omega t}$, the second is $eE_y/m\omega = cE_y/H$. Thus
+\[\dot{x} + i\dot{y} = ae^{-\ii \omega t} + \frac{cE_y}{H}.\]
+The constant $a$ is in general complex. Writing it in the form $a = be^{i\alpha}$, with real $b$ and $\alpha$, we see that since $a$ is multiplied by $\e^{-\ii \omega t}$, we can, by a suitable choice of the time origin, give the phase $\alpha$ any arbitrary value. We choose this so that $a$ is real. Then breaking up $\dot{x} + i\dot{y}$ into real and imaginary parts, we find
+\[\dot{x} = a \cos \omega t + \frac{cE_y}{H}, \quad \dot{y} = -a \sin \omega t.\tag{22.3}\]
+At $t = 0$ the velocity is along the $X$ axis.
+
+We see that the components of the velocity of the particle are periodic functions of the time. Their average values are:
+\[\overline{\dot x} = \frac{cE_y}{H}, \quad \overline{\dot y} = 0.\]
+This average velocity of motion of a charge in crossed electric and magnetic fields is often called the electrical \emph{drift} velocity. Its direction is perpendicular to both fields and independent of the sign of the charge. It can be written in vector form as:
+\[\bar{\mathbf{v}} = \frac{c\mathbf{E} \times \mathbf{H}}{H^2}.\tag{22.4}\]
+All the formulas of this section assume that the velocity of the particle is small compared with the velocity of light; we see that for this to be so, it is necessary in particular that the electric and magnetic fields satisfy the condition
+\[\frac{E_y}{H} \ll 1,\tag{22.5}\]
+while the absolute magnitudes of $E_y$ and $H$ can be arbitrary.
+
+% Source PDF 69
+\origpage{57}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig006}
+  \caption{}\label{fig:6}
+\end{figure}
+Integrating equation (22.3) again, and choosing the constant of integration so that at $t = 0$, $x = y = 0$, we obtain
+\[x = \frac{a}{\omega} \sin \omega t + \frac{cE_y}{H} t; \quad y = \frac{a}{\omega} (\cos \omega t - 1).\tag{22.6}\]
+Considered as parametric equations of a curve, these equations define a trochoid. Depending on whether $a$ is larger or smaller in absolute value than the quantity $cE_y/H$, the projection of the trajectory on the plane $XY$ has the forms shown in Figs.~6a and 6b, respectively.
+
+If $a = -cE_y/H$, then (22.6) becomes
+\[\begin{aligned} x &= \frac{cE_y}{\omega H} (\omega t - \sin \omega t), \\ y &= \frac{cE_y}{\omega H} (1 - \cos \omega t) \end{aligned}\tag{22.7}\]
+that is, the projection of the trajectory on the $XY$ plane is a cycloid (Fig.~6c).
+
+\problems
+
+\problem Determine the relativistic motion of a charge in parallel uniform electric and magnetic fields.
+
+\solution The magnetic field has no influence on the motion along the common direction of $\mathbf{E}$ and $\mathbf{H}$ (the $z$ axis), which therefore occurs under the influence of the electric field alone; therefore according to \S{}20 we find:
+\[z = \frac{\mathcal{E}_{\text{kin}}}{eE}, \quad \mathcal{E}_{\text{kin}} = \sqrt{\mathcal{E}_0^2 + (ceEt)^2}.\]
+For the motion in the $xy$ plane we have the equation
+\[\dot{p}_x = \frac{e}{c} Hv_y, \quad \dot{p}_y = -\frac{e}{c} Hv_x,\]
+% Source PDF 70
+\origpage{58}%
+or
+\[\frac{\dd }{\dd t}(p_x + ip_y) = -i \frac{eH}{c}(v_x + iv_y) = -\frac{ieHc}{\mathcal{E}_{\text{kin}}}(p_x + ip_y).\]
+Consequently
+\[p_x + ip_y = p_t \e^{-\ii \phi},\]
+where $p_t$ is the constant value of the projection of the momentum on the $xy$ plane, and the auxiliary quantity $\phi$ is defined by the relation
+\[\dd \phi = eHc \frac{\dd t}{\mathcal{E}_{\text{kin}}},\]
+from which
+\[ct = \frac{\mathcal{E}_0}{eE} \sinh \frac{E}{H} \phi.\tag{1}\]
+Furthermore we have:
+\[p_x + ip_y = p_t \e^{-\ii \phi} = \frac{\mathcal{E}_{\text{kin}}}{c^2} (\dot{x} + i\dot{y}) = \frac{eH}{c} \frac{\dd (x+iy)}{\dd \phi},\]
+so that
+\[x = \frac{cp_t}{eH} \sin \phi, \quad y = \frac{cp_t}{eH} \cos \phi.\tag{2}\]
+Formulas (1), (2) together with the formula
+\[z = \frac{\mathcal{E}_0}{eE} \cosh \frac{E}{H} \phi,\tag{3}\]
+determine the motion of the particle in parametric form. The trajectory is a helix with radius $cp_t/eH$ and monotonically increasing step, along which the particle moves with decreasing angular velocity $\dot{\phi} = eHc/\mathcal{E}_{\text{kin}}$ and with a velocity along the $z$ axis which tends toward the value $c$.
+
+\problem Determine the relativistic motion of a charge in electric and magnetic fields which are mutually perpendicular and equal in magnitude.\fn{The problem of motion in mutually perpendicular fields E and H which are not equal in magnitude can, by a suitable transformation of the reference system, be reduced to the problem of motion in a pure electric or a pure magnetic field (see \S{}25).}
+
+\solution Choosing the $z$ axis along $\mathbf H$ and the $y$ axis along $\mathbf E$ and setting $E = H$, we write the equations of motion:
+\[\frac{\dd p_x}{\dd t} = \frac{e}{c} Ev_y, \quad \frac{\dd p_y}{\dd t} = eE \left(1 - \frac{v_x}{c}\right), \quad \frac{\dd p_z}{\dd t} = 0\]
+and, as a consequence of them, formula (17.7),
+\[\frac{\dd \mathcal{E}_{\text{kin}}}{\dd t} = eEv_y.\]
+From these equations we have:
+\[p_z = \text{const}, \quad \mathcal{E}_{\text{kin}} - cp_x = \text{const} \equiv \alpha.\]
+Also using the equation
+\[\mathcal{E}_{\text{kin}}^2 - c^2 p_x^2 = (\mathcal{E}_{\text{kin}} + cp_x)(\mathcal{E}_{\text{kin}} - cp_x) = c^2 p_y^2 + \epsilon^2\]
+(where $\epsilon^2 = m^2 c^4 + c^2 p_z^2 = \text{const}$), we find:
+\[\mathcal{E}_{\text{kin}} + cp_x = \frac{1}{\alpha} (c^2 p_y^2 + \epsilon^2),\]
+and so
+\[\mathcal{E}_{\text{kin}} = \frac{\alpha}{2} + \frac{c^2 p_y^2 + \epsilon^2}{2\alpha},\]
+\[p_x = -\frac{\alpha}{2c} + \frac{c^2 p_y^2 + \epsilon^2}{2\alpha c}.\]
+
+% Source PDF 71
+\origpage{59}%
+Furthermore, we write
+\[\mathcal{E}_{\text{kin}} \frac{\dd p_y}{\dd t} = eE \left( \mathcal{E}_{\text{kin}} - \frac{\mathcal{E}_{\text{kin}} v_x}{c} \right) = eE(\mathcal{E}_{\text{kin}} - cp_x) = eE\alpha,\]
+from which
+\[2eEt = \left( 1 + \frac{\epsilon^2}{\alpha^2} \right) p_y + \frac{c^2}{3\alpha^2} p_y^3.\tag{1}\]
+To determine the trajectory, we make a transformation of variables in the equations
+\[\frac{\dd x}{\dd t} = \frac{c^2 p_x}{\mathcal{E}_{\text{kin}}}, \dots\]
+to the variable $p_y$ by using the relation $\dd t = \mathcal{E}_{\text{kin}} \dd p_y/eE\alpha$, after which integration gives the formulas:
+\[x = \frac{c}{2eE} \left( -1 + \frac{\epsilon^2}{\alpha^2} \right) p_y + \frac{c^3}{6\alpha^2 eE} p_y^3,\tag{2}\]
+\[y = \frac{c^2}{2\alpha eE} p_y^2, \quad z = \frac{p_z c^2}{eE\alpha} p_y.\]
+Formulas (1) and (2) completely determine the motion of the particle in parametric form (parameter $p_y$). We call attention to the fact that the velocity increases most rapidly in the direction perpendicular to $\mathbf{E}$ and $\mathbf{H}$ (the \emph{x} axis).
+
+\problem Determine the velocity of drift of the guiding center of the orbit of a nonrelativistic charged particle in a quasihomogeneous magnetic field (H. Alfven, 1940).
+
+\solution We assume first that the particle is moving in a circular orbit, i.e.~its velocity has no longitudinal component (along the field). We write the equation of the trajectory in the form $\mathbf{r} = \mathbf{R}(t) + \bm{\zeta}(t)$, where $\mathbf{R}(t)$ is the radius vector of the guiding center (a slowly varying function of the time), while $\bm{\zeta}(t)$ is a rapidly oscillating quantity describing the rotational motion about the guiding center. We average the force $(e/c)\dot{\mathbf{r}} \times \mathbf{H}(\mathbf{r})$ acting on the particle over a period of the oscillatory (circular) motion (compare \emph{Mechanics}, \S{}30). We expand the function $\mathbf{H}(\mathbf{r})$ in this expression in powers of $\bm{\zeta}$:
+\[\mathbf{H}(\mathbf{r}) = \mathbf{H}(\mathbf{R}) + (\bm{\zeta} \cdot \nabla) \mathbf{H}(\mathbf{R}).\]
+On averaging, the terms of first order in $\bm{\zeta}(t)$ vanish, while the second-degree terms give rise to an additional force
+\[\mathbf{f} = \frac{e}{c} \dot{\bm{\zeta}} \times (\bm{\zeta} \cdot \nabla) \mathbf{H}.\]
+For a circular orbit
+\[\dot{\bm{\zeta}} = \omega \bm{\zeta} \times \mathbf{n}, \quad \zeta = \frac{v_\perp}{\omega},\]
+where $\mathbf{n}$ is a unit vector along $\mathbf{H}$; the frequency $\omega = eH/mc$; $v_\perp$ is the velocity of the particle in its circular motion. The average values of products of components of the vector $\bm{\zeta}$, rotating in a plane (the plane perpendicular to $\mathbf{n}$), are:
+\[\overline{\zeta_\alpha \zeta_\beta} = \frac{1}{2} \bm{\zeta}^2 \delta_{\alpha\beta},\]
+where $\delta_{\alpha\beta}$ is the unit tensor in this plane. As a result we find:
+\[\mathbf{f} = -\frac{mv_\perp^2}{2H} (\mathbf{n} \times \nabla) \times \mathbf{H}.\]
+Because of the equations $\nabla\cdot \mathbf{H} = 0$ and $\nabla\times  \mathbf{H} = 0$ which the constant field $\mathbf{H}(\mathbf{R})$ satisfies, we have:
+\[(\mathbf{n} \times \nabla) \times \mathbf{H} = -\mathbf{n} \nabla\cdot \mathbf{H} + (\mathbf{n} \cdot \nabla) \mathbf{H} + \mathbf{n} \times (\nabla \times \mathbf{H}) = (\mathbf{n} \cdot \nabla) \mathbf{H} = H(\mathbf{n} \cdot \nabla) \mathbf{n} + \mathbf{n}(\mathbf{n} \cdot \nabla H).\]
+We are interested in the force transverse to $\mathbf{n}$, giving rise to a shift of the orbit; it is equal to
+\[\mathbf{f} = -\frac{mv_\perp^2}{2} (\mathbf{n} \cdot \nabla) \mathbf{n} = \frac{mv_\perp^2}{2\rho} \bm{\nu},\]
+where $\rho$ is the radius of curvature of the force line of the field at the given point, and $\bm{\nu}$ is a unit vector directed from the center of curvature to this point.
+
+% Source PDF 72
+\origpage{60}%
+The case where the particle also has a longitudinal velocity $v_{\parallel}$ (along $\mathbf n$) reduces to the previous case if we go over to a reference frame which is rotating about the instantaneous center of curvature of the force line (which is the trajectory of the guiding center) with angular velocity $v_{\parallel}/\rho$. In this reference system the particle has no longitudinal velocity, but there is an additional transverse force, the centrifugal force $mv_{\parallel}^2/\rho$. Thus the total transverse force is
+\[\mathbf{f}_{\perp} = \bm{\nu} \frac{m}{\rho} \left( v_{\parallel}^2 + \frac{v_{\perp}^2}{2} \right).\]
+This force is equivalent to a constant electric field of strength $\mathbf{f}_{\perp}/e$. According to (22.4) it causes a drift of the guiding center of the orbit with a velocity
+\[\mathbf{v}_d = \frac{1}{\omega\rho} \left( v_{\parallel}^2 + \frac{v_{\perp}^2}{2} \right) \bm{\nu} \times \mathbf{n}.\]
+The sign of this velocity depends on the sign of the charge.
+
+\section{The electromagnetic field tensor}
+
+In \S{}17, we derived the equation of motion of a charge in a field, starting from the Lagrangian (16.4) written in three-dimensional form. We now derive the same equation directly from the action (16.1) written in four-dimensional notation.
+
+The principle of least action states
+\[\delta S = \delta \int_a^b \left( -mc \dd s - \frac{e}{c} A_i \dd x^i \right) = 0.\tag{23.1}\]
+Noting that $\dd s = \sqrt{\dd x_i \dd x^i}$, we find (the limits of integration $a$ and $b$ are omitted for brevity):
+\[\delta S = - \int \left( mc \frac{\dd x_i \dd \delta x^i}{\dd s} + \frac{e}{c} A_i \dd \delta x^i + \frac{e}{c} \delta A_i \dd x^i \right) = 0.\]
+We integrate the first two terms in the integrand by parts. Also, in the first term we set $\dd x_i/\dd s = u_i$, where $u_i$ are the components of the four-velocity. Then
+\[\int \left( mc \dd u_i \delta x^i + \frac{e}{c} \delta x^i \dd A_i - \frac{e}{c} \delta A_i \dd x^i \right) - \left[ \left( mc u_i + \frac{e}{c} A_i \right) \delta x^i \right] = 0.\tag{23.2}\]
+The second term in this equation is zero, since the integral is varied with fixed coordinate values at the limits. Furthermore:
+\[\delta A_i = \frac{\partial A_i}{\partial x^k} \delta x^k, \quad \dd A_i = \frac{\partial A_i}{\partial x^k} \dd x^k,\]
+and therefore
+\[\int \left( mc \dd u_i \delta x^i + \frac{e}{c} \frac{\partial A_i}{\partial x^k} \delta x^i \dd x^k - \frac{e}{c} \frac{\partial A_i}{\partial x^k} \dd x^i \delta x^k \right) = 0.\]
+In the first term we write $\dd u_i = (\dd u_i/\dd s)\dd s$, in the second and third, $\dd x^i = u^i \dd s$. In addition, in the third term we interchange the indices $i$ and $k$ (this changes nothing since the indices $i$ and $k$ are summed over). Then
+\[\int \left[ mc \frac{\dd u_i}{\dd s} - \frac{e}{c} \left( \frac{\partial A_k}{\partial x^i} - \frac{\partial A_i}{\partial x^k} \right) u^k \right] \delta x^i \dd s = 0.\]
+
+% Source PDF 73
+\origpage{61}%
+In view of the arbitrariness of $\delta x^i$, it follows that the integrand is zero, that is,
+\[mc \frac{\dd u_i}{\dd s} = \frac{e}{c} \left( \frac{\partial A_k}{\partial x^i} - \frac{\partial A_i}{\partial x^k} \right) u^k.\]
+We now introduce the notion
+\[F_{ik} = \frac{\partial A_k}{\partial x^i} - \frac{\partial A_i}{\partial x^k}.\tag{23.3}\]
+The antisymmetric tensor $F_{ik}$ is called the \emph{electromagnetic field tensor}. The equation of motion then takes the form:
+\[mc \frac{\dd u^i}{\dd s} = \frac{e}{c} F^{ik} u_k.\tag{23.4}\]
+These are the equations of motion of a charge in four-dimensional form.
+
+The meaning of the individual components of the tensor $F_{ik}$ is easily seen by substituting the values $A_i = (\phi, -\mathbf{A})$ in the definition (23.3). The result can be written as a matrix in which the index $i = 0, 1, 2, 3$ labels the rows, and the index $k$ the columns:
+\[F_{ik} = \begin{pmatrix} 0 & E_x & E_y & E_z \\ -E_x & 0 & -H_z & H_y \\ -E_y & H_z & 0 & -H_x \\ -E_z & -H_y & H_x & 0 \end{pmatrix}, \quad F^{ik} = \begin{pmatrix} 0 & -E_x & -E_y & -E_z \\ E_x & 0 & -H_z & H_y \\ E_y & H_z & 0 & -H_x \\ E_z & -H_y & H_x & 0 \end{pmatrix}.\tag{23.5}\]
+More briefly, we can write (see \S{}6):
+\[F_{ik} = (\mathbf{E}, \mathbf{H}), \quad F^{ik} = (-\mathbf{E}, \mathbf{H}).\]
+Thus the components of the electric and magnetic field strengths are components of the same electromagnetic field four-tensor. fo
+
+Changing to three-dimensional notation, it is easy to verify that the three space components ($i = 1, 2, 3$) of (23.4) are identical with the vector equation of motion (17.5), while the time component ($i = 0$) gives the work equation (17.7). The latter is a consequence of the equations of motion; the fact that only three of the four equations are independent can also easily be found directly by multiplying both sides of (23.4) by $u^i$. Then the left side of the equation vanishes because of the orthogonality of the four-vectors $u^i$ and $\dd u_i/\dd s$, while the right side vanishes because of the antisymmetry of $F_{ik}$.
+
+If we admit only possible trajectories when we vary $S$, the first term in (23.2) vanishes identically. Then the second term, in which the upper limit is considered as variable, gives the differential of the action as a function of the coordinates. Thus
+\[\delta S = - \left( mc u_i + \frac{e}{c} A_i \right) \delta x^i.\tag{23.6}\]
+Then
+\[- \frac{\partial S}{\partial x^i} = mc u_i + \frac{e}{c} A_i = p_i + \frac{e}{c} A_i.\tag{23.7}\]
+The four-vector $-\partial S / \partial x^i$ is the four-vector $P_i$ of the generalized momentum of the particle. Substituting the values of the components $p_i$ and $A_i$, we find that
+\[P^i = \left( \frac{\mathcal{E}_{\mathrm{kin}} + e\phi}{c}, \mathbf{p} + \frac{e}{c} \mathbf{A} \right).\tag{23.8}\]
+As expected, the space components of the four-vector form the three-dimensional general%
+% Source PDF 74
+\origpage{62}%
+ized momentum vector (16.5), while the time component is $\mathcal{E}/c$, where $\mathcal{E}$ is the total energy of the charge in the field.
+
+\section{Lorentz transformation of the field}
+
+In this section we find the transformation formulas for fields, that is, formulas by means of which we can determine the field in one inertial system of reference, knowing the same field in another system.
+
+The formulas for transformation of the potentials are obtained directly from the general formulas for transformation of four-vectors (6.1). Remembering that $A^i = (\phi, \mathbf{A})$, we get easily
+\[\phi = \frac{\phi' + \frac{V}{c} A'_x}{\sqrt{1 - \frac{V^2}{c^2}}}, \quad A_x = \frac{A'_x + \frac{V}{c} \phi'}{\sqrt{1 - \frac{V^2}{c^2}}}, \quad A_y = A'_y, \quad A_z = A'_z.\tag{24.1}\]
+The transformation formulas for an antisymmetric second-rank tensor (like $F^{ik}$) were found in problem 2 of \S{}6: the components $F^{23}$ and $F^{01}$ do not change, while the components $F^{02}$, $F^{03}$, and $F^{12}$, $F^{13}$ transform like $x^0$ and $x^1$, respectively. Expressing the components of $F^{ik}$ in terms of the components of the fields $\mathbf{E}$ and $\mathbf{H}$, according to (23.5), we then find the following formulas of transformation for the electric field:
+\[E_x = E'_x, E_y = \frac{E'_y + \frac{V}{c} H'_z}{\sqrt{1 - \frac{V^2}{c^2}}}, \quad E_z = \frac{E'_z - \frac{V}{c} H'_y}{\sqrt{1 - \frac{V^2}{c}}},\tag{24.2}\]
+and for the magnetic field:
+\[H_x = H'_x, H_y = \frac{H'_y - \frac{V}{c} E'_z}{\sqrt{1 - \frac{V^2}{c^2}}}, \quad H_z = \frac{H'_z + \frac{V}{c} E'_y}{\sqrt{1 - \frac{V^2}{c^2}}}.\tag{24.3}\]
+Thus the electric and magnetic fields, like the majority of physical quantities, are relative; that is, their properties are different in different reference systems. In particular, the electric or the magnetic field can be equal to zero in one reference system and at the same time be present in another system.
+
+The formulas (24.2), (24.3) simplify considerably for the case $V \ll c$. To terms of order $V/c$, we have:
+\[E_x = E'_x, E_y = E'_y + \frac{V}{c} H'_z, E_z = E'_z - \frac{V}{c} H'_y;\]
+\[H_x = H'_x, H_y = H'_y - \frac{V}{c} E'_z, H_z = H'_z + \frac{V}{c} E'_y.\]
+These formulas can be written in vector form
+\[\mathbf{E} = \mathbf{E}' + \frac{1}{c} \mathbf{H}' \times \mathbf{V}, \quad \mathbf{H} = \mathbf{H}' - \frac{1}{c} \mathbf{E}' \times \mathbf{V}.\tag{24.4}\]
+% Source PDF 75
+\origpage{63}%
+The formulas for the inverse transformation from $K'$ to $K$ are obtained directly from (24.2)--(24.4) by changing the sign of $V$ and shifting the prime.
+
+If the magnetic field $\mathbf{H}' = 0$ in the $K'$ system, then, as we easily verify on the basis of (24.2) and (24.3), the following relation exists between the electric and magnetic fields in the $K$ system:
+\[\mathbf{H} = \frac{1}{c} \mathbf{V} \times \mathbf{E}.\tag{24.5}\]
+If in the $K'$ system, $\mathbf{E}' = 0$, then in the $K$ system
+\[\mathbf{E} = -\frac{1}{c} \mathbf{V} \times \mathbf{H}.\tag{24.6}\]
+Consequently, in both cases, in the $K$ system the magnetic and electric fields are mutually perpendicular.
+
+These formulas also have a significance when used in the reverse direction: if the fields $\mathbf{E}$ and $\mathbf{H}$ are mutually perpendicular (but not equal in magnitude) in some reference system $K$, then there exists a reference system $K'$ in which the field is pure electric or pure magnetic. The velocity $\mathbf{V}$ of this system (relative to $K$) is perpendicular to $\mathbf{E}$ and $\mathbf{H}$ and equal in magnitude to $cH/E$ in the first case (where we must have $H < E$) and to $cE/H$ in the second case (where $E < H$).
+
+\section{Invariants of the field}
+
+From the electric and magnetic field intensities we can form invariant quantities, which remain unchanged in the transition from one inertial reference system to another.
+
+The form of these invariants is easily found starting from the four-dimensional representation of the field using the antisymmetric four-tensor $F^{ik}$. It is obvious that we can form the following invariant quantities from the components of this tensor:
+\[F_{ik}F^{ik} = \text{inv},\tag{25.1}\]
+\[e^{iklm}F_{ik}F_{lm} = \text{inv},\tag{25.2}\]
+where $e^{iklm}$ is the completely antisymmetric unit tensor of the fourth rank (cf.~\S{}6). The first quantity is a scalar, while the second is a pseudoscalar (the product of the tensor $F^{ik}$ with its dual tensor.\fn{We also note that the pseudoscalar (25.2) can also be expressed as a four-divergence:
+\[e^{iklm}F_{ik}F_{lm} = 4 \frac{\partial}{\partial x^i} \left( e^{iklm}A_k \frac{\partial}{\partial x^l} A_m \right),\]
+as can be easily verified by using the antisymmetry of $e^{iklm}$.}
+
+Expressing $F^{ik}$ in terms of the components of $\mathbf{E}$ and $\mathbf{H}$ using (23.5), it is easily shown that, in three-dimensional form, these invariants have the form:
+\[H^2 - E^2 = \text{inv},\tag{25.3}\]
+\[\mathbf{E} \cdot \mathbf{H} = \text{inv}.\tag{25.4}\]
+The pseudoscalar character of the second of these is here apparent from the fact that it is the product of the polar vector $\mathbf{E}$ with the axial vector $\mathbf{H}$ (whereas its square $(\mathbf{E} \cdot \mathbf{H})^2$ is a true scalar).
+
+% Source PDF 76
+\origpage{64}%
+From the invariance of the two expressions presented, we get the following theorems. If the electric and magnetic fields are mutually perpendicular in any reference system, that is, $\mathbf{E} \cdot \mathbf{H} = 0$, then they are also perpendicular in every other inertial reference system. If the absolute values of $\mathbf{E}$ and $\mathbf{H}$ are equal to each other in any reference system, then they are the same in any other system.
+
+The following inequalities are also clearly valid. If in any reference system $E > H$ (or $H > E$), then in every other system we will have $E > H$ (or $H > E$). If in any system of reference the vectors $\mathbf{E}$ and $\mathbf{H}$ make an acute (or obtuse) angle, then they will make an acute (or obtuse) angle in every other reference system.
+
+By means of a Lorentz transformation we can always give $\mathbf{E}$ and $\mathbf{H}$ any arbitrary values, subject only to the condition that $E^2 - H^2$ and $\mathbf{E} \cdot \mathbf{H}$ have fixed values. In particular, we can always find an inertial system in which the electric and magnetic fields are parallel to each other at a given point. In this system $\mathbf{E} \cdot \mathbf{H} = EH$, and from the two equations
+\[E^2 - H^2 = E_0^2 - H_0^2, \quad EH = \mathbf{E}_0 \cdot \mathbf{H}_0.\]
+we can find the values of $\mathbf{E}$ and $\mathbf{H}$ in this system of reference ($\mathbf{E}_0$ and $\mathbf{H}_0$ are the electric and magnetic fields in the original system of reference).
+
+The case where both invariants are zero is excluded. In this case, $\mathbf{E}$ and $\mathbf{H}$ are equal and mutually perpendicular in all reference systems.
+
+If $\mathbf{E} \cdot \mathbf{H} = 0$, then we can always find a reference system in which $\mathbf{E} = 0$ or $\mathbf{H} = 0$ (according as $E^2 - H^2 < 0$ or $> 0$), that is, the field is purely magnetic or purely electric. Conversely, if in any reference system $\mathbf{E} = 0$ or $\mathbf{H} = 0$, then they are mutually perpendicular in every other system, in accordance with the statement at the end of the preceding section.
+
+We shall give still another approach to the problem of finding the invariants of an anti-symmetric four-tensor. From this method we shall, in particular, see that (25.3-4) are actually the only two independent invariants and at the same time we will explain some instructive mathematical properties of the Lorentz transformations when applied to such a four-tensor.
+
+Let us consider the complex vector
+\[\mathbf{F} = \mathbf{E} + \ii \mathbf{H}.\tag{25.5}\]
+Using formulas (24.2-3), it is easy to see that a Lorentz transformation (along the $x$ axis) for this vector has the form
+\[F_x = F'_x, F_y = F'_y \cosh \phi - iF'_z \sinh \phi = F'_y \cos \ii \phi - F'_z \sin \ii \phi.\]
+\[F_z = F'_z \cos \ii \phi + F'_y \sin \ii \phi, \tanh \phi = \frac{V}{c}.\tag{25.6}\]
+We see that a rotation in the $x, t$ plane in four-space (which is what this Lorentz transformation is) for the vector $\mathbf{F}$ is equivalent to a rotation in the $y, z$ plane through an imaginary angle in three-dimensional space. The set of all possible rotations in four-space (including also the simple rotations around the $x, y$, and $z$ axes) is equivalent to the set of all possible rotations, through complex angles in three-dimensional space (where the six angles of rotation in four-space correspond to the three complex angles of rotation of the three-dimensional system).
+
+The only invariant of a vector with respect to rotation is its square: $\mathbf{F}^2 = E^2 - H^2 + 2i \mathbf{E} \cdot \mathbf{H}$; thus the real quantities $E^2 - H^2$ and $\mathbf{E} \cdot \mathbf{H}$ are the only two independent invariants of the tensor $F_{ik}$.
+
+% Source PDF 77
+\origpage{65}%
+If $\mathbf{F}^2 \neq 0$, the vector $\mathbf{F}$ can be written as $\mathbf{F} = a \mathbf{n}$, where $\mathbf{n}$ is a complex unit vector ($\mathbf{n}^2 = 1$). By a suitable complex rotation we can point $\mathbf{n}$ along one of the coordinate axes; it is clear that then $\mathbf{n}$ becomes real and determines the directions of the two vectors $\mathbf{E}$ and $\mathbf{H}$: $\mathbf{F} = (E + iH)\mathbf{n}$; in other words we get the result that $\mathbf{E}$ and $\mathbf{H}$ become parallel to one another.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the velocity of the system of reference in which the electric and magnetic fields are parallel.
+
+\solution Systems of reference $K'$, satisfying the required condition, exist in infinite numbers. If we have found one such, then the same property will be had by any other system moving relative to the first with its velocity directed along the common direction of $\mathbf{E}$ and $\mathbf{H}$. Therefore it is sufficient to find one of these systems which has a velocity perpendicular to both fields. Choosing the direction of the velocity as the $x$ axis, and making use of the fact that in $K'$: $E'_x = H'_x = 0$, $E'_y H'_z - E'_z H'_y = 0$, we obtain with the aid of formulas (24.2) and (24.3) for the velocity $\mathbf{V}$ of the $K'$ system relative to the original system the following equation:
+\[\frac{\mathbf V/c}{1 + V^2/c^2} = \frac{\mathbf E\times\mathbf H}{E^2+H^2}\]
+(we must choose that root of the quadratic equation for which $V < c$).

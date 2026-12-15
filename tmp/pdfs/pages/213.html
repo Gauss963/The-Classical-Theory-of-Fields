@@ -1,0 +1,66 @@
+<div data-bbox="28 12 76 30" data-label="Page-Header">§ 74</div>
+<div data-bbox="167 14 828 30" data-label="Page-Header">SYNCHROTRON RADIATION (MAGNETIC BREMSSTRAHLUNG)</div>
+<div data-bbox="925 13 964 29" data-label="Page-Header">201</div>
+<div data-bbox="28 43 583 62" data-label="Text">
+<p>to the intensity for <math>\theta = 0</math> (in the plane of the orbit) is</p>
+</div>
+<div data-bbox="353 66 963 159" data-label="Equation-Block">
+<math display="block">\frac{\left(\frac{dI}{do}\right)_0}{\left(\frac{dI}{do}\right)_{\pi/2}} = \frac{4 + 3 \frac{v^2}{c^2}}{8 \left(1 - \frac{v^2}{c^2}\right)^{5/2}}. \quad (74.5)</math>
+</div>
+<div data-bbox="28 165 962 205" data-label="Text">
+<p>As <math>v \rightarrow 0</math>, this ratio approaches <math>\frac{1}{2}</math>, but for velocities close to the velocity of light, it becomes very large.</p>
+</div>
+<div data-bbox="28 206 962 286" data-label="Text">
+<p>Next we consider the spectral distribution of the radiation. Since the motion of the charge is periodic, we are dealing with expansion in a Fourier series. The calculation starts conveniently with the vector potential. For the Fourier components of the vector potential we have the formula [see (66.12)]:</p>
+</div>
+<div data-bbox="329 287 647 330" data-label="Equation-Block">
+<math display="block">\mathbf{A}_n = e \frac{e^{ikR_0}}{cR_0T} \oint e^{i(\omega_{Hnt} - \mathbf{k} \cdot \mathbf{r})} d\mathbf{r},</math>
+</div>
+<div data-bbox="28 337 960 397" data-label="Text">
+<p>where the integration is taken along the trajectory of the particle (the circle). For the coordinates of the particle we have <math>x = r \cos \omega_H t</math>, <math>y = r \sin \omega_H t</math>. As integration variable we choose the angle <math>\phi = \omega_H t</math>. Noting that</p>
+</div>
+<div data-bbox="283 403 700 422" data-label="Equation-Block">
+<math display="block">\mathbf{k} \cdot \mathbf{r} = kr \cos \theta \sin \phi = (nv/c) \cos \theta \sin \phi</math>
+</div>
+<div data-bbox="26 429 960 469" data-label="Text">
+<p>(<math>k = n\omega_H/c = nv/cr</math>), we find for the Fourier components of the <math>x</math>-component of the vector potential:</p>
+</div>
+<div data-bbox="210 468 723 532" data-label="Equation-Block">
+<math display="block">A_{xn} = - \frac{ev}{2\pi cR_0} e^{ikR_0} \int_0^{2\pi} e^{in\left(\phi - \frac{v}{c} \cos \theta \sin \phi\right)} \sin \phi d\phi.</math>
+</div>
+<div data-bbox="26 536 958 575" data-label="Text">
+<p>We have already had to deal with such an integral in § 70. It can be expressed in terms of the derivative of a Bessel function:</p>
+</div>
+<div data-bbox="305 578 960 620" data-label="Equation-Block">
+<math display="block">A_{xn} = - \frac{iev}{cR_0} e^{ikR_0} J_n' \left( \frac{nv}{c} \cos \theta \right). \quad (74.6)</math>
+</div>
+<div data-bbox="26 621 327 641" data-label="Text">
+<p>Similarly, one calculates <math>A_{yn}</math>:</p>
+</div>
+<div data-bbox="305 642 960 684" data-label="Equation-Block">
+<math display="block">A_{yn} = \frac{e}{R_0 \cos \theta} e^{ikR_0} J_n \left( \frac{nv}{c} \cos \theta \right). \quad (74.7)</math>
+</div>
+<div data-bbox="26 688 571 708" data-label="Text">
+<p>The component along the <math>Z</math> axis obviously vanishes.</p>
+</div>
+<div data-bbox="26 709 957 748" data-label="Text">
+<p>From the formulas of § 66 we have for the intensity of radiation with frequency <math>\omega = n\omega_H</math>, in the element of solid angle <math>do</math>:</p>
+</div>
+<div data-bbox="257 762 686 798" data-label="Equation-Block">
+<math display="block">dI_n = \frac{c}{2\pi} |\mathbf{H}_n|^2 R_0^2 do = \frac{c}{2\pi} |\mathbf{k} \times \mathbf{A}_n|^2 R_0^2 do.</math>
+</div>
+<div data-bbox="51 802 175 820" data-label="Text">
+<p>Noting that</p>
+</div>
+<div data-bbox="329 818 643 842" data-label="Equation-Block">
+<math display="block">|\mathbf{A} \times \mathbf{k}|^2 = A_x^2 k^2 + A_y^2 k^2 \sin^2 \theta,</math>
+</div>
+<div data-bbox="26 850 957 890" data-label="Text">
+<p>and substituting (74.6) and (74.7), we get for the intensity of radiation the following formula (G. A. Schott, 1912):</p>
+</div>
+<div data-bbox="118 894 957 937" data-label="Equation-Block">
+<math display="block">dI_n = \frac{n^2 e^4 H^2}{2\pi c^3 m^2} \left(1 - \frac{v^2}{c^2}\right) \left[ \tan^2 \theta \cdot J_n^2 \left( \frac{nv}{c} \cos \theta \right) + \frac{v^2}{c^2} J_n^2 \left( \frac{nv}{c} \cos \theta \right) \right] do. \quad (74.8)</math>
+</div>
+<div data-bbox="26 946 957 987" data-label="Text">
+<p>To determine the total intensity over all directions of the radiation with frequency <math>\omega = n\omega_H</math>, this expression must be integrated over all angles. However, the integration cannot be carried</p>
+</div>

@@ -1,0 +1,60 @@
+<div data-bbox="39 9 80 27" data-label="Page-Header">180</div>
+<div data-bbox="270 14 742 30" data-label="Page-Header">RADIATION OF ELECTROMAGNETIC WAVES</div>
+<div data-bbox="925 14 972 32" data-label="Page-Header">§ 69</div>
+<div data-bbox="272 41 972 84" data-label="Equation-Block">
+<math display="block">d\kappa_{\mathbf{n}, \omega} = \left[ A(\omega) + B(\omega) \frac{3 \cos^2 \theta - 1}{2} \right] \frac{d\omega}{2\pi c^3} \frac{d\omega}{2\pi} \quad (68.5)</math>
+</div>
+<div data-bbox="37 85 104 102" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="178 106 972 169" data-label="Equation-Block">
+<math display="block">A(\omega) = \frac{2\omega^4}{3} \int_0^\infty d_\omega^2 2\pi \varrho d\varrho, \quad B(\omega) = \frac{\omega^4}{3} \int_0^\infty (d_\omega^2 - 3d_{x\omega}^2) 2\pi \varrho d\varrho. \quad (68.6)</math>
+</div>
+<div data-bbox="37 222 507 241" data-label="Section-Header">
+<h3>§ 69. Radiation of low frequency in collisions</h3>
+</div>
+<div data-bbox="37 250 972 310" data-label="Text">
+<p>Let us consider the low-frequency "tail" of the spectral distribution of the <i>bremsstrahlung</i>: the range of frequencies that is low compared to the frequency <math>\omega_0</math> around which the main part of the radiation is concentrated:</p>
+</div>
+<div data-bbox="464 332 972 351" data-label="Equation-Block">
+<math display="block">\omega \ll \omega_0. \quad (69.1)</math>
+</div>
+<div data-bbox="37 370 972 472" data-label="Text">
+<p>We shall not assume that the velocities of the colliding particles are small compared to the light velocity, as was done in the preceding paragraph; the following formulas are valid for arbitrary velocities. In the nonrelativistic case, <math>\omega_0 \sim 1/\tau</math>, where <math>\tau</math> is the order of magnitude of the duration of the collision; in the ultrarelativistic case, <math>\omega_0</math> is proportional to the square of the energy of the radiating particle (cf. § 77).</p>
+</div>
+<div data-bbox="60 472 214 491" data-label="Text">
+<p>In the integral</p>
+</div>
+<div data-bbox="388 492 578 542" data-label="Equation-Block">
+<math display="block">\mathbf{H}_\omega = \int_{-\infty}^{\infty} \mathbf{H} e^{i\omega t} dt,</math>
+</div>
+<div data-bbox="34 549 972 610" data-label="Text">
+<p>the field <math>\mathbf{H}</math> of the radiation is significantly different from zero only during a time interval of the order of <math>1/\omega_0</math>. Therefore, in accord with condition (69.1), we can assume that <math>\omega t \ll 1</math> in the integral, so that we can replace <math>e^{i\omega t}</math> by unity; then</p>
+</div>
+<div data-bbox="411 617 574 666" data-label="Equation-Block">
+<math display="block">\mathbf{H}_\omega = \int_{-\infty}^{\infty} \mathbf{H} dt.</math>
+</div>
+<div data-bbox="34 672 776 694" data-label="Text">
+<p>Substituting <math>\mathbf{H} = \dot{\mathbf{A}} \times \mathbf{n}/c</math> and carrying out the time integration, we get:</p>
+</div>
+<div data-bbox="363 700 977 739" data-label="Equation-Block">
+<math display="block">\mathbf{H}_\omega = \frac{1}{c} (\mathbf{A}_2 - \mathbf{A}_1) \times \mathbf{n}, \quad (69.2)</math>
+</div>
+<div data-bbox="34 750 972 789" data-label="Text">
+<p>where <math>\mathbf{A}_2 - \mathbf{A}_1</math> is the change in the vector potential produced by the colliding particles during the time of the collision.</p>
+</div>
+<div data-bbox="34 790 970 831" data-label="Text">
+<p>The total radiation (with frequency <math>\omega</math>) during the time of the collision is found by substituting (69.2) in (66.9):</p>
+</div>
+<div data-bbox="293 829 970 871" data-label="Equation-Block">
+<math display="block">d\mathcal{E}_{\mathbf{n}\omega} = \frac{R_0^2}{4c\pi^2} [(\mathbf{A}_2 - \mathbf{A}_1) \times \mathbf{n}]^2 d\omega d\omega. \quad (69.3)</math>
+</div>
+<div data-bbox="34 879 947 900" data-label="Text">
+<p>We can use the Lienard–Wiechert expression (66.4) for the vector potential, and obtain:</p>
+</div>
+<div data-bbox="189 905 967 952" data-label="Equation-Block">
+<math display="block">d\mathcal{E}_{\mathbf{n}\omega} = \frac{1}{4\pi^2 c^3} \left[ \sum e \left\{ \frac{\mathbf{v}_2 \times \mathbf{n}}{1 - (1/c)\mathbf{n} \cdot \mathbf{v}_2} - \frac{\mathbf{v}_1 \times \mathbf{n}}{1 - (1/c)\mathbf{n} \cdot \mathbf{v}_1} \right\} \right]^2 d\omega d\omega, \quad (69.4)</math>
+</div>
+<div data-bbox="32 962 969 984" data-label="Text">
+<p>where <math>\mathbf{v}_1</math> and <math>\mathbf{v}_2</math> are the velocities of the particle before and after the collision, and the sum is</p>
+</div>

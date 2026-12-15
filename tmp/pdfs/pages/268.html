@@ -1,0 +1,54 @@
+<div data-bbox="35 9 78 27" data-label="Page-Header">256</div>
+<div data-bbox="295 12 713 27" data-label="Page-Header">PARTICLE IN A GRAVITATIONAL FIELD</div>
+<div data-bbox="922 9 976 28" data-label="Page-Header">§ 90</div>
+<div data-bbox="34 40 976 103" data-label="Text">
+<p>The electromagnetic field tensor in the special theory of relativity is defined as <math>F_{ik} = (\partial A_k / \partial x^i) - (\partial A_i / \partial x^k)</math>. Clearly it must now be defined correspondingly as <math>F_{ik} = A_{k;i} - A_{i;k}</math>. But because of (86.12),</p>
+</div>
+<div data-bbox="339 106 976 146" data-label="Equation-Block">
+<math display="block">F_{ik} = A_{k;i} - A_{i;k} = \frac{\partial A_k}{\partial x^i} - \frac{\partial A_i}{\partial x^k}, \quad (90.1)</math>
+</div>
+<div data-bbox="34 158 976 199" data-label="Text">
+<p>and therefore the relation of <math>F_{ik}</math> to the potential <math>A_i</math> does not change. Consequently the first pair of Maxwell equations (26.5) also does not change its form†</p>
+</div>
+<div data-bbox="361 208 976 248" data-label="Equation-Block">
+<math display="block">\frac{\partial F_{ik}}{\partial x^i} + \frac{\partial F_{li}}{\partial x^k} + \frac{\partial F_{kl}}{\partial x^i} = 0. \quad (90.2)</math>
+</div>
+<div data-bbox="34 260 976 411" data-label="Text">
+<p>In order to write the second pair of Maxwell equations, we must first determine the current four-vector in curvilinear coordinates. We do this in a fashion completely analogous to that which we followed in § 28. The spatial volume element, constructed on the space coordinate elements <math>dx^1, dx^2</math>, and <math>dx^3</math>, is <math>\sqrt{\gamma} dV</math>, where <math>\gamma</math> is the determinant of the spatial metric tensor (84.7) and <math>dV = dx^1 dx^2 dx^3</math> (see the footnote on p. 232). We introduce the charge density <math>\varrho</math> according to the definition <math>de = \varrho \sqrt{\gamma} dV</math>, where <math>de</math> is the charge located within the volume element <math>\sqrt{\gamma} dV</math>. Multiplying this equation on both sides by <math>dx^i</math>, we have:</p>
+</div>
+<div data-bbox="222 415 774 465" data-label="Equation-Block">
+<math display="block">de dx^i = \varrho dx^i \sqrt{\gamma} dx^1 dx^2 dx^3 = \frac{\varrho}{\sqrt{g_{00}}} \sqrt{-g} d\Omega \frac{dx^i}{dx^0}</math>
+</div>
+<div data-bbox="34 470 976 513" data-label="Text">
+<p>[where we have used the formula <math>-g = \gamma g_{00}</math> (84.10)]. The product <math>\sqrt{-g} d\Omega</math> is the invariant element of four-volume, so that the current four-vector is defined by the expression</p>
+</div>
+<div data-bbox="405 522 976 569" data-label="Equation-Block">
+<math display="block">j^i = \frac{\varrho c}{\sqrt{g_{00}}} \frac{dx^i}{dx^0} \quad (90.3)</math>
+</div>
+<div data-bbox="34 575 976 641" data-label="Text">
+<p>(the quantities <math>dx^i/dx^0</math> are the rates of change of the coordinates with the "time" <math>x^0</math>, and <i>do not</i> constitute a four-vector). The component <math>j^0</math> of the current four-vector, multiplied by <math>\sqrt{g_{00}}/c</math>, is the spatial density of charge.</p>
+</div>
+<div data-bbox="34 641 976 765" data-label="Text">
+<p>For point charges the density <math>\varrho</math> is expressed as a sum of <math>\delta</math>-functions, as in formula (28.1). We must, however, correct the definition of these functions for the case of curvilinear coordinates. By <math>\delta(\mathbf{r})</math> we shall again mean the product <math>\delta(x^1) \delta(x^2) \delta(x^3)</math>, regardless of the geometrical meaning of the coordinates <math>x^1, x^2, x^3</math>; then the integral over <math>dV</math> (and not over <math>\sqrt{\gamma} dV</math>) is unity: <math>\int \delta(\mathbf{r}) dV = 1</math>. With this same definition of the <math>\delta</math>-functions, the charge density is</p>
+</div>
+<div data-bbox="387 769 587 811" data-label="Equation-Block">
+<math display="block">\varrho = \sum_a \frac{e_a}{\sqrt{\gamma}} \delta(\mathbf{r} - \mathbf{r}_a),</math>
+</div>
+<div data-bbox="34 811 345 831" data-label="Text">
+<p>and the current four-vector is</p>
+</div>
+<div data-bbox="361 831 976 877" data-label="Equation-Block">
+<math display="block">j^i = \sum_a \frac{e_a c}{\sqrt{-g}} \delta(\mathbf{r} - \mathbf{r}_a) \frac{dx^i}{dx^0}, \quad (90.4)</math>
+</div>
+<div data-bbox="59 885 976 905" data-label="Text">
+<p>Conservation of charge is expressed by the equation of continuity, which differs from</p>
+</div>
+<div data-bbox="56 928 648 947" data-label="Footnote">
+<p>† It is easily seen that the equation can also be written in the form</p>
+</div>
+<div data-bbox="404 948 603 967" data-label="Equation-Block">
+<math display="block">F_{ik;i} - F_{li;k} + F_{kl;i} = 0,</math>
+</div>
+<div data-bbox="34 964 366 982" data-label="Footnote">
+<p>from which its covariance is obvious.</p>
+</div>

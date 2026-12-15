@@ -885,7 +885,8 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 \Hy@SectionHShift=\skip66
 )
 \c@problem=\count358
- (main.aux (cover.aux))
+
+No file main.aux.
 \openout1 = `main.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 137.
@@ -899,7 +900,7 @@ LaTeX Font Info:    ... okay on input line 137.
 LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 137.
 LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 1
 37.
- (ts1cmr.fd
+(ts1cmr.fd
 File: ts1cmr.fd 2019/12/16 v2.5j Standard LaTeX font definitions
 )
 LaTeX Font Info:    ... okay on input line 137.
@@ -982,13 +983,15 @@ Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 LaTeX Info: Redefining \ref on input line 137.
 LaTeX Info: Redefining \pageref on input line 137.
 LaTeX Info: Redefining \nameref on input line 137.
- (main.out) (main.out)
 \@outlinefile=\write4
 \openout4 = `main.out'.
 
+
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
 Package hyperref Info: Option `pageanchor' set `false' on input line 142.
 \openout2 = `cover.aux'.
-
 
 (cover.tex
 
@@ -1199,7 +1202,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 
 ] (figures/reed) [4
 
-]) (main.toc)
+])
 \tf@toc=\write5
 \openout5 = `main.toc'.
 
@@ -1212,20 +1215,83 @@ Package microtype Info: Loading generic protrusion settings for font family
 
 ]) (notation [8
 
-])
-[9
+]) [9
 
-] (chapter1) (chapter2) (chapter3) (chapter4) (chapter5) (chapter6) (chapter7) 
-(chapter8) (chapter9) (chapter10) (chapter11) (chapter12) (chapter13)
-(chapter14) (index) (backcover
-LaTeX Font Info:    Font shape `TU/lmss/m/it' in size <10.95> not available
-(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 15.
- (figures/imprint)) [1
+] (chapter1
+Chapter I.
+[1
 
 
+] (figures/fig001
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10> on input line 7.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <7> on input line 7.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <5> on input line 7.
+) [2] [3]
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <9> on input line 82.
+ [4] [5] (figures/fig002) [6] [7] [8] [9] [10]
+[11] [12] [13] [14] [15] [16] [17] [18] [19] [20]) (chapter2 [21]
+Chapter II.
+[22
 
-] (main.aux (cover.aux))
-Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 2BDB8E2D5F77298062E3B7FCF0EC6F06;991.
- )
-Output written on main.xdv (12 pages, 133004 bytes).
+] [23] [24] [25] [26] [27] [28] (figures/fig003) [29] [30] [31] [32]
+[33] [34] [35] (figures/fig004) (figures/fig005) [36] [37] [38]) (chapter3
+[39]
+Chapter III.
+[40
+
+]
+Underfull \hbox (badness 1286) in paragraph at lines 21--22
+[]\TU/lmr/m/n/10.95 From this discussion we can draw certain conclusions concer
+ning the treatment of
+ []
+
+[41] [42] [43] [44] [45] [46] [47] [48] [49] [50] [51] (figures/fig006)
+[52] [53] [54] [55] [56] [57] [58] [59] [60]) (chapter4 [61]
+Chapter IV.
+[62
+
+] [63] [64] [65] [66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76]
+[77] [78] [79] [80] [81]) (chapter5 [82]
+Chapter V.
+[83
+
+] [84] [85] [86] [87] [88] [89] [90] [91] [92] [93] [94] [95] [96] [97]
+[98] [99]) (chapter6 [100]
+Chapter VI.
+[101
+
+] [102] [103] [104] [105] [106] [107] [108] [109] [110] [111] [112]
+[113] [114] [115] [116] [117] [118] [119] [120]) (chapter7 [121]
+Chapter VII.
+[122
+
+] [123] (figures/fig007) [124] [125] [126] [127] [128] [129] [130]
+(figures/fig008) [131] [132] [133] [134] [135] [136] (figures/fig009) [137]
+[138] (figures/fig010) [139] [140] [141] (figures/fig011) [142] [143]
+(figures/fig012) [144] [145] (figures/fig013) [146] (figures/fig014) [147])
+(chapter8 [148] [149]
+Chapter VIII.
+[150
+
+] [151] [152] [153] [154] [155] [156] [157] [158] [159]) (chapter9 [160]
+Chapter IX.
+[161
+
+] [162] [163] [164] [165] [166] [167] [168] [169] [170] [171]
+Overfull \hbox (34.75531pt too wide) detected at line 302
+\OML/lmm/m/it/10.95 I[] \OT1/lmr/m/n/10.95 = [][] [][] [] \OML/lmm/m/it/10.95 :
+
+ []
+
+[172] [173] [174] [175] [176] [177] [178] [179] [180] [181] [182] [183]
+[184] [185]
+! ! LaTeX Error: File `figures/fig015.tex' not found..
+\@missingfileerror ...or: File `#1.#2' not found.}
+                                                  
+l.656   \centering\input{figures/fig015}
+                                        
+Output written on main.xdv (196 pages, 4735840 bytes).

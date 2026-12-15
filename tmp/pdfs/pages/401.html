@@ -1,0 +1,82 @@
+<div data-bbox="31 16 94 35" data-label="Page-Header">§ 117</div>
+<div data-bbox="328 18 661 33" data-label="Page-Header">THE FLAT ANISOTROPIC MODEL</div>
+<div data-bbox="922 17 964 33" data-label="Page-Header">389</div>
+<div data-bbox="417 47 567 64" data-label="Section-Header">PROBLEMS</div>
+<div data-bbox="31 73 964 110" data-label="Text">
+<p>1. Find the solution of equations (117.6) corresponding to the case where the characteristic equation of the matrix <math>\lambda_a^a</math> has one real (<math>p_3</math>) and two complex (<math>p_{1,2} = p' \pm ip''</math>) roots.</p>
+</div>
+<div data-bbox="31 107 964 159" data-label="Text">
+<p><i>Solution:</i> In this case the parameter <math>x^0</math>, on which all the quantities depend, must have spacelike character; we denote it by <math>x</math>. Correspondingly, we must now have <math>g_{00} = -1</math> in (117.1). Equations (117.2–3) are not changed.</p>
+</div>
+<div data-bbox="31 156 964 209" data-label="Text">
+<p>The vectors <math>\mathbf{n}^{(1)}</math>, <math>\mathbf{n}^{(2)}</math> in (117.7) become complex: <math>\mathbf{n}^{(1,2)} = (\mathbf{n}' \pm i\mathbf{n}'')/\sqrt{2}</math>, where <math>\mathbf{n}'</math>, <math>\mathbf{n}''</math> are unit vectors. Choosing the axes <math>x^1</math>, <math>x^2</math>, <math>x^3</math> along the directions <math>\mathbf{n}'</math>, <math>\mathbf{n}''</math>, <math>\mathbf{n}^{(3)}</math>, we obtain the solution in the form</p>
+</div>
+<div data-bbox="179 209 807 270" data-label="Equation-Block">
+<math display="block">\begin{aligned} -g_{11} &amp;= g_{22} = x^{2p'} \cos\left(2p'' \ln \frac{x}{a}\right), &amp; g_{12} &amp;= -x^{2p'} \sin\left(2p'' \ln \frac{x}{a}\right), \\ g_{33} &amp;= -x^{2p_3}, &amp; -g &amp;= -g_{00}|g_{ab}| = x^2, \end{aligned}</math>
+</div>
+<div data-bbox="31 272 967 324" data-label="Text">
+<p>where <math>a</math> is a constant (which can no longer be eliminated by a scale change along the <math>x</math> axis, without changing other coefficients in the expressions given). The numbers <math>p_1</math>, <math>p_2</math>, <math>p_3</math> again satisfy the relations (117.9), where the real number <math>p_3</math> is either <math>&gt; -1/3</math> or <math>&gt; 1</math>.</p>
+</div>
+<div data-bbox="53 323 729 342" data-label="Text">
+<p>2. Do the same for the case where two of the roots coincide (<math>p_2 = p_3</math>).</p>
+</div>
+<div data-bbox="31 340 967 375" data-label="Text">
+<p><i>Solution:</i> We know from the general theory of linear differential equations that in this case the system (117.6) can be brought to the following canonical form:</p>
+</div>
+<div data-bbox="154 379 826 414" data-label="Equation-Block">
+<math display="block">\dot{g}_{11} = \frac{2p_1}{x} g_{11}, \quad \dot{g}_{2a} = \frac{2p_2}{x} g_{2a}, \quad \dot{g}_{3a} = \frac{2p_2}{x} g_{3a} + \frac{\lambda}{x} g_{2a}, \quad a = 2, 3,</math>
+</div>
+<div data-bbox="28 420 845 439" data-label="Text">
+<p>where <math>\lambda</math> is a constant. If <math>\lambda = 0</math>, we return to (117.8). If <math>\lambda \neq 0</math>, we can put <math>\lambda = 1</math>; then</p>
+</div>
+<div data-bbox="218 441 786 461" data-label="Equation-Block">
+<math display="block">g_{11} = -x^{2p_1}, \quad g_{2x} = a_x x^{2p_2}, \quad g_{3x} = b_x x^{2p_2} + a_x x^{2p_2} \ln x.</math>
+</div>
+<div data-bbox="31 464 967 500" data-label="Text">
+<p>From the condition <math>g_{23} = g_{32}</math>, we find that <math>a_2 = 0</math>, <math>a_3 := b_2</math>. By an appropriate choice of scale along the <math>x^2</math> and <math>x^3</math> axes, we finally bring the metric to the following form:</p>
+</div>
+<div data-bbox="197 501 785 520" data-label="Equation-Block">
+<math display="block">ds^2 = -dx^2 - x^{2p_1} (dx^1)^2 \pm 2x^{2p_2} dx^2 dx^3 + x^{2p_2} \ln x / a (dx^3)^2.</math>
+</div>
+<div data-bbox="31 524 580 543" data-label="Text">
+<p>The numbers <math>p_1</math>, <math>p_2</math> can have the values 1, 0 or <math>-1.3</math>, <math>2/3</math>.</p>
+</div>
+<div data-bbox="31 541 965 576" data-label="Text">
+<p>3. In the neighborhood of the singular point <math>t = 0</math> find the law of variation with time of the density of matter distributed uniformly in the space with metric (117.8).</p>
+</div>
+<div data-bbox="31 574 965 609" data-label="Text">
+<p><i>Solution:</i> Neglecting the back influence of the matter on the field, we start from the hydrodynamic equations of motion</p>
+</div>
+<div data-bbox="273 607 964 687" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{1}{\sqrt{-g}} \frac{\partial}{\partial x'} (\sqrt{-g} \sigma u') &amp;= 0, \\ (p + \epsilon)u^k \left( \frac{\partial u_i}{\partial x^k} - \frac{1}{2}u' \frac{\partial g_{ki}}{\partial x'} \right) &amp;= -\frac{\partial p}{\partial x^i} - u_i u^k \frac{\partial p}{\partial x^k}, \end{aligned} \quad (1)</math>
+</div>
+<div data-bbox="31 691 964 728" data-label="Text">
+<p>contained in the equations <math>T_{i;k}^k = 0</math> (cf. <i>Fluid Mechanics</i>, § 125). Here <math>\sigma</math> is the entropy density; near the singularity we must use the ultrarelativistic equation of state, <math>p = \epsilon/3</math>, and then <math>\sigma \sim \epsilon^{3/4}</math>.</p>
+</div>
+<div data-bbox="31 726 964 762" data-label="Text">
+<p>We denote the time factors in (117.8) by <math>a = t^{p_1}</math>, <math>b = t^{p_2}</math>, <math>c = t^{p_3}</math>. Since all quantities depend only on the time, and <math>\sqrt{-g} = abc</math>, eqs. (1) give</p>
+</div>
+<div data-bbox="300 766 678 800" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} (abcu_0 \epsilon^{3/4}) = 0, \quad 4\epsilon \frac{du}{dt} + u_x \frac{d\epsilon}{dt} = 0.</math>
+</div>
+<div data-bbox="31 801 83 818" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="405 817 963 836" data-label="Equation-Block">
+<math display="block">abcu_0 \epsilon^{3/4} = \text{const}, \quad (2)</math>
+</div>
+<div data-bbox="420 839 963 857" data-label="Equation-Block">
+<math display="block">u_x \epsilon^{1/4} = \text{const}. \quad (3)</math>
+</div>
+<div data-bbox="31 861 963 914" data-label="Text">
+<p>According to (3) all the covariant components <math>u_x</math> are of the same order of magnitude. Of the contravariant components, the largest (for <math>t \rightarrow 0</math>) is <math>u^3 = u_3/c^2</math>. Keeping only the largest terms in the identity <math>u_i u' = 1</math>, we therefore get <math>u_0^2 \approx u_3 u^3 = (u_3)^2/c^2</math>, and then, from (2) and (3):</p>
+</div>
+<div data-bbox="390 918 587 952" data-label="Equation-Block">
+<math display="block">\epsilon \sim \frac{1}{a^2 b^2}, \quad u_x \sim \sqrt{ab},</math>
+</div>
+<div data-bbox="31 955 54 970" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="336 970 963 988" data-label="Equation-Block">
+<math display="block">\epsilon \sim t^{-2(p_1 + p_2)} = t^{-2(1-p_3)}, \quad u_x \sim t^{(1-p_3)/2}. \quad (4)</math>
+</div>

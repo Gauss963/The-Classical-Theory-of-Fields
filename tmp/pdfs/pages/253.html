@@ -1,0 +1,66 @@
+<div data-bbox="19 7 73 26" data-label="Page-Header">§ 85</div>
+<div data-bbox="322 9 649 24" data-label="Page-Header">COVARIANT DIFFERENTIATION</div>
+<div data-bbox="916 7 957 24" data-label="Page-Header">241</div>
+<div data-bbox="26 37 960 77" data-label="Text">
+<p>These formulas can be got by comparing the two equations that determine the covariant derivatives and requiring that these laws be the same for both. A simple calculation gives</p>
+</div>
+<div data-bbox="285 84 957 125" data-label="Equation-Block">
+<math display="block">\Gamma_{kl}^i = \Gamma_{np}''_m \frac{\partial x^i}{\partial x'^m} \frac{\partial x''^n}{\partial x^k} \frac{\partial x''^p}{\partial x^l} + \frac{\partial^2 x''^m}{\partial x^k \partial x^l} \frac{\partial x^i}{\partial x'^m}. \quad (85.15)</math>
+</div>
+<div data-bbox="24 136 957 176" data-label="Text">
+<p>From this formula we see that the <math>\Gamma_{kl}^i</math> transforms like a tensor only for linear coordinate transformations (when the second term in 85.15 drops out).</p>
+</div>
+<div data-bbox="24 176 957 216" data-label="Text">
+<p>However we note that this term is symmetric in <math>k</math> and <math>l</math>, and therefore drops out for the transformation of <math>S_{kl}^i = \Gamma_{kl}^i - \Gamma_{lk}^i</math>. It therefore transforms like a tensor:</p>
+</div>
+<div data-bbox="360 224 616 263" data-label="Equation-Block">
+<math display="block">S_{kl}^i = S_{np}''_m \frac{\partial x^i}{\partial x'^m} \frac{\partial x''^n}{\partial x^k} \frac{\partial x''^p}{\partial x^l},</math>
+</div>
+<div data-bbox="24 275 544 295" data-label="Text">
+<p>and is called the “curvature tensor” of the space.</p>
+</div>
+<div data-bbox="24 295 957 412" data-label="Text">
+<p>We now show that in this theory, based on the equivalence principle, the curvature tensor must be zero. In fact, as already stated, by virtue of the equivalence principle there must be a “galilean” coordinate system in which the <math>\Gamma_{kl}^i</math>, and consequently also the <math>S_{kl}^i</math>, vanish at a given point. Since <math>S_{kl}^i</math> is a tensor, if it vanishes in one coordinate system it must vanish in all frames. This means that the Christoffel symbols must be symmetric in their lower indices:</p>
+</div>
+<div data-bbox="439 413 957 434" data-label="Equation-Block">
+<math display="block">\Gamma_{kl}^i = \Gamma_{lk}^i, \quad (85.16)</math>
+</div>
+<div data-bbox="26 434 161 453" data-label="Text">
+<p>Clearly, also</p>
+</div>
+<div data-bbox="432 452 957 473" data-label="Equation-Block">
+<math display="block">\Gamma_{i,kl} = \Gamma_{i,lk}. \quad (85.17)</math>
+</div>
+<div data-bbox="26 477 960 537" data-label="Text">
+<p>In general, there are altogether forty different quantities <math>\Gamma_{kl}^i</math>; for each of the four values of the index <math>i</math> there are ten different pairs of values of the indices <math>k</math> and <math>l</math> (counting pairs obtained by interchanging <math>k</math> and <math>l</math> as the same).</p>
+</div>
+<div data-bbox="26 536 960 617" data-label="Text">
+<p>Formula (85.15) enables us to prove easily the assertion made above that it is always possible under condition (85.16) to choose a coordinate system in which all the <math>\Gamma_{kl}^i</math> become zero at a previously assigned point (such a system is daid to be <i>locally-inertial</i> or <i>locally-geodesic</i> (see § 87)).†</p>
+</div>
+<div data-bbox="26 616 960 677" data-label="Text">
+<p>In fact, let the given point be chosen as the origin of coordinates, and let the values of the <math>\Gamma_{kl}^i</math> at it be initially (in the coordinates <math>x^i</math>) equal to <math>(\Gamma_{kl}^i)_0</math>. In the neighborhood of this point, we now make the transformation</p>
+</div>
+<div data-bbox="379 681 960 702" data-label="Equation-Block">
+<math display="block">x'' = x^l + \frac{1}{2}(\Gamma_{kl}^i)_0 x^k x^l. \quad (85.18)</math>
+</div>
+<div data-bbox="26 707 87 725" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="364 724 960 768" data-label="Equation-Block">
+<math display="block">\left( \frac{\partial^2 x''^m}{\partial x^k \partial x^l} \frac{\partial x^i}{\partial x'^m} \right)_0 = (\Gamma_{kl}^i)_0 \quad (85.19)</math>
+</div>
+<div data-bbox="30 775 652 798" data-label="Text">
+<p>and according to (85.15), all the <math>\Gamma_{np}''_m</math> become equal to zero.</p>
+</div>
+<div data-bbox="30 795 948 837" data-label="Text">
+<p>We emphasize that condition (85.16) is essential: the expression on the left side of (85.19) is symmetric in <math>k</math> and <math>l</math>, and so too must be the right side of the equation.</p>
+</div>
+<div data-bbox="55 836 518 855" data-label="Text">
+<p>We note that for the transformation (85.18)</p>
+</div>
+<div data-bbox="417 863 558 907" data-label="Equation-Block">
+<math display="block">\left( \frac{\partial x''^l}{\partial x^k} \right)_0 = \delta_k^l,</math>
+</div>
+<div data-bbox="30 932 963 981" data-label="Footnote">
+<p>† It can also be shown that, by a suitable choice of the coordinate system, one can make all the <math>\Gamma_{kl}^i</math> go to zero not just at a point but all along a given world line. (The proof of this statement can be found in the book by P. K. Rashevskii, <i>Riemannian Geometry and Tensor Analysis</i>,, Nauka, 1964, § 91.)</p>
+</div>

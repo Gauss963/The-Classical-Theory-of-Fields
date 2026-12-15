@@ -1,0 +1,69 @@
+<div data-bbox="35 7 77 25" data-label="Page-Header">292</div>
+<div data-bbox="294 9 714 25" data-label="Page-Header">THE GRAVITATIONAL FIELD EQUATIONS</div>
+<div data-bbox="920 9 972 26" data-label="Page-Header">§ 98</div>
+<div data-bbox="35 36 972 77" data-label="Text">
+<p>also introduce a tetrad of reciprocal vectors <math>e^{(a)i}</math> (labeled by superscript axial indices), and defined by the conditions</p>
+</div>
+<div data-bbox="437 86 972 108" data-label="Equation-Block">
+<math display="block">e_i^{(a)} e_{(b)}^i = \delta_a^b, \quad (98.2)</math>
+</div>
+<div data-bbox="35 116 972 178" data-label="Text">
+<p>i.e., each of the vectors <math>e_i^{(a)}</math> is orthogonal to the three vectors <math>e_{(b)}^i</math> with <math>b \neq a</math>. Multiplying (98.2) by <math>e_{(a)}^k</math>, we get <math>(e_{(a)}^k e_i^{(a)}) e_{(b)}^i = e_{(b)}^k</math>, from which we see that in addition to (98.2), the equation</p>
+</div>
+<div data-bbox="437 178 972 199" data-label="Equation-Block">
+<math display="block">e_i^{(a)} e_{(a)}^k = \delta_i^k \quad (98.3)</math>
+</div>
+<div data-bbox="35 209 351 228" data-label="Text">
+<p>is also automatically satisfied.</p>
+</div>
+<div data-bbox="61 228 779 250" data-label="Text">
+<p>Multiplying the equation <math>e_{(a)}^i e_{(c)i} = \eta_{ac}</math> on both sides by <math>\eta^{bc}</math>, we get:</p>
+</div>
+<div data-bbox="412 259 596 281" data-label="Equation-Block">
+<math display="block">e_{(a)}^i (\eta^{bc} e_{(c)i}) = \delta_a^b;</math>
+</div>
+<div data-bbox="35 292 411 312" data-label="Text">
+<p>comparing with (98.2), we find that</p>
+</div>
+<div data-bbox="357 321 972 344" data-label="Equation-Block">
+<math display="block">e_i^{(b)} = \eta^{bc} e_{(c)i}, \quad e_{(b)i} = \eta_{bc} e_i^{(c)}. \quad (98.4)</math>
+</div>
+<div data-bbox="35 354 972 455" data-label="Text">
+<p>Thus the lowering and raising of tetrad indices is done with the matrices <math>\eta_{bc}</math> and <math>\eta^{bc}</math>. The importance of the tetrads thus introduced is that one can express the metric tensor in terms of them. In fact, according to the definition of the relation between co- and contra-variant components of a four-vector, we have <math>e_i^{(a)} = g_{ii} e^{(a)i}</math>: multiplying by <math>e_{(a)k}</math> and using (98.3) and (98.4), we find:</p>
+</div>
+<div data-bbox="365 465 972 486" data-label="Equation-Block">
+<math display="block">g_{ik} = e_{(a)i} e_k^{(a)} = \eta_{ab} e_i^{(a)} e_k^{(b)}. \quad (98.5)</math>
+</div>
+<div data-bbox="38 496 696 517" data-label="Text">
+<p>The square of the line element with the metric tensor (98.5) is</p>
+</div>
+<div data-bbox="364 526 972 549" data-label="Equation-Block">
+<math display="block">ds^2 = \eta_{ab} (e_i^{(a)} dx^i) (e_k^{(b)} dx^k). \quad (98.6)</math>
+</div>
+<div data-bbox="35 561 972 682" data-label="Text">
+<p>As for the arbitrarily assignable matrix <math>\eta_{ab}</math>, the most natural choice is the "galilean" form (i.e. a diagonal matrix with elements 1, -1, -1, -1); then, according to (98.1) the coordinate vectors will be orthogonal, with one of them timelike and the other three spacelike.<sup>†</sup> We emphasize, however, that this choice is by no means necessary, and that situations are possible where, for one or another reason (e.g., symmetry properties of the metric) the choice of a nonorthogonal tetrad is advantageous.<sup>‡</sup></p>
+</div>
+<div data-bbox="35 682 972 722" data-label="Text">
+<p>The tetrad components of a four-vector <math>A^i</math> (and similarly for a four-tensor of any rank) are defined as its "projections" on the coordinate four-vectors:</p>
+</div>
+<div data-bbox="305 732 972 756" data-label="Equation-Block">
+<math display="block">A_{(a)} = e_i^{(a)} A_i, \quad A^{(a)} = e_i^{(a)} A^i = \eta^{ab} A_{(b)}. \quad (98.7)</math>
+</div>
+<div data-bbox="41 766 166 785" data-label="Text">
+<p>Conversely,</p>
+</div>
+<div data-bbox="356 788 972 811" data-label="Equation-Block">
+<math display="block">A_i = e_i^{(a)} A_{(a)}, \quad A^i = e_{(a)}^i A^{(a)}, \quad (98.8)</math>
+</div>
+<div data-bbox="35 832 975 900" data-label="Footnote">
+<p><sup>†</sup> Having chosen the linear forms <math>dx^{(a)} = e_i^{(a)} dx^i</math> as the segments of the coordinate axes in the given element of four-space (and taken "galilean" <math>\eta_{ab}</math>) we bring the metric in this element to galilean form. We emphasize once again that the forms <math>dx^{(a)}</math> are not in general exact differentials of any function of the coordinates.</p>
+</div>
+<div data-bbox="35 898 972 935" data-label="Footnote">
+<p><sup>‡</sup> The advantageous choice of the tetrad may be dictated by a previous reduction of <math>ds^2</math> to the form (98.6). Thus the expression for <math>ds^2</math> in the form (88.13) corresponds to coordinate vectors</p>
+</div>
+<div data-bbox="313 938 674 960" data-label="Equation-Block">
+<math display="block">e_i^{(0)} = (\sqrt{h}, -\sqrt{h} \mathbf{g}), \quad e_i^{(a)} = (0, \mathbf{e}^{(a)}),</math>
+</div>
+<div data-bbox="35 962 575 982" data-label="Footnote">
+<p>where the choice of the <math>\mathbf{e}^{(a)}</math> depends on the spatial form <math>dl^2</math>.</p>
+</div>

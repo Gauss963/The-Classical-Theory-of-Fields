@@ -1,0 +1,75 @@
+<div data-bbox="25 6 67 23" data-label="Page-Header">168</div>
+<div data-bbox="309 9 676 24" data-label="Page-Header">THE FIELD OF MOVING CHARGES</div>
+<div data-bbox="912 6 960 24" data-label="Page-Header">§ 65</div>
+<div data-bbox="25 35 960 75" data-label="Text">
+<p>Let us first assume that there is only a single point charge <math>e</math>. Then we obtain from (65.3) and (65.4),</p>
+</div>
+<div data-bbox="328 75 960 116" data-label="Equation-Block">
+<math display="block">\phi = \frac{e}{R} + \frac{e}{2c^2} \frac{\partial^2 R}{\partial t^2}, \quad \mathbf{A} = \frac{e\mathbf{v}}{cR}, \quad (65.5)</math>
+</div>
+<div data-bbox="25 126 447 146" data-label="Text">
+<p>where <math>R</math> is the distance from the charge.</p>
+</div>
+<div data-bbox="25 146 960 187" data-label="Text">
+<p>We choose in place of <math>\phi</math> and <math>\mathbf{A}</math> other potentials <math>\phi'</math> and <math>\mathbf{A}'</math>, making the transformation (see § 18):</p>
+</div>
+<div data-bbox="305 187 673 227" data-label="Equation-Block">
+<math display="block">\phi' = \phi - \frac{1}{c} \frac{\partial f}{\partial t}, \quad \mathbf{A}' = \mathbf{A} + \text{grad } f,</math>
+</div>
+<div data-bbox="25 235 417 256" data-label="Text">
+<p>in which we choose for <math>f</math> the function</p>
+</div>
+<div data-bbox="420 264 536 303" data-label="Equation-Block">
+<math display="block">f = \frac{e}{2c} \frac{\partial R}{\partial t}.</math>
+</div>
+<div data-bbox="25 307 168 326" data-label="Text">
+<p>Then we get†</p>
+</div>
+<div data-bbox="305 327 640 367" data-label="Equation-Block">
+<math display="block">\phi' = \frac{e}{R}, \quad \mathbf{A}' = \frac{e\mathbf{v}}{cR} + \frac{e}{2c} \nabla \frac{\partial R}{\partial t}.</math>
+</div>
+<div data-bbox="25 376 962 456" data-label="Text">
+<p>To calculate <math>\mathbf{A}'</math> we note first of all that <math>\nabla(\partial R/\partial t) = (\partial/\partial t)\nabla R</math>. The grad operator here means differentiation with respect to the coordinates of the field point at which we seek the value of <math>\mathbf{A}'</math>. Therefore <math>\nabla R</math> is the unit vector <math>\mathbf{n}</math>, directed from the charge <math>e</math> to the field point, so that</p>
+</div>
+<div data-bbox="400 462 569 500" data-label="Equation-Block">
+<math display="block">\mathbf{A}' = \frac{e\mathbf{v}}{cR} + \frac{e}{2c} \dot{\mathbf{n}}.</math>
+</div>
+<div data-bbox="25 501 181 520" data-label="Text">
+<p>We also write:</p>
+</div>
+<div data-bbox="351 521 598 564" data-label="Equation-Block">
+<math display="block">\dot{\mathbf{n}} = \frac{\partial}{\partial t} \left( \frac{\mathbf{R}}{R} \right) = \frac{\dot{\mathbf{R}}}{R} - \frac{\mathbf{R}\dot{\mathbf{R}}}{R^2}.</math>
+</div>
+<div data-bbox="25 573 960 616" data-label="Text">
+<p>But the derivative <math>-\dot{\mathbf{R}}</math> for a given field point is the velocity <math>\mathbf{v}</math> of the charge, and the derivative <math>\dot{\mathbf{R}}</math> is easily determined by differentiating <math>R^2 = \mathbf{R}^2</math>, that is, by writing</p>
+</div>
+<div data-bbox="378 620 605 640" data-label="Equation-Block">
+<math display="block">R\dot{\mathbf{R}} = \mathbf{R} \cdot \dot{\mathbf{R}} = -\mathbf{R} \cdot \mathbf{v}.</math>
+</div>
+<div data-bbox="25 642 89 661" data-label="Text">
+<p>Thus,</p>
+</div>
+<div data-bbox="375 664 558 702" data-label="Equation-Block">
+<math display="block">\dot{\mathbf{n}} = \frac{-\mathbf{v} + \mathbf{n}(\mathbf{n} \cdot \mathbf{v})}{R}.</math>
+</div>
+<div data-bbox="25 713 624 734" data-label="Text">
+<p>Substituting this in the expression for <math>\mathbf{A}'</math>, we get finally:</p>
+</div>
+<div data-bbox="328 741 960 782" data-label="Equation-Block">
+<math display="block">\phi' = \frac{e}{R}, \quad \mathbf{A}' = \frac{e[\mathbf{v} + (\mathbf{v} \cdot \mathbf{n})\mathbf{n}]}{2cR}. \quad (65.6)</math>
+</div>
+<div data-bbox="25 792 962 813" data-label="Text">
+<p>If there are several charges then we must, clearly, sum these expressions over all the charges.</p>
+</div>
+<div data-bbox="25 812 963 874" data-label="Text">
+<p>Substituting these expressions in (65.2), we obtain the Lagrangian <math>L_a</math> for the charge <math>e_a</math> (for a fixed motion of the other charges). In doing this we must also expand the first term in (65.2) in powers of <math>v_a/c</math>, retaining terms up to the second order. Thus we find:</p>
+</div>
+<div data-bbox="117 880 829 924" data-label="Equation-Block">
+<math display="block">L_a = \frac{m_a v_a^2}{2} + \frac{1}{8} \frac{m_a v_a^4}{c^2} - e_a \sum_b \frac{e_b}{R_{ab}} + \frac{e_a}{2c^2} \sum_b \frac{e_b}{R_{ab}} [\mathbf{v}_a \cdot \mathbf{v}_b + (\mathbf{v}_a \cdot \mathbf{n}_{ab})(\mathbf{v}_b \cdot \mathbf{n}_{ab})]</math>
+</div>
+<div data-bbox="25 931 930 953" data-label="Text">
+<p>(the summation goes over all the charges except <math>e_a</math>; <math>\mathbf{n}_{ab}</math> is the unit vector from <math>e_b</math> to <math>e_a</math>).</p>
+</div>
+<div data-bbox="45 965 860 984" data-label="Footnote">
+<p>† These potentials no longer satisfy the Lorentz condition (62.1), nor the equations (62.3–4).</p>
+</div>

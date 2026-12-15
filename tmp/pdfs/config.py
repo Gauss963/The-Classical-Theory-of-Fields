@@ -39,3 +39,9 @@ def plate(a,b,w=390,c=3):
   top=max([u for x,t,r,u,s in lines[p-1] if u<y-26 and (len(s)>32 or 'Fic.' in s)]+[20])
   cells.append([p,y+3,y+4-top,10,405])
  pics.sheet(cells,w,c)
+
+def final(s):
+ s=re.sub(r"('+)(_(?:\{[^{}]+\}|[a-zA-Z0-9]))(?= *\^)",r'\2\1',s)
+ s=re.sub(r"(\\mathcal\{E\}|[pv])_(\d)'_\{(\\m(?:ax|in))\}",r"\1'_{\2\,\3}",s)
+ s=re.sub(r'\\(?:text|mathrm|operatorname)\{(\\nabla[^{}]*)\}',r'\1 ',s)
+ return s

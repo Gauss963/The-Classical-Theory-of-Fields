@@ -1,0 +1,63 @@
+<div data-bbox="25 9 72 29" data-label="Page-Header">§ 74</div>
+<div data-bbox="162 11 821 29" data-label="Page-Header">SYNCHROTRON RADIATION (MAGNETIC BREMSSTRAHLUNG)</div>
+<div data-bbox="918 9 963 27" data-label="Page-Header">203</div>
+<div data-bbox="234 40 963 85" data-label="Equation-Block">
+<math display="block">I_n = 0.52 \frac{e^4 H^2}{m^2 c^3} \left( \frac{mc^2}{\mathcal{E}} \right)^2 n^\dagger, \quad 1 \ll n \ll \left( \frac{\mathcal{E}}{mc^2} \right)^3. \quad (74.14)</math>
+</div>
+<div data-bbox="27 99 963 140" data-label="Text">
+<p>For <math>u \gg 1</math>, we can use the asymptotic expression for the Airy function (see the footnote on p. 149, and obtain):</p>
+</div>
+<div data-bbox="164 147 963 216" data-label="Equation-Block">
+<math display="block">I_n = \frac{e^4 H^2 \left( \frac{mc^2}{\mathcal{E}} \right)^\dagger n^\dagger}{2\sqrt{\pi m^2 c^3}} \exp \left\{ -\frac{2}{3} n \left( \frac{mc^2}{\mathcal{E}} \right)^3 \right\}, \quad n \gg \left( \frac{\mathcal{E}}{mc^2} \right)^3 \quad (74.15)</math>
+</div>
+<div data-bbox="27 226 564 247" data-label="Text">
+<p>that is, the intensity drops exponentially for large <math>n</math>.</p>
+</div>
+<div data-bbox="52 246 543 266" data-label="Text">
+<p>Consequently the spectrum has a maximum for</p>
+</div>
+<div data-bbox="398 275 539 317" data-label="Equation-Block">
+<math display="block">n \sim \left( \frac{\mathcal{E}}{mc^2} \right)^3,</math>
+</div>
+<div data-bbox="27 328 946 350" data-label="Text">
+<p>and the main part of the radiation is concentrated in the region of frequencies for which</p>
+</div>
+<div data-bbox="300 359 963 403" data-label="Equation-Block">
+<math display="block">\omega \sim \omega_H \left( \frac{\mathcal{E}}{mc^2} \right)^3 = \frac{eH}{mc} \left( \frac{\mathcal{E}}{mc^2} \right)^2. \quad (74.16)</math>
+</div>
+<div data-bbox="27 416 963 477" data-label="Text">
+<p>These values of <math>\omega</math> are very large, compared to the distance <math>\omega_H</math> between neighboring frequencies. We may say that the spectrum has a “quasicontinuous” character, consisting of a large number of closely spaced lines.</p>
+</div>
+<div data-bbox="27 477 963 518" data-label="Text">
+<p>In place of the distribution function <math>I_n</math> we can therefore introduce a distribution over the continuous series of frequencies <math>\omega = n\omega_H</math>, writing</p>
+</div>
+<div data-bbox="375 527 579 569" data-label="Equation-Block">
+<math display="block">dI = I_n dn = I_n \frac{d\omega}{\omega_H}.</math>
+</div>
+<div data-bbox="27 580 963 641" data-label="Text">
+<p>For numerical computations it is convenient to express this distribution in terms of the MacDonald function <math>K_\nu</math>.<sup>†</sup> After some simple transformations of formula (74.13), it can be written as</p>
+</div>
+<div data-bbox="211 642 963 706" data-label="Equation-Block">
+<math display="block">dI = d\omega \frac{\sqrt{3} e^3 H}{2\pi mc^2} F \left( \frac{\omega}{\omega_c} \right), \quad F(\xi) = \xi \int_{\xi}^{\infty} K_{\frac{1}{2}}(\xi) d\xi, \quad (74.17)</math>
+</div>
+<div data-bbox="27 712 301 730" data-label="Text">
+<p>where we use the notation</p>
+</div>
+<div data-bbox="376 729 963 772" data-label="Equation-Block">
+<math display="block">\omega_c = \frac{3eH}{2mc} \left( \frac{\mathcal{E}}{mc^2} \right)^2. \quad (74.18)</math>
+</div>
+<div data-bbox="27 785 501 806" data-label="Text">
+<p>Figure 17 shows a graph of the function <math>F(\xi)</math>.</p>
+</div>
+<div data-bbox="27 831 963 866" data-label="Footnote">
+<p><sup>†</sup> The connection between the Airy function and the function <math>K_{1/3}</math> is given by formula (4) of the footnote on p. 149. In the further transformations one uses the recursion relations</p>
+</div>
+<div data-bbox="211 874 780 906" data-label="Equation-Block">
+<math display="block">K_{\nu-1}(x) - K_{\nu+1}(x) = -\frac{2\nu}{x} K_\nu, \quad 2K'_\nu(x) = -K_{\nu-1}(x) - K_{\nu+1}(x),</math>
+</div>
+<div data-bbox="27 916 545 936" data-label="Text">
+<p>where <math>K_{-\nu}(x) = K_\nu(x)</math>. In particular, it is easy to show that</p>
+</div>
+<div data-bbox="358 940 627 980" data-label="Equation-Block">
+<math display="block">\Phi'(t) = -\frac{t}{\sqrt{3\pi}} K_{2/3} \left( \frac{2}{3} t^{3/2} \right).</math>
+</div>

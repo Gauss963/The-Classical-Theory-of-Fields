@@ -1,0 +1,150 @@
+note: Running TeX ...
+warning: chapter3:22: Underfull \hbox (badness 1286) in paragraph at lines 21--22
+warning: chapter9:302: Overfull \hbox (34.75531pt too wide) detected at line 302
+error: chapter9:656: ! LaTeX Error: File `figures/fig015.tex' not found.
+note: Writing `main.log` (43.5576171875 KiB)
+error: something bad happened inside XeTeX; its output follows:
+
+===============================================================================
+(main.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-02-24> (book.cls
+Document Class: book 2021/10/04 v1.4n Standard LaTeX document class
+(bk11.clo)) (fontenc.sty (t1lmr.fd)) (lmodern.sty) (fontspec.sty (xparse.sty
+(expl3.sty (l3backend-xetex.def))) (fontspec-xetex.sty (fontenc.sty)
+(fontspec.cfg))) (geometry.sty (keyval.sty) (ifvtex.sty (iftex.sty)))
+(amsmath.sty
+For additional information on amsmath, use the `?' option.
+(amstext.sty (amsgen.sty)) (amsbsy.sty) (amsopn.sty)) (amssymb.sty
+(amsfonts.sty)) (amsthm.sty) (mathtools.sty (calc.sty) (mhsetup.sty)) (bm.sty)
+(microtype.sty (etoolbox.sty) (microtype-xetex.def) (microtype.cfg))
+(graphicx.sty (graphics.sty (trig.sty) (graphics.cfg) (xetex.def))) (tikz.sty
+(pgf.sty (pgfrcs.sty (pgfutil-common.tex (pgfutil-common-lists.tex))
+(pgfutil-latex.def) (pgfrcs.code.tex (pgf.revision.tex))) (pgfcore.sty
+(pgfsys.sty (pgfsys.code.tex (pgfkeys.code.tex (pgfkeysfiltered.code.tex))
+(pgf.cfg) (pgfsys-xetex.def (pgfsys-dvipdfmx.def (pgfsys-common-pdf.def))))
+(pgfsyssoftpath.code.tex) (pgfsysprotocol.code.tex)) (xcolor.sty (color.cfg))
+(pgfcore.code.tex (pgfmath.code.tex (pgfmathcalc.code.tex (pgfmathutil.code.tex
+) (pgfmathparser.code.tex) (pgfmathfunctions.code.tex
+(pgfmathfunctions.basic.code.tex) (pgfmathfunctions.trigonometric.code.tex)
+(pgfmathfunctions.random.code.tex) (pgfmathfunctions.comparison.code.tex)
+(pgfmathfunctions.base.code.tex) (pgfmathfunctions.round.code.tex)
+(pgfmathfunctions.misc.code.tex) (pgfmathfunctions.integerarithmetics.code.tex)
+)) (pgfmathfloat.code.tex)) (pgfint.code.tex) (pgfcorepoints.code.tex)
+(pgfcorepathconstruct.code.tex) (pgfcorepathusage.code.tex)
+(pgfcorescopes.code.tex) (pgfcoregraphicstate.code.tex)
+(pgfcoretransformations.code.tex) (pgfcorequick.code.tex)
+(pgfcoreobjects.code.tex) (pgfcorepathprocessing.code.tex)
+(pgfcorearrows.code.tex) (pgfcoreshade.code.tex) (pgfcoreimage.code.tex
+(pgfcoreexternal.code.tex)) (pgfcorelayers.code.tex)
+(pgfcoretransparency.code.tex) (pgfcorepatterns.code.tex) (pgfcorerdf.code.tex)
+)) (pgfmoduleshapes.code.tex) (pgfmoduleplot.code.tex)
+(pgfcomp-version-0-65.sty) (pgfcomp-version-1-18.sty)) (pgffor.sty (pgfkeys.sty
+ (pgfkeys.code.tex)) (pgfmath.sty (pgfmath.code.tex)) (pgffor.code.tex
+(pgfmath.code.tex))) (tikz.code.tex (pgflibraryplothandlers.code.tex)
+(pgfmodulematrix.code.tex) (tikzlibrarytopaths.code.tex)))
+(pgflibraryarrows.meta.code.tex) (tikzlibrarycalc.code.tex)
+(tikzlibrarydecorations.pathmorphing.code.tex (tikzlibrarydecorations.code.tex
+(pgfmoduledecorations.code.tex)) (pgflibrarydecorations.pathmorphing.code.tex))
+ (tikzlibrarydecorations.markings.code.tex
+(pgflibrarydecorations.markings.code.tex)) (tikzlibrarypatterns.code.tex
+(pgflibrarypatterns.code.tex)) (tikzlibraryshapes.code.tex
+(tikzlibraryshapes.geometric.code.tex (pgflibraryshapes.geometric.code.tex))
+(tikzlibraryshapes.misc.code.tex (pgflibraryshapes.misc.code.tex))
+(tikzlibraryshapes.symbols.code.tex (pgflibraryshapes.symbols.code.tex))
+(tikzlibraryshapes.arrows.code.tex (pgflibraryshapes.arrows.code.tex))
+(tikzlibraryshapes.callouts.code.tex (pgflibraryshapes.callouts.code.tex))
+(tikzlibraryshapes.multipart.code.tex (pgflibraryshapes.multipart.code.tex)))
+(tikzlibrarypositioning.code.tex) (tikzlibraryangles.code.tex)
+(tikzlibraryquotes.code.tex) (tikzlibrary3d.code.tex) (diagram-styles
+(tikzlibraryintersections.code.tex (pgflibraryintersections.code.tex
+(pgflibraryfpu.code.tex)))) (pgfplots.sty (pgfplots.revision.tex)
+(pgfplots.code.tex (pgfplotscore.code.tex (pgfplotssysgeneric.code.tex))
+(pgfplotslibrary.code.tex) (pgfplotsoldpgfsupp_loader.code.tex)
+(pgfplotsutil.code.tex (pgfplotsliststructure.code.tex)
+(pgfplotsliststructureext.code.tex) (pgfplotsarray.code.tex)
+(pgfplotsmatrix.code.tex) (pgfplotstableshared.code.tex)
+(pgfplotsdeque.code.tex) (pgfplotsbinary.code.tex (pgfplotsbinary.data.code.tex
+)) (pgfplotsutil.verb.code.tex) (pgflibrarypgfplots.surfshading.code.tex
+(pgflibrarypgfplots.surfshading.pgfsys-xetex.def
+(pgflibrarypgfplots.surfshading.pgfsys-dvipdfmx.def))))
+(pgfplotscolormap.code.tex (pgfplotscolor.code.tex))
+(pgfplotsstackedplots.code.tex) (pgfplotsplothandlers.code.tex
+(pgfplotsmeshplothandler.code.tex (pgfplotsmeshplotimage.code.tex)))
+(pgfplots.scaling.code.tex) (pgfplotscoordprocessing.code.tex)
+(pgfplots.errorbars.code.tex) (pgfplots.markers.code.tex)
+(pgfplotsticks.code.tex) (pgfplots.paths.code.tex)
+(tikzlibrarydecorations.pathreplacing.code.tex
+(pgflibrarydecorations.pathreplacing.code.tex))
+(tikzlibrarypgfplots.contourlua.code.tex)) (tikzlibraryplotmarks.code.tex
+(pgflibraryplotmarks.code.tex))) (caption.sty (caption3.sty)) (float.sty)
+(array.sty) (booktabs.sty) (enumitem.sty) (needspace.sty) (multicol.sty)
+(titlesec.sty) (hyperref.sty (ltxcmds.sty) (pdftexcmds.sty (infwarerr.sty))
+(kvsetkeys.sty) (kvdefinekeys.sty) (pdfescape.sty) (hycolor.sty)
+(letltxmacro.sty) (auxhook.sty) (kvoptions.sty) (pd1enc.def) (intcalc.sty)
+(etexcmds.sty) (puenc.def) (url.sty) (bitset.sty (bigintcalc.sty))
+(atbegshi-ltx.sty)) (hxetex.def (stringenc.sty) (rerunfilecheck.sty
+(atveryend-ltx.sty) (uniquecounter.sty)))
+No file main.aux.
+(ts1cmr.fd)
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+(mt-LatinModernRoman.cfg)
+Package pgfplots notification 'compat/show suggested version=true': document ha
+s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+
+(nameref.sty (refcount.sty) (gettitlestring.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(cover.tex) [1] [2] (publication [1] (ot1lmr.fd) (omllmm.fd) (omslmsy.fd)
+(omxlmex.fd) (umsa.fd) (mt-msa.cfg) (umsb.fd) (mt-msb.cfg) [2] (figures/imprint
+) [3] (figures/reed) [4]) (preface [5] [6] [7]) (notation [8]) [9] (chapter1
+Chapter I.
+[1] (figures/fig001) [2] [3] [4] [5] (figures/fig002) [6] [7] [8] [9] [10]
+[11] [12] [13] [14] [15] [16] [17] [18] [19] [20]) (chapter2 [21]
+Chapter II.
+[22] [23] [24] [25] [26] [27] [28] (figures/fig003) [29] [30] [31] [32]
+[33] [34] [35] (figures/fig004) (figures/fig005) [36] [37] [38]) (chapter3
+[39]
+Chapter III.
+[40]
+Underfull \hbox (badness 1286) in paragraph at lines 21--22
+[]\TU/lmr/m/n/10.95 From this discussion we can draw certain conclusions concer
+ning the treatment of
+[41] [42] [43] [44] [45] [46] [47] [48] [49] [50] [51] (figures/fig006)
+[52] [53] [54] [55] [56] [57] [58] [59] [60]) (chapter4 [61]
+Chapter IV.
+[62] [63] [64] [65] [66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76]
+[77] [78] [79] [80] [81]) (chapter5 [82]
+Chapter V.
+[83] [84] [85] [86] [87] [88] [89] [90] [91] [92] [93] [94] [95] [96] [97]
+[98] [99]) (chapter6 [100]
+Chapter VI.
+[101] [102] [103] [104] [105] [106] [107] [108] [109] [110] [111] [112]
+[113] [114] [115] [116] [117] [118] [119] [120]) (chapter7 [121]
+Chapter VII.
+[122] [123] (figures/fig007) [124] [125] [126] [127] [128] [129] [130]
+(figures/fig008) [131] [132] [133] [134] [135] [136] (figures/fig009) [137]
+[138] (figures/fig010) [139] [140] [141] (figures/fig011) [142] [143]
+(figures/fig012) [144] [145] (figures/fig013) [146] (figures/fig014) [147])
+(chapter8 [148] [149]
+Chapter VIII.
+[150] [151] [152] [153] [154] [155] [156] [157] [158] [159]) (chapter9 [160]
+Chapter IX.
+[161] [162] [163] [164] [165] [166] [167] [168] [169] [170] [171]
+Overfull \hbox (34.75531pt too wide) detected at line 302
+\OML/lmm/m/it/10.95 I[] \OT1/lmr/m/n/10.95 = [][] [][] [] \OML/lmm/m/it/10.95 :
+
+[172] [173] [174] [175] [176] [177] [178] [179] [180] [181] [182] [183]
+[184] [185]
+! ! LaTeX Error: File `figures/fig015.tex' not found..
+\@missingfileerror ...or: File `#1.#2' not found.}
+                                                  
+l.656   \centering\input{figures/fig015}
+                                        
+Output written on main.xdv (196 pages, 4735840 bytes).
+Transcript written on main.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified

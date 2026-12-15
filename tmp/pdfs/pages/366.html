@@ -1,0 +1,57 @@
+<div data-bbox="31 11 74 27" data-label="Page-Header">354</div>
+<div data-bbox="368 14 624 28" data-label="Page-Header">GRAVITATIONAL WAVES</div>
+<div data-bbox="900 11 964 28" data-label="Page-Header">§ 110</div>
+<div data-bbox="31 40 966 81" data-label="Text">
+<p>where <math>R_0</math> is the distance from the origin, chosen anywhere in the interior of the system. From now on we shall, for brevity, omit the index <math>t - (R_0/c)</math> in the integrand.</p>
+</div>
+<div data-bbox="31 81 966 121" data-label="Text">
+<p>For the evaluation of these integrals we use equation (110.2). Dropping the index on the <math>\tau_i^k</math> and separating space and time components, we write (110.2) in the form</p>
+</div>
+<div data-bbox="292 127 973 167" data-label="Equation-Block">
+<math display="block">\frac{\partial \tau_{\alpha\gamma}}{\partial x^\gamma} - \frac{\partial \tau_{\alpha 0}}{\partial x^0} = 0, \quad \frac{\partial \tau_{0\gamma}}{\partial x^\gamma} - \frac{\partial \tau_{00}}{\partial x^0} = 0. \quad (110.5)</math>
+</div>
+<div data-bbox="31 180 700 200" data-label="Text">
+<p>Multiplying the first equation by <math>x^\beta</math>, we integrate over all space,</p>
+</div>
+<div data-bbox="173 208 806 251" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial x^0} \int \tau_{\alpha 0} x^\beta dV = \int \frac{\partial \tau_{\alpha\gamma}}{\partial x^\gamma} x^\beta dV = \int \frac{\partial (\tau_{\alpha\gamma} x^\beta)}{\partial x^\gamma} dV - \int \tau_{\alpha\beta} dV.</math>
+</div>
+<div data-bbox="31 260 966 320" data-label="Text">
+<p>Since at infinity <math>\tau_{ik} = 0</math>, the first integral on the right, after transformation by Gauss' theorem, vanishes. Taking half the sum of the remaining equation and the same equation with transposed indices, we find</p>
+</div>
+<div data-bbox="269 328 704 370" data-label="Equation-Block">
+<math display="block">\int \tau_{\alpha\beta} dV = -\frac{1}{2} \frac{\partial}{\partial x^0} \int (\tau_{\alpha 0} x^\beta + \tau_{\beta 0} x^\alpha) dV.</math>
+</div>
+<div data-bbox="31 381 966 422" data-label="Text">
+<p>Next, we multiply the second equation of (110.5) by <math>x^\alpha x^\beta</math>, and again integrate over all space. An analogous transformation leads to</p>
+</div>
+<div data-bbox="243 430 712 472" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial x^0} \int \tau_{00} x^\alpha x^\beta dV = -\int (\tau_{\alpha 0} x^\beta + \tau_{\beta 0} x^\alpha) dV.</math>
+</div>
+<div data-bbox="31 480 402 500" data-label="Text">
+<p>Comparing the two results, we find</p>
+</div>
+<div data-bbox="314 508 966 551" data-label="Equation-Block">
+<math display="block">\int \tau_{\alpha\beta} dV = \frac{1}{2} \frac{\partial^2}{\partial x_0^2} \int \tau_{00} x^\alpha x^\beta dV. \quad (110.6)</math>
+</div>
+<div data-bbox="31 559 966 639" data-label="Text">
+<p>Thus the integrals of all the <math>\tau_{\alpha\beta}</math> appear as expressions in terms of integrals containing only the component <math>\tau_{00}</math>. But this component, as was shown earlier, is simply equal to the corresponding component <math>T_{00}</math> of the energy-momentum tensor and can be written to sufficient accuracy [see (99.1)] as:</p>
+</div>
+<div data-bbox="434 639 966 660" data-label="Equation-Block">
+<math display="block">\tau_{00} = \mu c^2. \quad (110.7)</math>
+</div>
+<div data-bbox="31 681 864 702" data-label="Text">
+<p>Substituting this in (110.6) and introducing the time <math>t = x^0/c</math>, we find for (110.4)</p>
+</div>
+<div data-bbox="337 715 966 759" data-label="Equation-Block">
+<math display="block">\psi_{\alpha\beta} = -\frac{2k}{c^4 R_0} \frac{\partial^2}{\partial t^2} \int \mu x^\alpha x^\beta dV. \quad (110.8)</math>
+</div>
+<div data-bbox="31 767 966 866" data-label="Text">
+<p>At large distances from the bodies, we can consider the waves as plane (over not too large regions of space). Therefore we can calculate the flux of energy radiated by the system, say along the direction of the <math>x^1</math> axis, by using formula (107.12). In this formula there enter the components <math>h_{23} = \psi_{23}</math> and <math>h_{22} - h_{33} = \psi_{22} - \psi_{33}</math>. From (110.8), we find for them the expressions†</p>
+</div>
+<div data-bbox="196 867 966 910" data-label="Equation-Block">
+<math display="block">h_{23} = -\frac{2k}{3c^4 R_0} \ddot{D}_{23}, \quad h_{22} - h_{33} = -\frac{2k}{3c^4 R_0} (\ddot{D}_{22} - \ddot{D}_{33}) \quad (110.9)</math>
+</div>
+<div data-bbox="31 934 966 982" data-label="Footnote">
+<p>† The tensor (110.8) does not satisfy the conditions under which formula (107.12) was derived. However, the transformation of reference frame that brings the <math>h_{ik}</math> to the required gauge does not affect the values of the components of (110.9) that are used here.</p>
+</div>

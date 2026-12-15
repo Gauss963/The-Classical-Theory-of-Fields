@@ -1,0 +1,66 @@
+<div data-bbox="28 15 75 33" data-label="Page-Header">
+<p>§ 70</p>
+</div>
+<div data-bbox="202 18 792 34" data-label="Page-Header">
+<p>RADIATION IN THE CASE OF COULOMB INTERACTION</p>
+</div>
+<div data-bbox="928 18 970 35" data-label="Page-Header">
+<p>185</p>
+</div>
+<div data-bbox="28 47 968 88" data-label="Text">
+<p>The calculation of the Fourier components (we are now dealing with expansion in a Fourier integral) proceeds in complete analogy to the preceding case. We find the result:</p>
+</div>
+<div data-bbox="235 95 968 140" data-label="Equation-Block">
+<math display="block">x_\omega = \frac{\pi a}{\omega} H_{iv}^{(1)'}(iv\epsilon), \quad y_\omega = -\frac{\pi a\sqrt{\epsilon^2-1}}{\omega\epsilon} H_{iv}^{(1)}(iv\epsilon). \quad (70.15)</math>
+</div>
+<div data-bbox="28 149 968 189" data-label="Text">
+<p>where <math>H_{iv}^{(1)}</math> is the Hankel function of the first kind, of order <math>iv</math>, and we have introduced the notation</p>
+</div>
+<div data-bbox="375 193 968 260" data-label="Equation-Block">
+<math display="block">v = \frac{\omega}{\sqrt{\frac{\alpha}{\mu a^3}}} = \frac{\omega\alpha}{\mu v_0^3} \quad (70.16)</math>
+</div>
+<div data-bbox="26 269 966 310" data-label="Text">
+<p>(<math>v_0</math> is the relative velocity of the particles at infinity; the energy <math>\epsilon = \mu v_0^2/2</math>).† In the calculation we have used the formula from the theory of Bessel functions:</p>
+</div>
+<div data-bbox="308 316 966 368" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{+\infty} e^{p\zeta - ix \sinh^2 \zeta} d\zeta = i\pi H_p^{(1)}(ix). \quad (70.17)</math>
+</div>
+<div data-bbox="50 377 411 396" data-label="Text">
+<p>Substituting (70.15) in the formula</p>
+</div>
+<div data-bbox="258 405 719 449" data-label="Equation-Block">
+<math display="block">d\epsilon_\omega = \frac{4\omega^4\mu^2}{3c^3} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 (|x_\omega|^2 + |y_\omega|^2) \frac{d\omega}{2\pi}</math>
+</div>
+<div data-bbox="25 451 240 471" data-label="Text">
+<p>[see (67.10)], we get:</p>
+</div>
+<div data-bbox="148 479 966 524" data-label="Equation-Block">
+<math display="block">d\epsilon_\omega = \frac{\pi\mu^2\alpha^2\omega^2}{6c^3\epsilon^2} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \left\{ [H_{iv}^{(1)'}(iv\epsilon)]^2 + \frac{\epsilon^2-1}{\epsilon^2} [H_{iv}^{(1)}(iv\epsilon)]^2 \right\} d\omega. \quad (70.18)</math>
+</div>
+<div data-bbox="23 534 966 655" data-label="Text">
+<p>A quantity of greater interest is the “effective radiation” during the scattering of a parallel beam of particles (see § 68). To calculate it, we multiply <math>d\epsilon_\omega</math> by <math>2\pi\varrho d\varrho</math> and integrate over all <math>\varrho</math> from zero to infinity. We transform from an integral over <math>\varrho</math> to one over <math>\epsilon</math> (between the limits 1 and <math>\infty</math>) using the fact that <math>2\pi\varrho d\varrho = 2\pi a^2\epsilon d\epsilon</math>; this relation follows from the definition (70.12), in which the angular momentum <math>M</math> and the energy <math>\epsilon</math> are related to the impact parameter <math>\varrho</math> and the velocity <math>v_0</math> by</p>
+</div>
+<div data-bbox="352 654 610 694" data-label="Equation-Block">
+<math display="block">M = \mu\varrho v_0, \quad \epsilon = \mu \frac{v_0^2}{2}.</math>
+</div>
+<div data-bbox="23 708 809 728" data-label="Text">
+<p>The resultant integral can be directly integrated with the aid of the formula</p>
+</div>
+<div data-bbox="280 738 670 781" data-label="Equation-Block">
+<math display="block">z \left[ Z_p'^2 + \left( \frac{p^2}{z^2} - 1 \right) Z_p^2 \right] = \frac{d}{dz} (zZ_p Z_p'),</math>
+</div>
+<div data-bbox="23 792 964 851" data-label="Text">
+<p>where <math>Z_p(z)</math> is an arbitrary solution of the Bessel equation of order <math>p</math>.‡ Keeping in mind that for <math>\epsilon \rightarrow \infty</math>, the Hankel function <math>H_{iv}^{(1)}(iv\epsilon)</math> goes to zero, we get as our result the following formula:</p>
+</div>
+<div data-bbox="209 852 964 895" data-label="Equation-Block">
+<math display="block">dx_\omega = \frac{4\pi^2\alpha^3\omega}{3c^3\mu v_0^5} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 |H_{iv}^{(1)}(iv)| H_{iv}^{(1)'}(iv) d\omega. \quad (70.19)</math>
+</div>
+<div data-bbox="44 916 853 938" data-label="Footnote">
+<p>† Note that the function <math>H_{iv}^{(1)}(iv\epsilon)</math> is purely imaginary, while its derivative <math>H_{iv}^{(1)'}(iv\epsilon)</math> is real.</p>
+</div>
+<div data-bbox="44 934 584 951" data-label="Footnote">
+<p>‡ This formula is a direct consequence of the Bessel equation</p>
+</div>
+<div data-bbox="358 953 612 985" data-label="Equation-Block">
+<math display="block">Z'' + \frac{1}{z} Z' + \left( 1 - \frac{p^2}{z^2} \right) Z = 0.</math>
+</div>

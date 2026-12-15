@@ -1,0 +1,42 @@
+<div data-bbox="35 9 78 26" data-label="Page-Header">268</div>
+<div data-bbox="289 12 720 27" data-label="Page-Header">THE GRAVITATIONAL FIELD EQUATIONS</div>
+<div data-bbox="922 9 973 27" data-label="Page-Header">§ 93</div>
+<div data-bbox="37 45 562 64" data-label="Section-Header">
+<h3>§ 93. The action function for the gravitational field</h3>
+</div>
+<div data-bbox="35 74 973 135" data-label="Text">
+<p>To arrive at the equations determining the gravitational field, it is necessary first to determine the action <math>S_g</math> for this field. The required equations can then be obtained by varying the sum of the actions of field plus material particles.</p>
+</div>
+<div data-bbox="35 135 973 281" data-label="Text">
+<p>Just as for the electromagnetic field, the action <math>S_g</math> must be expressed in terms of a scalar integral <math>\int G\sqrt{-g} d\Omega</math>, taken over all space and over the time coordinate <math>x^0</math> between two given values. To determine this scalar we shall start from the fact that the equations of the gravitational field must contain derivatives of the “potentials” no higher than the second (just as is the case for the electromagnetic field). Since the field equations are obtained by varying the action, it is necessary that the integrand <math>G</math> contain derivatives of <math>g_{ik}</math> no higher than first order; thus <math>G</math> must contain only the tensor <math>g_{ik}</math> and the quantities <math>\Gamma_{kl}^i</math>.</p>
+</div>
+<div data-bbox="33 279 973 448" data-label="Text">
+<p>However, it is impossible to construct an invariant from the quantities <math>g_{ik}</math> and <math>\Gamma_{kl}^i</math> alone. This is immediately clear from the fact that by a suitable choice of coordinate system we can always make all the quantities <math>\Gamma_{kl}^i</math> zero at a given point. There is, however, the scalar <math>R</math> (the curvature of the four-space), which though it contains in addition to the <math>g_{ik}</math> and its first derivatives also the second derivatives of <math>g_{ik}</math>, is linear in the second derivatives. Because of this linearity, the invariant integral <math>\int R\sqrt{-g} d\Omega</math> can be transformed by means of Gauss’ theorem to the integral of an expression not containing the second derivatives. Namely, <math>\int R\sqrt{-g} d\Omega</math> can be presented in the form</p>
+</div>
+<div data-bbox="221 454 744 500" data-label="Equation-Block">
+<math display="block">\int R\sqrt{-g} d\Omega = \int G\sqrt{-g} d\Omega + \int \frac{\partial(\sqrt{-g} w^i)}{\partial x^i} d\Omega,</math>
+</div>
+<div data-bbox="33 504 973 664" data-label="Text">
+<p>where <math>G</math> contains only the tensor <math>g_{ik}</math> and its first derivatives, and the integrand of the second integral has the form of a divergence of a certain quantity <math>w^i</math> (the detailed calculation is given at the end of this section). According to Gauss’ theorem, this second integral can be transformed into an integral over a hypersurface surrounding the four-volume over which the integration is carried out in the other two integrals. When we vary the action, the variation of the second term on the right vanishes, since in the principle of least action, the variations of the field at the limits of the region of integration are zero. Consequently, we may write</p>
+</div>
+<div data-bbox="312 666 658 696" data-label="Equation-Block">
+<math display="block">\delta \int R\sqrt{-g} d\Omega = \delta \int G\sqrt{-g} d\Omega.</math>
+</div>
+<div data-bbox="32 702 970 743" data-label="Text">
+<p>The left side is a scalar; therefore the expression on the right is also a scalar (the quantity <math>G</math> itself is, of course, not a scalar).</p>
+</div>
+<div data-bbox="32 743 970 783" data-label="Text">
+<p>The quantity <math>G</math> satisfies the condition imposed above, since it contains only the <math>g_{ik}</math> and its derivatives. Thus we may write</p>
+</div>
+<div data-bbox="194 788 970 832" data-label="Equation-Block">
+<math display="block">\delta S_g = -\frac{c^3}{16\pi k} \delta \int G\sqrt{-g} d\Omega = -\frac{c^3}{16\pi k} \delta \int R\sqrt{-g} d\Omega, \quad (93.1)</math>
+</div>
+<div data-bbox="32 838 970 879" data-label="Text">
+<p>where <math>k</math> is a new universal constant. Just as was done for the action of the electromagnetic field in § 27, we can see that the constant <math>k</math> must be positive (see the end of this section).</p>
+</div>
+<div data-bbox="32 879 970 960" data-label="Text">
+<p>The constant <math>k</math> is called the <i>gravitational constant</i>. The dimensions of <math>k</math> follow from (93.1). The action has dimensions <math>\text{gm}\cdot\text{cm}^2\cdot\text{sec}^{-1}</math>; all the coordinates have the dimensions <math>\text{cm}</math>, the <math>g_{ik}</math> are dimensionless, and so <math>R</math> has dimensions <math>\text{cm}^{-2}</math>. As a result, we find that <math>k</math> has the dimensions <math>\text{cm}^3\cdot\text{gm}^{-1}\cdot\text{sec}^{-2}</math>. Its numerical value is</p>
+</div>
+<div data-bbox="312 963 970 985" data-label="Equation-Block">
+<math display="block">k = 6.67 \times 10^{-8} \text{ cm}^3\cdot\text{gm}^{-1}\cdot\text{sec}^{-2}. \quad (93.2)</math>
+</div>

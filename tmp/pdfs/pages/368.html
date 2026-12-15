@@ -1,0 +1,67 @@
+<div data-bbox="35 12 77 29" data-label="Page-Header">356</div>
+<div data-bbox="372 14 629 29" data-label="Page-Header">GRAVITATIONAL WAVES</div>
+<div data-bbox="903 11 969 29" data-label="Page-Header">§ 110</div>
+<div data-bbox="440 41 580 58" data-label="Section-Header">PROBLEMS</div>
+<div data-bbox="33 69 966 121" data-label="Text">
+<p>1. Two bodies, attracting each other according to Newton's law, move in circular orbits (around their common center of inertia). Determine the average (over a rotation period) of the intensity of radiation of gravitational waves and its distribution in polarization and direction.</p>
+</div>
+<div data-bbox="33 121 967 153" data-label="Text">
+<p><i>Solution:</i> Choosing the coordinate origin at the center of inertia, we have for the radius vectors of the two bodies:</p>
+</div>
+<div data-bbox="261 163 736 196" data-label="Equation-Block">
+<math display="block">\mathbf{r}_1 = \frac{m_2}{m_1 + m_2} \mathbf{r}, \quad \mathbf{r}_2 = -\frac{m_1}{m_1 + m_2} \mathbf{r}, \quad \mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2.</math>
+</div>
+<div data-bbox="33 206 909 226" data-label="Text">
+<p>The components of the tensor <math>D_{e\phi}</math> are (if the <math>xy</math> plane coincides with the plane of motion):</p>
+</div>
+<div data-bbox="262 233 739 254" data-label="Equation-Block">
+<math display="block">D_{xx} = \mu r^2 (3 \cos^2 \psi - 1), \quad D_{yy} = \mu r^2 (3 \sin^2 \psi - 1),</math>
+</div>
+<div data-bbox="314 261 688 280" data-label="Equation-Block">
+<math display="block">D_{xy} = 3\mu r^2 \cos \psi \sin \psi, \quad D_{zz} = -\mu r^2,</math>
+</div>
+<div data-bbox="36 286 973 325" data-label="Text">
+<p>where <math>\mu = m_1 m_2 / (m_1 + m_2)</math>, <math>\psi</math> is the polar angle of the vector <math>\mathbf{r}</math> in the <math>xy</math> plane. For circular motion <math>r = \text{const}</math>, and <math>\dot{\psi} = r^{-\frac{1}{2}} \sqrt{k(m_1 + m_2)} \equiv \omega</math>.</p>
+</div>
+<div data-bbox="36 323 973 415" data-label="Text">
+<p>We assign the direction of <math>\mathbf{n}</math> by the polar angle <math>\theta</math> and azimuth <math>\phi</math>, with the polar axis <math>z</math> perpendicular to the plane of the motion. Let us consider the two polarizations for which: (1) <math>e_{\theta\phi} = 1/\sqrt{2}</math>; (2) <math>e_{\theta\theta} = -e_{\phi\phi} = 1/\sqrt{2}</math>. Projecting the tensor <math>D_{zz}</math> on the directions of the spherical unit vectors <math>\mathbf{e}_\theta</math> and <math>\mathbf{e}_\phi</math>, calculating with formula (110.13) and averaging over the time, we find the result for these two cases and for the sum <math>I = I_1 + I_2</math>:</p>
+</div>
+<div data-bbox="247 425 766 514" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{dI_1}{do} &amp;= \frac{k\mu^2 \omega^6 r^4}{2\pi c^5} 4 \cos^2 \theta, &amp; \frac{dI_2}{do} &amp;= \frac{k\mu^2 \omega^6 r^4}{2\pi c^5} (1 + \cos^2 \theta)^2, \\ \frac{dI}{do} &amp;= \frac{k\mu^2 \omega^6 r^4}{2\pi c^5} (1 + 6 \cos^2 \theta + \cos^4 \theta), \end{aligned}</math>
+</div>
+<div data-bbox="35 521 427 539" data-label="Text">
+<p>and after integrating over all directions:</p>
+</div>
+<div data-bbox="231 547 773 584" data-label="Equation-Block">
+<math display="block">-\frac{d\mathcal{E}}{dt} = I = \frac{32k\mu^2 \omega^6 r^4}{5c^5} = \frac{32k^4 m_1^2 m_2^2 (m_1 + m_2)}{5c^5 r^5}, \quad \frac{I_1}{I_2} = \frac{5}{7}</math>
+</div>
+<div data-bbox="33 595 852 613" data-label="Text">
+<p>[for calculating the total intensity <math>I</math> alone, we should, of course, have used (110.16)].</p>
+</div>
+<div data-bbox="33 611 970 646" data-label="Text">
+<p>The loss of energy from the radiating system leads to a gradual (secular) approach of the two bodies. Since <math>\mathcal{E} = -km_1 m_2 / 2r</math>, the velocity of approach is</p>
+</div>
+<div data-bbox="307 655 706 691" data-label="Equation-Block">
+<math display="block">\dot{r} = \frac{2r^2}{km_1 m_2} \frac{d\mathcal{E}}{dt} = -\frac{64k^3 m_1 m_2 (m_1 + m_2)}{5c^5 r^3}.</math>
+</div>
+<div data-bbox="33 701 970 736" data-label="Text">
+<p>2. Find the average (over a rotation period) of the energy radiated in the form of gravitational waves by a system of two bodies moving in elliptical orbits (P. C. Peters and J. Mathews).†</p>
+</div>
+<div data-bbox="33 735 965 770" data-label="Text">
+<p><i>Solution:</i> In contrast to the case of circular motion, the distance <math>r</math> and the angular velocity vary along the orbit according to the laws</p>
+</div>
+<div data-bbox="231 778 764 813" data-label="Equation-Block">
+<math display="block">\frac{a(1-e^2)}{r} = 1 + e \cos \psi, \quad \frac{d\psi}{dt} = \frac{1}{r^2} [k(m_1 + m_2)a(1-e^2)]^{\frac{1}{2}},</math>
+</div>
+<div data-bbox="33 825 966 860" data-label="Text">
+<p>where <math>e</math> is the eccentricity and <math>a</math> is the semimajor axis of the orbit (cf. <i>Mechanics</i>, § 15). A quite lengthy calculation using (110.16) gives:</p>
+</div>
+<div data-bbox="178 868 829 905" data-label="Equation-Block">
+<math display="block">-\frac{d\mathcal{E}}{dt} = \frac{8k^4 m_1^2 m_2^2 (m_1 + m_2)}{15a^5 c^5 (1-e^2)^5} (1 + e \cos \psi)^4 [12(1 + e \cos \psi)^2 + e^2 \sin^2 \psi].</math>
+</div>
+<div data-bbox="33 915 964 934" data-label="Text">
+<p>In averaging over the period of rotation, the integration over <math>t</math> is replaced by integration over <math>\psi</math>,</p>
+</div>
+<div data-bbox="48 964 963 982" data-label="Footnote">
+<p>† For the angular, polarization, and spectral distributions of this radiation, cf. <i>Phys. Rev.</i> 131, 435 (1963).</p>
+</div>

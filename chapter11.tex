@@ -1,0 +1,819 @@
+% Source PDF 271
+\chapter{The Gravitational Field Equations}
+\origpage{259}%
+\section{The curvature tensor}
+
+Let us go back once more to the concept of parallel displacement of a vector. As we said in \S{}85, in the general case of a curved four-space, the infinitesimal parallel displacement of a vector is defined as a displacement in which the components of the vector are not changed in a system of coordinates which is galilean in the given infinitesimal volume element.
+
+If $x^i = x^i(s)$ is the parametric equation of a certain curve ($s$ is the arc length measured from some point), then the vector $u^i = \dd x^i/\dd s$ is a unit vector tangent to the curve. If the curve we are considering is a geodesic, then along it $Du^i = 0$. This means that if the vector $u^i$ is subjected to a parallel displacement from a point $x^i$ on a geodesic curve to the point $x^i + \dd x^i$ on the same curve, then it coincides with the vector $u^i + \dd u^i$ tangent to the curve at the point $x^i + \dd x^i$. Thus when the tangent to a geodesic moves along the curve, it is displaced parallel to itself.
+
+On the other hand, during the parallel displacement of two vectors, the ``angle'' between them clearly remains unchanged. Therefore we may say that during the parallel displacement of any vector along a geodesic curve, the angle between the vector and the tangent to the geodesic remains unchanged. In other words, during the parallel displacement of a vector, its component along the geodesic must be the same at all points of the path.
+
+Now the very important result appears that in a curved space the parallel displacement of a vector from one given point to another gives different results if the displacement is carried out over different paths. In particular, it follows from this that if we displace a vector parallel to itself along some closed contour, then upon returning to the starting point, it will not coincide with its original value.
+
+In order to make this clear, let us consider a curved two-dimensional space, i.e., any curved surface. Figure 19 shows a portion of such a surface, bounded by three geodesic curves. Let us subject the vector 1 to a parallel displacement along the contour made up of
+\begin{figure}[htbp]
+  \centering\input{figures/fig019}
+  \caption{}\label{fig:19}
+\end{figure}
+
+% Source PDF 272
+\origpage{260}%
+these three curves. In moving along the line $AB$, the vector 1, always retaining its angle with the curve unchanged, goes over into the vector 2. In the same way, on moving along $BC$ it goes over into 3. Finally, on moving from $C$ to $A$ along the curve $CA$, maintaining a constant angle with this curve, the vector under consideration goes over into 1', not coinciding with the vector 1.
+
+We derive the general formula for the change in a vector after parallel displacement around any infinitesimal closed contour. This change $\Delta A_k$ can clearly be written in the form $\oint \delta A_k$, where the integral is taken over the given contour. Substituting in place of $\delta A_k$ the expression (85.5), we have
+\[\Delta A_k = \oint \Gamma_{kl}^i A_i \dd x^l\tag{91.1}\]
+(the vector $A_i$ which appears in the integrand changes as we move along the contour).
+
+For the further transformation of this integral, we must note the following. The values of the vector $A_i$ at points inside the contour are not unique; they depend on the path along which we approach the particular point. However, as we shall see from the result obtained below, this non-uniqueness is related to terms of second order. We may therefore, with the first-order accuracy which is sufficient for the transformation, regard the components of the vector $A_i$ at points inside the infinitesimal contour as being uniquely determined by their values on the contour itself by the formulas $\delta A_i = \Gamma_{il}^n A_n \dd x^l$, i.e., by the derivatives
+\[\frac{\partial A_i}{\partial x^l} = \Gamma_{il}^n A_n.\tag{91.2}\]
+Now applying Stokes' theorem (6.19) to the integral (91.1) and considering that the area enclosed by the contour has the infinitesimal value $\Delta f^{lm}$, we get:
+\[\begin{aligned} \Delta A_k &= \frac{1}{2} \left[ \frac{\partial(\Gamma_{km}^i A_i)}{\partial x^l} - \frac{\partial(\Gamma_{kl}^i A_i)}{\partial x^m} \right] \Delta f^{lm} \\ &= \frac{1}{2} \left[ \frac{\partial \Gamma_{km}^i}{\partial x^l} A_i - \frac{\partial \Gamma_{kl}^i}{\partial x^m} A_i + \Gamma_{km}^i \frac{\partial A_i}{\partial x^l} - \Gamma_{kl}^i \frac{\partial A_i}{\partial x^m} \right] \Delta f^{lm}. \end{aligned}\]
+Substituting the values of the derivatives (91.2), we get finally:
+\[\Delta A_k = \frac{1}{2} R_{klm}^i A_i \Delta f^{lm},\tag{91.3}\]
+where $R_{klm}^i$ is a tensor of the fourth rank:
+\[R_{klm}^i = \frac{\partial \Gamma_{km}^i}{\partial x^l} - \frac{\partial \Gamma_{kl}^i}{\partial x^m} + \Gamma_{nl}^i \Gamma_{km}^n - \Gamma_{nm}^i \Gamma_{kl}^n.\tag{91.4}\]
+That $R_{klm}^i$ is a tensor is clear from the fact that in (91.3) the left side is a vector---the difference $\Delta A_k$ between the values of vectors at one and the same point. The tensor $R_{klm}^i$ is called the \emph{curvature tensor} or the \emph{Riemann tensor}.
+
+It is easy to obtain a similar formula for a contravariant vector $A^k$. To do this we note, since under parallel displacement a scalar does not change, that $\Delta(A^k B_k) = 0$, where $B_k$ is any covariant vector. With the help of (91.3), we then have
+\[\begin{aligned} \Delta(A^k B_k) &= A^k \Delta B_k + B_k \Delta A^k = \frac{1}{2} A^k B_i R_{klm}^i \Delta f^{lm} + B_k \Delta A^k \\ &= B_k(\Delta A^k + \frac{1}{2} A^i R_{ilm}^k \Delta f^{lm}) = 0, \end{aligned}\]
+or, in view of the arbitrariness of the vector $B_k$,
+\[\Delta A^k = -\frac{1}{2} R_{ilm}^k A^i \Delta f^{lm}.\tag{91.5}\]
+% Source PDF 273
+\origpage{261}%
+If we twice differentiate a vector $A_i$ covariantly with respect to $x^k$ and $x^l$, then the result generally depends on the order of differentiation, contrary to the situation for ordinary differentiation. It turns out that the difference $A_{i;k;l} - A_{i;l;k}$ is given by the same curvature tensor which we introduced above. Namely, one finds the formula
+\[A_{i;k;l} - A_{i;l;k} = A_m R^m_{ikl},\tag{91.6}\]
+which is easily verified by direct calculation in the locally-geodesic coordinate system. Similarly, for a contravariant vector,\fn{Formula (91.7) can also be obtained directly from (91.6) by raising the index $i$ and using the symmetry properties of the tensor $R_{iklm}$ (\S{}92).}
+\[A^i_{;k;l} - A^i_{;l;k} = - A^m R^i_{mkl}.\tag{91.7}\]
+Finally, it is easy to obtain similar formulas for the second derivatives of tensors [this is done most easily by considering, for example, a tensor of the form $A_i B_k$, and using formulas (91.6) and (91.7); because of the linearity, the formulas thus obtained must be valid for an arbitrary tensor $A_{ik}]$. Thus
+\[A_{ik;l;m} - A_{ik;m;l} = A_{in} R^n_{klm} + A_{nk} R^n_{ilm}.\tag{91.8}\]
+Clearly, in a flat space the curvature tensor is zero, for, in a flat space, we can choose coordinates such that over all the space all the $\Gamma_{kl}^i = 0$, and therefore also $R^i_{klm} = 0$. Because of the tensor character of $R^i_{klm}$ it is then equal to zero also in any other coordinate system. This is related to the fact that in a flat space parallel displacement is a single-valued operation, so that in making a circuit of a closed contour a vector does not change.
+
+The converse theorem is also valid: if $R^i_{klm} = 0$, then the space is flat. Namely, in any space we can choose a coordinate system which is galilean over a given infinitesimal region. If $R^i_{klm} = 0$, then parallel displacement is a unique operation, and then by a parallel displacement of the galilean system from the given infinitesimal region to all the rest of the space, we can construct a galilean system over the whole space, which proves that the space is Euclidean.
+
+Thus the vanishing or nonvanishing of the curvature tensor is a criterion which enables us to determine whether a space is flat or curved.
+
+We note that although in a curved space we can also choose a coordinate system which will be locally geodesic at a given point, at the same time the curvature tensor at this same point does not go to zero (since the derivatives of the $\Gamma_{kl}^i$ do not become zero along with the $\Gamma_{kl}^i$).
+
+\problems
+
+\problem Determine the relative four-acceleration of two particles moving along infinitely close geodesic world lines.
+
+\solution Consider a family of geodesics differing in the value of some parameter $v$; in other words, the coordinates of the world point are expressed as functions $x^i = x^i(s, v)$, so that for each $v = \text{const}$, this is the equation of a geodesic (where $s$ is the length of interval measured along the line from its point of intersection with some given hypersurface). We introduce the four-vector
+\[\eta^i = \frac{\partial x^i}{\partial v} \delta v \equiv v^i \delta v,\]
+% Source PDF 274
+\origpage{262}%
+joining points on infinitely close geodesics (corresponding to parameter values $v$ and $v+\dd v$) that have the same value of $s$.
+
+From the definition of a covariant derivative and the equality $\partial u^i / \partial v = \partial v^i / \partial s$ (where $u^i = \partial x^i / \partial s$), it follows that
+\[u^i{}_{;k}v^k = v^i{}_{;k}u^k.\tag{1}\]
+Now consider the second derivative:
+\[\frac{D^2v^i}{\dd s^2}\equiv(v^i{}_{;k}u^k)_{;l}u^l=(u^i{}_{;k}v^k)_{;l}u^l=u^i{}_{;k;l}v^ku^l+u^i{}_{;k}v^k{}_{;l}u^l.\]
+We use (1) again in the second term, and change the order of covariant differentiation in the first term using (91.7), and find:
+\[\frac{D^2v^i}{\dd s^2}=(u^i{}_{;l}u^l)_{;k}v^k+u^mR^i{}_{mkl}u^kv^l.\]
+The first term is zero, since $u^i{}_{;l}u^l = 0$ along geodesics. Introducing the constant factor $\delta v$, we get the final equation:
+\[\frac{D^2 \eta^i}{\dd s^2} = R^i{}_{klm} u^k u^l \eta^m,\tag{2}\]
+which is called the geodesic deviation.
+
+\problem Write the Maxwell equations in the absence of charges for the 4-potential in the Lorentz gauge.
+
+\solution The covariant generalization of the condition (46.9) has the form:
+\[A_{;i}^i = 0.\tag{1}\]
+Using formula (91.7) the Maxwell equations can be written as
+\[F_{ik}{}^{;k}=A_{k;i}{}^{;k}-A_{i;k}{}^{;k}=A_k{}^{;k}{}_{;i}+A^mR_{im}-A_{i;k}{}^{;k}=0\]
+with $R_{ik}$ from (92.6). Then from Eq. (1):
+\[A_{i;k}{}^{;k}-R_{ik}A^k=0.\tag{2}\]
+\section{Properties of the curvature tensor}
+
+The curvature tensor has symmetry properties which can be made completely apparent by changing from mixed components $R^i{}_{klm}$ to covariant ones:
+\[R_{iklm} = g_{in} R_{klm}^n.\]
+By means of simple transformations it is easy to obtain the following expression:
+\[R_{iklm} = \frac{1}{2} \left( \frac{\partial^2 g_{im}}{\partial x^k \partial x^l} + \frac{\partial^2 g_{kl}}{\partial x^i \partial x^m} - \frac{\partial^2 g_{il}}{\partial x^k \partial x^m} - \frac{\partial^2 g_{km}}{\partial x^i \partial x^l} \right) + g_{np} (\Gamma_{kl}^n \Gamma_{im}^p - \Gamma_{km}^n \Gamma_{il}^p).\tag{92.1}\]
+From this expression one sees immediately the following symmetry properties:
+\[R_{iklm} = -R_{kilm} = -R_{ikml}\tag{92.2}\]
+\[R_{iklm} = R_{lmik},\tag{92.3}\]
+i.e.~the tensor is antisymmetric in each of the index pairs $i, k$ and $l, m$, and is symmetric under the interchange of the two pairs with one another. In particular, all components $R_{iklm}$, in which $i = k$ or $l = m$, are zero.
+
+% Source PDF 275
+\origpage{263}%
+One also verifies that the cyclic sum of components of $R_{iklm}$, formed by permutation of any three indices, is equal to zero; e.g.,
+\[R_{iklm} + R_{imkl} + R_{ilmk} = 0.\tag{92.4}\]
+[The other relations of this type are obtained from (92.4) automatically, because of the properties (92.2--3).]
+
+Finally, we also prove the \emph{Bianchi identity}:
+\[R^n_{ikl;m} + R^n_{imk;l} + R^n_{ilm;k} = 0.\tag{92.5}\]
+It is most conveniently verified by using a locally-geodesic coordinate system. Because of its tensor character, the relation (92.5) will then be valid in any other system. Differentiating (91.4) and then substituting in it $\Gamma^i_{kl} = 0$, we find for the point under consideration
+\[R^n_{ikl;m} = \frac{\partial R^n_{ikl}}{\partial x^m} = \frac{\partial^2 \Gamma^n_{il}}{\partial x^m \partial x^k} - \frac{\partial^2 \Gamma^n_{ik}}{\partial x^m \partial x^l}.\]
+With the aid of this expression it is easy to verify that (92.5) actually holds.
+
+From the curvature tensor we can, by contraction, construct a tensor of the second rank. This contraction can be carried out in only one way: contraction of the tensor $R_{iklm}$ on the indices $i$ and $k$ or $l$ and $m$ gives zero because of the antisymmetry in these indices, while contraction on any other pair always gives the same result, except for sign. We define the tensor $R_{ik}$ (the \emph{Ricci tensor}) as\fn{In the literature one also finds another definition of the tensor $R_{ik}$, using contraction of $R_{iklm}$ on the first and last indices. This definition differs in sign from the one used here.}
+\[R_{ik} = g^{lm} R_{limk} = R^l_{ilk}.\tag{92.6}\]
+According to (91.4), we have:
+\[R_{ik}=\frac{\partial\Gamma^l_{ik}}{\partial x^l}-\frac{\partial\Gamma^l_{il}}{\partial x^k}+\Gamma^l_{ik}\Gamma^m_{lm}-\Gamma^m_{il}\Gamma^l_{km}.\tag{92.7}\]
+This tensor is clearly symmetric:
+\[R_{ik} = R_{ki}.\tag{92.8}\]
+Finally, contracting $R_{ik}$, we obtain the invariant
+\[R = g^{ik} R_{ik} = g^{il} g^{km} R_{iklm},\tag{92.9}\]
+which is called the \emph{scalar curvature} of the space.
+
+The components of the tensor $R_{ik}$ satisfy a differential identity obtained by contracting the Bianchi identity (92.5) on the pairs of indices $ik$ and $ln$:
+\[R^l_{m;l} = \frac{1}{2} \frac{\partial R}{\partial x^m}.\tag{92.10}\]
+Because of the relations (92.2--4) not all the components of the curvature tensor are independent. Let us determine the number of independent components.
+
+The definition of the curvature tensor as given by the formulas written above applies to a space of an arbitrary number of dimensions. Let us first consider the case of two dimensions, i.e.~an ordinary surface; in this case (to distinguish them from four-dimensional quantities) we denote the curvature tensor by $P_{abcd}$ and the metric tensor by $\gamma_{ab}$, where the indices $a, b, \dots$ run through the values 1, 2. Since in each of the pairs $ab$ and $cd$ the two indices must have different values, it is obvious that all the non-vanishing components of
+% Source PDF 276
+\origpage{264}%
+the curvature tensor coincide or differ in sign. Thus in this case there is only one independent component, for example $P_{1212}$. It is easily found that the scalar curvature is
+\[P = \frac{2P_{1212}}{\gamma}, \quad \gamma \equiv |\gamma_{ab}| = \gamma_{11}\gamma_{22} - (\gamma_{12})^2.\tag{92.11}\]
+The quantity $P/2$ coincides with the \emph{Gaussian curvature} $K$ of the surface:
+\[\frac{P}{2} = K = \frac{1}{\rho_1 \rho_2}\tag{92.12}\]
+where the $\rho_1, \rho_2$ are the principal radii of curvature of the surface at the particular point (remember that $\rho_1$ and $\rho_2$ are assumed to have the same sign if the corresponding centers of curvature are on one side of the surface, and opposite signs if the centers of curvature lie on opposite sides of the surface; in the first case $K > 0$, while in the second $K < 0$.\fn{Formula (92.12) is easy to get by writing the equation of the surface in the vicinity of the given point ($x = y = 0$) in the form $z = (x^2/2\rho_1) + (y^2/2\rho_2)$.
+Then the square of the line element on it is
+\[\dd l^2 = \left(1 + \frac{x^2}{\rho_1^2}\right) \dd x^2 + \left(1 + \frac{y^2}{\rho_2^2}\right) \dd y^2 + 2 \frac{xy}{\rho_1 \rho_2} \dd x \dd y.\]
+Calculation of $P_{1212}$ at the point $x = y = 0$ using formula (92.1) (in which only terms with second derivatives of the $\gamma_{\alpha\beta}$ are needed) leads to (92.12).}
+
+Next we consider the curvature tensor in three-dimensional space; we denote it by $P_{\alpha\beta\gamma\delta}$ and the metric tensor by $\gamma_{\alpha\beta}$, where the indices $\alpha, \beta$ run through values 1, 2, 3. The index pairs $\alpha\beta$ and $\gamma\delta$ run through three essentially different sets of values: 23, 31, and 12 (permutation of indices in a pair merely changes the sign of the tensor component). Since the tensor $P_{\alpha\beta\gamma\delta}$ is symmetric under interchange of these pairs, there are all together $3 \cdot 2/2$ independent components with different pairs of indices, and three components with identical pairs. The identity (92.4) adds no new restrictions. Thus, in three-dimensional space the curvature tensor has six independent components. The symmetric tensor $P_{\alpha\beta}$ has the same number. Thus, from the linear relations $P_{\alpha\beta} = g^{\gamma\delta} P_{\gamma\alpha\delta\beta}$ all the components of the tensor $P_{\alpha\beta\gamma\delta}$ can be expressed in terms of $P_{\alpha\beta}$ and the metric tensor $\gamma_{\alpha\beta}$ (see problem 1). If we choose a system of coordinates that is cartesian at the particular point, then by a suitable rotation we can bring the tensor $P_{\alpha\beta}$ to principal axes.\fn{For the actual determination of the principal values of the tensor $P_{\alpha\beta}$ there is no need to transform to a coordinate system that is cartesian at the given point. These values can be found by determining the roots $\lambda$ of the equation $|P_{\alpha\beta} - \lambda \gamma_{\alpha\beta}| = 0$.} Thus the curvature tensor of a three-dimensional space at a given point is determined by three quantities.\fn{Knowledge of the tensor $P_{\alpha\beta\gamma\delta}$ enables us to determine the Gaussian curvature $K$ of an arbitrary surface in the space. Here we note only that if the $x^1, x^2, x^3$ are an orthogonal coordinate system, then
+\[K = \frac{P_{1212}}{\gamma_{11}\gamma_{22} - (\gamma_{12})^2}\]
+is the Gaussian curvature for the ``plane'' perpendicular (at the given point) to the $x^3$ axis; by a ``plane'' we mean a surface formed by geodesic lines.}
+
+Finally we go to four-dimensional space. The pairs of indices $ik$ and $lm$ in this case run through six different sets of values: 01, 02, 03, 23, 31, 12. Thus there are six components of $R_{iklm}$ with identical, and $6 \cdot 5/2$ with different, pairs of indices. The latter, however, are still not independent of one another; the three components for which all four indices are different are related, because of (92.4), by the identity:
+\[R_{0123} + R_{0312} + R_{0231} = 0.\tag{92.13}\]
+Thus, in four-space the curvature tensor has a total of twenty independent components.
+
+% Source PDF 277
+\origpage{265}%
+By choosing a coordinate system that is galilean at the given point and considering the transformations that rotate this system (so that the $g_{ik}$ at the point are not changed), one can achieve the vanishing of six of the components of the curvature tensor (since there are six independent rotations of a four-dimensional coordinate system). Thus, in the general case the curvature of four-space is determined at each point by fourteen quantities.
+
+If $R_{ik} = 0$\fn{We shall see later (\S{}95) that the curvature tensor for the gravitational field in vacuum has this property.}, then the curvature tensor has a total of ten independent components in an arbitrary coordinate system. By a suitable transformation we can then bring the tensor $R_{iklm}$ (at the given point of four-space) to a ``canonical'' form, in which its components are expressed in general in terms of four independent quantities; in special cases this number may be even smaller.
+
+If, however, $R_{ik} \neq 0$, then the same classification can be used for the curvature tensor after one has subtracted from it a particular part that is expressible in terms of the components $R_{ik}$. Namely, we construct the tensor\fn{This complicated expression can be written more compactly in the form:
+\[C_{iklm}=R_{iklm}-R_{l[i}g_{k]m}+R_{m[i}g_{k]l}+\tfrac13 Rg_{l[i}g_{k]m},\]
+where the square brackets imply antisymmetrization over the indices contained in them:
+\[A_{[ik]}=\tfrac12(A_{ik}-A_{ki}).\]
+The tensor (92.14) is called the \emph{Weyl tensor}.}
+\[C_{iklm} = R_{iklm} - \frac{1}{2}R_{il}g_{km} + \frac{1}{2}R_{im}g_{kl} + \frac{1}{2}R_{kl}g_{im} - \frac{1}{2}R_{km}g_{il} + \frac{1}{6}R(g_{il}g_{km} - g_{im}g_{kl}).\tag{92.14}\]
+It is easy to see that this tensor has all the symmetry properties of the tensor $R_{iklm}$, but vanishes when contracted on a pair of indices (\emph{il} or \emph{km}).
+
+Let us show how one classifies the possible types of canonical forms of the curvature tensor when $R_{ik} = 0$. (\emph{A. Z. Petrov}, 1950).
+
+We shall assume that the metric at the given point in four-dimensional space has been brought to galilean form. We write the set of twenty independent components of the tensor $R_{iklm}$ as a collection of three-dimensional tensors defined as follows:
+\[A_{\alpha\beta} = R_{0\alpha0\beta}, \quad C_{\alpha\beta} = \frac{1}{4}e_{\alpha\gamma\delta}e_{\beta\lambda\mu}R_{\gamma\delta\lambda\mu}, \quad B_{\alpha\beta} = \frac{1}{2}e_{\alpha\gamma\delta}R_{0\beta\gamma\delta}\tag{92.15}\]
+($e_{\alpha\beta\gamma}$ is the unit antisymmetric tensor; since the three-dimensional metric is cartesian, there is no need to deal with the difference between upper and lower indices in the summation). The tensors $A_{\alpha\beta}$ and $C_{\alpha\beta}$ are symmetric by definition; the tensor $B_{\alpha\beta}$ is asymmetric, while its trace is zero because of (92.13). According to the definitions (92.15) we have, for example.
+\[B_{11} = R_{0123}, \quad B_{21} = R_{0131}, \quad B_{31} = R_{0112}, \quad C_{11} = R_{2323}, \dots\]
+It is easy to see that the conditions $R_{km} = g^{il}R_{iklm} = 0$ are equivalent to the following relations between the components of the tensors (92.15):
+\[A_{\alpha\alpha} = 0, \quad B_{\alpha\beta} = B_{\beta\alpha}, \quad A_{\alpha\beta} = -C_{\alpha\beta}.\tag{92.16}\]
+We also introduce the symmetric complex tensor
+\[D_{\alpha\beta} = \frac{1}{2}(A_{\alpha\beta} + 2iB_{\alpha\beta} - C_{\alpha\beta}) = A_{\alpha\beta} + iB_{\alpha\beta}.\tag{92.17}\]
+This combining of the two real three-dimensional tensors $A_{\alpha\beta}$ and $B_{\alpha\beta}$ into one complex tensor corresponds precisely to the combination (in \S{}25) of the two vectors $\mathbf{E}$ and $\mathbf{H}$ into the complex vector $\mathbf{F}$, while the resulting relation between $D_{\alpha\beta}$ and the four-tensor $R_{iklm}$
+
+% Source PDF 278
+\origpage{266}%
+corresponds to the relation between $\mathbf{F}$ and the four-tensor $F_{ik}$. It then follows that four-dimensional transformations of the tensor $R_{iklm}$ are equivalent to three-dimensional complex rotations carried out on the tensor $D_{\alpha\beta}$.
+
+With respect to these rotations one can define eigenvalues $\lambda = \lambda' + i\lambda''$ and eigenvectors $n_\alpha$ (complex, in general) as solutions of the system of equations
+\[D_{\alpha\beta}n_\beta = \lambda n_\alpha.\tag{92.18}\]
+The quantities $\lambda$ are the invariants of the curvature tensor. Since the trace $D_{\alpha\alpha} = 0$, the sum of the roots of equation (4) is zero:
+\[\lambda^{(1)} + \lambda^{(2)} + \lambda^{(3)} = 0.\]
+Depending on the number of independent eigenvectors $n_\alpha$, we arrive at the following classification of possible cases of reduction of the curvature tensor to the \emph{canonical Petrov types I-III}.
+
+(I) There are three independent eigenvectors. Then their squares $n_\alpha n^\alpha$ are different from zero and by a suitable rotation we can bring the tensor $D_{\alpha\beta}$, and with it $A_{\alpha\beta}$ and $B_{\alpha\beta}$, to diagonal form:
+\[A_{\alpha\beta} = \begin{pmatrix} \lambda^{(1)'} & 0 & 0 \\ 0 & \lambda^{(2)'} & 0 \\ 0 & 0 & -\lambda^{(1)'} - \lambda^{(2)'} \end{pmatrix}, \quad B_{\alpha\beta} = \begin{pmatrix} \lambda^{(1)''} & 0 & 0 \\ 0 & \lambda^{(2)''} & 0 \\ 0 & 0 & -\lambda^{(1)''} - \lambda^{(2)''} \end{pmatrix}.\tag{92.19}\]
+In this case the curvature tensor has four independent invariants.\fn{The degenerate case when $\lambda^{(1)'} = \lambda^{(2)'}$, $\lambda^{(1)''} = \lambda^{(2)''}$ is called type D in the literature.}
+
+The complex invariants $\lambda^{(1)}$, $\lambda^{(2)}$ are expressed algebraically in terms of the complex scalars
+\[I_1 = \frac{1}{48} (R_{iklm} R^{iklm} - i R_{iklm} \overset{*}{R}^{iklm}),\tag{92.20}\]
+\[I_2 = \frac{1}{96} (R_{iklm} R^{lmpr} R_{pr}^{ik} + i R_{iklm} R^{lmpr} \overset{*}{R}_{pr}^{ik}),\]
+where the asterisk over a symbol denotes the dual tensor:
+\[\overset{*}{R}_{iklm} = \frac{1}{2} E_{ikpr} R^{pr}{}_{lm}.\]
+Calculating $I_1$ and $I_2$ using (92.19), we obtain:
+\[I_1 = \frac{1}{3}(\lambda^{(1)2} + \lambda^{(2)2} + \lambda^{(3)2}), \quad I_2 = \frac{1}{2}\lambda^{(1)}\lambda^{(2)}(\lambda^{(1)} + \lambda^{(2)}).\tag{92.21}\]
+These formulas enable us to calculate $\lambda^{(1)}$, $\lambda^{(2)}$ starting from the values of $R_{iklm}$ in any reference system.
+
+(II) There are two independent eigenvectors. The square of one of them is then equal to zero, so that it cannot be chosen as the direction of one of the coordinate axes. One can, however, take it to lie in the $x^1$, $x^2$ plane; then $n_2 = in_1$, $n_3 = 0$. The corresponding equations (92.18) give:
+\[D_{11} + i D_{12} = \lambda, \quad D_{22} - i D_{12} = \lambda,\]
+so that
+\[D_{11} = \lambda - i\mu, \quad D_{22} = \lambda + i\mu, \quad D_{12} = \mu.\]
+
+% Source PDF 279
+\origpage{267}%
+The complex quantity $\lambda = \lambda' + i\lambda''$ is a scalar and cannot be changed. But the quantity $\mu$ can be given any nonzero value by a suitable complex rotation; we can therefore, without loss of generality, assume it to be real. As a result we get the following canonical type for the real tensors $A_{\alpha\beta}$ and $B_{\alpha\beta}$:
+\[A_{\alpha\beta} = \begin{pmatrix} \lambda' & \mu & 0 \\ \mu & \lambda' & 0 \\ 0 & 0 & -2\lambda' \end{pmatrix}, \quad B_{\alpha\beta} = \begin{pmatrix} \lambda'' - \mu & 0 & 0 \\ 0 & \lambda'' + \mu & 0 \\ 0 & 0 & -2\lambda'' \end{pmatrix}.\tag{92.22}\]
+In this case there are just two invariants $\lambda'$ and $\lambda''$. Then, in accordance with (92.22), $I_1 = \lambda^2$, $I_2 = \lambda^3$, so that $I_1^3 = I_2^2$.
+
+(III) There is just one eigenvector, and its square is zero. All the eigenvalues $\lambda$ are then identical and consequently equal to zero. The solutions of equations (92.18) can be brought to the form $D_{11} = D_{22} = D_{12} = 0$, $D_{13} = \mu$, $D_{23} = i\mu$, so that
+\[A_{\alpha\beta} = \begin{pmatrix} 0 & 0 & \mu \\ 0 & 0 & 0 \\ \mu & 0 & 0 \end{pmatrix}, \quad B_{\alpha\beta} = \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & \mu \\ 0 & \mu & 0 \end{pmatrix}.\tag{92.23}\]
+In this case the curvature tensor has no invariants at all and we have a peculiar situation: the four-space is curved, but there are no invariants which could be used as a measure of its curvature.\fn{The same situation occurs in the degenerate case (II) when $\lambda' = \lambda'' = 0$; this case is called type N.}
+
+\problems
+
+\problem Express the curvature tensor $P_{\alpha\beta\gamma\delta}$ of three-dimensional space in terms of the second-rank tensor $P_{\alpha\beta}$.
+
+\solution We look for $P_{\alpha\beta\gamma\delta}$ in the form
+\[P_{\alpha\beta\gamma\delta} = A_{\alpha\gamma}\gamma_{\beta\delta}-A_{\alpha\delta}\gamma_{\beta\gamma}+A_{\beta\delta}\gamma_{\alpha\gamma}-A_{\beta\gamma}\gamma_{\alpha\delta},\]
+which satisfies the symmetry conditions; here $A_{\alpha\beta}$ is some symmetric tensor whose relation to $P_{\alpha\beta}$ is determined by contracting the expression we have written on the indices $\alpha$ and $\gamma$. We thus find:
+\[P_{\alpha\beta} = A\gamma_{\alpha\beta} + A_{\alpha\beta}, \quad A_{\alpha\beta} = P_{\alpha\beta} - \frac{1}{2}P\gamma_{\alpha\beta},\]
+and finally,
+\[P_{\alpha\beta\gamma\delta} = P_{\alpha\gamma}\gamma_{\beta\delta}-P_{\alpha\delta}\gamma_{\beta\gamma}+P_{\beta\delta}\gamma_{\alpha\gamma}-P_{\beta\gamma}\gamma_{\alpha\delta} + \frac{P}{2}(\gamma_{\alpha\delta}\gamma_{\beta\gamma} - \gamma_{\alpha\gamma}\gamma_{\beta\delta}).\]
+\problem Calculate the components of the tensors $R_{iklm}$ and $R_{ik}$ for a metric in which $g_{ik} = 0$ for $i \neq k$.
+
+\solution We represent the nonzero components of the metric tensor in the form
+\[g_{ii} = e_i e^{2F_i}, \quad e_0 = 1, \quad e_\alpha = -1.\]
+The calculation according to formula (92.4) gives the following expressions for the nonzero components of the curvature tensor:
+\[R_{lilk}=e_l\e^{2F_l}[F_{l,k}F_{k,i}+F_{i,k}F_{l,i}-F_{l,i}F_{l,k}-F_{l,i,k}],\quad i\ne k\ne l;\]
+\[\begin{aligned}
+R_{lili}={}&e_l\e^{2F_l}(F_{l,i}F_{i,i}-F_{l,i}^2-F_{l,i,i})+e_i\e^{2F_i}(F_{i,l}F_{l,l}-F_{i,l}^2-F_{i,l,l})\\
+&-e_l\e^{2F_l}\sum_{m\ne i,l}e_i e_m\e^{2(F_i-F_m)}F_{i,m}F_{l,m},\qquad i\ne l
+\end{aligned}\]
+(no summation over repeated indices!). The subscripts preceded by a comma denote ordinary differentiation with respect to the corresponding coordinate.
+
+Contracting the curvature tensor on two indices, we obtain:
+\[R_{ik}=\sum_{l\ne i,k}(F_{l,k}F_{k,i}+F_{i,k}F_{l,i}-F_{l,i}F_{l,k}-F_{l,i,k}),\quad i\ne k;\]
+\[\begin{aligned}R_{ii}=\sum_{l\ne i}\biggl[&F_{l,i}F_{i,i}-F_{l,i}^2-F_{l,i,i}\\
+&+e_i e_l\e^{2(F_i-F_l)}\Bigl(F_{i,l}F_{l,l}-F_{i,l}^2-F_{i,l,l}-F_{i,l}\sum_{m\ne i,l}F_{m,l}\Bigr)\biggr].\end{aligned}\]
+
+% Source PDF 280
+\origpage{268}%
+\section{The action function for the gravitational field}
+
+To arrive at the equations determining the gravitational field, it is necessary first to determine the action $S_g$ for this field. The required equations can then be obtained by varying the sum of the actions of field plus material particles.
+
+Just as for the electromagnetic field, the action $S_g$ must be expressed in terms of a scalar integral $\int G\sqrt{-g} \dd \Omega$, taken over all space and over the time coordinate $x^0$ between two given values. To determine this scalar we shall start from the fact that the equations of the gravitational field must contain derivatives of the ``potentials'' no higher than the second (just as is the case for the electromagnetic field). Since the field equations are obtained by varying the action, it is necessary that the integrand $G$ contain derivatives of $g_{ik}$ no higher than first order; thus $G$ must contain only the tensor $g_{ik}$ and the quantities $\Gamma_{kl}^i$.
+
+However, it is impossible to construct an invariant from the quantities $g_{ik}$ and $\Gamma_{kl}^i$ alone. This is immediately clear from the fact that by a suitable choice of coordinate system we can always make all the quantities $\Gamma_{kl}^i$ zero at a given point. There is, however, the scalar $R$ (the curvature of the four-space), which though it contains in addition to the $g_{ik}$ and its first derivatives also the second derivatives of $g_{ik}$, is linear in the second derivatives. Because of this linearity, the invariant integral $\int R\sqrt{-g} \dd \Omega$ can be transformed by means of Gauss' theorem to the integral of an expression not containing the second derivatives. Namely, $\int R\sqrt{-g} \dd \Omega$ can be presented in the form
+\[\int R\sqrt{-g} \dd \Omega = \int G\sqrt{-g} \dd \Omega + \int \frac{\partial(\sqrt{-g} w^i)}{\partial x^i} \dd \Omega,\]
+where $G$ contains only the tensor $g_{ik}$ and its first derivatives, and the integrand of the second integral has the form of a divergence of a certain quantity $w^i$ (the detailed calculation is given at the end of this section). According to Gauss' theorem, this second integral can be transformed into an integral over a hypersurface surrounding the four-volume over which the integration is carried out in the other two integrals. When we vary the action, the variation of the second term on the right vanishes, since in the principle of least action, the variations of the field at the limits of the region of integration are zero. Consequently, we may write
+\[\delta \int R\sqrt{-g} \dd \Omega = \delta \int G\sqrt{-g} \dd \Omega.\]
+The left side is a scalar; therefore the expression on the right is also a scalar (the quantity $G$ itself is, of course, not a scalar).
+
+The quantity $G$ satisfies the condition imposed above, since it contains only the $g_{ik}$ and its derivatives. Thus we may write
+\[\delta S_g = -\frac{c^3}{16\pi k} \delta \int G\sqrt{-g} \dd \Omega = -\frac{c^3}{16\pi k} \delta \int R\sqrt{-g} \dd \Omega,\tag{93.1}\]
+where $k$ is a new universal constant. Just as was done for the action of the electromagnetic field in \S{}27, we can see that the constant $k$ must be positive (see the end of this section).
+
+The constant $k$ is called the \emph{gravitational constant}. The dimensions of $k$ follow from (93.1). The action has dimensions $\text{gm}\cdot\text{cm}^2\cdot\text{sec}^{-1}$; all the coordinates have the dimensions $\text{cm}$, the $g_{ik}$ are dimensionless, and so $R$ has dimensions $\text{cm}^{-2}$. As a result, we find that $k$ has the dimensions $\text{cm}^3\cdot\text{gm}^{-1}\cdot\text{sec}^{-2}$. Its numerical value is
+\[k = 6.67 \times 10^{-8} \text{ cm}^3\cdot\text{gm}^{-1}\cdot\text{sec}^{-2}.\tag{93.2}\]
+% Source PDF 281
+\origpage{269}%
+We note that we could have set $k$ equal to unity (or any other dimensionless constant). However, this would fix the unit of mass.\fn{If one sets $k = c^2$, the mass is measured in cm, where $1 \text{ cm} = 1.35 \times 10^{28} \text{ gm}$. Sometimes one uses in place of $k$ the quantity
+\[\kappa = \frac{8\pi k}{c^2} = 1.86 \times 10^{-27} \text{ cm gm}^{-1},\]}
+
+Finally, let us calculate the quantity $G$ of (93.1). From the expression (92.10) for $R_{ik}$, we have
+\[\sqrt{-g} R = \sqrt{-g} g^{ik} R_{ik} = \sqrt{-g} \left\{ g^{ik} \frac{\partial \Gamma_{ik}^l}{\partial x^l} - g^{ik} \frac{\partial \Gamma_{il}^l}{\partial x^k} + g^{ik} \Gamma_{ik}^l \Gamma_{lm}^m - g^{ik} \Gamma_{il}^m \Gamma_{km}^l \right\}.\]
+In the first two terms on the right, we have
+\[\sqrt{-g} g^{ik} \frac{\partial \Gamma_{ik}^l}{\partial x^l} = \frac{\partial}{\partial x^l} (\sqrt{-g} g^{ik} \Gamma_{ik}^l) - \Gamma_{ik}^l \frac{\partial}{\partial x^l} (\sqrt{-g} g^{ik}),\]
+\[\sqrt{-g} g^{ik} \frac{\partial \Gamma_{il}^l}{\partial x^k} = \frac{\partial}{\partial x^k} (\sqrt{-g} g^{ik} \Gamma_{il}^l) - \Gamma_{il}^l \frac{\partial}{\partial x^k} (\sqrt{-g} g^{ik}).\]
+Dropping the total derivatives, we find
+\[\sqrt{-g} G = \Gamma_{im}^m \frac{\partial}{\partial x^k} (\sqrt{-g} g^{ik}) - \Gamma_{ik}^l \frac{\partial}{\partial x^l} (\sqrt{-g} g^{ik}) - (\Gamma_{il}^m \Gamma_{km}^l - \Gamma_{ik}^l \Gamma_{lm}^m) g^{ik} \sqrt{-g}.\]
+With the aid of formulas (86.5)--(86.8), we find that the first two terms on the right are equal to $\sqrt{-g}$ multiplied by
+\[\begin{aligned} 2\Gamma_{ik}^l \Gamma_{lm}^i g^{mk} - \Gamma_{im}^m \Gamma_{kl}^i g^{kl} - \Gamma_{ik}^l \Gamma_{lm}^m g^{ik} &= g^{ik} (2\Gamma_{mk}^l \Gamma_{li}^m - \Gamma_{lm}^m \Gamma_{ik}^l - \Gamma_{ik}^l \Gamma_{lm}^m) \\ &= 2g^{ik} (\Gamma_{il}^m \Gamma_{km}^l - \Gamma_{ik}^l \Gamma_{lm}^m). \end{aligned}\]
+Finally, we have
+\[G = g^{ik} (\Gamma_{il}^m \Gamma_{km}^l - \Gamma_{ik}^l \Gamma_{lm}^m).\tag{93.3}\]
+The components of the metric tensor are the quantities which determine the gravitational field. Therefore in the principle of least action for the gravitational field it is the quantities $g_{ik}$ which are subjected to variation. However, it is necessary here to make the following fundamental reservation. Namely, we cannot claim now that in an actually realizable field the action integral has a minimum (and not just an extremum) with respect to \emph{all} possible variations of the $g_{ik}$. This is related to the fact that not every change in the $g_{ik}$ is associated with a change in the space-time metric, i.e.~with a real change in the gravitational field. The components $g_{ik}$ also change under a simple transformation of coordinates connected merely with the shift from one system to another in one and the same space-time. Each such coordinate transformation is generally an aggregate of four independent transformations. In order to exclude such changes in $g_{ik}$ which are not associated with a change in the metric, we can impose four auxiliary conditions and require the fulfillment of these conditions under the variation. Thus, when the principle of least action is applied to a gravitational field, we
+
+which is called the Einstein gravitational constant.
+
+% Source PDF 282
+\origpage{270}%
+can assert only that we can impose auxiliary conditions on the $g_{ik}$, such that when they are fulfilled the action has a minimum with respect to variations of the $g_{ik}$.\fn{We must emphasize, however, that everything we have said has no effect on the derivation of the field equations from the principle of least action (\S{}95). These equations are already obtained as a result of the requirement that the action be an extremum (i.e., vanishing of the first derivative), and not necessarily a minimum. Therefore in deriving them we can vary all of the $g_{ik}$ independently.}
+
+Keeping these remarks in mind, we now show that the gravitational constant must be positive. As the four auxiliary conditions mentioned, we use the vanishing of the three components $g_{0\alpha}$, and the constancy of the determinant $|g_{\alpha\beta}|$ made up from the components of $g_{\alpha\beta}$:
+\[g_{0\alpha} = 0, \quad |g_{\alpha\beta}| = \text{const};\]
+from the last of these conditions we have
+\[g^{\alpha\beta} \frac{\partial g_{\alpha\beta}}{\partial x^0} = \frac{\partial}{\partial x^0} |g_{\alpha\beta}| = 0.\]
+We are here interested in those terms in the integrand of the expression for the action which contain derivatives of $g_{ik}$ with respect to $x^0$ (cf.~p. 68). A simple calculation using (93.3) shows that these terms in $G$ are
+\[-\frac{1}{4} g^{\alpha\beta} g^{\gamma\delta} g^{00} \frac{\partial g_{\alpha\gamma}}{\partial x^0} \frac{\partial g_{\beta\delta}}{\partial x^0}.\]
+It is easy to see that this quantity is essentially negative. Namely, choosing a spatial system of coordinates which is cartesian at a given point at a given moment of time (so that $g_{\alpha\beta} = g^{\alpha\beta} = -\delta_{\alpha\beta}$), we obtain:
+\[-\frac{1}{4} g^{00} \left( \frac{\partial g_{\alpha\beta}}{\partial x^0} \right)^2,\]
+and, since $g^{00} = 1/g_{00} > 0$, the sign of the quantity is obvious.
+
+By a sufficiently rapid change of the components $g_{\alpha\beta}$ with the time $x^0$ (within the time interval between the limits of integration of $x^0$) the quantity $G$ can consequently be made as large as one likes. If the constant $k$ were negative, the action would then decrease without limit (taking on negative values of arbitrarily large absolute magnitude), that is, there could be no minimum.
+
+\section{The energy-momentum tensor}
+
+In \S{}32 the general rule was given for calculating the energy-momentum tensor of any physical system whose action is given in the form of an integral (32.1) over four-space. In curvilinear coordinates this integral must be written in the form
+\[S = \frac{1}{c} \int \Lambda \sqrt{-g} \dd \Omega\tag{94.1}\]
+(in galilean coordinates $g = -1$, and $S$ goes over into $\int \Lambda \dd V \dd t$). The integration extends over all the three-dimensional space and over the time between two given moments, i.e., over the infinite region of four-space contained between two hypersurfaces.
+
+As already discussed in \S{}32, the energy-momentum tensor, calculated from the formula (32.5), is generally not symmetric, as it should be. In order to symmetrize it, we had to add
+% Source PDF 283
+\origpage{271}%
+to (32.5) suitable terms of the form $(\partial/\partial x^l)\psi_{ikl}$, where $\psi_{ikl} = -\psi_{ilk}$. We shall now give another method of calculating the energy-momentum tensor which has the advantage of leading at once to the correct expression.
+
+In (94.1) we carry out a transformation from the coordinates $x^i$ to the coordinates $x'^i = x^i + \xi^i$, where the $\xi^i$ are small quantities. Under this transformation the $g^{ik}$ are transformed according to the formulas:
+\[\begin{aligned} g'^{ik}(x'^l) &= g^{lm}(x^l) \frac{\partial x'^i}{\partial x^l} \frac{\partial x'^k}{\partial x^m} = g^{lm} \left( \delta_l^i + \frac{\partial \xi^i}{\partial x^l} \right) \left( \delta_m^k + \frac{\partial \xi^k}{\partial x^m} \right) \\ &\approx g^{ik}(x^l) + g^{im} \frac{\partial \xi^k}{\partial x^m} + g^{kl} \frac{\partial \xi^i}{\partial x^l} \end{aligned}\]
+Here the tensor $g'^{ik}$ is a function of the $x'^l$, while the tensor $g^{ik}$ is a function of the original coordinates $x^l$. In order to represent all terms as functions of one and the same variables, we expand $g'^{ik}(x^l + \xi^l)$ in powers of $\xi^l$. Furthermore, if we neglect terms of higher order in $\xi^l$, we can in all terms containing $\xi^l$, replace $g'^{ik}$ by $g^{ik}$. Thus we find
+\[g'^{ik}(x^l) = g^{ik}(x^l) - \xi^l \frac{\partial g^{ik}}{\partial x^l} + g^{il} \frac{\partial \xi^k}{\partial x^l} + g^{kl} \frac{\partial \xi^i}{\partial x^l}.\]
+It is easy to verify by direct trial that the last three terms on the right can be written as a sum $\xi^{i;k} + \xi^{k;i}$ of contravariant derivatives of the $\xi^i$. Thus we finally obtain the transformation of the $g^{ik}$ in the form
+\[g'^{ik} = g^{ik} + \delta g^{ik}, \quad \delta g^{ik} = \xi^{i;k} + \xi^{k;i}.\tag{94.2}\]
+For the covariant components, we have:
+\[g'_{ik} = g_{ik} + \delta g_{ik}, \quad \delta g_{ik} = -\xi_{i;k} - \xi_{k;i}\tag{94.3}\]
+(so that, to terms of first order we satisfy the condition $g'_{il}g'^{kl} = \delta_i^k$).\fn{We note that the equations
+\[\xi^{i;k} + \xi^{k;i} = 0\]}
+
+Since the action $S$ is a scalar, it does not change under a transformation of coordinates. On the other hand, the change $\delta S$ in the action under a transformation of coordinates can be written in the following form. As in \S{}32, let $q$ denote the quantities defining the physical system to which the action $S$ applies. Under coordinate transformation the quantities $q$ change by $\delta q$. In calculating $\delta S$ we need not write terms containing the changes in $q$. All such terms must cancel each other by virtue of the ``equations of motion'' of the physical system, since these equations are obtained by equating to zero the variation of $S$ with respect to the quantities $q$. Therefore it is sufficient to write the terms associated with changes in the $g_{ik}$. Using Gauss' theorem, and setting $\delta g^{ik} = 0$ at the integration limits, we find $\delta S$ in the form\fn{It is necessary to emphasize that the notation of differentiation with respect to the components of the symmetric tensor $g_{ik}$, which we introduce here, has in a certain sense a symbolic character. Namely, the derivative $\partial F/\partial g_{ik}$ ($F$ is some function of the $g_{ik}$) actually has a meaning only as the expression of the fact that $\dd F = (\partial F/\partial g_{ik})\dd g_{ik}$. But in the sum $(\partial F/\partial g_{ik})\dd g_{ik}$, the terms with differentials $\dd g_{ik}$, of components with $i \neq k$, appear twice. Therefore in differentiating the actual expression for $F$ with respect to any definite component $g_{ik}$ with $i \neq k$, we would obtain a value which is twice as large as that which we denote by $\partial F/\partial g_{ik}$. This remark must be kept in mind if we assign definite values to the indices $i, k$, in formulas in which the derivatives with respect to $g_{ik}$ appear.}
+
+determine the infinitesimal coordinate transformations that do not change the metric. In the literature these are often called the \emph{Killing equations}.
+
+% Source PDF 284
+\origpage{272}%
+\[\begin{aligned} \delta S &= \frac{1}{c} \int \left\{ \frac{\partial \sqrt{-g} \Lambda}{\partial g^{ik}} \delta g^{ik} + \frac{\partial \sqrt{-g} \Lambda}{\partial \frac{\partial g^{ik}}{\partial x^l}} \delta \frac{\partial g^{ik}}{\partial x^l} \right\} \dd \Omega \\ &= \frac{1}{c} \int \left\{ \frac{\partial \sqrt{-g} \Lambda}{\partial g^{ik}} - \frac{\partial}{\partial x^l} \frac{\partial \sqrt{-g} \Lambda}{\partial \frac{\partial g^{ik}}{\partial x^l}} \right\} \delta g^{ik} \dd \Omega. \end{aligned}\]
+Here we introduce the notation
+\[\frac{1}{2} \sqrt{-g} T_{ik} = \frac{\partial \sqrt{-g} \Lambda}{\partial g^{ik}} - \frac{\partial}{\partial x^l} \frac{\partial \sqrt{-g} \Lambda}{\partial \frac{\partial g^{ik}}{\partial x^l}}\tag{94.4}\]
+Then $\delta S$ takes the form\fn{In the case we are considering, the ten quantities $\delta g_{ik}$ are not independent, since they are the result of a transformation of the coordinates, of which there are only four. Therefore from the vanishing of $\delta S$ it does not follow that $T_{ik} = 0!$}
+\[\delta S = \frac{1}{2c} \int T_{ik} \delta g^{ik} \sqrt{-g} \dd \Omega = -\frac{1}{2c} \int T^{ik} \delta g_{ik} \sqrt{-g} \dd \Omega\tag{94.5}\]
+(note that $g^{ik} \delta g_{ik} = -g_{ik} \delta g^{ik}$, and therefore $T^{ik} \delta g_{ik} = -T_{ik} \delta g^{ik}$). Substituting for $\delta g^{ik}$ the expression (94.2), we have, making use of the symmetry of the tensor $T_{ik}$,
+\[\delta S = \frac{1}{2c} \int T_{ik} (\xi^{i;k} + \xi^{k;i}) \sqrt{-g} \dd \Omega = \frac{1}{c} \int T_{ik} \xi^{i;k} \sqrt{-g} \dd \Omega.\]
+Furthermore, we transform this expression in the following way:
+\[\delta S = \frac{1}{c} \int (T_i^k \xi^i)_{;k} \sqrt{-g} \dd \Omega - \frac{1}{c} \int T_{i;k}^k \xi^i \sqrt{-g} \dd \Omega.\tag{94.6}\]
+Using (86.9), the first integral can be written in the form
+\[\frac{1}{c} \int \frac{\partial}{\partial x^k} (\sqrt{-g} T_i^k \xi^i) \dd \Omega,\]
+and transformed into an integral over a hypersurface. Since the $\xi^i$ vanish at the limits of integration, this integral drops out.
+
+Thus, equating $\delta S$ to zero, we find
+\[\delta S = -\frac{1}{c} \int T_{i;k}^k \xi^i \sqrt{-g} \dd \Omega = 0.\]
+Because of the arbitrariness of the $\xi^i$ it then follows that
+\[T_{i;k}^k = 0.\tag{94.7}\]
+Comparing this with equation (32.4) $\partial T_{ik}/\partial x^k = 0$, valid in galilean coordinates, we see that the tensor $T_{ik}$, defined by formula (94.4), must be identical with the energy-momentum tensor---at least to within a constant factor. It is easy to verify, carrying out, for example, the calculation from formula (94.4) for the electromagnetic field
+\[\left( \Lambda = -\frac{1}{16\pi} F_{ik} F^{ik} = -\frac{1}{16\pi} F_{ik} F_{lm} g^{il} g^{km} \right),\]
+that this factor is equal to unity.
+
+% Source PDF 285
+\origpage{273}%
+Thus, formula (94.4) enables us to calculate the energy-momentum tensor by differentiating the function $\Lambda$ with respect to the components of the metric tensor (and their derivatives). The tensor $T_{ik}$ obtained in this way is symmetric. Formula (94.4) is convenient for calculating the energy-momentum tensor not only in the case of the presence of a gravitational field, but also in its absence, in which case the metric tensor has no independent significance and the transition to curvilinear coordinates occurs formally as an intermediate step in the calculation of $T_{ik}$.
+
+The expression (33.1) for the energy-momentum tensor of the electromagnetic field must be written in curvilinear coordinates in the form
+\[T_{ik} = \frac{1}{4\pi} \left( -F_{il} F_k{}^l + \frac{1}{4} F_{lm} F^{lm} g_{ik} \right).\tag{94.8}\]
+For a macroscopic body the energy-momentum tensor is
+\[T_{ik} = (p + \varepsilon) u_i u_k - p g_{ik}.\tag{94.9}\]
+We note that the quantity $T_{00}$ is always positive:\fn{We have $T_{00} = \varepsilon u_0^2 + p(u_0^2 - g_{00})$. The first term is always positive. In the second term we write
+\[u_0 = g_{00} u^0 + g_{0\alpha} u^\alpha = \frac{g_{00} \dd x^0 + g_{0\alpha} \dd x^\alpha}{\dd s}\]
+and obtain after a simple transformation $g_{00} p(\dd l/\dd s)^2$, where $\dd l$ is the element of spatial distance (84.6); from this it is clear that the second term of $T_{00}$ is also positive. The same result can also be shown for the tensor (94.8).}
+\[T_{00} \geq 0.\tag{94.10}\]
+(No general statement can be made about the mixed component $T_0^0$.)
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Consider the possible cases of reduction to canonical form of a symmetric tensor of second rank in a pseudo-euclidean space.
+
+\solution The reduction of a symmetric tensor $A_{ik}$ to principal axes means that we find ``eigenvectors'' $n^i$ for which
+\[A_{ik} n^k = \lambda n_i.\tag{1}\]
+The corresponding principal (or ``proper'') values $\lambda$ are obtained from the condition for consistency of equation (1), i.e.~as the roots of the fourth degree equation
+\[|A_{ik} - \lambda g_{ik}| = 0,\tag{2}\]
+and are invariants of the tensor. Both the quantities $\lambda$ and the eigenvectors corresponding to them may be complex. (The components of the tensor $A_{ik}$ itself are of course assumed to be real.)
+
+From equation (1) it is easily shown in the usual fashion that two vectors $n_i^{(1)}$ and $n_i^{(2)}$ which correspond to different principal values $\lambda^{(1)}$ and $\lambda^{(2)}$ are ``mutually perpendicular'':
+\[n_i^{(1)} n^{(2)i} = 0.\tag{3}\]
+In particular, if equation (2) has complex-conjugate roots $\lambda$ and $\lambda^*$, to which there correspond the complex-conjugate vectors $n_i$ and $n_i^*$, then we must have
+\[n_i n^{i*} = 0.\tag{4}\]
+The tensor $A_{ik}$ is expressed in terms of its principal values and the corresponding eigenvectors by the formula
+\[A_{ik} = \sum \lambda\frac{n_i n_k}{n_l n^l}\tag{5}\]
+(so long as none of the quantities $n_l n^l$ is equal to zero---cf.~below).
+
+% Source PDF 286
+\origpage{274}%
+Depending on the character of the roots of equation (2), the following three situations may occur.
+
+(a) All four eigenvalues $\lambda$ are real. Then the vectors $n_i$ are also real, and since they are mutually perpendicular, three of them must have spacelike directions and one a timelike direction (and are normalized by the conditions $n_i n^i = -1$ and $n_i n^i = 1$, respectively). Choosing the directions of the coordinates along these vectors, we bring the tensor $A_{ik}$ to the form
+\[A_{ik} = \begin{pmatrix} \lambda^{(0)} & 0 & 0 & 0 \\ 0 & -\lambda^{(1)} & 0 & 0 \\ 0 & 0 & -\lambda^{(2)} & 0 \\ 0 & 0 & 0 & -\lambda^{(3)} \end{pmatrix}\tag{6}\]
+(b) Equation (2) has two real roots ($\lambda^{(2)}$, $\lambda^{(3)}$) and two complex-conjugate roots ($\lambda' \pm i\lambda''$). We write the complex-conjugate vectors $n_i$, $n_i^*$, corresponding to the last two roots in the form $a_i \pm ib_i$; since they are defined only to within an arbitrary complex factor, we can normalize them by the condition $n_i n^i = n_i^* n^{i*} = 1$. Also using equation (4), we find
+\[a_i a^i + b_i b^i = 0, \quad a_i b^i = 0, \quad a_i a^i - b_i b^i = 1,\]
+so that
+\[a_i a^i = \frac{1}{2}, \quad b_i b^i = -\frac{1}{2},\]
+i.e.~one of these vectors must be spacelike and the other timelike.\fn{Since only one of the vectors can have a timelike direction, it then follows that equation (2) cannot have two pairs of complex-conjugate roots.} Choosing the coordinate axes along the vectors $a^i$, $b^i$, $n^{(2)i}$, $n^{(3)i}$, we bring the tensor to the form:
+\[A_{ik} = \begin{pmatrix} \lambda' & \lambda'' & 0 & 0 \\ \lambda'' & -\lambda' & 0 & 0 \\ 0 & 0 & -\lambda^{(2)} & 0 \\ 0 & 0 & 0 & -\lambda^{(3)} \end{pmatrix}\tag{7}\]
+(c) If the square of one of the vectors $n^i$ is equal to zero ($n_i n^i = 0$), then this vector cannot be chosen as the direction of a coordinate axis. We can however choose one of the planes $x^0$, $x^\alpha$ so that the vector $n^i$ lies in it. Suppose this is the $x^0$, $x^1$ plane; then it follows from $n_i n^i = 0$ that $n^0 = n^1$, and from equation (1) we have $A_{00} + A_{01} = \lambda$, $A_{10} + A_{11} = -\lambda$, so that $A_{11} = -\lambda + \mu$, $A_{00} = \lambda + \mu$, $A_{01} = -\mu$, where $\mu$ is a quantity which is not invariant but changes under rotations in the $x^0$, $x^1$ plane; it can always be made real by a suitable rotation. Choosing the axes $x^2$, $x^3$ along the other two (spacelike) vectors $n^{(2)i}$, $n^{(3)i}$, we bring the tensor $A_{ik}$ to the form
+\[A_{ik} = \begin{pmatrix} \lambda + \mu & -\mu & 0 & 0 \\ -\mu & -\lambda + \mu & 0 & 0 \\ 0 & 0 & -\lambda^{(2)} & 0 \\ 0 & 0 & 0 & -\lambda^{(3)} \end{pmatrix}\tag{8}\]
+This case corresponds to the situation when two of the roots ($\lambda^{(0)}$, $\lambda^{(1)}$) of equation (2) are equal.
+
+We note that for the physical energy-momentum tensor $T_{ik}$ of matter moving with velocities less than the velocity of light only case (a) can occur; this is related to the fact that there must always exist a reference system in which the flux of the energy of the matter, i.e.~the components $T_{\alpha 0}$ are equal to zero. For the energy-momentum tensor of electromagnetic waves we have case (c) with $\lambda^{(2)} = \lambda^{(3)} = \lambda = 0$ (cf.~p. 82); it can be shown that if this were not the case there would exist a reference frame in which the energy flux would exceed the value $c$ times the energy density.
+
+\section{The Einstein equations}
+
+We can now proceed to the derivation of the equations of the gravitational field. These equations are obtained from the principle of least action $\delta(S_m + S_g) = 0$, where $S_g$ and $S_m$ are the actions of the gravitational field and matter respectively. We now subject the gravitational field, that is, the quantities $g_{ik}$, to variation.
+
+% Source PDF 287
+\origpage{275}%
+Calculating the variation $\delta S_g$, we have
+\[\begin{aligned}\delta \int R \sqrt{-g} \dd \Omega &= \delta \int g^{ik} R_{ik} \sqrt{-g} \dd \Omega \\ &= \int \{R_{ik} \sqrt{-g} \delta g^{ik} + R_{ik} g^{ik} \delta \sqrt{-g} + g^{ik} \sqrt{-g} \delta R_{ik}\} \dd \Omega.\end{aligned}\]
+From formula (86.4), we have
+\[\delta \sqrt{-g} = -\frac{1}{2\sqrt{-g}} \delta g = -\frac{1}{2} \sqrt{-g} g_{ik} \delta g^{ik};\]
+substituting this, we find
+\[\delta \int R \sqrt{-g} \dd \Omega = \int (R_{ik} - \frac{1}{2} g_{ik} R) \delta g^{ik} \sqrt{-g} \dd \Omega + \int g^{ik} \delta R_{ik} \sqrt{-g} \dd \Omega.\tag{95.1}\]
+For the calculation of $\delta R_{ik}$ we note that although the quantities $\Gamma_{kl}^i$ do not constitute a tensor, their variations $\delta \Gamma_{kl}^i$ do form a tensor, for $\Gamma_{il}^k A_k \dd x^l$ is the change in a vector under parallel displacement [see (85.5)] from some point $P$ to an infinitesimally separated point $P'$. Therefore $\delta \Gamma_{il}^k A_k \dd x^l$ is the difference between the two vectors, obtained as the result of two parallel displacements (one with the unvaried, the other with the varied $\Gamma_{kl}^i$) from the point $P$ to one and the same point $P'$. The difference between two vectors at the same point is a vector, and therefore $\delta \Gamma_{kl}^i$ is a tensor.
+
+Let us use a locally geodesic system of coordinates. Then at that point all the $\Gamma_{kl}^i = 0$. With the help of expression (92.10) for the $R_{ik}$, we have (remembering that the first derivatives of the $g^{ik}$ are now equal to zero)
+\[g^{ik} \delta R_{ik} = g^{ik} \left\{ \frac{\partial}{\partial x^l} \delta \Gamma_{ik}^l - \frac{\partial}{\partial x^k} \delta \Gamma_{il}^l \right\} = g^{ik} \frac{\partial}{\partial x^l} \delta \Gamma_{ik}^l - g^{il} \frac{\partial}{\partial x^l} \delta \Gamma_{ik}^k = \frac{\partial w^l}{\partial x^l},\]
+where
+\[w^l = g^{ik} \delta \Gamma_{ik}^l - g^{il} \delta \Gamma_{ik}^k.\]
+Since $w^l$ is a vector, we may write the relation we have obtained, in an arbitrary coordinate system, in the form
+\[g^{ik} \delta R_{ik} = \frac{1}{\sqrt{-g}} \frac{\partial}{\partial x^l} (\sqrt{-g} w^l)\]
+[replacing $\partial w^l / \partial x^l$ by $w^l{}_{;l}$, and using (86.9)]. Consequently the second integral on the right side of (95.1) is equal to
+\[\int g^{ik} \delta R_{ik} \sqrt{-g} \dd \Omega = \int \frac{\partial (\sqrt{-g} w^l)}{\partial x^l} \dd \Omega,\]
+and by Gauss' theorem can be transformed into an integral of $w^l$ over the hypersurface surrounding the whole four-volume. Since the variations of the field are zero at the integration limits, this term drops out. Thus, the variation $\delta S_g$ is equal to\fn{We note here the following curious fact. If we calculate the variation $\delta \int R \sqrt{-g} \dd \Omega$ [with $R_{ik}$ from (92.10)], considering the $\Gamma_{kl}^i$ as independent variables and the $g_{ik}$ as constants, and then use expression (86.3) for the $\Gamma_{kl}^i$, we would obtain, as one easily verifies, identically zero. Conversely, one could determine the relation between the $\Gamma_{kl}^i$ and the metric tensor by requiring that the variation we have mentioned should vanish.}
+\[\delta S_g = -\frac{c^3}{16\pi k} \int \left( R_{ik} - \frac{1}{2} g_{ik} R \right) \delta g^{ik} \sqrt{-g} \dd \Omega.\tag{95.2}\]
+We note that if we had started from the expression
+\[S_g = -\frac{c^3}{16\pi k} \int G \sqrt{-g} \dd \Omega\]
+% Source PDF 288
+\origpage{276}%
+for the action of the field, then we would have obtained
+\[\delta S_g = -\frac{c^3}{16\pi k} \int \left\{ \frac{\partial(G\sqrt{-g})}{\partial g^{ik}} - \frac{\partial}{\partial x^l} \frac{\partial(G\sqrt{-g})}{\partial \frac{\partial g^{ik}}{\partial x^l}} \right\} \delta g^{ik} \dd \Omega.\]
+Comparing this with (95.2), we find the following relation:
+\[R_{ik} - \frac{1}{2} g_{ik} R = \frac{1}{\sqrt{-g}} \left\{ \frac{\partial(G\sqrt{-g})}{\partial g^{ik}} - \frac{\partial}{\partial x^l} \frac{\partial(G\sqrt{-g})}{\partial \frac{\partial g^{ik}}{\partial x^l}} \right\}.\tag{95.3}\]
+For the variation of the action of the matter we can write immediately from (94.5):
+\[\delta S_m = \frac{1}{2c} \int T_{ik} \delta g^{ik} \sqrt{-g} \dd \Omega,\tag{95.4}\]
+where $T_{ik}$ is the energy-momentum tensor of the matter (including the electromagnetic field). Gravitational interaction plays a role only for bodies with sufficiently large mass (because of the smallness of the gravitational constant), and therefore in studying the gravitational field we usually have to deal with macroscopic bodies. Corresponding to this we must usually write for $T_{ik}$ the expression (94.9).
+
+Thus, from the principle of least action $\delta S_m + \delta S_g = 0$ we find:
+\[-\frac{c^3}{16\pi k} \int \left( R_{ik} - \frac{1}{2} g_{ik} R - \frac{8\pi k}{c^4} T_{ik} \right) \delta g^{ik} \sqrt{-g} \dd \Omega = 0,\]
+from which, in view of the arbitrariness of the $\delta g^{ik}$:
+\[R_{ik} - \frac{1}{2} g_{ik} R = \frac{8\pi k}{c^4} T_{ik},\tag{95.5}\]
+or, in mixed components,
+\[R_i^k - \frac{1}{2} \delta_i^k R = \frac{8\pi k}{c^4} T_i^k.\tag{95.6}\]
+These are the required \emph{equations of the gravitational field}---the basic equation of the general theory of relativity. They are called the \emph{Einstein equations}.
+
+Contracting (95.6) on the indices $i$ and $k$, we find
+\[R = -\frac{8\pi k}{c^4} T;\tag{95.7}\]
+($T = T_i^i$). Therefore the equations of the field can also be written in the form
+\[R_{ik} = \frac{8\pi k}{c^4} \left( T_{ik} - \frac{1}{2} g_{ik} T \right).\tag{95.8}\]
+The Einstein equations are nonlinear. Therefore for gravitational fields the principle of superposition is not valid. The principle is valid only approximately for weak fields which permit a linearization of the Einstein equations (in particular, the gravitational field in the classical Newtonian limit, cf.~\S{}99).
+
+% Source PDF 289
+\origpage{277}%
+In empty space $T_{ik} = 0$, and the equations of the gravitational field reduce to the equation
+\[R_{ik} = 0.\tag{95.9}\]
+We mention that this does not at all mean that in vacuum, spacetime is flat; for this we would need the stronger conditions $R_{klm}^i = 0$.
+
+The energy-momentum tensor of the electromagnetic field has the property that $T_i^i = 0$ [see (33.2)]. From (95.7), it follows that in the presence of an electromagnetic field without any masses the scalar curvature of spacetime is zero.
+
+As we know, the divergence of the energy-momentum tensor is zero:
+\[T_{i;k}^k = 0;\tag{95.10}\]
+therefore the divergence of the left side of equation (95.6) must be zero. This is actually the case because of the identity (92.13).
+
+Thus the equation (95.10) is essentially contained in the field equations (95.6). On the other hand, the equation (95.10), expressing the law of conservation of energy and momentum, contains the equation of motion of the physical system to which the energy-momentum tensor under consideration refers (i.e., the equations of motion of the material particles or the second pair of Maxwell equations). Thus the equations of the gravitational field also contain the equations for the matter which produces this field. Therefore the distribution and motion of the matter producing the gravitational field cannot be assigned arbitrarily. On the contrary, they must be determined (by solving the field equations under given initial conditions) at the same time as we find the field produced by the matter.
+
+We call attention to the difference in principle between the present situation and the one we had in the case of the electromagnetic field. The equations of that field (the Maxwell equations) contain only the equation of conservation of the total charge (the continuity equation), but not the equations of motion of the charges themselves. Therefore the distribution and motion of the charges can be assigned arbitrarily, so long as the total charge is constant. Assignment of this charge distribution then determines, through Maxwell's equations, the electromagnetic field produced by the charges.
+
+We must, however, make it clear that for a complete determination of the distribution and motion of the matter in the case of the Einstein equations one must still add to them the equation of state of the matter, i.e.~an equation relating the pressure and density. This equation must be given along with the field equations.\fn{Actually the equation of state relates to one another not two but three thermodynamic quantities, for example the pressure, density and temperature of the matter. In applications in the theory of gravitation, this point is however not important, since the approximate equations of state used here actually do not depend on the temperature (as, for example, the equation $p = 0$ for rarefied matter, the limiting extreme-relativistic equation $p = \epsilon/3$ for highly compressed matter, etc.).}
+
+The four coordinates $x^i$ can be subjected to an arbitrary transformation. By means of these transformations we can arbitrarily assign four of the ten components of the tensor $g_{ik}$. Therefore there are only six independent quantities $g_{ik}$. Furthermore, the four components of the four-velocity $u^i$, which appear in the energy-momentum tensor of the matter, are related to one another by $u^i u_i = 1$, so that only three of them are independent. Thus we have ten field equations (95.5) for ten unknowns, namely, six components of $g_{ik}$, three components of $u^i$, and the density $\epsilon/c^2$ of the matter (or its pressure $p$).
+
+For the gravitational field in vacuum there remain a total of six unknown quantities (components of $g_{ik}$) and the number of independent field equations is reduced correspondingly: the ten equations $R_{ik} = 0$ are connected by the four identities (92.10).
+
+% Source PDF 290
+\origpage{278}%
+We mention some peculiarities of the structure of the Einstein equations. They are a system of second-order partial differential equations. But the equations do not contain the time derivatives of all ten components $g_{ik}$. In fact it is clear from (92.1) that second derivatives with respect to the time are contained only in the components $R_{0\alpha 0\beta}$ of the curvature tensor, where they enter in the form of the term $-\frac{1}{2}\ddot{g}_{\alpha\beta}$ (the dot denotes differentiation with respect to $x^0$); the second derivatives of the components $g_{0\alpha}$ and $g_{00}$ do not appear at all. It is therefore clear that the tensor $R_{ik}$, which is obtained by contraction of the curvature tensor, and with it the equations (95.5), also contain the second derivatives with respect to the time of only the six spatial components $g_{\alpha\beta}$.
+
+It is also easy to see that these derivatives enter only in the ${}^\beta_\alpha$-equation of (95.6), i.e.~the equation
+\[R_\alpha^\beta - \frac{1}{2}\delta_\alpha^\beta R = \frac{8\pi k}{c^4} T_\alpha^\beta.\tag{95.11}\]
+The ${}^0_0$ and ${}^0_\alpha$ equations, i.e.~the equations
+\[R_0^0 - \frac{1}{2}R = \frac{8\pi k}{c^4} T_0^0, \quad R_\alpha^0 = \frac{8\pi k}{c^4} T_\alpha^0,\tag{95.12}\]
+contain only first-order time derivatives. One can verify this by checking that in forming the quantities $R_\alpha^0$ and $R_0^0 - \frac{1}{2}R = \frac{1}{2}(R_0^0 - R_\alpha^\alpha)$ from $R_{iklm}$ by contraction, the components of the form $R_{0\alpha 0\beta}$ actually drop out. This can be seen even more simply from the identity (92.10), by writing it in the form
+\[(R_i^0 - \frac{1}{2}\delta_i^0 R)_{;0} = -(R_i^\alpha - \frac{1}{2}\delta_i^\alpha R)_{;\alpha}\tag{95.13}\]
+($i = 0, 1, 2, 3$). The highest time derivatives appearing on the right side of this equation are second derivatives (appearing in the quantities $R_i^\alpha$, $R$). Since (95.13) is an identity, its left side must consequently contain no time derivatives of higher than second order. But one time differentiation already appears explicitly in it; therefore the expressions $R_i^0 - \frac{1}{2}\delta_i^0 R$ themselves cannot contain time derivatives of order higher than the first.
+
+Furthermore, the left sides of equations (95.12) also do not contain the first derivatives $\dot{g}_{0\alpha}$ and $\dot{g}_{00}$ (but only the derivatives $\dot{g}_{\alpha\beta}$). In fact, of all the $\Gamma_{i,kl}$, only $\Gamma_{\alpha,00}$ and $\Gamma_{0,00}$ contain these quantities, but these latter in turn appear only in the components of the curvature tensor of the form $R_{0\alpha 0\beta}$ which, as we already know, drop out when we form the left sides of equations (95.12).
+
+If one is interested in the solution of the Einstein equations for given initial conditions (in the time), we must consider the question of the number of quantities for which the initial spatial distribution can be assigned arbitrarily.
+
+The initial conditions for a set of equations of second order must include both the quantities to be differentiated as well as their first time derivatives. But since in the present case the equations contain second derivatives of only the six $g_{\alpha\beta}$, not all the $g_{ik}$ and $\dot{g}_{ik}$ can be arbitrarily assigned. Thus, we may assign (in addition to the velocity and density of the matter) the initial values of the functions $g_{\alpha\beta}$ and $\dot{g}_{\alpha\beta}$, after which the four equations (95.12) determine the admissible initial values of $g_{0\alpha}$ and $g_{00}$; in (95.11) the initial values of $\dot{g}_{0\alpha}$ still remain arbitrary.
+
+Among the initial conditions thus assigned there are some functions whose arbitrariness is related simply to the arbitrariness in choice of the four-dimensional coordinate system. But the only thing that has real physical meaning is the number of ``physically different'' arbitrary functions, which cannot be reduced by any choice of coordinate system. From
+% Source PDF 291
+\origpage{279}%
+physical arguments it is easy to see that this number is eight: the initial conditions must assign the distribution of the matter density and of its three velocity components, and also of four other quantities characterizing the free gravitational field in the absence of matter (see later in \S{}107); for the free gravitational field in vacuum only the last four quantities should be fixed by the initial conditions.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Write the equations for a constant gravitational field, expressing all the operations of differentiation with respect to the space coordinates as covariant derivatives in a space with the metric $\gamma_{\alpha\beta}$ (84.7).
+
+\solution We introduce the notation $g_{00} = h$, $g_{0\alpha} = -hg_\alpha$ (88.11) and the three-dimensional velocity $v^\alpha$ (88.10). In the following all operations of raising and lowering indices and of covariant differentiation are carried out in the three-dimensional space with the metric $\gamma_{\alpha\beta}$, on the three-dimensional vectors $g_\alpha$, $v^\alpha$ and the three-dimensional scalar $h$.
+
+The desired equations must be invariant with respect to the transformation
+\[x^\alpha \rightarrow x^\alpha, \quad x^0 \rightarrow x^0 + f(x^\alpha),\tag{1}\]
+which does not change the stationary character of the field. But under such a transformation, as is easily shown (see the footnote on p. 248), $g_\alpha \rightarrow g_\alpha - \partial f / \partial x^\alpha$, while the scalar $h$ and the tensor $\gamma_{\alpha\beta} = -g_{\alpha\beta} + hg_\alpha g_\beta$ are unchanged. It is therefore clear that the required equations, when expressed in terms of $\gamma_{\alpha\beta}$, $h$ and $g_\alpha$, can contain $g_\alpha$ only in the form of combinations of derivatives that constitute a three-dimensional antisymmetric tensor:
+\[f_{\alpha\beta} = g_{\beta;\alpha} - g_{\alpha;\beta} = \frac{\partial g_\beta}{\partial x^\alpha} - \frac{\partial g_\alpha}{\partial x^\beta},\tag{2}\]
+which is invariant under such transformations. Taking this fact into account, we can drastically simplify the computations by setting (after computing all the derivatives appearing in $R_{ik}$) $g_\alpha = 0$ and $g_{\alpha;\beta} + g_{\beta;\alpha} = 0$.\fn{To avoid any misunderstanding we emphasize that this simplified method for making the computations, which gives the correct field equations, would not be applicable to the calculation of arbitrary components of the $R_{ik}$ itself, since they are not invariant under the transformation (1). In equations (3)--(5) on the left are given those components of the Ricci tensor which are actually equal to the expressions given. These components are invariant under (1).}
+
+The Christoffel symbols are:
+\[\begin{aligned} \Gamma_{00}^0 &= \frac{1}{2} g^\alpha h_{;\alpha}, \\ \Gamma_{00}^\alpha &= \frac{1}{2} h^{;\alpha}, \\ \Gamma_{\alpha 0}^0 &= \frac{1}{2h} h_{;\alpha} + \frac{h}{2} g^\beta f_{\alpha\beta} + \dots, \\ \Gamma_{0\beta}^\alpha &= \frac{h}{2} f_\beta^\alpha - \frac{1}{2} g_\beta h^{;\alpha}, \\ \Gamma_{\alpha\beta}^0 &= -\frac{1}{2} \left( \frac{\partial g_\alpha}{\partial x^\beta} + \frac{\partial g_\beta}{\partial x^\alpha} \right) - \frac{1}{2h} (g_\alpha h_{;\beta} + g_\beta h_{;\alpha}) + g_\gamma \lambda_{\alpha\beta}^\gamma + \dots, \\ \Gamma_{\beta\gamma}^\alpha &= \lambda_{\beta\gamma}^\alpha - \frac{h}{2} (g_\beta f_\gamma^\alpha + g_\gamma f_\beta^\alpha) + \dots. \end{aligned}\]
+The terms omitted (indicated by the dots) are quadratic in the components of $g_\alpha$; these terms do drop out when we set $g_\alpha = 0$ after performing the differentiations in $R_{ik}$ (92.10). In the calculations one uses formulas (84.9), (84.12--13); the $\lambda_{\beta\gamma}^\alpha$ are three-dimensional Christoffel symbols constructed from the metric $\gamma_{\alpha\beta}$.
+
+% Source PDF 292
+\origpage{280}%
+The tensor $T_{ik}$ is calculated using formula (94.9) with the $u^i$ from (88.14) (where again we set $g_\alpha = 0$).
+
+As a result of the calculations, we obtain the following equations from (95.8):
+\[\frac{1}{h} R_{00} = \frac{1}{\sqrt{h}} (\sqrt{h})^{;\alpha}{}_{;\alpha} + \frac{h}{4} f_{\alpha\beta} f^{\alpha\beta} = \frac{8\pi k}{c^4} \left( \frac{\varepsilon + p}{1 - \frac{v^2}{c^2}} - \frac{\varepsilon - p}{2} \right),\tag{3}\]
+\[\frac{1}{\sqrt{h}} R_0^\alpha = -\frac{\sqrt{h}}{2} f^{\alpha\beta}{}_{;\beta} - \frac{3}{2} f^{\alpha\beta} (\sqrt{h})_{;\beta} = \frac{8\pi k}{c^4} \frac{p + \varepsilon}{1 - \frac{v^2}{c^2}} \frac{v^\alpha}{c},\tag{4}\]
+\[R^{\alpha\beta} = P^{\alpha\beta} + \frac{h}{2} f^{\alpha\gamma} f^\beta{}_\gamma - \frac{1}{\sqrt{h}} (\sqrt{h})^{;\alpha;\beta} = \frac{8\pi k}{c^4} \left[ \frac{(p + \varepsilon)v^\alpha v^\beta}{c^2 \left( 1 - \frac{v^2}{c^2} \right)} + \frac{\varepsilon - p}{2} \gamma^{\alpha\beta} \right].\tag{5}\]
+Here $P^{\alpha\beta}$ is a three-dimensional tensor constructed from the $\gamma_{\alpha\beta}$ in the same way as $R^{ik}$ is constructed from the $g_{ik}$.\fn{The Einstein equations can also be written in an analogous way for the general case of a time-dependent metric. In addition to space derivatives they will also contain time derivatives of the quantities $\gamma_{\alpha\beta}$, $g_\alpha$, and $h$. See A. L. Zel'manov, \emph{Doklady Acad. Sci., U.S.S.R.} 107, 815 (1956).}
+
+\section{The energy-momentum pseudotensor of the gravitational field}
+
+In the absence of a gravitational field, the law of conservation of energy and momentum of the material (and electromagnetic field) is expressed by the equation $\partial T^{ik}/\partial x^k = 0$. The generalization of this equation to the case where a gravitational field is present is equation (94.7):
+\[T_{i;k}^k = \frac{1}{\sqrt{-g}} \frac{\partial(T_i^k \sqrt{-g})}{\partial x^k} - \frac{1}{2} \frac{\partial g_{kl}}{\partial x^i} T^{kl} = 0.\tag{96.1}\]
+In this form, however, this equation does not generally express any conservation law whatever.\fn{Because the integral $\int T_i^k \sqrt{-g} \dd S_k$ is conserved only if the condition
+\[\frac{\partial(\sqrt{-g} T_i^k)}{\partial x^k} = 0\]
+is fulfilled, and not (96.1). This is easily verified by carrying out in curvilinear coordinates all those calculations which in \S{}29 were done in galilean coordinates. Besides it is sufficient simply to note that these calculations have a purely formal character not connected with the tensor properties of the corresponding quantities, like the proof of Gauss' theorem, which has the same form (83.17) in curvilinear as in cartesian coordinates.} This is related to the fact that in a gravitational field the four-momentum of the matter alone must not be conserved, but rather the four-momentum of matter plus gravitational field; the latter is not included in the expression for $T_i^k$.\fn{One might get the notion to apply to the gravitational field the formula (94.4), substituting $\Lambda = -(c^4/16\pi k)G$. We emphasize, however, that this formula applies only to physical systems described by quantities $q$ different from the $g_{ik}$; therefore it cannot be applied to the gravitational field which is determined by the quantities $g_{ik}$ themselves. Note, by the way, that upon substituting $G$ in place of $\Lambda$ in (94.4) we would obtain simply zero, as is immediately clear from the relation (95.3) and the equations of the field in vacuum.}
+
+To determine the conserved total four-momentum for a gravitational field plus the matter located in it, we proceed as follows (L. D. Landau and E. M. Lifshitz, 1947). We choose a system of coordinates of such form that at some particular point in spacetime all the
+
+% Source PDF 293
+\origpage{281}%
+first derivatives of the $g_{ik}$ vanish (the $g_{ik}$ need not, for this, necessarily have their galilean values). Then at this point the second term in equation (96.1) vanishes, and in the first term we can take $\sqrt{-g}$ out from under the derivative sign, so that there remains
+\[\frac{\partial}{\partial x^k} T^k_i = 0,\]
+or, in contravariant components,
+\[\frac{\partial}{\partial x^k} T^{ik} = 0.\]
+Quantities $T^{ik}$, identically satisfying this equation, can be written in the form
+\[T^{ik} = \frac{\partial}{\partial x^l} \eta^{ikl},\]
+where the $\eta^{ikl}$ are quantities antisymmetric in the indices $k, l$;
+\[\eta^{ikl} = -\eta^{ilk}.\]
+Actually it is not difficult to bring $T^{ik}$ to this form. To do this we start from the field equation
+\[T^{ik} = \frac{c^4}{8\pi k} \left( R^{ik} - \frac{1}{2} g^{ik} R \right),\]
+and for $R^{ik}$ we have, according to (92.1)
+\[R^{ik} = \frac{1}{2} g^{im} g^{kp} g^{ln} \left\{ \frac{\partial^2 g_{lp}}{\partial x^m \partial x^n} + \frac{\partial^2 g_{mn}}{\partial x^l \partial x^p} - \frac{\partial^2 g_{ln}}{\partial x^m \partial x^p} - \frac{\partial^2 g_{mp}}{\partial x^l \partial x^n} \right\}\]
+(we recall that at the point under consideration, all the $\Gamma_{kl}^i = 0$). After simple transformations the tensor $T^{ik}$ can be put in the form
+\[T^{ik} = \frac{\partial}{\partial x^l} \left\{ \frac{c^4}{16\pi k} \frac{1}{(-g)} \frac{\partial}{\partial x^m} [(-g)(g^{ik} g^{lm} - g^{il} g^{km})] \right\}.\]
+The expression in the curly brackets is antisymmetric in $k$ and $l$, and is the quantity which we designated above as $\eta^{ikl}$. Since the first derivatives of $g_{ik}$ are zero at the point under consideration, the factor $1/(-g)$ can be taken out from under the sign of differentiation $\partial/\partial x^l$. We introduce the notation
+\[h^{ikl} = \frac{\partial}{\partial x^m} \lambda^{iklm}\tag{96.2}\]
+\[\lambda^{iklm} = \frac{c^4}{16\pi k} (-g)(g^{ik} g^{lm} - g^{il} g^{km})\tag{96.3}\]
+The quantities $h^{ikl}$ are antisymmetric in $k$ and $l$:
+\[h^{ikl} = -h^{ilk}.\tag{96.4}\]
+Then we can write
+\[\frac{\partial h^{ikl}}{\partial x^l} = (-g) T^{ik}.\]
+
+% Source PDF 294
+\origpage{282}%
+This relation, derived under the assumption $\partial g_{ik}/\partial x^l = 0$, is no longer valid when we go to an arbitrary system of coordinates. In the general case, the difference $\partial h^{ikl}/\partial x^l - (-g)T^{ik}$ is different from zero; we denote it by $(-g)t^{ik}$. Then we have, by definition,
+\[(-g)(T^{ik} + t^{ik}) = \frac{\partial h^{ikl}}{\partial x^l}.\tag{96.5}\]
+The quantities $t^{ik}$ are symmetric in $i$ and $k$:
+\[t^{ik} = t^{ki}.\tag{96.6}\]
+This is clear immediately from their definition, since like the tensor $T^{ik}$, the derivatives $\partial h^{ikl}/\partial x^l$ are symmetric quantities.\fn{For just this purpose we took $(-g)$ out from under the derivative sign in the expression for $T^{ik}$. If this had not been done, $\partial h^{ikl}/\partial x^l$ and therefore also $t^{ik}$ would turn out not to be symmetric in $i$ and $k$.} Expressing $T^{ik}$ in terms of $R^{ik}$, according to the Einstein equations, we get the identity
+\[(-g) \left\{ \frac{c^4}{8\pi k} (R^{ik} - \frac{1}{2}g^{ik}R) + t^{ik} \right\} = \frac{\partial h^{ikl}}{\partial x^l},\tag{96.7}\]
+from which, after a rather lengthy calculation, we find the following expression for $t^{ik}$:
+\[\begin{aligned} t^{ik} = \frac{c^4}{16\pi k} & \{ (2\Gamma_{lm}^n \Gamma_{np}^p - \Gamma_{lp}^n \Gamma_{mn}^p - \Gamma_{ln}^n \Gamma_{mp}^p)(g^{il}g^{km} - g^{ik}g^{lm}) \\ & + g^{il}g^{mn}(\Gamma_{lp}^k \Gamma_{mn}^p + \Gamma_{mn}^k \Gamma_{lp}^p - \Gamma_{np}^k \Gamma_{lm}^p - \Gamma_{lm}^k \Gamma_{np}^p) \\ & + g^{kl}g^{mn}(\Gamma_{lp}^i \Gamma_{mn}^p + \Gamma_{mn}^i \Gamma_{lp}^p - \Gamma_{np}^i \Gamma_{lm}^p - \Gamma_{lm}^i \Gamma_{np}^p) \\ & + g^{lm}g^{np}(\Gamma_{ln}^i \Gamma_{mp}^k - \Gamma_{lm}^i \Gamma_{np}^k) \}, \end{aligned}\tag{96.8}\]
+or, in terms of derivatives of the components of the metric tensor,
+\[\begin{aligned}(-g)t^{ik}=\frac{c^4}{16\pi k}\Bigl\{&
+\mathfrak g^{ik}{}_{,l}\mathfrak g^{lm}{}_{,m}-\mathfrak g^{il}{}_{,l}\mathfrak g^{km}{}_{,m}+\tfrac12 g^{ik}g_{lm}\mathfrak g^{ln}{}_{,p}\mathfrak g^{pm}{}_{,n}\\
+&-(g^{il}g_{mn}\mathfrak g^{kn}{}_{,p}\mathfrak g^{mp}{}_{,l}+g^{kl}g_{mn}\mathfrak g^{in}{}_{,p}\mathfrak g^{mp}{}_{,l})
++g_{lm}g^{np}\mathfrak g^{il}{}_{,n}\mathfrak g^{km}{}_{,p}\\
+&+\tfrac18(2g^{il}g^{km}-g^{ik}g^{lm})(2g_{np}g_{qr}-g_{pq}g_{nr})\mathfrak g^{nr}{}_{,l}\mathfrak g^{pq}{}_{,m}\Bigr\},\end{aligned}\tag{96.9}\]
+where $\mathfrak g^{ik} = \sqrt{-g} g^{ik}$, while the index $\,{}_{,i}$ denotes a simple differentiation with respect to $x^i$.
+
+An essential property of the $t^{ik}$ is that they do not constitute a tensor; this is clear from the fact that in $\partial h^{ikl}/\partial x^l$ there appears the ordinary, and not the covariant derivative. However, $t^{ik}$ is expressed in terms of the quantities $\Gamma_{kl}^i$, and the latter behave like a tensor with respect to linear transformations of the coordinates (see \S{}85), so the same applies to the $t^{ik}$.
+
+From the definition (96.5) it follows that for the sum $T^{ik} + t^{ik}$ the equation
+\[\frac{\partial}{\partial x^k} (-g)(T^{ik} + t^{ik}) = 0\tag{96.10}\]
+is identically satisfied. This means that there is a conservation law for the quantities
+\[P^i = \frac{1}{c} \int (-g)(T^{ik} + t^{ik}) \dd S_k.\tag{96.11}\]
+In the absence of a gravitational field, in galilean coordinates, $t^{ik} = 0$, and the integral we have written goes over into $(1/c) \int T^{ik} \dd S_k$, that is, into the four-momentum of the
+% Source PDF 295
+\origpage{283}%
+material. Therefore the quantity (96.11) must be identified with the total four-momentum of matter plus gravitational field. The set of quantities $t^{ik}$ is called the \emph{energy-momentum pseudo-tensor} of the gravitational field.
+
+The integration in (96.11) can be taken over any infinite hypersurface, including all of the three-dimensional space. If we choose for this the hypersurface $x^0 = \text{const}$, then $P^i$ can be written in the form of a three-dimensional space integral:
+\[P^i = \frac{1}{c} \int (-g)(T^{i0} + t^{i0}) \dd V.\tag{96.12}\]
+This fact, that the total four-momentum of matter plus field is expressible as an integral of the quantity $(-g)(T^{ik} + t^{ik})$ which is symmetric in the indices $i, k$, is very important. It means that there is a conservation law for the angular momentum, defined as (see \S{}32)\fn{It is necessary to note that the expression obtained by us for the four-momentum of matter plus field is by no means the only possible one. On the contrary, one can, in an infinity of ways (see, for example, the problem in this section), form expressions which in the absence of a field reduce to $T^{ik}$, and which upon integration over $\dd S_k$, give conservation of some quantity. However, the choice made by us is the only one for which the energy-momentum pseudotensor of the field contains only first (and not higher) derivatives of $g_{ik}$ (a condition which is completely natural from the physical point of view), and is also symmetric, so that it is possible to formulate a conservation law for the angular momentum.}
+\[M^{ik} = \int (x^i \dd P^k - x^k \dd P^i) = \frac{1}{c} \int \{x^i(T^{kl} + t^{kl}) - x^k(T^{il} + t^{il})\}(-g) \dd S_l.\tag{96.13}\]
+Thus, also in the general theory of relativity, for a closed system of gravitating bodies the total angular momentum is conserved, and, moreover, one can again define a center of inertia which carries out a uniform motion. This latter point is related to the conservation of the components $M^{0\alpha}$ (see \S{}14) which is expressed by the equation
+\[x^0 \int (T^{\alpha 0} + t^{\alpha 0})(-g) \dd V - \int x^\alpha(T^{00} + t^{00})(-g) \dd V = \text{const},\]
+so that the coordinates of the center of inertia are given by the formula
+\[X^\alpha = \frac{\int x^\alpha(T^{00} + t^{00})(-g) \dd V}{\int (T^{00} + t^{00})(-g) \dd V}.\tag{96.14}\]
+By choosing a coordinate system which is inertial in a given volume element, we can make all the $t^{ik}$ vanish at any point in space-time (since then all the $\Gamma_{kl}^i$ vanish). On the other hand, we can get values of the $t^{ik}$ different from zero in flat space, i.e.~in the absence of a gravitational field, if we simply use curvilinear coordinates instead of cartesian. Thus, in any case, it has no meaning to speak of a definite localization of the energy of the gravitational field in space. If the tensor $T_{ik}$ is zero at some world point, then this is the case for any reference system, so that we may say that at this point there is no matter or electromagnetic field. On the other hand, from the vanishing of a pseudo-tensor at some point in one reference system it does not at all follow that this is so for another reference system, so that it is meaningless to talk of whether or not there is gravitational energy at a given place. This corresponds completely to the fact that by a suitable choice of coordinates, we can ``annihilate'' the gravitational field in a given volume element, in which case, from what has been said, the pseudotensor $t^{ik}$ also vanishes in this volume element.
+
+The quantities $P^i$ (the four-momentum of field plus matter) have a completely definite
+% Source PDF 296
+\origpage{284}%
+meaning and are independent of the choice of reference system to just the extent that is necessary on the basis of physical considerations.
+
+Let us draw around the masses under consideration a region of space sufficiently large so that outside of it we may say that there is no gravitational field. In the course of time, this region cuts out a ``channel'' in four-dimensional space-time. Outside of this channel there is no field, so that four-space is flat. Because of this we must, when calculating the energy and momentum of the field, choose a four-dimensional reference system such that outside the channel it goes over into a galilean system and all the $t^{ik}$ vanish.
+
+By this requirement the reference system is, of course, not at all uniquely determined---it can still be chosen arbitrarily in the interior of the channel. However the $P^i$, in full accord with their physical meaning, turn out to be completely independent of the choice of coordinate system in the interior of the channel. Consider two coordinate systems, different in the interior of the channel, but reducing outside of it to one and the same galilean system, and compare the values of the four-momentum $P^i$ and $P'^i$ in these two systems at definite moments of ``time'' $x^0$ and $x'^0$. Let us introduce a third coordinate system, coinciding in the interior of the channel at the moment $x^0$ with the first system, and at the moment $x'^0$ with the second, while outside of the channel it is galilean. But by virtue of the law of conservation of energy and momentum the quantities $P^i$ are constant ($\dd P^i/\dd x^0 = 0$). This is the case for the third coordinate system as well as for the first two, and from this it follows that $P^i = P'^i$.
+
+Earlier it was mentioned that the quantities $t^{ik}$ behave like a tensor with respect to linear transformations of the coordinates. Therefore the quantities $P^i$ form a four-vector with respect to such transformations, in particular with respect to Lorentz transformations which, at infinity, take one galilean reference frame into another.\fn{Strictly speaking, in the definition (96.11) $P^i$ is a four-vector only with respect to linear transformations with determinant equal to unity; among these are the Lorentz transformations, which alone are of physical interest. If we also admit transformations with determinant not equal to unity, then we must introduce into the definition of $P^i$ the value of $g$ at infinity by writing $\sqrt{-g_\infty} P^i$ in place of $P^i$ on the left side of (96.11).} The four-momentum $P^i$ can also be expressed as an integral over a distant three-dimensional surface surrounding ``all space''. Substituting (96.5) in (96.11), we find
+\[P^i = \frac{1}{c} \int \frac{\partial h^{ikl}}{\partial x^l} \dd S_k.\]
+This integral can be transformed into an integral over an ordinary surface by means of (6.17):
+\[P^i = \frac{1}{2c} \oint h^{ikl} \dd f_{kl}^*.\tag{96.15}\]
+If for the surface of integration in (96.11) we choose the hypersurface $x^0 = \text{const.}$, then in (96.15) the surface of integration turns out to be a surface in ordinary space.\fn{The quantity $\dd f_{ik}^*$ is the ``normal'' to the surface element, related to the ``tangential'' element $\dd f^{ik}$ by (6.11): $\dd f_{ik}^* = \frac{1}{2} e_{iklm} \dd f^{lm}$. On the surface bounding the hypersurface which is perpendicular to the $x^0$ axis the only nonzero components of $\dd f^{lm}$ are those with $l, m = 1, 2, 3$, and so $\dd f_{ik}^*$ has only those components, in which one of $i$ and $k$ is 0. The components $\dd f_{0\alpha}^*$ are just the components of the three-dimensional element of ordinary surface, which we denote by $\dd f_\alpha$.}
+\[P^i = \frac{1}{c} \oint h^{i0\alpha} \dd f_\alpha.\tag{96.16}\]
+% Source PDF 297
+\origpage{285}%
+To derive the analogous formula for the angular momentum, we substitute (96.5) in (96.13) and write $h^{ikl}$ in the form (96.2). Integrating by parts, we obtain:
+\[\begin{aligned} M^{ik} &= \frac{1}{c} \int \left( x^i \frac{\partial^2 \lambda^{klmn}}{\partial x^m \partial x^n} - x^k \frac{\partial^2 \lambda^{ilmn}}{\partial x^m \partial x^n} \right) \dd S_l \\ &= \frac{1}{2c} \int \left( x^i \frac{\partial \lambda^{klmn}}{\partial x^n} - x^k \frac{\partial \lambda^{ilmn}}{\partial x^n} \right) \dd f_{lm}^* - \frac{1}{c} \int \left( \delta_m^i \frac{\partial \lambda^{klmn}}{\partial x^n} - \delta_m^k \frac{\partial \lambda^{ilmn}}{\partial x^n} \right) \dd S_l \\ &= \frac{1}{2c} \int (x^i h^{klm} - x^k h^{ilm}) \dd f_{lm}^* - \frac{1}{c} \int \frac{\partial}{\partial x^n} (\lambda^{klin} - \lambda^{ilkn}) \dd S_l. \end{aligned}\]
+From the definition of the quantities $\lambda^{iklm}$ it is easy to see that
+\[\lambda^{ilkn} - \lambda^{klin} = \lambda^{ilnk}, \quad \lambda^{inlk} = -\lambda^{ilnk}.\]
+Thus the remaining integral over $\dd S_l$ is equal to
+\[\frac{1}{c} \int \frac{\partial \lambda^{ilnk}}{\partial x^n} \dd S_l = \frac{1}{2c} \int \lambda^{ilnk} \dd f_{ln}^*.\]
+Finally, again choosing a purely spatial surface for the integration, we obtain:
+\[M^{ik} = \frac{1}{c} \int (x^i h^{k0\alpha} - x^k h^{i0\alpha} + \lambda^{i0\alpha k}) \dd f_{\alpha}.\tag{96.17}\]
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the expression for the total four-momentum of matter plus gravitational field, using formula (32.5).
+
+\solution In curvilinear coordinates one has, in place of (32.1),
+\[S = \int \Lambda \sqrt{-g} \dd V \dd t,\]
+and therefore to obtain a quantity which is conserved we must in (32.5) write $\Lambda \sqrt{-g}$ in place of $\Lambda$, so that the four-momentum has the form
+\[P_i = \frac{1}{c} \int \left\{ -\Lambda \sqrt{-g} \delta_i^k + \sum \frac{\partial q^{(l)}}{\partial x^i} \frac{\partial(\sqrt{-g} \Lambda)}{\partial \frac{\partial q^{(l)}}{\partial x^k}} \right\} \dd S_k.\]
+In applying this formula to matter, for which the quantities $q^{(l)}$ are different from the $g_{ik}$, we can take $\sqrt{-g}$ out from under the sign of differentiation, and the integrand turns out to be equal to $\sqrt{-g} T_i^k$, where $T_i^k$ is the energy-momentum tensor of the matter. When applying this same formula to the gravitational field, we must set $\Lambda = -(c^4/16\pi k)G$, while the quantities $q^{(l)}$ are the components $g_{ik}$ of the metric tensor. The total four-momentum of field plus matter is thus equal to
+\[P_i = \frac{1}{c} \int T_i^k \sqrt{-g} \dd S_k + \frac{c^3}{16\pi k} \int \left[ G \sqrt{-g} \delta_i^k - \frac{\partial g^{lm}}{\partial x^i} \frac{\partial(G \sqrt{-g})}{\partial \frac{\partial g^{lm}}{\partial x^k}} \right] \dd S_k.\]
+Using the expression (93.3) for $G$, we can rewrite this expression in the form:
+\[P_i = \frac{1}{c} \int \left\{ T_i^k \sqrt{-g} + \frac{c^4}{16\pi k} \left[ G \sqrt{-g} \delta_i^k + \Gamma_{lm}^k \frac{\partial(g^{lm} \sqrt{-g})}{\partial x^i} - \Gamma_{ml}^l \frac{\partial(g^{mk} \sqrt{-g})}{\partial x^i} \right] \right\} \dd S_k.\]
+The second term in the curly brackets gives the four-momentum of the gravitational field in the absence of matter. The integrand is not symmetric in the indices $i, k$, so that one cannot formulate a law of conservation of angular momentum.
+
+% Source PDF 298
+\origpage{286}%
+\section{The synchronous reference system}
+
+As we know from \S{}84, the condition for it to be possible to synchronize clocks at different points in space is that the components $g_{0\alpha}$ of the metric tensor be equal to zero. If, in addition, $g_{00} = 1$, the time coordinate $x^0 = t$ is the proper time at each point in space.\fn{In this section we set $c = 1$.} A reference system satisfying the conditions
+\[g_{0\alpha} = 0, \quad g_{00} = 1\tag{97.1}\]
+is said to be \emph{synchronous}. The interval element in such a system is given by the expression
+\[\dd s^2 = \dd t^2 - \gamma_{\alpha\beta} \dd x^\alpha \dd x^\beta,\tag{97.2}\]
+where the components of the spatial metric tensor are the same (except for sign) as the $g_{\alpha\beta}$:
+\[\gamma_{\alpha\beta} = -g_{\alpha\beta}.\tag{97.3}\]
+In the synchronous reference system the time lines are geodesics in the four-space. The four-vector $u^i = \dd x^i/\dd s$, which is tangent to the world line $x^1, x^2, x^3 = \text{const}$, has components $u^\alpha = 0$, $u^0 = 1$, and automatically satisfies the geodesic equations:
+\[\frac{\dd u^i}{\dd s} + \Gamma_{kl}^i u^k u^l = \Gamma_{00}^i = 0,\]
+since, from the conditions (99.1), the Christoffel symbols $\Gamma_{00}^\alpha$ and $\Gamma_{00}^0$ vanish identically.
+
+It is also easy to see that these lines are normal to the hypersurfaces $t = \text{const}$. In fact, the four-vector normal to such a hypersurface, $n_i = \partial t / \partial x^i$, has covariant components $n_0 = 1$, $n_\alpha = 0$. With the conditions (97.1), the corresponding contravariant components are also $n^0 = 1$, $n^\alpha = 0$, i.e., they coincide with the components of the four-vector $u^i$ which is tangent to the time lines.
+
+Conversely, these properties can be used for the geometrical construction of a synchronous reference system in any space-time. For this purpose we choose as our starting surface any spacelike hypersurface, i.e., a hypersurface whose normals at each point have a time-like direction (they lie inside the light cone with its vertex at this point); all elements of interval on such a hypersurface are spacelike. Next we construct the family of geodesic lines normal to this hypersurface. If we now choose these lines as the time coordinate lines and determine the time coordinate $t$ as the length $s$ of the geodesic line measured from the initial hypersurface, we obtain a synchronous reference system.
+
+It is clear that such a construction, and the selection of a synchronous reference system, is always possible in principle. Furthermore, this choice is still not unique. A metric of the form (97.2) allows any transformation of the space coordinates which does not affect the time, and also transformations corresponding to the arbitrariness in the choice of the initial hypersurface for the geometrical construction.
+
+The transformation to the synchronous reference system can, in principle, be done analytically by using the Hamilton-Jacobi equation; the basis of this method is the fact that the trajectories of a particle in a gravitational field are just the geodesic lines.
+
+The Hamilton-Jacobi equation for a particle (whose mass we set equal to unity) in a gravitational field is
+\[g^{ik} \frac{\partial \tau}{\partial x^i} \frac{\partial \tau}{\partial x^k} = 1,\tag{97.4}\]
+% Source PDF 299
+\origpage{287}%
+(where we denote the action by $\tau$). Its complete integral has the form:
+\[\tau = f(\xi^\alpha, x^i) + A(\xi^\alpha),\tag{97.5}\]
+where $f$ is a function of the four coordinates $x^i$ and the three parameters $\xi^\alpha$; the fourth constant $A$ we treat as an arbitrary function of the three $\xi^\alpha$. With such a representation for $\tau$, the equations for the trajectory of the particle can be obtained by equating the derivatives $\partial\tau/\partial\xi^\alpha$ to zero, i.e.
+\[\frac{\partial f}{\partial \xi^\alpha} = -\frac{\partial A}{\partial \xi^\alpha}.\tag{97.6}\]
+For each set of assigned values of the parameters $\xi^\alpha$, the right sides of equations (97.6) have definite constant values, and the world line determined by these equations is one of the possible trajectories of the particle. Choosing the quantities $\xi^\alpha$, which are constant along the trajectory, as new space coordinates, and the quantity $\tau$ as the new time coordinate, we get the synchronous reference system; the transformation which takes us from the old coordinates to the new is given by equations (97.5--6). In fact it is guaranteed that for such a transformation the time lines will be geodesics and will be normal to the hypersurfaces $\tau = \text{const}$. The latter point is obvious from the mechanical analogy: the four-vector $-\partial\tau/\partial x^i$ which is normal to the hypersurface coincides in mechanics with the four-momentum of the particle, and therefore coincides in direction with its four-velocity $u^i$, i.e.~with the four-vector tangent to the trajectory. Finally the condition $g_{00} = 1$ is obviously satisfied, since the derivative $-\dd \tau/\dd s$ of the action along the trajectory is the mass of the particle, which we set equal to 1; therefore $|\dd \tau/\dd s| = 1$.
+
+We write the Einstein equations in the synchronous reference system, separating the operations of space and time differentiation in the equations.
+
+We introduce the notation
+\[\chi_{\alpha\beta} = \frac{\partial\gamma_{\alpha\beta}}{\partial t}\tag{97.7}\]
+for the time derivatives of the three-dimensional metric tensor; these quantities also form a three-dimensional tensor. All operations of shifting indices and covariant differentiation of the three-dimensional tensor $\chi_{\alpha\beta}$ will be done in three-dimensional space with the metric $\gamma_{\alpha\beta}$.\fn{But this does not, of course, apply to operations of shifting indices in the space components of the four-tensors $R_{ik}$, $T_{ik}$ (see the footnote on p. 251). Thus $T_\alpha^\beta$ must be understood as before to be $g^{\beta\gamma}T_{\gamma\alpha} + g^{\beta 0}T_{0\alpha}$, which in the present case reduces to $g^{\beta\gamma}T_{\gamma\alpha}$ and differs in sign from $\gamma^{\beta\gamma}T_{\gamma\alpha}$.} We note that the sum $\chi_\alpha^\alpha$ is the logarithmic derivative of the determinant $\gamma \equiv |\gamma_{\alpha\beta}| = -g$:
+\[\chi_\alpha^\alpha = \gamma^{\alpha\beta} \frac{\partial\gamma_{\alpha\beta}}{\partial t} = \frac{\partial}{\partial t} \ln(\gamma).\tag{97.8}\]
+For the Christoffel symbols we find the expressions:
+\[\begin{aligned} \Gamma_{00}^0 &= \Gamma_{00}^\alpha = \Gamma_{0\alpha}^0 = 0, \\ \Gamma_{\alpha\beta}^0 &= \frac{1}{2}\chi_{\alpha\beta}, \quad \Gamma_{0\beta}^\alpha = \frac{1}{2}\chi_\beta^\alpha, \quad \Gamma_{\beta\gamma}^\alpha = \lambda_{\beta\gamma}^\alpha, \end{aligned}\tag{97.9}\]
+where $\lambda_{\beta\gamma}^\alpha$ are the three-dimensional Christoffel symbols formed from the tensor $\gamma_{\alpha\beta}$. A calculation using formula (92.7) gives the following expressions for the components of the
+% Source PDF 300
+\origpage{288}%
+tensor $R_{ik}$
+\[R_{00} = -\frac{1}{2} \frac{\partial}{\partial t} \chi_\alpha^\alpha - \frac{1}{4} \chi_\alpha^\beta \chi_\beta^\alpha,\]
+\[R_{0\alpha} = \frac{1}{2} (\chi_{\alpha;\beta}^\beta - \chi_{\beta;\alpha}^\beta),\tag{97.10}\]
+\[R_{\alpha\beta} = \frac{1}{2} \frac{\partial}{\partial t} \chi_{\alpha\beta} + \frac{1}{4} (\chi_{\alpha\beta} \chi_{\gamma}^\gamma - 2\chi_\alpha^\gamma \chi_{\beta\gamma}) + P_{\alpha\beta}.\]
+Here $P_{\alpha\beta}$ is the three-dimensional Ricci tensor which is expressed in terms of $\gamma_{\alpha\beta}$ in the same way as $R_{ik}$ is expressed in terms of $g_{ik}$. All operations of raising indices and of covariant differentiation are carried out with the three-dimensional metric $\gamma_{\alpha\beta}$.
+
+We write the Einstein equations in mixed components:
+\[R_0^0 = -\frac{1}{2} \frac{\partial}{\partial t} \chi_\alpha^\alpha - \frac{1}{4} \chi_\alpha^\beta \chi_\beta^\alpha = 8\pi k (T_0^0 - \frac{1}{2} T),\tag{97.11}\]
+\[R_\alpha^0 = \frac{1}{2} (\chi_{\alpha;\beta}^\beta - \chi_{\beta;\alpha}^\beta) = 8\pi k T_\alpha^0,\tag{97.12}\]
+\[R_\alpha^\beta = -P_\alpha^\beta - \frac{1}{2\sqrt{\gamma}} \frac{\partial}{\partial t} (\sqrt{\gamma} \chi_\alpha^\beta) = 8\pi k (T_\alpha^\beta - \frac{1}{2} \delta_\alpha^\beta T).\tag{97.13}\]
+A characteristic feature of synchronous reference systems is that they are not stationary: the gravitational field cannot be constant in such a system. In fact, in a constant field we would have $\chi_{\alpha\beta} = 0$. But in the presence of matter the vanishing of all the $\chi_{\alpha\beta}$ would contradict (97.11) (which has a right side different from zero). In empty space we would find from (97.13) that all the $P_{\alpha\beta}$, and with them all the components of the three-dimensional curvature tensor $P_{\alpha\beta\gamma\delta}$, vanish, i.e.~the field vanishes entirely (in a synchronous system with a euclidean spatial metric the space-time is flat).
+
+At the same time the matter filling the space cannot in general be at rest relative to the synchronous reference frame. This is obvious from the fact that particles of matter within which there are pressures generally move along lines that are not geodesics; the world line of a particle at rest is a time line, and thus is a geodesic in the synchronous reference system. An exception is the case of ``dust'' ($p = 0$). Here the particles interacting with one another will move along geodesic lines; consequently, in this case the condition for a synchronous reference system does not contradict the condition that it be comoving with the matter.\fn{Even in this case, in order to be able to choose a ``synchronously comoving'' system of reference, it is still necessary that the matter move ``without rotation''. In the comoving system the contravariant components of the velocity are $u^0 = 1$, $u^\alpha = 0$. If the reference system is also synchronous, the covariant components must satisfy $u_0 = 1$, $u_\alpha = 0$, so that its four-dimensional curl must vanish:
+\[u_{i;k} - u_{k;i} \equiv \frac{\partial u_i}{\partial x^k} - \frac{\partial u_k}{\partial x^i} = 0.\]
+But this tensor equation must then also be valid in any other reference frame. Thus, in a synchronous, but not comoving, system, we then get the condition $\nabla\times\mathbf v = 0$ for the three-dimensional velocity $\mathbf v$.} For other equations of state a similar situation can occur only in special cases when the pressure gradient vanishes in all or in certain directions.
+
+From (97.11) one can show that the determinant $-g = \gamma$ of the metric tensor in a synchronous system must necessarily go to zero in a finite length of time.
+
+To prove this we note that the expression on the right side of this equation is positive
+% Source PDF 301
+\origpage{289}%
+for any distribution of the matter. In fact, in a synchronous reference system we have for the energy-momentum tensor (94.9):
+\[T_0^0 - \frac{1}{2}T = \frac{1}{2}(\epsilon + 3p) + \frac{(p + \epsilon)v^2}{1 - v^2}\]
+[the components of the four-velocity are given by (88.14)]; this quantity is clearly positive. The same statement is also true for the energy-momentum tensor of the electromagnetic field ($T = 0$, $T_0^0$ is the positive energy density of the field). Thus we have from (97.11):
+\[-R_0^0 = \frac{1}{2} \frac{\partial}{\partial t} \chi_\alpha^\alpha + \frac{1}{4} \chi_\alpha^\beta \chi_\beta^\alpha \leq 0\tag{97.14}\]
+(where the equality sign applies in empty space).
+
+Using the algebraic inequality\fn{Its validity can easily be seen by bringing the tensor $\chi_\alpha^\beta$ to diagonal form (at a given instant of time).}
+\[\chi_\beta^\alpha \chi_\alpha^\beta \geq \frac{1}{3}(\chi_\alpha^\alpha)^2\]
+we can rewrite (97.14) in the form
+\[\frac{\partial}{\partial t} \chi_\alpha^\alpha + \frac{1}{6}(\chi_\alpha^\alpha)^2 \leq 0\]
+or
+\[\frac{\partial}{\partial t} \left( \frac{1}{\chi_\alpha^\alpha} \right) \geq \frac{1}{6}.\tag{97.15}\]
+Suppose, for example, that at a certain time $\chi_\alpha^\alpha > 0$. Then as $t$ decreases the quantity $1/\chi_\alpha^\alpha$ decreases, with a finite (nonzero) derivative, so that it must go to zero (from positive values) in the course of a finite time. In other words, $\chi_\alpha^\alpha$ goes to $+\infty$, but since $\chi_\alpha^\alpha = \partial \ln \gamma / \partial t$, this means that the determinant $\gamma$ goes to zero [no faster than $t^6$, according to the inequality (97.15)]. If on the other hand $\chi_\alpha^\alpha < 0$ at the initial time, we get the same result for increasing times.
+
+This result does not, however, by any means prove that there must be a real physical singularity of the metric. A physical singularity is one that is characteristic of the space-time itself, and is not related to the character of the reference frame chosen (such a singularity should be characterized by the tending to infinity of various scalar quantities---the matter density, or the invariants of the curvature tensor). The singularity in the synchronous reference system, which we have proven to be inevitable, is in general actually fictitious, and disappears when we change to another (nonsynchronous) reference frame. Its origin is evident from simple geometrical arguments.
+
+We saw earlier that setting up a synchronous system reduces to the construction of a family of geodesic lines orthogonal to any space-like hypersurface. But the geodesic lines of an arbitrary family will, in general, intersect one another on certain enveloping hypersurfaces---the four-dimensional analogues of the caustic surfaces of geometrical optics. We know that intersection of the coordinate lines gives rise to a singularity of the metric in the particular coordinate system. Thus there is a geometrical reason for the appearance of a singularity, associated with the specific properties of the synchronous system and therefore not physical in character. In general an arbitrary metric of four-space also permits the existence of nonintersecting families of geodesic lines. The unavoidable vanishing of the determinant in the synchronous system means that the curvature properties of a real (non-flat) space-time (which are expressed by the inequality $R_0^0 \geq 0$) that are permitted by the
+% Source PDF 302
+\origpage{290}%
+field equations exclude the possibility of existence of such families, so that the time lines in a synchronous reference system necessarily intersect one another.\fn{For the analytic construction of the metric in the vicinity of a fictitious singularity in a synchronous reference system, see E. M. Lifshitz, V. V. Sudakov and I. M. Khalatnikov, \emph{JETP} 40, 1847, 1961, (\emph{Soviet Phys.---JETP}, 13, 1298, 1961). The general character of the metric is clear from geometrical considerations. Since the caustic hypersurface always contains timelike intervals (the line elements of the geodesic time lines at their points of tangency to the caustic), it is not spacelike. Furthermore, on the caustic one of the principal values of the metric tensor $\gamma_{\alpha\beta}$ vanishes, corresponding to the vanishing of the distance ($\delta$) between two neighboring geodesics that intersect one another at their point of tangency to the caustic. The quantity $\delta$ goes to zero as the first power of the distance ($l$) to the point of intersection. Thus the principal value of the metric tensor, and with it the determinant $\gamma$, goes to zero like $l^2$.}
+
+We mentioned earlier that for dustlike matter the synchronous reference system can also be comoving. In this case the density of the matter goes to infinity at the caustic---simply as a result of the intersection of the world trajectories of the particles, which coincide with the time lines. It is, however, clear that this singularity of the density can be eliminated by introducing an arbitrarily small nonzero pressure of the matter, and in this sense is not physical in character.
+
+\problems
+
+\problem Find the form of the solution of the gravitational field equations in vacuum in the vicinity of a point that is not singular, but regular in the time.
+
+\solution Having agreed on the convention that the time under consideration is the time origin, we look for $\gamma_{\alpha\beta}$ in the form:
+\[\gamma_{\alpha\beta} = a_{\alpha\beta} + tb_{\alpha\beta} + t^2c_{\alpha\beta} + \dots,\tag{1}\]
+where $a_{\alpha\beta}$, $b_{\alpha\beta}$, $c_{\alpha\beta}$ are functions of the space coordinates. In this same approximation the reciprocal tensor is:
+\[\gamma^{\alpha\beta} = a^{\alpha\beta} - tb^{\alpha\beta} + t^2(b^{\alpha\gamma}b_{\gamma}^{\beta} - c^{\alpha\beta}),\]
+where $a^{\alpha\beta}$ is the tensor reciprocal to $a_{\alpha\beta}$, and the raising of indices of the other tensors is done by using $a^{\alpha\beta}$. We also have:
+\[\chi_{\alpha\beta} = b_{\alpha\beta} + 2tc_{\alpha\beta}, \quad \chi_{\alpha}^{\beta} = b_{\alpha}^{\beta} + t(2c_{\alpha}^{\beta} - b_{\alpha\gamma}b^{\beta\gamma}).\]
+The Einstein equations (97.11-13) lead to the following relations:
+\[R_0^0 = -c + \frac{1}{4}b_{\alpha}^{\beta}b_{\beta}^{\alpha} = 0,\tag{2}\]
+\[R_{\alpha}^0 = \frac{1}{2}(b_{\alpha;\beta}^{\beta} - b_{;\alpha}) + t[-c_{;\alpha} + \frac{3}{8}(b_{\beta}^{\gamma}b_{\gamma}^{\beta})_{;\alpha} + c_{\alpha;\beta}^{\beta} + \frac{1}{4}b_{\alpha}^{\beta}b_{;\beta} - \frac{1}{2}(b_{\alpha}^{\gamma}b_{\gamma}^{\beta})_{;\beta}] = 0,\tag{3}\]
+\[R_{\alpha}^{\beta} = -P_{\alpha}^{\beta} - \frac{1}{4}b_{\alpha}^{\beta}b + \frac{1}{2}b_{\alpha}^{\gamma}b_{\gamma}^{\beta} - c_{\alpha}^{\beta} = 0\tag{4}\]
+($b \equiv b_{\alpha}^{\alpha}$, $c \equiv c_{\alpha}^{\alpha}$). The operations of covariant differentiation are carried out in the three-dimensional space with metric $a_{\alpha\beta}$; the tensor $P_{\alpha\beta}$ is also defined with respect to this metric.
+
+From (4) the coefficients $c_{\alpha\beta}$ are completely determined in terms of the coefficients $a_{\alpha\beta}$ and $b_{\alpha\beta}$. Then (2) gives the relation
+\[P + \frac{1}{4}b^2 - \frac{1}{4}b_{\alpha}^{\beta}b_{\beta}^{\alpha} = 0.\tag{5}\]
+From the terms of zero order in (3) we have:
+\[b_{\alpha;\beta}^{\beta} = b_{;\alpha}.\tag{6}\]
+The terms $\sim t$ in this equation vanish identically when we use (2) and (4)--(6) and the identity $P_{\alpha;\beta}^{\beta} = \frac{1}{2}P_{;\alpha}$ [see (92.10)].
+
+Thus the twelve quantities $a_{\alpha\beta}$, $b_{\alpha\beta}$ are related to one another by the one relation (5) and the three relations (6), so that there remain eight arbitrary functions of the three space coordinates. Of these, three are related to the possibility of arbitrary transformations of the three space co%
+% Source PDF 303
+\origpage{291}%
+ordinates, and one to the arbitrariness in choosing the initial hypersurface for setting up the synchronous reference system. Therefore we are left with the correct number (see the end of \S{}95) of four ``physically different'' arbitrary functions.
+
+\problem Calculate the components of the curvature tensor $R_{iklm}$ in the synchronous reference system.
+
+\solution Using the Christoffel symbols (97.9) we find from (92.1):
+\[R_{\alpha\beta\gamma\delta} = -P_{\alpha\beta\gamma\delta} + \frac{1}{4}(\chi_{\alpha\delta}\chi_{\beta\gamma} - \chi_{\alpha\gamma}\chi_{\beta\delta}),\]
+\[R_{0\alpha\beta\gamma} = \frac{1}{2}(\chi_{\alpha\gamma;\beta} - \chi_{\alpha\beta;\gamma}),\]
+\[R_{0\alpha0\beta} = \frac{1}{2} \frac{\partial}{\partial t} \chi_{\alpha\beta} - \frac{1}{4} \chi_{\alpha\gamma} \chi_{\beta}^\gamma,\]
+where $P_{\alpha\beta\gamma\delta}$ is the three-dimensional curvature tensor corresponding to the three-dimensional metric $\gamma_{\alpha\beta}$.
+
+\problem Find the general form of the infinitesimal transformation from one synchronous reference system to another.
+
+\solution The transformation has the form
+\[t \rightarrow t + \varphi(x^1, x^2, x^3), \quad x^\alpha \rightarrow x^\alpha + \xi^\alpha(x^1, x^2, x^3, t),\]
+where $\varphi$ and $\xi^\alpha$ are small quantities. We are guaranteed that the condition $g_{00} = 1$ is satisfied by keeping $\varphi$ independent of $t$; to maintain the condition $g_{0\alpha} = 0$, we must satisfy the equations
+\[\gamma_{\alpha\beta} \frac{\partial \xi^\beta}{\partial t} = \frac{\partial \varphi}{\partial x^\alpha},\]
+from which
+\[\xi^\alpha = \frac{\partial \varphi}{\partial x^\beta} \int \gamma^{\alpha\beta} \dd t + f^\alpha(x^1, x^2, x^3),\tag{1}\]
+where the $f^\alpha$ are again small quantities (forming a three-dimensional vector $\mathbf{f}$). The spatial metric tensor $\gamma_{\alpha\beta}$ is replaced by
+\[\gamma_{\alpha\beta}\rightarrow\gamma_{\alpha\beta}-\xi_{\alpha;\beta}-\xi_{\beta;\alpha}-\varphi\chi_{\alpha\beta}\tag{2}\]
+[as can be easily verified using (94.3)].
+
+Thus the transformation contains four arbitrary functions ($\varphi, f^\alpha$) of the space coordinates.
+
+\section{The tetrad representation of the Einstein equations}
+
+The determination of the components of the Ricci tensor (and the resulting formulation of the Einstein equations) for a metric of some special form generally involves quite complicated calculations. It is therefore important to consider various formulas that enable one to simplify these calculations in some cases and to represent the result in a more easily understood form. Among such formulas is the expression for the curvature tensor in tetrad form.
+
+We introduce a set of four linearly independent coordinate four-vectors $e_{(a)}^i$ (labeled by the index $a$) and subject only to the condition that
+\[e_{(a)}^i e_{(b)i} = \eta_{ab},\tag{98.1}\]
+where $\eta_{ab}$ is a given constant symmetric matrix with signature $+ - - -$; we denote the matrix reciprocal to $\eta_{ab}$ by $\eta^{ab}$ ($\eta^{ac} \eta_{cb} = \delta_b^a$).\fn{In this section we use early Latin letters $a, b, c, \dots$ for indices labeling coordinate vectors; four-tensor indices are again labeled by $i, k, l, \dots$. In the literature the indices of axes are usually enclosed in brackets. To avoid too cumbersome writing of formulas we shall use brackets only when indices for axes appear along with tensor indices and omit them for quantities which by their definition involve only coordinate axis indices (for example, $\eta_{ab}$ and later $\gamma_{abc}, \lambda_{abc}$). A summation is understood throughout over repeated indices of both types.} Together with the tetrad of vectors $e_{(a)}^i$, we
+% Source PDF 304
+\origpage{292}%
+also introduce a tetrad of reciprocal vectors $e^{(a)i}$ (labeled by superscript axial indices), and defined by the conditions
+\[e_i^{(a)} e_{(b)}^i = \delta_b^a,\tag{98.2}\]
+i.e., each of the vectors $e_i^{(a)}$ is orthogonal to the three vectors $e_{(b)}^i$ with $b \neq a$. Multiplying (98.2) by $e_{(a)}^k$, we get $(e_{(a)}^k e_i^{(a)}) e_{(b)}^i = e_{(b)}^k$, from which we see that in addition to (98.2), the equation
+\[e_i^{(a)} e_{(a)}^k = \delta_i^k\tag{98.3}\]
+is also automatically satisfied.
+
+Multiplying the equation $e_{(a)}^i e_{(c)i} = \eta_{ac}$ on both sides by $\eta^{bc}$, we get:
+\[e_{(a)}^i (\eta^{bc} e_{(c)i}) = \delta_a^b;\]
+comparing with (98.2), we find that
+\[e_i^{(b)} = \eta^{bc} e_{(c)i}, \quad e_{(b)i} = \eta_{bc} e_i^{(c)}.\tag{98.4}\]
+Thus the lowering and raising of tetrad indices is done with the matrices $\eta_{bc}$ and $\eta^{bc}$. The importance of the tetrads thus introduced is that one can express the metric tensor in terms of them. In fact, according to the definition of the relation between co- and contra-variant components of a four-vector, we have $e_i^{(a)} = g_{il} e^{(a)l}$: multiplying by $e_{(a)k}$ and using (98.3) and (98.4), we find:
+\[g_{ik} = e_{(a)i} e_k^{(a)} = \eta_{ab} e_i^{(a)} e_k^{(b)}.\tag{98.5}\]
+The square of the line element with the metric tensor (98.5) is
+\[\dd s^2 = \eta_{ab} (e_i^{(a)} \dd x^i) (e_k^{(b)} \dd x^k).\tag{98.6}\]
+As for the arbitrarily assignable matrix $\eta_{ab}$, the most natural choice is the ``galilean'' form (i.e.~a diagonal matrix with elements 1, -1, -1, -1); then, according to (98.1) the coordinate vectors will be orthogonal, with one of them timelike and the other three spacelike.\fn{Having chosen the linear forms $\dd x^{(a)} = e_i^{(a)} \dd x^i$ as the segments of the coordinate axes in the given element of four-space (and taken ``galilean'' $\eta_{ab}$) we bring the metric in this element to galilean form. We emphasize once again that the forms $\dd x^{(a)}$ are not in general exact differentials of any function of the coordinates.} We emphasize, however, that this choice is by no means necessary, and that situations are possible where, for one or another reason (e.g., symmetry properties of the metric) the choice of a nonorthogonal tetrad is advantageous.\fn{The advantageous choice of the tetrad may be dictated by a previous reduction of $\dd s^2$ to the form (98.6). Thus the expression for $\dd s^2$ in the form (88.13) corresponds to coordinate vectors
+\[e_i^{(0)} = (\sqrt{h}, -\sqrt{h} \mathbf{g}), \quad e_i^{(a)} = (0, \mathbf{e}^{(a)}),\]
+where the choice of the $\mathbf{e}^{(a)}$ depends on the spatial form $\dd l^2$.}
+
+The tetrad components of a four-vector $A^i$ (and similarly for a four-tensor of any rank) are defined as its ``projections'' on the coordinate four-vectors:
+\[A_{(a)} = e_{(a)}^i A_i, \quad A^{(a)} = e_i^{(a)} A^i = \eta^{ab} A_{(b)}.\tag{98.7}\]
+Conversely,
+\[A_i = e_i^{(a)} A_{(a)}, \quad A^i = e_{(a)}^i A^{(a)},\tag{98.8}\]
+% Source PDF 305
+\origpage{293}%
+In this same way we define the operation of ``differentiation along the $a$ direction'':
+\[\phi_{,(a)} = e_{(a)}^i \frac{\partial \phi}{\partial x^i}.\]
+We introduce quantities needed in the sequel:\fn{The quantities $\gamma_{abc}$ are called the \emph{Ricci rotation coefficients}.}
+\[\gamma_{acb} = e_{(a)i;k} e_{(b)}^i e_{(c)}^k,\tag{98.9}\]
+and their linear combinations
+\[\begin{aligned}\lambda_{abc}&=\gamma_{abc}-\gamma_{acb}\\
+&=(e_{(a)i;k}-e_{(a)k;i})e_{(b)}^i e_{(c)}^k=(e_{(a)i,k}-e_{(a)k,i})e_{(b)}^i e_{(c)}^k,\end{aligned}\tag{98.10}\]
+The last equation in (98.10) follows from (86.12); we note that the quantities $\lambda_{abc}$ are calculated by a simple differentiation of the frame vectors. The converse expression for the $\gamma_{abc}$ in terms of the $\lambda_{abc}$ is:
+\[\gamma_{abc} = \frac{1}{2}(\lambda_{abc} + \lambda_{bca} - \lambda_{cab}).\tag{98.11}\]
+These quantities have symmetry properties:
+\[\gamma_{abc} = -\gamma_{bac}, \quad \lambda_{abc} = -\lambda_{acb}.\tag{98.12}\]
+Our aim is to determine the tetrad components of the curvature tensor. To do this we must start from the definition (91.6) as applied to the covariant derivatives of the frame vectors:
+\[e_{(a)i;k;l} - e_{(a)i;l;k} = e_{(a)}^m R_{mikl},\]
+or
+\[R_{(a)(b)(c)(d)} = (e_{(a)i;k;l} - e_{(a)i;l;k}) e_{(b)}^i e_{(c)}^k e_{(d)}^l.\]
+This expression is easily written in terms of the quantities $\gamma_{abc}$. We write
+\[e_{(a)i;k} = \gamma_{abc} e_i^{(b)} e_k^{(c)},\]
+and after further covariant differentiation the derivatives of the frame vectors are again expressed in this same way; here the covariant derivative of the scalar quantity $\gamma_{abc}$ coincides with its ordinary derivative.\fn{We give for reference the transformation in similar fashion of arbitrary four-vectors and four-tensors:
+\[A_{i;k} e_{(a)}^i e_{(b)}^k=A_{(a),(b)}-A^{(d)}\gamma_{dab},\]
+\[A_{ik;l}e_{(a)}^ie_{(b)}^ke_{(c)}^l=A_{(a)(b),(c)}-A^{(d)}{}_{(b)}\gamma_{dac}-A_{(a)}{}^{(d)}\gamma_{dbc},\]etc.} As a result we get
+\[\begin{aligned} R_{(a)(b)(c)(d)} &= \gamma_{abc,d} - \gamma_{abd,c} \\ &\quad + \gamma_{abf}(\gamma^f_{cd} - \gamma^f_{dc}) + \gamma_{afc}\gamma^f_{bd} - \gamma_{afd}\gamma^f_{bc}, \end{aligned}\tag{98.13}\]
+where, in accordance with the general rule, $\gamma^a_{bc} = \eta^{ad} \gamma_{dbc}$, etc.
+
+Contraction of this tensor on a pair of indices $a, c$ gives the required tetrad components of the Ricci tensor; we present them as expressed in terms of the quantities $\lambda_{abc}$:
+\[\begin{aligned}R_{(a)(b)}=-\tfrac12\bigl(&\lambda_{ab}{}^c{}_{,c}+\lambda_{ba}{}^c{}_{,c}+\lambda^c{}_{ca,b}+\lambda^c{}_{cb,a}\\
+&+\lambda^{cd}{}_b\lambda_{cda}+\lambda^{cd}{}_b\lambda_{dca}-\tfrac12\lambda_b{}^{cd}\lambda_{acd}+\lambda^c{}_{cd}\lambda_{ab}{}^d+\lambda^c{}_{cd}\lambda_{ba}{}^d\bigr).\end{aligned}\tag{98.14}\]
+% Source PDF 306
+\origpage{294}%
+Finally, we call attention to the fact that our construction is essentially independent of the four-dimensional nature of the metric. Thus the results obtained can also be used to calculate the three-dimensional Riemann and Ricci tensors for a three-dimensional metric. Naturally, then, in place of the tetrad of four-vectors we will deal with a triad of three-vectors, while the matrix $\eta_{ab}$ should have the signature $+++$ (we shall deal with such an application in \S{}116).

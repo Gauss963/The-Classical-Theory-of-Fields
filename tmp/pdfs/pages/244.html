@@ -1,0 +1,66 @@
+<div data-bbox="39 9 83 27" data-label="Page-Header">232</div>
+<div data-bbox="296 12 714 27" data-label="Page-Header">PARTICLE IN A GRAVITATIONAL FILLD</div>
+<div data-bbox="922 9 973 28" data-label="Page-Header">§ 83</div>
+<div data-bbox="36 39 973 60" data-label="Text">
+<p>forms are the components of the metric tensor. This connection is given by the formulas:</p>
+</div>
+<div data-bbox="342 64 973 88" data-label="Equation-Block">
+<math display="block">A^i = g^{ik} A_k, \quad A_i = g_{ik} A^k. \quad (83.11)</math>
+</div>
+<div data-bbox="61 94 751 114" data-label="Text">
+<p>In a galilean coordinate system the metric tensor has components:</p>
+</div>
+<div data-bbox="289 121 973 211" data-label="Equation-Block">
+<math display="block">g_{ik}^{(0)} = g^{ik(0)} = \begin{pmatrix} 1 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; -1 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -1 \end{pmatrix}. \quad (83.12)</math>
+</div>
+<div data-bbox="36 217 894 241" data-label="Text">
+<p>Then formula (83.11) gives the familiar relation <math>A^0 = A_0</math>, <math>A^{1,2,3} = -A_{1,2,3}</math>, etc.†</p>
+</div>
+<div data-bbox="36 238 971 280" data-label="Text">
+<p>These remarks also apply to tensors. The transition between the different forms of a given physical tensor is accomplished by using the metric tensor according to the formulas:</p>
+</div>
+<div data-bbox="316 285 653 309" data-label="Equation-Block">
+<math display="block">A^i_k = g^{il} A_{lk}, \quad A^{ik} = g^{il} g^{km} A_{lm},</math>
+</div>
+<div data-bbox="36 308 77 325" data-label="Text">
+<p>etc.</p>
+</div>
+<div data-bbox="36 326 973 409" data-label="Text">
+<p>In § 6 we defined (in galilean coordinates) the completely antisymmetric unit pseudo-tensor <math>e^{iklm}</math>. Let us transform it to an arbitrary system of coordinates, and now denote it by <math>E^{iklm}</math>. We keep the notation <math>e^{iklm}</math> for the quantities defined as before by <math>e^{0123} = 1</math> (or <math>e_{0123} = -1</math>).</p>
+</div>
+<div data-bbox="36 407 973 448" data-label="Text">
+<p>Let the <math>x^i</math> be galilean, and the <math>x^i</math> be arbitrary curvilinear coordinates. According to the general rules for transformation of tensors, we have:</p>
+</div>
+<div data-bbox="337 456 649 500" data-label="Equation-Block">
+<math display="block">E^{iklm} = \frac{\partial x^i}{\partial x'^p} \cdot \frac{\partial x^k}{\partial x'^r} \frac{\partial x^l}{\partial x'^s} \frac{\partial x^m}{\partial x'^t} e^{prst},</math>
+</div>
+<div data-bbox="36 502 64 519" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="410 519 558 540" data-label="Equation-Block">
+<math display="block">E^{iklm} = J e^{iklm},</math>
+</div>
+<div data-bbox="36 549 973 590" data-label="Text">
+<p>where <math>J</math> is the determinant formed from the derivatives <math>\partial x^i / \partial x'^p</math>, i.e. it is just the Jacobian of the transformation from the galilean to the curvilinear coordinates:</p>
+</div>
+<div data-bbox="360 598 610 642" data-label="Equation-Block">
+<math display="block">J = \frac{\partial(x^0, x^1, x^2, x^3)}{\partial(x'^0, x'^1, x'^2, x'^3)}.</math>
+</div>
+<div data-bbox="36 650 973 691" data-label="Text">
+<p>This Jacobian can be expressed in terms of the determinant of the metric tensor <math>g_{ik}</math> (in the system <math>x^i</math>). To do this we write the formula for the transformation of the metric tensor:</p>
+</div>
+<div data-bbox="384 698 606 740" data-label="Equation-Block">
+<math display="block">g^{ik} = \frac{\partial x^i}{\partial x'^l} \frac{\partial x^k}{\partial x'^m} g^{lm(0)},</math>
+</div>
+<div data-bbox="33 751 973 815" data-label="Text">
+<p>and equate the determinants of the two sides of this equation. The determinant of the reciprocal tensor <math>|g^{ik}| = 1/g</math>. The determinant <math>|g^{lm(0)}| = -1</math>. Thus we have <math>1/g = -J^2</math>, and so <math>J = 1/\sqrt{-g}</math>.</p>
+</div>
+<div data-bbox="33 814 973 853" data-label="Text">
+<p>Thus, in curvilinear coordinates the antisymmetric unit tensor of rank four must be defined as</p>
+</div>
+<div data-bbox="383 857 971 901" data-label="Equation-Block">
+<math display="block">E^{iklm} = \frac{1}{\sqrt{-g}} e^{iklm}. \quad (83.13)</math>
+</div>
+<div data-bbox="33 922 971 987" data-label="Footnote">
+<p>† Whenever, in giving analogies, we use galilean coordinate systems, one should realize that such a system can be selected only in a flat space. In the case of a curved four-space, one should speak of a coordinate system that is galilean over a given infinitesimal element of four-volume, which can always be found. None of the derivations are affected by this change.</p>
+</div>

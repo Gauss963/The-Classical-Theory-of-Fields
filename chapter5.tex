@@ -1,0 +1,491 @@
+% Source PDF 101
+\chapter{Constant Electromagnetic Fields}
+\origpage{89}%
+\section{Coulomb's law}
+
+For a constant electric, or as it is usually called, \emph{electrostatic} field, the Maxwell equations have the form:
+\[\nabla\cdot \mathbf{E} = 4\pi\rho,\tag{36.1}\]
+\[\nabla\times  \mathbf{E} = 0.\tag{36.2}\]
+The electric field $\mathbf{E}$ is expressed in terms of the scalar potential alone by the relation
+\[\mathbf{E} = -\nabla  \phi.\tag{36.3}\]
+Substituting (36.3) in (36.1), we get the equation which is satisfied by the potential of a constant electric field:
+\[\Delta\phi = -4\pi\rho.\tag{36.4}\]
+This equation is called the \emph{Poisson equation}. In particular, in vacuum, i.e., for $\rho = 0$, the potential satisfies the \emph{Laplace equation}
+\[\Delta\phi = 0.\tag{36.5}\]
+From the last equation it follows, in particular, that the potential of the electric field can nowhere have a maximum or a minimum. For in order that $\phi$ have an extreme value, it would be necessary that the first derivatives of $\phi$ with respect to the coordinates be zero, and that the second derivatives $\partial^2\phi/\partial x^2$, $\partial^2\phi/\partial y^2$, $\partial^2\phi/\partial z^2$ all have the same sign. The last is impossible, since in that case (36.5) could not be satisfied.
+
+We now determine the field produced by a point charge. From symmetry considerations, it is clear that it is directed along the radius-vector from the point at which the charge $e$ is located. From the same consideration it is clear that the value $E$ of the field depends only on the distance $R$ from the charge. To find this absolute value, we apply equation (36.1) in the integral form (30.5). The flux of the electric field through a spherical surface of radius $R$ circumscribed around the charge $e$ is equal to $4\pi R^2E$; this flux must equal $4\pi e$. From this we get
+\[E = \frac{e}{R^2}.\]
+In vector notation:
+\[\mathbf{E} = \frac{e\mathbf{R}}{R^3}.\tag{36.6}\]
+Thus the field produced by a point charge is inversely proportional to the square of the
+% Source PDF 102
+\origpage{90}%
+distance from the charge. This is the \emph{Coulomb law}. The potential of this field is, clearly,
+\[\phi = \frac{e}{R}.\tag{36.7}\]
+If we have a system of charges, then the field produced by this system is equal, according to the principle of superposition, to the sum of the fields produced by each of the particles individually. In particular, the potential of such a field is
+\[\phi = \sum_a \frac{e_a}{R_a},\]
+where $R_a$ is the distance from the charge $e_a$ to the point at which we are determining the potential. If we introduce the charge density $\rho$, this formula takes on the form
+\[\phi = \int \frac{\rho}{R} \dd V,\tag{36.8}\]
+where $R$ is the distance from the volume element $\dd V$ to the given point of the field.
+
+We note a mathematical relation which is obtained from (36.4) by substituting the values of $\rho$ and $\phi$ for a point charge, i.e.~$\rho = e \delta(\mathbf{R})$ and $\phi = e/R$. We then find
+\[\Delta \left( \frac{1}{R} \right) = -4\pi \delta(\mathbf{R}).\tag{36.9}\]
+\section{Electrostatic energy of charges}
+
+We determine the energy of a system of charges. We start from the energy of the field, that is, from the expression (31.5) for the energy density. Namely, the energy of the system of charges must be equal to
+\[U = \frac{1}{8\pi} \int E^2 \dd V,\]
+where $\mathbf{E}$ is the field produced by these charges, and the integral goes over all space. Substituting $\mathbf{E} = -\nabla  \phi$, $U$ can be changed to the following form:
+\[U = -\frac{1}{8\pi} \int \mathbf{E} \cdot \nabla  \phi \dd V = -\frac{1}{8\pi} \int \nabla\cdot (\mathbf{E}\phi) \dd V + \frac{1}{8\pi} \int \phi \nabla\cdot \mathbf{E} \dd V.\]
+According to Gauss' theorem, the first integral is equal to the integral of $\mathbf{E}\phi$ over the surface bounding the volume of integration, but since the integral is taken over all space and since the field is zero at infinity, this integral vanishes. Substituting in the second integral, $\nabla\cdot \mathbf{E} = 4\pi\rho$, we find the following expression for the energy of a system of charges:
+\[U = \frac{1}{2} \int \rho \phi \dd V.\tag{37.1}\]
+For a system of point charges, $e_a$, we can write in place of the integral a sum over the charges
+\[U = \frac{1}{2} \sum_a e_a \phi_a,\tag{37.2}\]
+where $\phi_a$ is the potential of the field produced by all the charges, at the point where the charge $e_a$ is located.
+
+% Source PDF 103
+\origpage{91}%
+If we apply our formula to a single elementary charged particle (say, an electron), and the field which the charge itself produces, we arrive at the result that the charge must have a certain ``self''-potential energy equal to $e\phi/2$, where $\phi$ is the potential of the field produced by the charge at the point where it is located. But we know that in the theory of relativity every elementary particle must be considered as pointlike. The potential $\phi = e/R$ of its field becomes infinite at the point $R = 0$. Thus according to electrodynamics, the electron would have to have an infinite ``self-energy'', and consequently also an infinite mass. The physical absurdity of this result shows that the basic principles of electrodynamics itself lead to the result that its application must be restricted to definite limits.
+
+We note that in view of the infinity obtained from electrodynamics for the self-energy and mass, it is impossible within the framework of classical electrodynamics itself to pose the question whether the total mass of the electron is electrodynamic (that is, associated with the electromagnetic self-energy of the particle).\fn{From the purely formal point of view, the finiteness of the electron mass can be handled by introducing an infinite negative mass of nonelectromagnetic origin which compensates the infinity of the electromagnetic mass (mass ``renormalization''). However, we shall see later (\S{}75) that this does not eliminate all the internal contradictions of classical electrodynamics.}
+
+Since the occurrence of the physically meaningless infinite self-energy of the elementary particle is related to the fact that such a particle must be considered as pointlike, we can conclude that electrodynamics as a logically closed physical theory presents internal contradictions when we go to sufficiently small distances. We can pose the question as to the order of magnitude of such distances. We can answer this question by noting that for the electromagnetic self-energy of the electron we should obtain a value of the order of the rest energy $mc^2$. If, on the other hand, we consider an electron as possessing a certain radius $R_0$, then its self-potential energy would be of order $e^2/R_0$. From the requirement that these two quantities be of the same order, $e^2/R_0 \sim mc^2$, we find
+\[R_0 \sim \frac{e^2}{mc^2}.\tag{37.3}\]
+This dimension (the ``radius'' of the electron) determines the limit of applicability of electrodynamics to the electron, and follows already from its fundamental principles. We must, however, keep in mind that actually the limits of applicability of the classical electrodynamics which is presented here lie much higher, because of the occurrence of quantum phenomena.\fn{Quantum effects become important for distances of the order of $\hbar/mc$, where $\hbar$ is Planck's constant. The ratio of these distances to $R_0$ is of order $\hbar c/e^2 \sim 137$.}
+
+We now turn again to formula (37.2). The potentials $\phi_a$ which appear there are equal, from Coulomb's law, to
+\[\phi_a = \sum_b \frac{e_b}{R_{ab}},\tag{37.4}\]
+where $R_{ab}$ is the distance between the charges $e_a$, $e_b$. The expression for the energy (37.2) consists of two parts. First, it contains an infinite constant, the self-energy of the charges, not depending on their mutual separations. The second part is the energy of interaction of the charges, depending on their separations. Only this part has physical interest. It is equal to
+\[U' = \frac{1}{2} \sum e_a \phi'_a,\tag{37.5}\]
+where
+\[\phi'_a = \sum_{b \neq a} \frac{e_b}{R_{ab}}\tag{37.6}\]
+% Source PDF 104
+\origpage{92}%
+is the potential at the point of location of $e_a$, produced by all the charges other than $e_a$. In other words, we can write
+\[U' = \frac{1}{2} \sum_{a \neq b} \frac{e_a e_b}{R_{ab}}.\tag{37.7}\]
+In particular, the energy of interaction of two charges is
+\[U' = \frac{e_1 e_2}{R_{12}}.\tag{37.8}\]
+\section{The field of a uniformly moving charge}
+
+We determine the field produced by a charge $e$, moving uniformly with velocity $V$. We call the laboratory frame the system $K$; the system of reference moving with the charge is the $K'$ system. Let the charge be located at the origin of coordinates of the $K'$ system. The system $K'$ moves relative to $K$ along the $X$ axis; the axes $Y$ and $Z$ are parallel to $Y'$ and $Z'$. At the time $t = 0$ the origins of the two systems coincide. The coordinates of the charge in the $K$ system are consequently $x = Vt$, $y = z = 0$. In the $K'$ system, we have a constant electric field with vector potential $\mathbf{A}' = 0$, and scalar potential equal to $\phi' = e/R'$, where $R'^2 = x'^2 + y'^2 + z'^2$. In the $K$ system, according to (24.1) for $\mathbf{A}' = 0$,
+\[\phi = \frac{\phi'}{\sqrt{1 - \frac{V^2}{c^2}}} = \frac{e}{R' \sqrt{1 - \frac{V^2}{c^2}}}.\tag{38.1}\]
+We must now express $R'$ in terms of the coordinates $x$, $y$, $z$, in the $K$ system. According to the formulas for the Lorentz transformation
+\[x' = \frac{x - Vt}{\sqrt{1 - \frac{V^2}{c^2}}}, \quad y' = y, \quad z' = z,\]
+from which
+\[R'^2 = \frac{(x - Vt)^2 + \left(1 - \frac{V^2}{c^2}\right)(y^2 + z^2)}{1 - \frac{V^2}{c^2}}.\tag{38.2}\]
+Substituting this in (38.1) we find
+\[\phi = \frac{e}{R^*}\tag{38.3}\]
+where we have introduced the notation
+\[R^{*2} = (x - Vt)^2 + \left(1 - \frac{V^2}{c^2}\right)(y^2 + z^2).\tag{38.4}\]
+The vector potential in the $K$ system is equal to
+\[\mathbf{A} = \phi \frac{\mathbf{V}}{c} = \frac{e\mathbf{V}}{cR^*}.\tag{38.5}\]
+% Source PDF 105
+\origpage{93}%
+In the $K'$ system the magnetic field $\mathbf{H}'$ is absent and the electric field is
+\[\mathbf{E}' = \frac{e\mathbf{R}'}{R'^3}.\]
+From formula (24.2), we find
+\[\begin{aligned} E_x = E_x' &= \frac{ex'}{R'^3}, & E_y &= \frac{E_y'}{\sqrt{1 - \frac{V^2}{c^2}}} = \frac{ey'}{R'^3 \sqrt{1 - \frac{V^2}{c^2}}}, \\ E_z &= \frac{ez'}{R'^3 \sqrt{1 - \frac{V^2}{c^2}}}. \end{aligned}\]
+Substituting for $R'$, $x'$, $y'$, $z'$, their expressions in terms of $x$, $y$, $z$, we obtain
+\[\mathbf{E} = \left(1 - \frac{V^2}{c^2}\right) \frac{e\mathbf{R}}{R^{*3}},\tag{38.6}\]
+where $\mathbf{R}$ is the radius vector from the charge $e$ to the field point with coordinates $x$, $y$, $z$ (its components are $x - Vt$, $y$, $z$).
+
+This expression for $\mathbf{E}$ can be written in another form by introducing the angle $\theta$ between the direction of motion and the radius vector $\mathbf{R}$. It is clear that $y^2 + z^2 = R^2 \sin^2 \theta$, and therefore $R^{*2}$ can be written in the form:
+\[R^{*2} = R^2 \left(1 - \frac{V^2}{c^2} \sin^2 \theta\right).\tag{38.7}\]
+Then we have for $\mathbf{E}$,
+\[\mathbf{E} = \frac{e\mathbf{R}}{R^3} \frac{1 - \frac{V^2}{c^2}}{\left(1 - \frac{V^2}{c^2} \sin^2 \theta\right)^{3/2}}.\tag{38.8}\]
+For a fixed distance $R$ from the charge, the value of the field $E$ increases as $\theta$ increases from 0 to $\pi/2$ (or as $\theta$ decreases from $\pi$ to $\pi/2$). The field along the direction of motion ($(\theta = 0, \pi)$ has the smallest value; it is equal to
+\[E_{\parallel} = \frac{e}{R^2} \left(1 - \frac{V^2}{c^2}\right).\]
+The largest field is that perpendicular to the velocity ($\theta = \pi/2$), equal to
+\[E_{\perp} = \frac{e}{R^2} \frac{1}{\sqrt{1 - \frac{V^2}{c^2}}}.\]
+We note that as the velocity increases, the field $E_{\parallel}$ decreases, while $E_{\perp}$ increases. We can describe this pictorially by saying that the electric field of a moving charge is ``contracted'' in the direction of motion. For velocities $V$ close to the velocity of light, the denominator in formula (38.8) is close to zero in a narrow interval of values $\theta$ around the value $\theta = \pi/2$. The ``width'' of this interval is, in order of magnitude,
+\[\Delta\theta \sim \sqrt{1 - \frac{V^2}{c^2}}.\]
+
+% Source PDF 106
+\origpage{94}%
+Thus the electric field of a rapidly moving charge at a given distance from it is large only in a narrow range of angles in the neighborhood of the equatorial plane, and the width of this interval decreases with increasing $V$ like $\sqrt{1 - (V^2/c^2)}$.
+
+The magnetic field in the $K$ system is
+\[\mathbf{H} = \frac{1}{c} \mathbf{V} \times \mathbf{E}\tag{38.9}\]
+[see (24.5)]. In particular, for $V \ll c$ the electric field is given approximately by the usual formula for the Coulomb law, $\mathbf{E} = e\mathbf{R}/R^3$, and the magnetic field is
+\[\mathbf{H} = \frac{e}{c} \frac{\mathbf{V} \times \mathbf{R}}{R^3},\tag{38.10}\]
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the force (in the $K$ system) between two charges moving with the same velocity $\mathbf{V}$.
+
+\solution We shall determine the force $\mathbf{F}$ by computing the force acting on one of the charges ($e_1$) in the field produced by the other ($e_2$). Using (38.9), we have
+\[\mathbf{F} = e_1 \mathbf{E}_2 + \frac{e_1}{c} \mathbf{V} \times \mathbf{H}_2 = e_1 \left( 1 - \frac{V^2}{c^2} \right) \mathbf{E}_2 + \frac{e_1}{c^2} \mathbf{V}(\mathbf{V} \cdot \mathbf{E}_2).\]
+Substituting for $\mathbf{E}_2$ from (38.8), we get for the components of the force in the direction of motion ($F_x$) and perpendicular to it ($F_y$):
+\[F_x = \frac{e_1 e_2}{R^2} \frac{\left( 1 - \frac{V^2}{c^2} \right) \cos \theta}{\left( 1 - \frac{V^2}{c^2} \sin^2 \theta \right)^{3/2}}, \quad F_y = \frac{e_1 e_2}{R^2} \frac{\left( 1 - \frac{V^2}{c^2} \right)^2 \sin \theta}{\left( 1 - \frac{V^2}{c^2} \sin^2 \theta \right)^{3/2}},\]
+where $\mathbf{R}$ is the radius vector from $e_2$ to $e_1$, and $\theta$ is the angle between $\mathbf{R}$ and $\mathbf{V}$.
+
+\section{Motion in the Coulomb field}
+
+We consider the motion of a particle with mass $m$ and charge $e$ in the field produced by a second charge $e'$; we assume that the mass of this second charge is so large that it can be considered as fixed. Then our problem becomes the study of the motion of a charge $e$ in a centrally symmetric electric field with potential $\phi = e'/r$.
+
+The total energy $\mathcal{E}$ of the particle is equal to
+\[\mathcal{E} = c \sqrt{p^2 + m^2 c^2} + \frac{\alpha}{r},\]
+where $\alpha = ee'$. If we use polar coordinates in the plane of motion of the particle, then as we know from mechanics,
+\[p^2 = (M^2/r^2) + p_r^2,\]
+where $p_r$ is the radial component of the momentum, and $M$ is the constant angular momentum of the particle. Then
+\[\mathcal{E} = c \sqrt{p_r^2 + \frac{M^2}{r^2} + m^2 c^2} + \frac{\alpha}{r}\tag{39.1}\]
+% Source PDF 107
+\origpage{95}%
+We discuss the question whether the particle during its motion can approach arbitrarily close to the center. First of all, it is clear that this is never possible if the charges $e$ and $e'$ repel each other, that is, if $e$ and $e'$ have the same sign. Furthermore, in the case of attraction ($e$ and $e'$ of opposite sign), arbitrarily close approach to the center is not possible if $Mc > |\alpha|$, for in this case the first term in (39.1) is always larger than the second, and for $r \rightarrow 0$ the right side of the equation would approach infinity. On the other hand, if $Mc < |\alpha|$, then as $r \rightarrow 0$, this expression can remain finite (here it is understood that $p_r$ approaches infinity). Thus, if
+\[cM < |\alpha|,\tag{39.2}\]
+the particle during its motion ``falls in'' toward the charge attracting it, in contrast to non-relativistic mechanics, where for the Coulomb field such a collapse is generally impossible (with the exception of the one case $M = 0$, where the particle $e$ moves on a line toward the particle $e'$).
+
+A complete determination of the motion of a charge in a Coulomb field starts most conveniently from the Hamilton-Jacobi equation. We choose polar coordinates $r$, $\phi$, in the plane of the motion. The Hamilton-Jacobi equation (16.11) has the form
+\[-\frac{1}{c^2} \left( \frac{\partial S}{\partial t} + \frac{\alpha}{r} \right)^2 + \left( \frac{\partial S}{\partial r} \right)^2 + \frac{1}{r^2} \left( \frac{\partial S}{\partial \phi} \right)^2 + m^2 c^2 = 0.\]
+We seek an $S$ of the form
+\[S = -\mathcal{E}t + M\phi + f(r),\]
+where $\mathcal{E}$ and $M$ are the constant energy and angular momentum of the moving particle. The result is
+\[S = -\mathcal{E}t + M\phi + \int \sqrt{\frac{1}{c^2} \left( \mathcal{E} - \frac{\alpha}{r} \right)^2 - \frac{M^2}{r^2} - m^2 c^2} \dd r.\tag{39.3}\]
+The trajectory is determined by the equation $\partial S / \partial M = \text{const}$. Integration of (39.3) leads to the following results for the trajectory:
+
+(a) If $Mc > |\alpha|$,
+\[(c^2 M^2 - \alpha^2) \frac{1}{r} = c \sqrt{(M\mathcal{E})^2 - m^2 c^2 (M^2 c^2 - \alpha^2)} \cos \left( \phi \sqrt{1 - \frac{\alpha^2}{c^2 M^2}} \right) - \mathcal{E}\alpha.\tag{39.4}\]
+(b) If $Mc < |\alpha|$,
+\[(\alpha^2 - M^2 c^2) \frac{1}{r} = \pm c \sqrt{(M\mathcal{E})^2 + m^2 c^2 (\alpha^2 - M^2 c^2)} \cosh \left( \phi \sqrt{\frac{\alpha^2}{c^2 M^2} - 1} \right) + \mathcal{E}\alpha.\tag{39.5}\]
+(c) If $Mc = |\alpha|$,
+\[\frac{2\mathcal{E}\alpha}{r} = \mathcal{E}^2 - m^2 c^4 - \phi^2 \left( \frac{\mathcal{E}\alpha}{cM} \right)^2.\tag{39.6}\]
+The integration constant is contained in the arbitrary choice of the reference line for measurement of the angle $\phi$.
+
+In (39.4) the ambiguity of sign in front of the square root is unimportant, since it already contains the arbitrary reference origin of the angle $\phi$ under the cos. In the case of attraction ($\alpha < 0$) the trajectory corresponding to this equation lies entirely at finite values of $r$ (finite motion), if $\mathcal{E} < mc^2$. If $\mathcal{E} > mc^2$, then $r$ can go to infinity (infinite motion). The finite motion corresponds to motion in a closed orbit (ellipse) in nonrelativistic mechanics. From (39.4) it is clear that in relativistic mechanics the trajectory can never be closed; when the angle $\phi$
+% Source PDF 108
+\origpage{96}%
+changes by $2\pi$, the distance $r$ from the center does not return to its initial value. In place of ellipses we here get orbits in the form of open ``rosettes''. Thus, whereas in nonrelativistic mechanics the finite motion in a Coulomb field leads to a closed orbit, in relativistic mechanics the Coulomb field loses this property.
+
+In (39.5) we must choose the positive sign for the root in case $\alpha < 0$, and the negative sign if $\alpha > 0$ [the opposite choice of sign would correspond to a reversal of the sign of the root in (39.1)].
+
+For $\alpha < 0$ the trajectories (39.5) and (39.6) are spirals in which the distance $r$ approaches 0 as $\phi \rightarrow \infty$. The time required for the ``falling in'' of the charge to the coordinate origin is finite. This can be verified by noting that the dependence of the coordinate $r$ on the time is determined by the equation $\partial S / \partial \mathcal{E} = \text{const}$; substituting (39.3), we see that the time is determined by an integral which converges for $r \rightarrow 0$.
+
+\problems
+
+\problem Determine the angle of deflection of a charge passing through a repulsive Coulomb field ($a > 0$).
+
+\solution The angle of deflection $\chi$ equals $\chi = \pi - 2\phi_0$, where $2\phi_0$ is the angle between the two asymptotes of the trajectory (39.4). We find
+\[\chi = \pi - \frac{2cM}{\sqrt{c^2M^2 - a^2}} \tan^{-1} \left( \frac{v \sqrt{c^2M^2 - a^2}}{ca} \right),\]
+where $v$ is the velocity of the charge at infinity.
+
+\problem Determine the effective scattering cross section at small angles for the scattering of particles in a Coulomb field.
+
+\solution The effective cross section $\dd \sigma$ is the ratio of the number of particles scattered per second into a given element $\dd o$ of solid angle to the flux density of impinging particles (i.e., to the number of particles crossing one square centimeter, per second, of a surface perpendicular to the beam of particles).
+
+Since the angle of deflection $\chi$ of the particle during its passage through the field is determined by the \emph{impact parameter} $\rho$ (i.e.~the distance from the center to the line along which the particle would move in the absence of the field),
+\[\dd \sigma = 2\pi\rho \dd \rho = 2\pi\rho \frac{\dd \rho}{\dd \chi} \dd \chi = \rho \frac{\dd \rho}{\dd \chi} \frac{\dd o}{\sin \chi},\]
+where $\dd o = 2\pi \sin \chi \dd \chi$. The angle of deflection (for small angles) can be taken equal to the ratio of the change in momentum to its initial value. The change in momentum is equal to the time integral of the force acting on the charge, in the direction perpendicular to the direction of motion; it is approximately $(a/r^2) \cdot (\rho/r)$. Thus we have
+\[\chi = \frac{1}{p} \int_{-\infty}^{+\infty} \frac{a\rho \dd t}{(\rho^2 + v^2 t^2)^{3/2}} = \frac{2a}{p\rho v}\]
+($v$ is the velocity of the particles). From this we find the effective cross section for small $\chi$:
+\[\dd \sigma = 4 \left( \frac{a}{pv} \right)^2 \frac{\dd o}{\chi^4}.\]
+In the nonrelativistic case, $p \cong mv$, and the expression coincides with the one obtained from the Rutherford formula\fn{See \emph{Mechanics}, \S{}18.} for small $\chi$.\fn{See \emph{Mechanics}, \S{}19.}
+
+% Source PDF 109
+\origpage{97}%
+\section{The dipole moment}
+
+We consider the field produced by a system of charges at large distances, that is, at distances large compared with the dimensions of the system.
+
+We introduce a coordinate system with origin anywhere within the system of charges. Let the radius vectors of the various charges be $\mathbf{r}_a$. The potential of the field produced by all the charges at the point having the radius vector $\mathbf{R}_0$ is
+\[\phi = \sum_a \frac{e_a}{|\mathbf{R}_0 - \mathbf{r}_a|}\tag{40.1}\]
+(the summation goes over all charges); here $\mathbf{R}_0 - \mathbf{r}_a$ are the radius vectors from the charges $e_a$ to the point where we are finding the potential.
+
+We must investigate this expansion for large $\mathbf{R}_0(\mathbf{R}_0 \gg \mathbf{r}_a)$. To do this, we expand it in powers of $\mathbf{r}_a/R_0$, using the formula
+\[f(\mathbf{R}_0 - \mathbf{r}) = f(\mathbf{R}_0) - \mathbf{r} \cdot \nabla  f(\mathbf{R}_0)\]
+(in $\nabla$, the differentiation applies to the coordinates of the vector $\mathbf{R}_0$). To terms of first order,
+\[\phi = \frac{\sum e_a}{R_0} - \sum e_a \mathbf{r}_a \cdot \nabla  \frac{1}{R_0}.\tag{40.2}\]
+The sum
+\[\mathbf{d} = \sum e_a \mathbf{r}_a\tag{40.3}\]
+is called the \emph{dipole moment} of the system of charges. It is important to note that if the sum of all the charges, $\sum e_a$, is zero, then the dipole moment does not depend on the choice of the origin of coordinates, for the radius vectors $\mathbf{r}_a$ and $\mathbf{r}'_a$ of one and the same charge in two different coordinate systems are related by
+\[\mathbf{r}'_a = \mathbf{r}_a + \mathbf{a},\]
+where $\mathbf{a}$ is some constant vector. Therefore if $\sum e_a = 0$, the dipole moment is the same in both systems:
+\[\mathbf{d}' = \sum e_a \mathbf{r}'_a = \sum e_a \mathbf{r}_a + \mathbf{a} \sum e_a = \mathbf{d}.\]
+If we denote by $e_a^+$, $\mathbf{r}_a^+$ and $e_a^-$, $\mathbf{r}_a^-$ the positive and negative charges of the system and their radius vectors, then we can write the dipole moment in the form
+\[\mathbf{d} = \sum e_a^+ \mathbf{r}_a^+ - \sum e_a^- \mathbf{r}_a^- = \mathbf{R}_a^+ \sum e_a^+ - \mathbf{R}_a^- \sum e_a^-\tag{40.4}\]
+where
+\[\mathbf{R}^+ = \frac{\sum e_a^+ \mathbf{r}_a^+}{\sum e_a^+}, \quad \mathbf{R}^- = \frac{\sum e_a^- \mathbf{r}_a^-}{\sum e_a^-}\tag{40.5}\]
+are the radius vectors of the ``charge centers'' for the positive and negative charges. If $\sum e_a^+ = \sum e_a^- = e$, then
+\[\mathbf{d} = e \mathbf{R}_{+-},\tag{40.6}\]
+where $\mathbf{R}_{+-} = \mathbf{R}^+ - \mathbf{R}^-$ is the radius vector from the center of negative to the center of positive charge. In particular, if we have altogether two charges, then $\mathbf{R}_{+-}$ is the radius vector between them.
+
+If the total charge of the system is zero, then the potential of the field of this system at large distances is
+\[\phi = -\mathbf{d} \cdot \nabla \frac{1}{R_0} = \frac{\mathbf{d} \cdot \mathbf{R}_0}{R_0^3}.\tag{40.7}\]
+% Source PDF 110
+\origpage{98}%
+The field intensity is:
+\[\mathbf{E} = -\nabla  \frac{\mathbf{d} \cdot \mathbf{R}_0}{R_0^3} = -\frac{1}{R_0^3} \nabla  (\mathbf{d} \cdot \mathbf{R}_0) - (\mathbf{d} \cdot \mathbf{R}_0) \nabla  \frac{1}{R_0^3},\]
+or finally,
+\[\mathbf{E} = \frac{3(\mathbf{n} \cdot \mathbf{d})\mathbf{n} - \mathbf{d}}{R_0^3},\tag{40.8}\]
+where $\mathbf{n}$ is a unit vector along $\mathbf{R}_0$. Another useful expression for the field is
+\[\mathbf{E} = (\mathbf{d} \cdot \nabla) \nabla \frac{1}{R_0}.\tag{40.9}\]
+Thus the potential of the field at large distances produced by a system of charges with total charge equal to zero is inversely proportional to the square of the distance, and the field intensity is inversely proportional to the cube of the distance. This field has axial symmetry around the direction of $\mathbf{d}$. In a plane passing through this direction (which we choose as the $z$ axis), the components of the vector $\mathbf{E}$ are:
+\[E_z = d \frac{3 \cos^2 \theta - 1}{R_0^3}, \quad E_x = d \frac{3 \sin \theta \cos \theta}{R_0^3}.\tag{40.10}\]
+The radial and tangential components in this plane are
+\[E_R = d \frac{2 \cos \theta}{R_0^3}, \quad E_\theta = -d \frac{\sin \theta}{R_0^3}.\tag{40.11}\]
+\section{Multipole moments}
+
+In the expansion of the potential in powers of $1/R_0$,
+\[\phi = \phi^{(0)} + \phi^{(1)} + \phi^{(2)} + \dots,\tag{41.1}\]
+the term $\phi^{(n)}$ is proportional to $1/R_0^{n+1}$. We saw that the first term, $\phi^{(0)}$, is determined by the sum of all the charges; the second term, $\phi^{(1)}$, sometimes called the dipole potential of the system, is determined by the dipole moment of the system.
+
+The third term in the expansion is
+\[\phi^{(2)} = \frac{1}{2} \sum e x_\alpha x_\beta \frac{\partial^2}{\partial X_\alpha \partial X_\beta} \left( \frac{1}{R_0} \right),\tag{41.2}\]
+where the sum goes over all charges; we here drop the index numbering the charges; $x_\alpha$ are the components of the vector $\mathbf{r}$, and $X_\alpha$ those of the vector $\mathbf{R}_0$. This part of the potential is usually called the \emph{quadrupole potential}. If the sum of the charges and the dipole moment of the system are both equal to zero, the expansion begins with $\phi^{(2)}$.
+
+In the expression (41.2) there enter the six quantities $\sum e x_\alpha x_\beta$. However, it is easy to see that the field depends not on six independent quantities, but only on five. This follows from the fact that the function $1/R_0$ satisfies the Laplace equation, that is,
+\[\Delta \left( \frac{1}{R_0} \right) = \delta_{\alpha\beta} \frac{\partial^2}{\partial X_\alpha \partial X_\beta} \left( \frac{1}{R_0} \right) = 0.\]
+
+% Source PDF 111
+\origpage{99}%
+We can therefore write $\phi^{(2)}$ in the form
+\[\phi^{(2)} = \frac{1}{2} \sum e \left( x_\alpha x_\beta - \frac{1}{3} r^2 \delta_{\alpha\beta} \right) \frac{\partial^2}{\partial X_\alpha \partial X_\beta} \left( \frac{1}{R_0} \right).\]
+The tensor
+\[D_{\alpha\beta} = \sum e(3x_\alpha x_\beta - r^2 \delta_{\alpha\beta})\tag{41.3}\]
+is called the \emph{quadrupole moment} of the system. From the definition of $D_{\alpha\beta}$ it is clear that the sum of its diagonal elements is zero:
+\[D_{\alpha\alpha} = 0.\tag{41.4}\]
+Therefore the symmetric tensor $D_{\alpha\beta}$ has altogether five independent components. With the aid of $D_{\alpha\beta}$, we can write
+\[\phi^{(2)} = \frac{D_{\alpha\beta}}{6} \frac{\partial^2}{\partial X_\alpha \partial X_\beta} \left( \frac{1}{R_0} \right),\tag{41.5}\]
+or, performing the differentiation,
+\[\frac{\partial^2}{\partial X_\alpha \partial X_\beta} \frac{1}{R_0} = \frac{3X_\alpha X_\beta}{R_0^5} - \frac{\delta_{\alpha\beta}}{R_0^3},\]
+and using the fact that $\delta_{\alpha\beta} D_{\alpha\beta} = D_{\alpha\alpha} = 0$,
+\[\phi^{(2)} = \frac{D_{\alpha\beta} n_\alpha n_\beta}{2R_0^3}.\tag{41.6}\]
+Like every symmetric three-dimensional tensor, the tensor $D_{\alpha\beta}$ can be brought to principal axes. Because of (41.4), in general only two of the three principal values will be independent. If it happens that the system of charges is symmetric around some axis (the $z$ axis)\fn{We are assuming a symmetry axis of any order higher than the second.} then this axis must be one of the principal axes of the tensor $D_{\alpha\beta}$, the location of the other two axes in the $x, y$ plane is arbitrary, and the three principal values are related to one another:
+\[D_{xx} = D_{yy} = -\frac{1}{2} D_{zz}.\tag{41.7}\]
+Denoting the component $D_{zz}$ by $D$ (in this case it is simply called the quadrupole moment), we get for the potential
+\[\phi^{(2)} = \frac{D}{4R_0^3} (3 \cos^2 \theta - 1) = \frac{D}{2R_0^3} P_2(\cos \theta),\tag{41.8}\]
+where $\theta$ is the angle between $\mathbf{R}_0$ and the $z$ axis, and $P_2$ is a Legendre polynomial.
+
+Just as we did for the dipole moment in the preceding section, we can easily show that the quadrupole moment of a system does not depend on the choice of the coordinate origin, if both the total charge and the dipole moment of the system are equal to zero.
+
+In similar fashion we could also write the succeeding terms of the expansion (41.1). The $l$'th term of the expansion defines a tensor (which is called the tensor of the $2^l$-pole moment) of rank $l$, symmetric in all its indices and vanishing when contracted on any pair of indices; it can be shown that such a tensor has $2l+1$ independent components.\fn{Such a tensor is said to be \emph{irreducible}. The vanishing on contraction means that no tensor of lower rank can be formed from the components.}
+
+We shall express the general term in the expansion of the potential in another form, by using the well-known formula of the theory of spherical harmonics
+\[\frac{1}{|\mathbf{R}_0 - \mathbf{r}|} = \frac{1}{\sqrt{R_0^2 + r^2 - 2rR_0 \cos \chi}} = \sum_{l=0}^{\infty} \frac{r^l}{R_0^{l+1}} P_l(\cos \chi),\tag{41.9}\]
+% Source PDF 112
+\origpage{100}%
+where $\chi$ is the angle between $\mathbf{R}_0$ and $\mathbf{r}$. We introduce the spherical angles $\Theta$, $\Phi$ and $\theta$, $\phi$, formed by the vectors $\mathbf{R}_0$ and $\mathbf{r}$, respectively, with the fixed coordinate axes, and use the addition theorem for the spherical harmonics:
+\[P_l(\cos \chi) = \sum_{m=-l}^l \frac{(l-|m|)!}{(l+|m|)!} P_l^{|m|}(\cos \Theta) P_l^{|m|}(\cos \theta) \e^{-im(\Phi-\phi)},\tag{41.10}\]
+where the $P_l^m$ are the associated Legendre polynomials.
+
+We also introduce the spherical functions\fn{In accordance with the definition used in quantum mechanics.}
+\[Y_{lm}(\theta, \phi) = (-1)^m\ii^l \sqrt{\frac{2l+1}{4\pi} \frac{(l-m)!}{(l+m)!}} P_l^m(\cos \theta) \e^{im\phi}, \quad m \geq 0,\tag{41.11}\]
+\[Y_{l,-|m|}(\theta, \phi) = (-1)^{l-m} Y_{l,|m|}^*.\]
+Then the expansion (41.9) takes the form:
+\[\frac{1}{|\mathbf{R}_0 - \mathbf{r}|} = \sum_{l=0}^{\infty} \sum_{m=-l}^l \frac{r^l}{R_0^{l+1}} \frac{4\pi}{2l+1} Y_{lm}^*(\Theta, \Phi) Y_{lm}(\theta, \phi).\]
+Carrying out this expansion in each term of (40.1), we finally get the following expression for the $l$'th term of the expansion of the potential:
+\[\phi^{(l)} = \frac{1}{R_0^{l+1}} \sum_{m=-l}^l \sqrt{\frac{4\pi}{2l+1}} Q_m^{(l)} Y_{lm}^*(\Theta, \Phi),\tag{41.12}\]
+where
+\[Q_m^{(l)} = \sum_a e_a r_a^l \sqrt{\frac{4\pi}{2l+1}} Y_{lm}(\theta_a, \phi_a).\tag{41.13}\]
+The set of $2l+1$ quantities $Q_m^{(l)}$ form the $2l$-pole moment of the system of charges
+
+The quantities $Q_m^{(1)}$ defined in this way are related to the components of the dipole moment vector $\mathbf{d}$ by the formulas
+\[Q_0^{(1)} = id_z, \quad Q_{\pm 1}^{(1)} = \mp \frac{i}{\sqrt{2}} (d_x \pm id_y).\tag{41.14}\]
+The quantities $Q_m^{(2)}$ are related to the tensor components $D_{\alpha\beta}$ by the relations
+\[\begin{aligned} Q_0^{(2)} &= -\frac{1}{2} D_{zz}, & Q_{\pm 1}^{(2)} &= \pm \frac{1}{\sqrt{6}} (D_{xz} \pm i D_{yz}), \\ Q_{\pm 2}^{(2)} &= -\frac{1}{2\sqrt{6}} (D_{xx} - D_{yy} \pm 2i D_{xy}). \end{aligned}\tag{41.15}\]
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the quadrupole moment of a uniformly charged ellipsoid with respect to its center.
+
+\solution Replacing the summation in (41.3) by an integration over the volume of the ellipsoid, we have:
+\[D_{xx} = \rho \int \int \int (2x^2 - y^2 - z^2) \dd x \dd y \dd z, \quad \text{etc.}\]
+Let us choose the coordinate axes along the axes of the ellipsoid with the origin at its center; from symmetry considerations it is obvious that these axes are the principal axes of the tensor $D_{\alpha\beta}$. By means of the transformation
+\[x = x'a, \quad y = y'b, \quad z = z'c\]
+% Source PDF 113
+\origpage{101}%
+the integration over the volume of the ellipsoid
+\[\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1\]
+is reduced to integration over the volume of the unit sphere
+\[x'^2 + y'^2 + z'^2 = 1.\]
+As a result we obtain:
+\[D_{xx} = \frac{e}{5} (2a^2 - b^2 - c^2), \quad D_{yy} = \frac{e}{5} (2b^2 - a^2 - c^2),\]
+\[D_{zz} = \frac{e}{5} (2c^2 - a^2 - b^2),\]
+where $e = (4\pi/3)abc\rho$ is the total charge of the ellipsoid.
+
+\section{System of charges in an external field}
+
+We now consider a system of charges located in an external electric field. We designate the potential of this external field by $\phi(\mathbf{r})$. The potential energy of each of the charges is $e_a \phi(\mathbf{r}_a)$, and the total potential energy of the system is
+\[U = \sum_a e_a \phi(\mathbf{r}_a).\tag{42.1}\]
+We introduce another coordinate system with its origin anywhere within the system of charges; $\mathbf{r}_a$ is the radius vector of the charge $e_a$ in these coordinates.
+
+Let us assume that the external field changes slowly over the region of the system of charges, i.e.~is quasiuniform with respect to the system. Then we can expand the energy $U$ in powers of $\mathbf{r}_a$:
+\[U = U^{(0)} + U^{(1)} + U^{(2)} + \dots;\tag{42.2}\]
+in this expansion the first term is
+\[U^{(0)} = \phi_0 \sum e_a,\tag{42.3}\]
+where $\phi_0$ is the value of the potential at the origin. In this approximation, the energy of the system is the same as it would be if all the charges were located at one point (the origin).
+
+The second term in the expansion is
+\[U^{(1)} = (\nabla  \phi)_0 \cdot \sum e_a \mathbf{r}_a\]
+Introducing the field intensity $\mathbf{E}_0$ at the origin and the dipole moment $\mathbf{d}$ of the system, we have
+\[U^{(1)} = -\mathbf{d} \cdot \mathbf{E}_0.\tag{42.4}\]
+The total force acting on the system in the external quasiuniform field is, to the order we are considering,
+\[\mathbf{F} = \mathbf{E}_0 \sum e_a + [\nabla(\mathbf{d} \cdot \mathbf{E})]_0.\]
+If the total charge is zero, the first term vanishes, and
+\[\mathbf{F} = (\mathbf{d} \cdot \nabla) \mathbf{E},\tag{42.5}\]
+i.e.~the force is determined by the derivatives of the field intensity (taken at the origin). The total moment of the forces acting on the system is
+\[\mathbf{K} = \sum (\mathbf{r}_a \times e_a \mathbf{E}_0) = \mathbf{d} \times \mathbf{E}_0,\tag{42.6}\]
+i.e.~To lowest order it is determined by the field intensity itself
+% Source PDF 114
+\origpage{102}%
+Let us assume that there are two systems, each having total charge zero, and with dipole moments $\mathbf{d}_1$ and $\mathbf{d}_2$, respectively. Their mutual distance is assumed to be large in comparison with their internal dimensions. Let us determine their potential energy of interaction, $U$. To do this we regard one of the systems as being in the field of the other. Then
+\[U = -\mathbf{d}_2 \cdot \mathbf{E}_1.\]
+where $\mathbf{E}_1$ is the field of the first system. Substituting (40.8) for $\mathbf{E}_1$, we find:
+\[U = \frac{(\mathbf{d}_1 \cdot \mathbf{d}_2)R^2 - 3(\mathbf{d}_1 \cdot \mathbf{R})(\mathbf{d}_2 \cdot \mathbf{R})}{R^5},\tag{42.7}\]
+where $\mathbf{R}$ is the vector separation between the two systems.
+
+For the case where one of the systems has a total charge different from zero (and equal to $e$), we obtain similarly
+\[U = e \frac{\mathbf{d} \cdot \mathbf{R}}{R^3},\tag{42.8}\]
+where $\mathbf{R}$ is the vector directed from the dipole to the charge.
+
+The next term in the expansion (42.1) is
+\[U^{(2)} = \frac{1}{2} \sum e x_\alpha x_\beta \frac{\partial^2 \phi_0}{\partial x_\alpha \partial x_\beta}.\]
+Here, as in \S{}41, we omit the index numbering the charge; the value of the second derivative of the potential is taken at the origin; but the potential $\phi$ satisfies Laplace's equation,
+\[\frac{\partial^2 \phi}{\partial x_\alpha^2} = \delta_{\alpha\beta} \frac{\partial^2 \phi}{\partial x_\alpha \partial x_\beta} = 0.\]
+Therefore we can write
+\[U^{(2)} = \frac{1}{2} \frac{\partial^2 \phi_0}{\partial x_\alpha \partial x_\beta} \sum e \left( x_\alpha x_\beta - \frac{1}{3} \delta_{\alpha\beta} r^2 \right)\]
+or, finally,
+\[U^{(2)} = \frac{D_{\alpha\beta}}{6} \frac{\partial^2 \phi_0}{\partial x_\alpha \partial x_\beta}.\tag{42.9}\]
+The general term in the series (42.2) can be expressed in terms of the $2^l$-pole moments $D_m^{(l)}$ defined in the preceding section. To do this, we first expand the potential $\phi(\mathbf{r})$ in spherical harmonics; the general form of this expansion is
+\[\phi(\mathbf{r}) = \sum_{l=0}^{\infty} r^l \sum_{m=-l}^l \sqrt{\frac{4\pi}{2l+1}} a_{lm} Y_{lm}(\theta, \phi),\tag{42.10}\]
+where $r, \theta, \phi$ are the spherical coordinates of a point and the $a_{lm}$ are constants. Forming the sum (42.1) and using the definition (41.13), we obtain:
+\[U^{(l)} = \sum_{m=-l}^l a_{lm} Q_m^{(l)}.\tag{42.11}\]
+\section{Constant magnetic field}
+
+Let us consider the magnetic field produced by charges which perform a finite motion, in which the particles are always within a finite region of space and the momenta also always remain finite. Such a motion has a ``stationary'' character, and it is of interest to consider
+% Source PDF 115
+\origpage{103}%
+the time average magnetic field $\bar{\mathbf{H}}$, produced by the charges; this field will now be a function only of the coordinates and not of the time, that is, it will be constant.
+
+In order to find equations for the average magnetic field $\bar{\mathbf{H}}$, we take the time average of the Maxwell equations
+\[\nabla\cdot \mathbf{H} = 0, \nabla\times  \mathbf{H} = \frac{1}{c} \frac{\partial \mathbf{E}}{\partial t} + \frac{4\pi}{c} \mathbf{j}.\]
+The first of these gives simply
+\[\nabla\cdot \bar{\mathbf{H}} = 0.\tag{43.1}\]
+In the second equation the average value of the derivative $\partial \mathbf{E} / \partial t$, like the derivative of any quantity which varies over a finite range, is zero (cf.~the footnote on p. 84). Therefore the second Maxwell equation becomes
+\[\nabla\times  \bar{\mathbf{H}} = \frac{4\pi}{c} \bar{\mathbf{j}}.\tag{43.2}\]
+These two equations determine the constant field $\bar{\mathbf{H}}$.
+
+We introduce the average vector potential $\bar{\mathbf{A}}$ in accordance with
+\[\nabla\times  \bar{\mathbf{A}} = \bar{\mathbf{H}}.\]
+We substitute this in equation (43.2). We find
+\[\nabla  \nabla\cdot \bar{\mathbf{A}} - \Delta \bar{\mathbf{A}} = \frac{4\pi}{c} \bar{\mathbf{j}}.\]
+But we know that the vector potential of a field is not uniquely defined, and we can impose an arbitrary auxiliary condition on it. On this basis, we choose the potential $\bar{\mathbf{A}}$ so that
+\[\nabla\cdot \bar{\mathbf{A}} = 0.\tag{43.3}\]
+Then the equation defining the vector potential of the constant magnetic field becomes
+\[\Delta \bar{\mathbf{A}} = -\frac{4\pi}{c} \bar{\mathbf{j}}.\tag{43.4}\]
+It is easy to find the solution of this equation by noting that (43.4) is completely analogous to the Poisson equation (36.4) for the scalar potential of a constant electric field, where in place of the charge density $\rho$ we here have the current density $\bar{\mathbf{j}}/c$. By analogy with the solution (36.8) of the Poisson equation, we can write
+\[\bar{\mathbf{A}} = \frac{1}{c} \int \frac{\bar{\mathbf{j}}}{R} \dd V,\tag{43.5}\]
+where $R$ is the distance from the field point to the volume element $\dd V$.
+
+In formula (43.5) we can go over from the integral to a sum over the charges, by substituting in place of $\mathbf{j}$ the product $\rho \mathbf{v}$, and recalling that all the charges are pointlike. In this we must keep in mind that in the integral (43.5), $R$ is simply an integration variable, and is therefore not subject to the averaging process. If we write in place of the integral
+\[\int \frac{\mathbf{j}}{R} \dd V, \text{ the sum } \sum \frac{e_a \mathbf{v}_a}{R_a},\]
+then $R_a$ here are the radius vectors of the various particles, which change during the motion of the charges. Therefore we must write
+\[\bar{\mathbf{A}} = \frac{1}{c} \sum \overline{\frac{e_a \mathbf{v}_a}{R_a}},\tag{43.6}\]
+where we average the whole expression under the summation sign.
+
+% Source PDF 116
+\origpage{104}%
+Knowing $\bar{\mathbf{A}}$, we can also find the magnetic field,
+\[\bar{\mathbf{H}} = \nabla\times  \bar{\mathbf{A}} = \nabla\times  \frac{1}{c} \int \frac{\bar{\mathbf{j}}}{R} \dd V.\]
+The curl operator refers to the coordinates of the field point. Therefore the curl can be brought under the integral sign and $\bar{\mathbf{j}}$ can be treated as constant in the differentiation. Applying the well known formula
+\[\nabla\times  f\mathbf{a} = f \nabla\times  \mathbf{a} + \nabla  f \times \mathbf{a},\]
+where $f$ and $\mathbf{a}$ are an arbitrary scalar and vector, to the product $\bar{\mathbf{j}}$ times $1/R$, we get
+\[\nabla\times  \frac{\bar{\mathbf{j}}}{R} = \nabla  \frac{1}{R} \times \bar{\mathbf{j}} = \frac{\bar{\mathbf{j}} \times \mathbf{R}}{R^3},\]
+and consequently,
+\[\bar{\mathbf{H}} = \frac{1}{c} \int \frac{\bar{\mathbf{j}} \times \mathbf{R}}{R^3} \dd V\tag{43.7}\]
+(the radius vector $\mathbf{R}$ is directed from $\dd V$ to the field point). This is the \emph{law of Biot and Savart}.
+
+\section{Magnetic moments}
+
+Let us consider the average magnetic field produced by a system of charges in stationary motion, at large distances from the system.
+
+We introduce a coordinate system with its origin anywhere within the system of charges, just as we did in \S{}40. Again we denote the radius vectors of the various charges by $\mathbf{r}_a$, and the radius vector of the point at which we calculate the field by $\mathbf{R}_0$. Then $\mathbf{R}_0 - \mathbf{r}_a$ is the radius vector from the charge $e_a$ to the field point. According to (43.6), we have for the vector potential:
+\[\bar{\mathbf{A}} = \frac{1}{c} \sum \overline{\frac{e_a \mathbf{v}_a}{|\mathbf{R}_0 - \mathbf{r}_a|}}.\tag{44.1}\]
+As in \S{}40, we expand this expression in powers of $\mathbf{r}_a$. To terms of first order (we omit the index $a$), we have
+\[\bar{\mathbf{A}} = \frac{1}{cR_0} \sum e\bar{\mathbf{v}} - \frac{1}{c} \sum \overline{e\mathbf{v} \left( \mathbf{r} \cdot \nabla \frac{1}{R_0} \right)}.\]
+In the first term we can write
+\[\sum e\bar{\mathbf{v}} = \overline{\frac{\dd }{\dd t} \sum e\mathbf{r}}.\]
+But the average value of the derivative of a quantity changing within a finite interval (like $\sum e\mathbf{r}$) is zero. Thus there remains for $\bar{\mathbf{A}}$ the expression
+\[\bar{\mathbf{A}} = -\frac{1}{c} \sum \overline{e\mathbf{v} \left( \mathbf{r} \cdot \nabla \frac{1}{R_0} \right)} = \frac{1}{cR_0^3} \sum \overline{e\mathbf{v}(\mathbf{r} \cdot \mathbf{R}_0)}.\]
+We transform this expression as follows. Noting that $\mathbf{v} = \dot{\mathbf{r}}$, we can write (remembering
+% Source PDF 117
+\origpage{105}%
+that $\mathbf{R}_0$ is a constant vector)
+\[\Sigma e(\mathbf{R}_0 \cdot \mathbf{r}) \mathbf{v} = \frac{1}{2} \frac{\dd }{\dd t} \sum e\mathbf{r}(\mathbf{r} \cdot \mathbf{R}_0) + \frac{1}{2} \sum e[\mathbf{v}(\mathbf{r} \cdot \mathbf{R}_0) - \mathbf{r}(\mathbf{v} \cdot \mathbf{R}_0)].\]
+Upon substitution of this expression in $\bar{\mathbf{A}}$, the average of the first term (containing the time derivative) again goes to zero, and we get
+\[\bar{\mathbf{A}} = \frac{1}{2cR_0^3} \sum \overline{e[\mathbf{v}(\mathbf{r} \cdot \mathbf{R}_0) - \mathbf{r}(\mathbf{v} \cdot \mathbf{R}_0)]}.\]
+We introduce the vector
+\[\mathbf{m} = \frac{1}{2c} \sum e\mathbf{r} \times \mathbf{v},\tag{44.2}\]
+which is called the \emph{magnetic moment} of the system. Then we get for $\bar{\mathbf{A}}$:
+\[\bar{\mathbf{A}} = \frac{\bar{\mathbf{m}} \times \mathbf{R}_0}{R_0^3} = \nabla \frac{1}{R_0} \times \bar{\mathbf{m}}\tag{44.3}\]
+Knowing the vector potential, it is easy to find the magnetic field. With the aid of the formula
+\[\nabla\times (\mathbf{a} \times \mathbf{b}) = (\mathbf{b} \cdot \nabla)\mathbf{a} - (\mathbf{a} \cdot \nabla)\mathbf{b} + \mathbf{a} \nabla\cdot \mathbf{b} - \mathbf{b} \nabla\cdot \mathbf{a},\]
+we find
+\[\bar{\mathbf{H}} = \nabla\times  \bar{\mathbf{A}} = \nabla\times  \left( \frac{\bar{\mathbf{m}} \times \mathbf{R}_0}{R_0^3} \right) = \bar{\mathbf{m}} \nabla\cdot \frac{\mathbf{R}_0}{R_0^3} - (\bar{\mathbf{m}} \cdot \nabla) \frac{\mathbf{R}_0}{R_0^3}.\]
+Furthermore,
+\[\nabla\cdot \frac{\mathbf{R}_0}{R_0^3} = \mathbf{R}_0 \cdot \nabla  \frac{1}{R_0^3} + \frac{1}{R_0^3} \nabla\cdot \mathbf{R}_0 = 0\]
+and
+\[(\bar{\mathbf{m}} \cdot \nabla) \frac{\mathbf{R}_0}{R_0^3} = \frac{1}{R_0^3} (\bar{\mathbf{m}} \cdot \nabla) \mathbf{R}_0 + \mathbf{R}_0 (\bar{\mathbf{m}} \cdot \nabla) \frac{1}{R_0^3} = \frac{\bar{\mathbf{m}}}{R_0^3} - \frac{3\mathbf{R}_0(\bar{\mathbf{m}} \cdot \mathbf{R}_0)}{R_0^5}.\]
+Thus,
+\[\bar{\mathbf{H}} = \frac{3\mathbf{n}(\bar{\mathbf{m}} \cdot \mathbf{n}) - \bar{\mathbf{m}}}{R_0^3},\tag{44.4}\]
+where $\mathbf{n}$ is again the unit vector along $\mathbf{R}_0$. We see that the magnetic field is expressed in terms of the magnetic moment by the same formula by which the electric field was expressed in terms of the dipole moment [see (40.8)].
+
+If all the charges of the system have the same ratio of charge to mass, then we can write
+\[\mathbf{m} = \frac{1}{2c} \cdot \sum e\mathbf{r} \times \mathbf{v} = \frac{e}{2mc} \cdot \sum m\mathbf{r} \times \mathbf{v}.\]
+If the velocities of all the charges $v \ll c$, then $m\mathbf{v}$ is the momentum $\mathbf{p}$ of the charge and we get
+\[\mathbf{m} = \frac{e}{2mc} \sum \mathbf{r} \times \mathbf{p} = \frac{e}{2mc} \mathbf{M},\tag{44.5}\]
+where $\mathbf{M} = \Sigma \mathbf{r} \times \mathbf{p}$ is the mechanical angular momentum of the system. Thus in this case, the ratio of magnetic moment to the angular momentum is constant and equal to $e/2mc$.
+
+% Source PDF 118
+\origpage{106}%
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the ratio of the magnetic moment to the angular momentum for a system of two charges (velocities $v \ll c$).
+
+\solution Choosing the origin of coordinates as the center of mass of the two particles we have $m_1 \mathbf{r}_1 + m_2 \mathbf{r}_2 = 0$ and $\mathbf{p}_1 = -\mathbf{p}_2 = \mathbf{p}$, where $\mathbf{p}$ is the momentum of the relative motion. With the aid of these relations, we find
+\[\mathbf{m} = \frac{1}{2c} \left( \frac{e_1}{m_1^2} + \frac{e_2}{m_2^2} \right) \frac{m_1 m_2}{m_1 + m_2} \mathbf{M}.\]
+\section{Larmor's theorem}
+
+Let us consider a system of charges in an external constant uniform magnetic field. The time average of the force acting on the system,
+\[\mathbf{F} = \sum \frac{e}{c} \overline{\mathbf{v} \times \mathbf{H}} = \overline{\frac{\dd }{\dd t} \sum \frac{e}{c} \mathbf{r} \times \mathbf{H}},\]
+is zero, as is the time average of the time derivative of any quantity which varies over a finite range. The average value of the moment of the forces is
+\[\bar{\mathbf{K}} = \sum \frac{e}{c} \overline{(\mathbf{r} \times (\mathbf{v} \times \mathbf{H}))}\]
+and is different from zero. It can be expressed in terms of the magnetic moment of the system, by expanding the vector triple product:
+\[\mathbf{K} = \sum \frac{e}{c} \{ \mathbf{v}(\mathbf{r} \cdot \mathbf{H}) - \mathbf{H}(\mathbf{v} \cdot \mathbf{r}) \} = \sum \frac{e}{c} \left\{ \mathbf{v}(\mathbf{r} \cdot \mathbf{H}) - \frac{1}{2} \mathbf{H} \frac{\dd }{\dd t} \mathbf{r}^2 \right\}.\]
+The second term gives zero after averaging, so that
+\[\bar{\mathbf{K}} = \sum \frac{e}{c} \overline{\mathbf{v}(\mathbf{r} \cdot \mathbf{H})} = \frac{1}{2c} \sum e \{ \overline{\mathbf{v}(\mathbf{r} \cdot \mathbf{H})} - \overline{\mathbf{r}(\mathbf{v} \cdot \mathbf{H})} \}\]
+[the last transformation is analogous to the one used in deriving (44.3)], or finally
+\[\bar{\mathbf{K}} = \bar{\mathbf{m}} \times \mathbf{H}.\tag{45.1}\]
+We call attention to the analogy with formula (42.6) for the electrical case.
+
+The Lagrangian for a system of charges in an external constant uniform magnetic field contains (compared with the Lagrangian for a closed system) the additional term
+\[L_H = \sum \frac{e}{c} \mathbf{A} \cdot \mathbf{v} = \sum \frac{e}{2c} (\mathbf{H} \times \mathbf{r}) \cdot \mathbf{v} = \sum \frac{e}{2c} (\mathbf{r} \times \mathbf{v}) \cdot \mathbf{H}\tag{45.2}\]
+[where we have used the expression (19.4) for the vector potential of a uniform field]. Introducing the magnetic moment of the system, we have:
+\[L_H = \mathbf{m} \cdot \mathbf{H}.\tag{45.3}\]
+We call attention to the analogy with the electric field; in a uniform electric field, the Lagrangian of a system of charges with total charge zero contains the term
+\[L_E = \mathbf{d} \cdot \mathbf{E},\]
+which in that case is the negative of the potential energy of the charge system (see \S{}42).
+
+% Source PDF 119
+\origpage{107}%
+We now consider a system of charges performing a finite motion (with velocities $v \ll c$) in the centrally symmetric electric field produced by a certain fixed charge. We transform from the laboratory coordinate system to a system rotating uniformly around an axis passing through the fixed particle. From the well-known formula, the velocity $\mathbf{v}$ of the particle in the new coordinate system is related to its velocity $\mathbf{v}'$ in the old system by the relation
+\[\mathbf{v}' = \mathbf{v} + \bm{\Omega} \times \mathbf{r},\]
+where $\mathbf{r}$ is the radius vector of the particle and $\bm{\Omega}$ is the angular velocity of the rotating coordinate system. In the fixed system the Lagrangian of the system of charges is
+\[L = \sum \frac{mv'^2}{2} - U.\]
+where $U$ is the potential energy of the charges in the external field plus the energy of their mutual interactions. The quantity $U$ is a function of the distances of the charges from the fixed particle and of their mutual separations; when transformed to the rotating system it obviously remains unchanged. Therefore in the new system the Lagrangian is
+\[L = \sum \frac{m}{2} (\mathbf{v} + \bm{\Omega} \times \mathbf{r})^2 - U.\]
+Let us assume that all the charges have the same charge-to-mass ratio $e/m$, and set
+\[\bm{\Omega} = \frac{e}{2mc} \mathbf{H}.\tag{45.4}\]
+Then for sufficiently small $H$ (when we can neglect terms in $H^2$) the Lagrangian becomes:
+\[L = \sum \frac{mv^2}{2} + \frac{1}{2c} \sum e\mathbf{H} \times \mathbf{r} \cdot \mathbf{v} - U.\]
+We see that it coincides with the Lagrangian which would have described the motion of the charges in the laboratory system of coordinates in the presence of a constant magnetic field (see (45.2)).
+
+Thus we arrive at the result that, in the nonrelativistic case, the behavior of a system of charges all having the same $e/m$, performing a finite motion in a centrally symmetric electric field and in a weak uniform magnetic field $\mathbf{H}$, is equivalent to the behavior of the same system of charges in the same electric field in a coordinate system rotating uniformly with the angular velocity (45.4). This assertion is the content of the \emph{Larmor theorem}, and the angular velocity $\bm{\Omega} = e\mathbf H/2mc$ is called the \emph{Larmor frequency}.
+
+We can approach this same problem from a different point of view. If the magnetic field $\mathbf{H}$ is sufficiently weak, the Larmor frequency will be small compared to the frequencies of the finite motion of the system of charges. Then we may consider the averages, over times small compared to the period $2\pi/\Omega$, of quantities describing the system. These new quantities will vary slowly in time (with frequency $\Omega$).
+
+Let us consider the change in the average angular momentum $\bar{\mathbf{M}}$ of the system. According to a well-known equation of mechanics, the derivative of $\bar{\mathbf{M}}$ is equal to the moment $\bar{\mathbf{K}}$ of the forces acting on the system. We therefore have, using (45.1):
+\[\frac{\dd \bar{\mathbf{M}}}{\dd t} = \bar{\mathbf K} = \bar{\mathbf{m}} \times \mathbf{H}.\]
+If the $e/m$ ratio is the same for all particles of the system, the angular momentum and
+% Source PDF 120
+\origpage{108}%
+magnetic moment are proportional to one another, and we find by using formulas (44.5) and (45.4):
+\[\frac{\dd \bar{\mathbf{M}}}{\dd t} = -\bm{\Omega} \times \bar{\mathbf{M}}.\tag{45.5}\]
+This equation states that the vector $\bar{\mathbf{M}}$ (and with it the magnetic moment $\bar{\mathbf m}$) rotates with angular velocity $-\bm{\Omega}$ around the direction of the field, while its absolute magnitude and the angle which it makes with this direction remain fixed. (This motion is called the \emph{Larmor precession}.)

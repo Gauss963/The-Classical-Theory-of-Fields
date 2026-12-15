@@ -1,0 +1,72 @@
+<div data-bbox="25 13 963 32" data-label="Page-Header">
+<p>§ 86 THE RELATION OF THE CHRISTOFFEL SYMBOLS TO THE METRIC TENSOR 243</p>
+</div>
+<div data-bbox="25 43 717 64" data-label="Text">
+<p>Therefore the minors of the determinant <math>g</math> are equal to <math>gg^{ik}</math>. Thus,</p>
+</div>
+<div data-bbox="330 70 963 92" data-label="Equation-Block">
+<math display="block">dg = gg^{ik}dg_{ik} = -gg_{ik}dg^{ik} \quad (86.4)</math>
+</div>
+<div data-bbox="25 96 465 119" data-label="Text">
+<p>(since <math>g_{ik}g^{ik} = \delta_i^i = 4</math>, <math>g^{ik}dg_{ik} = -g_{ik}dg^{ik}</math>).</p>
+</div>
+<div data-bbox="50 118 273 137" data-label="Text">
+<p>From (86.3), we have</p>
+</div>
+<div data-bbox="305 144 654 186" data-label="Equation-Block">
+<math display="block">\Gamma_{ki}^i = \frac{1}{2} g^{im} \left( \frac{\partial g_{mk}}{\partial x^i} + \frac{\partial g_{mi}}{\partial x^k} - \frac{\partial g_{ki}}{\partial x^m} \right).</math>
+</div>
+<div data-bbox="25 191 963 231" data-label="Text">
+<p>Changing the positions of the indices <math>m</math> and <math>i</math> in the third and first terms in parentheses, we see that these two terms cancel each other, so that</p>
+</div>
+<div data-bbox="400 238 572 277" data-label="Equation-Block">
+<math display="block">\Gamma_{ki}^i = \frac{1}{2} g^{im} \frac{\partial g_{im}}{\partial x^k},</math>
+</div>
+<div data-bbox="25 281 265 300" data-label="Text">
+<p>or, according to (86.4),</p>
+</div>
+<div data-bbox="352 301 963 346" data-label="Equation-Block">
+<math display="block">\Gamma_{ki}^i = \frac{1}{2g} \frac{\partial g}{\partial x^k} = \frac{\partial \ln \sqrt{-g}}{\partial x^k}. \quad (86.5)</math>
+</div>
+<div data-bbox="50 352 781 374" data-label="Text">
+<p>It is useful to note also the expression for the quantity <math>g^{kl}\Gamma_{kl}^i</math>; we have</p>
+</div>
+<div data-bbox="163 378 818 421" data-label="Equation-Block">
+<math display="block">g^{kl}\Gamma_{kl}^i = \frac{1}{2} g^{kl}g^{im} \left( \frac{\partial g_{mk}}{\partial x^l} + \frac{\partial g_{lm}}{\partial x^k} - \frac{\partial g_{kl}}{\partial x^m} \right) = g^{kl}g^{im} \left( \frac{\partial g_{mk}}{\partial x^l} - \frac{1}{2} \frac{\partial g_{kl}}{\partial x^m} \right).</math>
+</div>
+<div data-bbox="25 426 546 446" data-label="Text">
+<p>With the help of (86.4) this can be transformed to</p>
+</div>
+<div data-bbox="327 452 963 501" data-label="Equation-Block">
+<math display="block">g^{kl}\Gamma_{kl}^i = - \frac{1}{\sqrt{-g}} \frac{\partial(\sqrt{-g}g^{ik})}{\partial x^k}. \quad (86.6)</math>
+</div>
+<div data-bbox="25 507 963 548" data-label="Text">
+<p>For various calculations it is important to remember that the derivatives of the contravariant tensor <math>g^{ik}</math> are related to the derivatives of <math>g_{ik}</math> by the relations</p>
+</div>
+<div data-bbox="374 552 963 593" data-label="Equation-Block">
+<math display="block">g_{il} \frac{\partial g^{lk}}{\partial x^m} = -g^{lk} \frac{\partial g_{il}}{\partial x^m} \quad (86.7)</math>
+</div>
+<div data-bbox="25 600 963 662" data-label="Text">
+<p>(which are obtained by differentiating the equality <math>g_{il}g^{lk} = \delta_i^k</math>). Finally we point out that the derivatives of <math>g^{ik}</math> can also be expressed in terms of the quantities <math>\Gamma_{kl}^i</math>. Namely, from the identity <math>g^{ik}_{,i} = 0</math> it follows directly that</p>
+</div>
+<div data-bbox="353 665 963 707" data-label="Equation-Block">
+<math display="block">\frac{\partial g^{ik}}{\partial x^l} = -\Gamma_{ml}^i g^{mk} - \Gamma_{ml}^k g^{im}. \quad (86.8)</math>
+</div>
+<div data-bbox="25 715 963 775" data-label="Text">
+<p>With the aid of the formulas which we have obtained we can put the expression for <math>A^i_{,i}</math>, the generalized divergence of a vector in curvilinear coordinates, in convenient form. Using (86.5), we have</p>
+</div>
+<div data-bbox="281 775 693 819" data-label="Equation-Block">
+<math display="block">A^i_{,i} = \frac{\partial A^i}{\partial x^i} + \Gamma_{li}^i A^l = \frac{\partial A^i}{\partial x^i} + A^l \partial \ln \sqrt{-g} \frac{\partial A^l}{\partial x^i}</math>
+</div>
+<div data-bbox="25 823 135 842" data-label="Text">
+<p>or, finally,</p>
+</div>
+<div data-bbox="351 842 963 891" data-label="Equation-Block">
+<math display="block">A^i_{,i} = \frac{1}{\sqrt{-g}} \frac{\partial(\sqrt{-g} A^i)}{\partial x^i}. \quad (86.9)</math>
+</div>
+<div data-bbox="25 897 963 938" data-label="Text">
+<p>We can derive an analogous expression for the divergence of an antisymmetric tensor <math>A^{ik}</math>. From (85.12), we have</p>
+</div>
+<div data-bbox="305 941 637 982" data-label="Equation-Block">
+<math display="block">A^{ik}_{,k} = \frac{\partial A^{ik}}{\partial x^k} + \Gamma_{mk}^i A^{mk} + \Gamma_{mk}^k A^{im}.</math>
+</div>

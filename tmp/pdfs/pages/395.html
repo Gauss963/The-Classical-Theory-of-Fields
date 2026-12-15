@@ -1,0 +1,69 @@
+<div data-bbox="34 4 99 24" data-label="Page-Header">§ 116</div>
+<div data-bbox="379 7 625 24" data-label="Page-Header">HOMOGENEOUS SPACES</div>
+<div data-bbox="922 7 964 25" data-label="Page-Header">383</div>
+<div data-bbox="34 35 967 95" data-label="Text">
+<p>These equations are a system of differential equations that determine the functions <math>x'^\beta(x)</math> for a given frame. † In order to be integrable, the equations (116.8) must satisfy identically the conditions</p>
+</div>
+<div data-bbox="404 92 581 134" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 x'^\beta}{\partial x^\alpha \partial x^\gamma} = \frac{\partial^2 x'^\beta}{\partial x^\gamma \partial x^\alpha}.</math>
+</div>
+<div data-bbox="34 136 397 156" data-label="Text">
+<p>Calculating the derivatives, we find</p>
+</div>
+<div data-bbox="97 155 900 202" data-label="Equation-Block">
+<math display="block">\left[ \frac{\partial e_{(a)}^\beta(x')}{\partial x'^\delta} e_{(b)}^\delta(x') - \frac{\partial e_{(b)}^\beta(x')}{\partial x'^\delta} e_{(a)}^\delta(x') \right] e_\gamma^{(b)}(x) e_\alpha^{(a)}(x) = e_{(a)}^\beta(x') \left( \frac{\partial e_\gamma^{(a)}(x)}{\partial x^\alpha} - \frac{\partial e_\alpha^{(a)}(x)}{\partial x^\gamma} \right).</math>
+</div>
+<div data-bbox="28 207 967 249" data-label="Text">
+<p>Multiplying both sides of the equations by <math>e_{(a)}^\alpha(x) e_{(c)}^\gamma(x) e_\beta^{(')}(x')</math> and shifting the differentiation from one factor to the other by using (116.4), we get for the left side:</p>
+</div>
+<div data-bbox="76 251 914 299" data-label="Equation-Block">
+<math display="block">e_\beta^{(')}(x') \left[ \frac{\partial e_{(a)}^\beta(x')}{\partial x'^\delta} e_{(c)}^\delta(x') - \frac{\partial e_{(c)}^\beta(x')}{\partial x'^\delta} e_{(a)}^\delta(x') \right] = e_{(c)}^\beta(x') e_{(a)}^\delta(x') \left[ \frac{\partial e_\beta^{(')}(x')}{\partial x'^\delta} - \frac{\partial e_\delta^{(')}(x')}{\partial x'^\beta} \right].</math>
+</div>
+<div data-bbox="28 300 961 341" data-label="Text">
+<p>and for the right, the same expression in the variable <math>x</math>. Since <math>x</math> and <math>x'</math> are arbitrary, these expressions must reduce to constants:</p>
+</div>
+<div data-bbox="335 342 964 387" data-label="Equation-Block">
+<math display="block">\left( \frac{\partial e_\alpha^{(c)}}{\partial x^\beta} - \frac{\partial e_\beta^{(c)}}{\partial x^\alpha} \right) e_{(a)}^\alpha e_{(b)}^\beta = C_{ab}^c. \quad (116.9)</math>
+</div>
+<div data-bbox="24 397 964 437" data-label="Text">
+<p>The constants <math>C_{ab}^c</math> are called the <i>structure constants</i> of the group. Multiplying by <math>e_{(c)}^\gamma</math> we can rewrite (116.9) in the form</p>
+</div>
+<div data-bbox="324 438 964 479" data-label="Equation-Block">
+<math display="block">e_{(a)}^\alpha \frac{\partial e_{(b)}^\gamma}{\partial x^\alpha} - e_{(b)}^\beta \frac{\partial e_{(a)}^\gamma}{\partial x^\beta} = C_{ab}^c e_{(c)}^\gamma. \quad (116.10)</math>
+</div>
+<div data-bbox="28 484 967 543" data-label="Text">
+<p>These are the required conditions for homogeneity of the space. The expression on the left side of (116.9) coincides with the definition of the quantities <math>\lambda_{ab}^c</math> (98.10), which are therefore constants.</p>
+</div>
+<div data-bbox="26 544 961 583" data-label="Text">
+<p>As we see from their definition, the structure constants are antisymmetric in their lower indices:</p>
+</div>
+<div data-bbox="406 584 961 604" data-label="Equation-Block">
+<math display="block">C_{ab}^c = - C_{ba}^c. \quad (116.11)</math>
+</div>
+<div data-bbox="26 606 959 646" data-label="Text">
+<p>We can obtain still another condition on them by noting that (116.10) can be written in the form of commutation relations</p>
+</div>
+<div data-bbox="287 652 961 674" data-label="Equation-Block">
+<math display="block">[X_a, X_b] \equiv X_a X_b - X_b X_a = C_{ab}^c X_c \quad (116.12)</math>
+</div>
+<div data-bbox="26 678 401 697" data-label="Text">
+<p>for the linear differential operators ‡</p>
+</div>
+<div data-bbox="422 705 964 744" data-label="Equation-Block">
+<math display="block">X_a = e_{(a)}^\alpha \frac{\partial}{\partial x^\alpha}. \quad (116.13)</math>
+</div>
+<div data-bbox="22 759 959 796" data-label="Text">
+<p>† For a transformation of the form <math>x'^\beta = x^\beta + \xi^\beta</math>, where the <math>\xi^\beta</math> are small quantities, we obtain from (116.8) the equations</p>
+</div>
+<div data-bbox="399 793 959 829" data-label="Equation-Block">
+<math display="block">\frac{\partial \xi^\beta}{\partial x^\alpha} = \xi^\gamma \frac{\partial e_{(a)}^\beta}{\partial x^\gamma} e_*^{(a)}. \quad (116.8a)</math>
+</div>
+<div data-bbox="22 836 959 888" data-label="Text">
+<p>The three linearly independent solutions of these equations, <math>\xi_b^\beta(b=1, 2, 3)</math>, determine the infinitesimal transformations of the group of motions of the space. The vectors <math>\xi_{(b)}^\beta</math> are called the <i>Killing vectors</i>. (Cf. the footnote on p. 271).</p>
+</div>
+<div data-bbox="22 885 960 946" data-label="Text">
+<p>‡ In the mathematical theory of continuous groups (<i>Lie groups</i>) the operators <math>X_a</math> satisfying conditions of the form (116.12) are called the <i>generators</i> of the group. We mention, however (to avoid confusion when comparing with other presentations), that the systematic theory usually starts from operators defined using the Killing vectors:</p>
+</div>
+<div data-bbox="431 945 562 979" data-label="Equation-Block">
+<math display="block">X_a = \xi_{(a)}^\alpha \frac{\partial}{\partial x^\alpha}.</math>
+</div>

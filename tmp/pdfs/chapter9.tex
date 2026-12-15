@@ -1,0 +1,1278 @@
+% Source PDF 183
+\chapter{Radiation of Electromagnetic Waves}
+\origpage{171}%
+\section{The field of a system of charges at large distances}
+
+We consider the field produced by a system of moving charges at distances large compared with the dimensions of the system.
+
+We choose the origin of coordinates $O$ anywhere in the interior of the system of charges. The radius vector from $O$ to the point $P$, where we determine the field, we denote by $\mathbf{R}_0$, and the unit vector in this direction by $\mathbf{n}$. Let the radius vector of the charge element $\dd e = \rho \dd V$ be $\mathbf{r}$, and the radius vector from $\dd e$ to the point $P$ be $\mathbf{R}$. Obviously $\mathbf{R} = \mathbf{R}_0 - \mathbf{r}$.
+
+At large distances from the system of charges, $R_0 \gg r$, and we have approximately,
+\[\mathbf{R} = |\mathbf{R}_0 - \mathbf{r}| \cong R_0 - \mathbf{r} \cdot \mathbf{n}.\]
+We substitute this in formulas (62.9), (62.10) for the retarded potentials. In the denominator of the integrands we can neglect $\mathbf{r} \cdot \mathbf{n}$ compared with $R_0$. In $t - (R/c)$, however, this is generally not possible; whether it is possible to neglect these terms is determined not by the relative values of $R_0/c$ and $\mathbf{r} \cdot (\mathbf{n}/c)$, but by how much the quantities $\rho$ and $\mathbf{j}$ change during the time $\mathbf{r} \cdot (\mathbf{n}/c)$. Since $R_0$ is constant in the integration and can be taken out from under the integral sign, we get for the potentials of the field at large distances from the system of charges the expressions:
+\[\phi = \frac{1}{R_0} \int \rho_t - \frac{R_0}{c} + \mathbf{r} \cdot \frac{\mathbf{n}}{c} \dd V,\tag{66.1}\]
+\[\mathbf{A} = \frac{1}{cR_0} \int \mathbf{j}_t - \frac{R_0}{c} + \mathbf{r} \cdot \frac{\mathbf{n}}{c} \dd V.\tag{66.2}\]
+At sufficiently large distances from the system of charges, the field over small regions of space can be considered to be a plane wave. For this it is necessary that the distance be large compared not only with the dimensions of the system, but also with the wavelength of the electromagnetic waves radiated by the system. We refer to this region of space as the \emph{wave zone} of the radiation.
+
+In a plane wave, the fields $\mathbf{E}$ and $\mathbf{H}$ are related to each other by (47.4), $\mathbf{E} = \mathbf{H} \times \mathbf{n}$. Since $\mathbf{H} = \nabla\times  \mathbf{A}$, it is sufficient for a complete determination of the field in the wave zone to calculate only the vector potential. In a plane wave we have $\mathbf{H} = (1/c) \dot{\mathbf{A}} \times \mathbf{n}$ [see (47.3)], where the dot indicates differentiation with respect to time.\fn{In the present case, this formula is easily verified also by direct computation of the curl of the expression (66.2), and dropping terms in $1/R_0^2$ in comparison with terms $\sim 1/R_0$.} Thus, knowing $\dot{\mathbf{A}}$, we find $\mathbf{H}$
+% Source PDF 184
+\origpage{172}%
+and $\mathbf{E}$ from the formulas:\fn{The formula $\mathbf{E} = -(1/c)\dot{\mathbf{A}}$ [see (47.3)] is here not applicable to the potentials $\phi$, $\mathbf{A}$, since they do not satisfy the same auxiliary condition as was imposed on them in \S{}47.}
+\[\mathbf{H} = \frac{1}{c} \dot{\mathbf{A}} \times \mathbf{n}, \quad \mathbf{E} = \frac{1}{c} (\dot{\mathbf{A}} \times \mathbf{n}) \times \mathbf{n}.\tag{66.3}\]
+We note that the field at large distances is inversely proportional to the first power of the distance $R_0$ from the radiating system. We also note that the time $t$ enters into the expressions (66.1) to (66.3) always in the combination $t - (R_0/c)$.
+
+For the radiation produced by a single arbitrarily moving point charge, it turns out to be convenient to use the Lienard--Wiechert potentials. At large distances, we can replace the radius vector $\mathbf{R}$ in formula (63.5) by the constant vector $\mathbf{R}_0$, and in the condition (63.1) determining $t'$, we must set $R = R_0 - \mathbf{r}_0 \cdot \mathbf{n}$ ($\mathbf{r}_0(t)$ is the radius vector of the charge). Thus,\fn{In formula (63.8) for the electric field, the present approximation corresponds to dropping the first term in comparison with the second.}
+\[\mathbf{A} = \frac{e\mathbf{v}(t')}{cR_0 \left(1 - \frac{\mathbf{n} \cdot \mathbf{v}(t')}{c}\right)},\tag{66.4}\]
+where $t'$ is determined from the equality
+\[t' - \frac{\mathbf{r}_0(t')}{c} \cdot \mathbf{n} = t - \frac{R_0}{c}.\tag{66.5}\]
+The radiated electromagnetic waves carry off energy. The energy flux is given by the Poynting vector which, for a plane wave, is
+\[\mathbf{S} = c \frac{H^2}{4\pi} \mathbf{n}.\]
+The intensity $\dd I$ of radiation into the element of solid angle $\dd o$ is defined as the amount of energy passing in unit time through the element $\dd f = R_0^2 \dd o$ of the spherical surface with center at the origin and radius $R_0$. This quantity is clearly equal to the energy flux density $S$ multiplied by $\dd f$, i.e.
+\[\dd I = c \frac{H^2}{4\pi} R_0^2 \dd o.\tag{66.6}\]
+Since the field $H$ is inversely proportional to $R_0$, we see that the amount of energy radiated by the system in unit time into the element of solid angle $\dd o$ is the same for all distances (if the values of $t - (R_0/c)$ are the same for them). This is, of course, as it should be, since the energy radiated from the system spreads out with velocity $c$ into the surrounding space, not accumulating or disappearing anywhere.
+
+We derive the formulas for the spectral resolution of the field of the waves radiated by the system. These formulas can be obtained directly from those in \S{}64. Substituting in (64.2) $R = R_0 - \mathbf{r} \cdot \mathbf{n}$ (in which we can set $R = R_0$ in the denominator of the integrand), we get for the Fourier components of the vector potential:
+\[\mathbf{A}_\omega = \frac{\e^{\ii \mathbf{k}R_0}}{cR_0} \int \mathbf{j}_\omega \e^{-\ii \mathbf{k} \cdot \mathbf{r}} \dd V\tag{66.7}\]
+(where $\mathbf{k} = k\mathbf{n}$). The components $\mathbf{H}_\omega$ and $\mathbf{E}_\omega$ are determined using formula (66.3). Substituting in it for $\mathbf{H}$, $\mathbf{E}$, $\mathbf{A}$, respectively, $\mathbf{H}_\omega \e^{-\ii \omega t}$, $\mathbf{E}_\omega \e^{-\ii \omega t}$, $\mathbf{A}_\omega \e^{-\ii \omega t}$, and then dividing by
+% Source PDF 185
+\origpage{173}%
+$\e^{-\ii \omega t}$, we find
+\[\mathbf{H}_\omega = \ii \mathbf{k} \times \mathbf{A}_\omega, \quad \mathbf{E}_\omega = \frac{ic}{\omega} (\mathbf{k} \times \mathbf{A}_\omega) \times \mathbf{k}.\tag{66.8}\]
+When speaking of the spectral distribution of the intensity of radiation, we must distinguish between expansions in Fourier series and Fourier integrals. We deal with the expansion into a Fourier integral in the case of the radiation accompanying the collision of charged particles. In this case the quantity of interest is the total amount of energy radiated during the time of the collision (and correspondingly lost by the colliding particles). Suppose $\dd \mathcal{E}_{\mathbf{n}\omega}$ is the energy radiated into the element of solid angle $\dd \omega$ in the form of waves with frequencies in the interval $\dd \omega$. According to the general formula (49.8), the part of the total radiation lying in the frequency interval $\dd \omega/2\pi$ is obtained from the usual formula for the intensity by replacing the square of the field by the square modulus of its Fourier component and multiplying by 2. Therefore we have in place of (66.6):
+\[\dd \mathcal{E}_{\mathbf{n}\omega} = \frac{c}{2\pi} |\mathbf{H}_\omega|^2 R_0^2 \dd \omega \frac{\dd \omega}{2\pi}.\tag{66.9}\]
+If the charges carry out a periodic motion, then the radiation field must be expanded in a Fourier series. According to the general formula (49.4) the intensities of the various components of the Fourier resolution are obtained from the usual formula for the intensity by replacing the field by the Fourier components and then multiplying by two. Thus the intensity of the radiation into the element of solid angle $\dd \omega$, with frequency $\omega = n\omega_0$ equals
+\[\dd I_n = \frac{c}{2\pi} |\mathbf{H}_n|^2 R_0^2 \dd \omega.\tag{66.10}\]
+Finally, we give the formulas for determining the Fourier components of the radiation field directly from the given motion of the radiating charges. For the Fourier integral expansion, we have:
+\[\mathbf{j}_\omega = \int_{-\infty}^{\infty} \mathbf{j} \e^{\ii \omega t} \dd t.\]
+Substituting this in (66.7) and changing from the continuous distribution of currents to a point charge moving along a trajectory $\mathbf{r}_0 = \mathbf{r}_0(t)$ (see \S{}64), we obtain:
+\[\mathbf{A}_\omega = \frac{\e^{\ii \mathbf{k}R_0}}{cR_0} \int_{-\infty}^{+\infty} e\mathbf{v}(t) \e^{i[\omega t - \mathbf{k} \cdot \mathbf{r}_0(t)]} \dd t,\tag{66.11}\]
+Since $\mathbf{v} = \dd \mathbf{r}_0/\dd t$, $\mathbf{v} \dd t = \dd \mathbf{r}_0$ and this formula can also be written in the form of a line integral taken along the trajectory of the charge:
+\[\mathbf{A}_\omega = e \frac{\e^{\ii \mathbf{k}R_0}}{cR_0} \int \e^{\ii (\omega t - \mathbf{k} \cdot \mathbf{r}_0)} \dd \mathbf{r}_0.\tag{66.12}\]
+According to (66.8), the Fourier components of the magnetic field have the form:
+\[\mathbf{H}_\omega = e \frac{\ii \omega \e^{\ii \mathbf{k}R_0}}{c^2 R_0} \int \e^{\ii (\omega t - \mathbf{k} \cdot \mathbf{r}_0)} \mathbf{n} \times \dd \mathbf{r}_0.\tag{66.13}\]
+If the charge carries out a periodic motion in a closed trajectory, then the field must be expanded in a Fourier series. The components of the Fourier series expansion are obtained by replacing the integration over all times in formulas (66.11) to (66.13) by an average over
+% Source PDF 186
+\origpage{174}%
+the period $T$ of the motion (see \S{}49). For the Fourier component of the magnetic field with frequency $\omega = n\omega_0 = n(2\pi/T)$, we have
+\[\begin{aligned} \mathbf{H}_n &= e \frac{2\pi i n \e^{ikR_0}}{c^2 T^2 R_0} \int_0^1 \e^{i[n\omega_0 t - \mathbf{k} \cdot \mathbf{r}_0(t)]} \mathbf{n} \times \mathbf{v}(t) \dd t \\ &= e \frac{2\pi i n \e^{ikR_0}}{c^2 T^2 R_0} \oint \e^{i(n\omega_0 t - \mathbf{k} \cdot \mathbf{r}_0)} \mathbf{n} \times \dd \mathbf{r}_0. \end{aligned}\tag{66.14}\]
+In the second integral, the integration goes over the closed orbit of the particle.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the four-dimensional expression for the spectral resolution of the four-momentum radiated by a charge moving along a given trajectory.
+
+\solution Substituting (66.8) in (66.9), and using the fact that, because of the condition (62.1), $k\phi_{\ii \omega} = \mathbf{k} \cdot \mathbf{A}_{\ii \omega}$, we find:
+\[\begin{aligned} \dd \mathcal{E}_{\mathbf{n}\omega} &= \frac{c}{2\pi} (k^2 |\mathbf{A}_{\ii \omega}|^2 - |\mathbf{k} \cdot \mathbf{A}_{\ii \omega}|^2) R_0^2 \dd \omega \frac{\dd \omega}{2\pi} \\ &= \frac{ck^2}{2\pi} (|\mathbf{A}_{\ii \omega}|^2 - |\phi_{\ii \omega}|^2) R_0^2 \dd \omega \frac{\dd \omega}{2\pi} = -\frac{ck^2}{2\pi} A_{\ii \omega} A_{\ii \omega}^* R_0^2 \dd \omega \frac{\dd \omega}{2\pi}. \end{aligned}\]
+Representing the four-potential $A_{\ii \omega}$ in a form analogous to (66.12), we get:
+\[\dd \mathcal{E}_{\mathbf{n}\omega} = -\frac{k^2 e^2}{4\pi^2} \chi_i \chi^{i*} \dd \omega \dd k,\]
+where $\chi^i$ denotes the four-vector
+\[\chi^i = \int \exp(-ik_i x^i) \dd x^i\]
+and the integration is performed along the world line of the trajectory of the particle. Finally, changing to four-dimensional notation [including the four-dimensional ``volume element'' in $k$-space, as in (10.1a)], we find for the radiated four-momentum:
+\[\dd P^i = \frac{e^2 k^i}{2\pi^2 c} \chi_i \chi^{i*} \delta(k_m k^m) \dd ^4 k.\]
+\section{Dipole radiation}
+
+The time $\mathbf{r} \cdot (\mathbf{n}/c)$ in the integrands of the expressions (66.1) and (66.2) for the retarded potentials can be neglected in cases where the distribution of charges changes little during this time. It is easy to find the conditions for satisfying this requirement. Let $T$ denote the order of magnitude of the time during which the distribution of the charges in the system changes significantly. The radiation of the system will obviously contain periods of order $T$ (i.e.~frequencies of order $1/T$). We further denote by $a$ the order of magnitude of the dimensions of the system. Then the time $\mathbf{r} \cdot (\mathbf{n}/c) \sim a/c$. In order that the distribution of the charges in the system shall not undergo a significant change during this time, it is necessary that $a/c \ll T$. But $cT$ is just the wavelength $\lambda$ of the radiation. Thus the condition $a \ll cT$ can be written in the form
+\[a \ll \lambda,\tag{67.1}\]
+that is, the dimensions of the system must be small compared with the radiated wavelength.
+
+% Source PDF 187
+\origpage{175}%
+We note that this same condition (67.1) can also be obtained from (66.7). In the integrand, $\mathbf{r}$ goes through values in an interval of the order of the dimensions of the system, since outside the system $\mathbf{j}$ is zero. Therefore the exponent $\ii \mathbf{k} \cdot \mathbf{r}$ is small, and can be neglected for those waves in which $ka \ll 1$, which is equivalent to (67.1).
+
+This condition can be written in still another form by noting that $T \sim a/v$, so that $\lambda \sim ca/v$, if $v$ is of the order of magnitude of the velocities of the charges. From $a \ll \lambda$, we then find
+\[v \ll c,\tag{67.2}\]
+that is, the velocities of the charges must be small compared with the velocity of light.
+
+We shall assume that this condition is fulfilled, and take up the study of the radiation at distances from the radiating system large compared with the wavelength (and consequently, in any case, large compared with the dimensions of the system). As was pointed out in \S{}66, at such distances the field can be considered as a plane wave, and therefore in determining the field it is sufficient to calculate only the vector potential.
+
+The vector potential (66.2) of the field now has the form
+\[\mathbf{A} = \frac{1}{cR_0} \int \mathbf{j}_r \dd V,\tag{67.3}\]
+where the time $t' = t - (R_0/c)$ now no longer depends on the variable of integration. Substituting $\mathbf{j} = \rho \mathbf{v}$, we rewrite (67.3) in the form
+\[\mathbf{A} = \frac{1}{cR_0} (\sum e\mathbf{v})\]
+(the summation goes over all the charges of the system; for brevity, we omit the index $t'$---all quantities on the right side of the equation refer to time $t'$). But
+\[\sum e\mathbf{v} = \frac{\dd }{\dd t} \sum e\mathbf{r} = \mathbf{d},\]
+where $\mathbf{d}$ is the dipole moment of the system. Thus,
+\[\mathbf{A} = \frac{1}{cR_0} \mathbf{d}.\tag{67.4}\]
+With the aid of formula (66.3) we find that the magnetic field is equal to
+\[\mathbf{H} = \frac{1}{c^2R_0} \mathbf{d} \times \mathbf{n},\tag{67.5}\]
+and the electric field to
+\[\mathbf{E} = \frac{1}{c^2R_0} (\mathbf{d} \times \mathbf{n}) \times \mathbf{n}.\tag{67.6}\]
+We note that in the approximation considered here, the radiation is determined by the second derivative of the dipole moment of the system. Radiation of this kind is called \emph{dipole radiation}.
+
+Since $\mathbf{d} = \sum e\mathbf{r}$, $\mathbf{d} = \sum e\mathbf{v}$. Thus the charges can radiate only if they move with acceleration. Charges in uniform motion do not radiate. This also follows directly from the principle of relativity, since a charge in uniform motion can be considered in the inertial system in which it is at rest, and a charge at rest does not radiate.
+
+% Source PDF 188
+\origpage{176}%
+Substituting (67.5) in (66.6), we get the intensity of the dipole radiation:
+\[\dd I = \frac{1}{4\pi c^3} (\ddot{\mathbf{d}} \times \mathbf{n})^2 \dd o = \frac{\ddot{\mathbf{d}}^2}{4\pi c^3} \sin^2 \theta \dd o,\tag{67.7}\]
+where $\theta$ is the angle between $\ddot{\mathbf{d}}$ and $\mathbf{n}$. This is the amount of energy radiated by the system in unit time into the element of solid angle $\dd o$. We note that the angular distribution of the radiation is given by the factor $\sin^2 \theta$.
+
+Substituting $\dd o = 2\pi \sin \theta \dd \theta$ and integrating over $\theta$ from 0 to $\pi$, we find for the total radiation
+\[I = \frac{2}{3c^3} \ddot{\mathbf{d}}^2.\tag{67.8}\]
+If we have just one charge moving in the external field, then $\ddot{\mathbf{d}} = \mathbf{er}$ and $\ddot{\mathbf{d}} = \mathbf{ew}$, where $\mathbf{w}$ is the acceleration of the charge. Thus the total radiation of the moving charge is
+\[I = \frac{2e^2 w^2}{3c^3},\tag{67.9}\]
+We note that a closed system of particles, for all of which the ratio of charge to mass is the same, cannot radiate (by dipole radiation). In fact, for such a system, the dipole moment
+\[\ddot{\mathbf{d}} = \sum \mathbf{er} = \sum \frac{e}{m} m\mathbf{r} = \text{const} \sum m\mathbf{r},\]
+where $\text{const}$ is the charge-to-mass ratio common to all the charges. But $\sum m\mathbf{r} = \mathbf{R} \sum m$, where $\mathbf{R}$ is the radius vector of the center of inertia of the system (remember that all of the velocities are small, $v \ll c$, so that non-relativistic mechanics is applicable). Therefore $\ddot{\mathbf{d}}$ is proportional to the acceleration of the center of inertia, which is zero, since the center of inertia moves uniformly.
+
+Finally, we give the formula for the spectral resolution of the intensity of dipole radiation. For radiation accompanying a collision, we introduce the quantity $\dd \mathcal{E}_\omega$ of energy radiated throughout the time of the collision in the form of waves with frequencies in the interval $\dd \omega/2\pi$ (see \S{}66). It is obtained by replacing the vector $\ddot{\mathbf{d}}$ in (67.8) by its Fourier component $\ddot{\mathbf{d}}_\omega$ and multiplying by 2:
+\[\dd \mathcal{E}_\omega = \frac{4}{3c^3} (\ddot{\mathbf{d}}_\omega)^2 \frac{\dd \omega}{2\pi}.\]
+For determining the Fourier components, we have
+\[\ddot{\mathbf{d}}_\omega \e^{-\ii \omega t} = \frac{\dd ^2}{\dd t^2} (d_\omega \e^{-\ii \omega t}) = -\omega^2 d_\omega \e^{-\ii \omega t},\]
+from which $\ddot{\mathbf{d}}_\omega = -\omega^2 d_\omega$. Thus, we get
+\[\dd \mathcal{E}_\omega = \frac{4\omega^4}{3c^3} |d_\omega|^2 \frac{\dd \omega}{2\pi}.\tag{67.10}\]
+For periodic motion of the particles, we obtain in similar fashion the intensity of radiation with frequency $\omega = n\omega_0$ in the form
+\[I_n = \frac{4\omega_0^4 n^4}{3c^3} |d_n|^2.\tag{67.11}\]
+% Source PDF 189
+\origpage{177}%
+\problems
+
+\problem Find the radiation from a dipole $\mathbf{d}$, rotating in a plane with constant angular velocity $\Omega$.\fn{The radiation from a rotator or a symmetric top which has a dipole moment is of this type. In the first case, $\mathbf{d}$ is the total dipole moment of the rotator; in the second case $\mathbf{d}$ is the projection of the dipole moment of the top on a plane perpendicular to its axis of precession (i.e.~the direction of the total angular momentum).}
+
+\solution Choosing the plane of the rotation as the $x$, $y$ plane, we have:
+\[d_z = d_0 \cos \Omega t, \quad d_y = d_0 \sin \Omega t.\]
+Since these functions are monochromatic, the radiation is also monochromatic, with frequency $\omega = \Omega$. From formula (67.7) we find for the angular distribution of the radiation (averaged over the period of the rotation):
+\[\bar{\dd I} = \frac{d_0^2 \Omega^4}{8\pi c^3} (1 + \cos^2 \theta) \dd o,\]
+where $\theta$ is the angle between the direction $\mathbf{n}$ of the radiation and the $z$ axis. The total radiation is
+\[\bar{I} = \frac{2d_0^2 \Omega^4}{3c^3}.\]
+The polarization of the radiation is along the vector $\mathbf{d} \times \mathbf{n} = \omega^2 \mathbf{n} \times \mathbf{d}$. Resolving it into components in the $\mathbf{n}$, $z$ plane and perpendicular to it, we find that the radiation is elliptically polarized, and that the ratio of the axes of the ellipse is equal to $n_z = \cos \theta$; in particular, the radiation along the $z$ axis is circularly polarized.
+
+\problem Determine the angular distribution of the radiation from a system of charges, moving as a whole (with velocity $\mathbf{v}$), if the distribution of the radiation is known in the reference system in which the system is at rest as a whole.
+
+\solution Let
+\[\dd I' = f(\cos \theta', \phi') \dd o', \quad \dd o' = \dd (\cos \theta') \dd \phi'\]
+be the intensity of the radiation in the $K'$ frame which is attached to the moving charge system ($\theta'$, $\phi'$ are the polar coordinates; the polar axis is along the direction of motion of the system). The energy $\dd \sigma$ radiated during a time interval $\dd t$ in the fixed (laboratory) reference frame $K$, is related to the energy $\dd \sigma'$ radiated in the $K'$ system by the transformation formula
+\[\dd \sigma' = \frac{\dd \sigma - \mathbf{V} \cdot \dd \mathbf{P}}{\sqrt{1 - \frac{V^2}{c^2}}} = \dd \sigma \frac{1 - \frac{V}{c} \cos \theta}{\sqrt{1 - \frac{V^2}{c^2}}}\]
+(the momentum of radiation propagating in a given direction is related to its energy by the equation $|\dd \mathbf{P}| = \dd \sigma/c$). The polar angles, $\theta$, $\theta'$ of the direction of the radiation in the $K$ and $K'$ frames are related by formulas (5.6), and the azimuths $\phi$ and $\phi'$ are equal. Finally, the time interval $\dd t'$ in the $K'$ system corresponds to the time
+\[\dd t = \frac{\dd t'}{\sqrt{1 - \frac{V^2}{c^2}}}\]
+in the $K$ system.
+
+As a result, we find for the intensity $\dd I = (\dd \sigma/\dd t) \dd o$ in the $K$ system:
+\[\dd I = \frac{\left(1 - \frac{V^2}{c^2}\right)^2}{\left(1 - \frac{V}{c} \cos \theta\right)^3} f \left( \frac{\cos \theta - \frac{V}{c}}{1 - \frac{V}{c} \cos \theta}, \phi \right) \dd o.\]
+Thus, for a dipole moving along the direction of its own axis, $f = \text{const} \cdot \sin^2 \theta'$, and by using the
+% Source PDF 190
+\origpage{178}%
+formula just obtained, we find:
+\[\dd I = \text{const} \cdot \frac{\left(1 - \frac{V^2}{c^2}\right)^3 \sin^2 \theta}{\left(1 - \frac{V}{c} \cos \theta\right)^5} \dd o.\]
+\section{Dipole radiation during collisions}
+
+In problems of radiation during collisions, one is seldom interested in the radiation accompanying the collision of two particles moving along definite trajectories. Usually we have to consider the scattering of a whole beam of particles moving parallel to each other, and the problem consists in determining the total radiation per unit current density of particles.
+
+If the current density is unity, i.e.~if one particle passes per unit time across unit area of the cross-section of the beam, then the number of particles in the flux which have ``impact parameters'' between $\rho$ and $\rho + \dd \rho$ is $2\pi\rho \dd \rho$ (the area of the ring bounded by the circles of radius $\rho$ and $\rho + \dd \rho$). Therefore the required total radiation is gotten by multiplying the total radiation $\Delta \ell$ from a single particle (with given impact parameter) by $2\pi\rho \dd \rho$ and integrating over $\rho$ from 0 to $\infty$. The quantity determined in this way has the dimensions of energy times area. We call it the \emph{effective radiation} (in analogy to the effective cross-section for scattering) and denote it by $x:\dagger$
+\[x = \int_0^\infty \Delta \ell \cdot 2\pi\rho \dd \rho.\tag{68.1}\]
+We can determine in completely analogous manner the effective radiation in a given solid angle element $\dd o$, in a given frequency interval $\dd \omega$, etc.\fn{The ratio of $x$ to the energy of the radiating system is called the cross section for energy loss by radiation.}
+
+We derive the general formula for the angular distribution of radiation emitted in the scattering of a beam of particles by a centrally symmetric field, assuming dipole radiation.
+
+The intensity of the radiation (at a given time) from each of the particles of the beam under consideration is determined by formula (67.7), in which $\mathbf{d}$ is the dipole moment of the particle relative to the scattering center.\fn{If the expression to be integrated depends on the angle of orientation of the projection of the dipole moment of the particle on the plane transverse to the beam, then we must first average over all directions in this plane and only then multiply by $2\pi\rho \dd \rho$ and integrate.} First of all we average this expression over all directions of the vectors $\mathbf{d}$ in the plane perpendicular to the beam direction. Since $(\mathbf{d} \times \mathbf{n})^2 = \mathbf{d}^2 - (\mathbf{n} \cdot \mathbf{d})^2$, the averaging affects only $(\mathbf{n} \cdot \mathbf{d})^2$. Because the scattering field is centrally symmetric and the incident beam is parallel, the scattering, and also the radiation, has axial symmetry around an axis passing through the center. We choose this axis as $x$ axis. From symmetry, it is obvious that the first powers $d_y, d_z$ give zero on averaging, and since $d_x$ is not subjected to the averaging process,
+\[\overline{d_x d_y} = \overline{d_x d_z} = 0.\]
+The average values of $d_y^2$ and $d_z^2$ are equal to each other, so that
+\[\overline{d_y^2} = \overline{d_z^2} = \frac{1}{2}[(\mathbf{d})^2 - d_x^2].\]\fn{Actually one usually deals with the dipole moment of two particles---the scatterer and the scattered particle---relative to their common center of inertia.}
+
+% Source PDF 191
+\origpage{179}%
+Keeping all this in mind, we find without difficulty:
+\[(\vec{d} \times \mathbf{n})^2 = \frac{1}{2}(\vec{d}^2 + \vec{d}_x^2) + \frac{1}{2}(\vec{d}^2 - 3\vec{d}_x^2) \cos^2 \theta,\]
+where $\theta$ is the angle between the direction $\mathbf{n}$ of the radiation and the $x$ axis.
+
+Integrating the intensity over the time and over all impact parameters, we obtain the following final expression giving the effective radiation as a function of the direction of radiation:
+\[\dd x_{\mathbf{n}} = \frac{\dd o}{4\pi c^3} \left[ A + B \frac{3 \cos^2 \theta - 1}{2} \right],\tag{68.2}\]
+where
+\[A = \frac{2}{3} \int_0^\infty \int_{-\infty}^{+\infty} \vec{d}^2 \dd t 2\pi \rho \dd \rho, \quad B = \frac{1}{3} \int_0^\infty \int_{-\infty}^{+\infty} (\vec{d}^2 - 3\vec{d}_x^2) \dd t 2\pi \rho \dd \rho.\tag{68.3}\]
+The second term in (68.2) is written in such a form that it gives zero when averaged over all directions, so that the total effective radiation is $\kappa = A/c^3$. We call attention to the fact that the angular distribution of the radiation is symmetric with respect to the plane passing through the scattering center and perpendicular to the beam, since the expression (68.2) is unchanged if we replace $\theta$ by $\pi - \theta$. This property is specific to dipole radiation, and is no longer true for higher approximations in $v/c$.
+
+The intensity of the radiation accompanying the scattering can be separated into two parts---radiation polarized in the plane passing through the $x$ axis and the direction $\mathbf{n}$ (we choose this plane as the $xy$ plane), and radiation polarized in the perpendicular plane $xz$.
+
+The vector of the electric field has the direction of the vector
+\[\mathbf{n} \times (\vec{d} \times \mathbf{n}) = \mathbf{n}(\mathbf{n} \cdot \vec{d}) - \vec{d}\]
+[see (67.6)]. The component of this vector in the direction perpendicular to the $xy$ plane is---$\vec{d}_x$, and its projection on the $xy$ plane is $|\sin \theta \vec{d}_x - \cos \theta \vec{d}_y|$. This latter quantity is most conveniently determined from the $z$-component of the magnetic field which has the direction $\vec{d} \times \mathbf{n}$.
+
+Squaring $\mathbf{E}$ and averaging over all directions of the vector $\vec{d}$ in the $yz$ plane, we see first of all that the product of the projections of the field on the $xy$ plane and perpendicular to it, vanishes. This means that the intensity can actually be represented as the sum of two independent parts---the intensities of the radiation polarized in the two mutually perpendicular planes.
+
+The intensity of the radiation with its electric vector perpendicular to the $xy$ plane is determined by the mean square of $\vec{d}_z^2 = \frac{1}{2}(\vec{d}^2 - \vec{d}_x^2)$. For the corresponding part of the effective radiation, we obtain the expression
+\[\dd x_{\mathbf{n}}^\perp = \frac{\dd o}{4\pi c^3} \frac{1}{2} \int_0^\infty \int_{-\infty}^{+\infty} (\vec{d}^2 - \vec{d}_x^2) \dd t 2\pi \rho \dd \rho.\tag{68.4}\]
+We note that this part of the radiation is isotropic. It is unnecessary to give the expression for the effective radiation with electric vector in the $xy$ plane since it is clear that
+\[\dd x_{\mathbf{n}}^\parallel + \dd x_{\mathbf{n}}^\perp = \dd x_{\mathbf{n}}.\]
+In a similar way we can get the expression for the angular distribution of the effective radiation in a given frequency interval $\dd \omega$:
+% Source PDF 192
+\origpage{180}%
+\[\dd \kappa_{\mathbf{n}, \omega} = \left[ A(\omega) + B(\omega) \frac{3 \cos^2 \theta - 1}{2} \right] \frac{\dd \omega}{2\pi c^3} \frac{\dd \omega}{2\pi}\tag{68.5}\]
+where
+\[A(\omega) = \frac{2\omega^4}{3} \int_0^\infty d_\omega^2 2\pi \rho \dd \rho, \quad B(\omega) = \frac{\omega^4}{3} \int_0^\infty (d_\omega^2 - 3d_{x\omega}^2) 2\pi \rho \dd \rho.\tag{68.6}\]
+\section{Radiation of low frequency in collisions}
+
+Let us consider the low-frequency ``tail'' of the spectral distribution of the \emph{bremsstrahlung}: the range of frequencies that is low compared to the frequency $\omega_0$ around which the main part of the radiation is concentrated:
+\[\omega \ll \omega_0.\tag{69.1}\]
+We shall not assume that the velocities of the colliding particles are small compared to the light velocity, as was done in the preceding paragraph; the following formulas are valid for arbitrary velocities. In the nonrelativistic case, $\omega_0 \sim 1/\tau$, where $\tau$ is the order of magnitude of the duration of the collision; in the ultrarelativistic case, $\omega_0$ is proportional to the square of the energy of the radiating particle (cf.~\S{}77).
+
+In the integral
+\[\mathbf{H}_\omega = \int_{-\infty}^{\infty} \mathbf{H} \e^{\ii \omega t} \dd t,\]
+the field $\mathbf{H}$ of the radiation is significantly different from zero only during a time interval of the order of $1/\omega_0$. Therefore, in accord with condition (69.1), we can assume that $\omega t \ll 1$ in the integral, so that we can replace $\e^{\ii \omega t}$ by unity; then
+\[\mathbf{H}_\omega = \int_{-\infty}^{\infty} \mathbf{H} \dd t.\]
+Substituting $\mathbf{H} = \dot{\mathbf{A}} \times \mathbf{n}/c$ and carrying out the time integration, we get:
+\[\mathbf{H}_\omega = \frac{1}{c} (\mathbf{A}_2 - \mathbf{A}_1) \times \mathbf{n},\tag{69.2}\]
+where $\mathbf{A}_2 - \mathbf{A}_1$ is the change in the vector potential produced by the colliding particles during the time of the collision.
+
+The total radiation (with frequency $\omega$) during the time of the collision is found by substituting (69.2) in (66.9):
+\[\dd \mathcal{E}_{\mathbf{n}\omega} = \frac{R_0^2}{4c\pi^2} [(\mathbf{A}_2 - \mathbf{A}_1) \times \mathbf{n}]^2 \dd \omega \dd \omega.\tag{69.3}\]
+We can use the Lienard--Wiechert expression (66.4) for the vector potential, and obtain:
+\[\dd \mathcal{E}_{\mathbf{n}\omega} = \frac{1}{4\pi^2 c^3} \left[ \sum e \left\{ \frac{\mathbf{v}_2 \times \mathbf{n}}{1 - (1/c)\mathbf{n} \cdot \mathbf{v}_2} - \frac{\mathbf{v}_1 \times \mathbf{n}}{1 - (1/c)\mathbf{n} \cdot \mathbf{v}_1} \right\} \right]^2 \dd \omega \dd \omega,\tag{69.4}\]
+where $\mathbf{v}_1$ and $\mathbf{v}_2$ are the velocities of the particle before and after the collision, and the sum is
+% Source PDF 193
+\origpage{181}%
+taken over the two colliding particles. We note that the coefficient of $\dd \omega$ is independent of frequency. In other words, at low frequencies [condition (69.1)], the spectral distribution is independent of frequency, i.e.~$\dd \mathcal{E}_{n\omega}/\dd \omega$ tends toward a constant limit as $\omega \rightarrow 0$.\fn{By integrating over the impact parameters, we can obtain an analogous result for the effective radiation in the scattering of a beam of particles. However it must be remembered that this result is not valid for the effective radiation when there is a Coulomb interaction of the colliding particles, because then the integral over $\rho$ is divergent (logarithmically) for large $\rho$. We shall see in the next section that in this case the effective radiation at low frequencies depends logarithmically on frequency and does not remain constant.}
+
+If the velocities of the colliding particles are small compared with the velocity of light, then (69.4) becomes
+\[\dd \mathcal{E}_{n\omega} = \frac{1}{4\pi^2 c^3} [\sum e(\mathbf{v}_2 - \mathbf{v}_1) \times \mathbf{n}]^2 \dd \omega \dd \omega.\tag{69.5}\]
+This expression corresponds to the case of dipole radiation, with the vector potential given by formula (67.4).
+
+An interesting application of these formulas is to the radiation produced in the emission of a new charged particle (e.g.~the emergence of a $\beta$-particle from a nucleus). This process is to be treated as an instantaneous change in the velocity of the particle from zero to its actual value. [Because of the symmetry of formula (69.5) with respect to interchange of $\mathbf{v}_1$ and $\mathbf{v}_2$, the radiation originating in this process is identical with the radiation which would be produced in the inverse process---the instantaneous stopping of the particle.] The essential point is that, since the ``time'' for the process is $\tau \rightarrow 0$, condition (69.1) is actually satisfied for all frequencies.\fn{However, the applicability of these formulas is limited by the quantum condition that $\hbar\omega$ be small compared with the total kinetic energy of the particle.}
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the spectral distribution of the total radiation produced when a charged particle is emitted which moves with velocity $v$.
+
+\solution According to formula (69.4) (in which we set $\mathbf{v}_2 = \mathbf{v}$, $\mathbf{v}_1 = 0$), we have:
+\[\dd \mathcal{E}_\omega = \dd \omega \int_0^\pi \frac{\sin^2 \theta}{\left(1 - \frac{v}{c} \cos \theta\right)^2} 2\pi \sin \theta \dd \theta.\]
+Evaluation of the integral gives:\fn{Even though, as we have already pointed out, condition (69.1) is satisfied for all frequencies, because the process is ``instantaneous'' we cannot find the total radiated energy by integrating (1) over $\omega$---the integral diverges at high frequencies. We mention that, aside from the violation of the conditions for classical behavior at high frequencies, in the present case the cause of the divergence lies in the incorrect formulation of the classical problem, in which the particle has an infinite acceleration at the initial time.}
+\[\dd \mathcal{E}_\omega = \frac{e^2}{\pi c} \left( \frac{c}{v} \ln \frac{c+v}{c-v} - 2 \right) \dd \omega.\tag{1}\]
+For $v \ll c$, this formula goes over into
+\[\dd \mathcal{E}_\omega = \frac{2e^2 v^2}{3\pi c^3} \dd \omega,\]
+which can also be obtained directly from (69.5).
+
+% Source PDF 194
+\origpage{182}%
+\section{Radiation in the case of Coulomb interaction}
+
+In this section we present, for reference purposes, a series of formulas relating to the dipole radiation of a system of two charged particles; it is assumed that the velocities of the particles are small compared with the velocity of light.
+
+Uniform motion of the system as a whole, i.e.~motion of its center of mass, is not of interest, since it does not lead to radiation, therefore we need only consider the relative motion of the particles. We choose the origin of coordinates at the center of mass. Then the dipole moment of the system $\mathbf{d} = e_1 \mathbf{r}_1 + e_2 \mathbf{r}_2$ has the form
+\[\mathbf{d} = \frac{e_1 m_2 - e_2 m_1}{m_1 + m_2} \mathbf{r} = \mu \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right) \mathbf{r}\tag{70.1}\]
+where the indices 1 and 2 refer to the two particles, and $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$ is the radius vector between them, and
+\[\mu = \frac{m_1 m_2}{m_1 + m_2}\]
+is the reduced mass.
+
+We start with the radiation accompanying the elliptical motion of two particles attracting each other according to the Coulomb law. As we know from mechanics\fn{See \emph{Mechanics}, \S{}15.}, this motion can be expressed as the motion of a particle with mass $\mu$ in the ellipse whose equation in polar coordinates is
+\[1 + \varepsilon \cos \phi = \frac{a(1 - v^2)}{r},\tag{70.2}\]
+where the semimajor axis $a$ and the eccentricity $\varepsilon$ are
+\[a = \frac{\alpha}{2|\varepsilon|}, \quad \varepsilon = \sqrt{1 - \frac{2|\varepsilon|M^2}{\mu \alpha^2}}.\tag{70.3}\]
+Here $\varepsilon$ is the total energy of the particles (omitting their rest energy!) and is negative for a finite motion; $M = \mu r^2 \dot{\phi}$ is the angular momentum, and $\alpha$ is the constant in the Coulomb law:
+\[\alpha = |e_1 e_2|.\]
+The time dependence of the coordinates can be expressed in terms of the parametric equations
+\[r = a(1 - \varepsilon \cos \xi), \quad t = \sqrt{\frac{\mu a^3}{\alpha}} (\xi - \varepsilon \sin \xi).\tag{70.4}\]
+One full revolution in the ellipse corresponds to a change of the parameter $\xi$ from 0 to $2\pi$; the period of the motion is
+\[T = 2\pi \sqrt{\frac{\mu a^3}{\alpha}}.\]
+We calculate the Fourier components of the dipole moment. Since the motion is periodic we are dealing with an expansion in Fourier series. Since the dipole moment is proportional to the radius vector $\mathbf{r}$, the problem reduces to the calculation of the Fourier components of the coordinates $x = r \cos \phi$, $y = r \sin \phi$. The time dependence of $x$ and $y$ is given by the
+% Source PDF 195
+\origpage{183}%
+parametric equations
+\[x = a(\cos \xi - \varepsilon), \quad y = a\sqrt{1-\varepsilon^2} \sin \xi,\tag{70.5}\]
+\[\omega_0 t = \xi - \varepsilon \sin \xi.\]
+Here we have introduced the frequency
+\[\omega_0 = 2\pi/T = \sqrt{\alpha/\mu a^3} = \frac{(2|\mathcal{E}|)^{\frac{3}{2}}}{\alpha \mu^{\frac{3}{4}}}.\]
+Instead of the Fourier components of the coordinates, it is more convenient to calculate the Fourier components of the velocities, using the fact that $\dot{x}_n = -\ii \omega_0 nx_n$; $\dot{y}_n = -\ii \omega_0 ny_n$. We have
+\[x_n = \frac{\dot{x}_n}{-\ii \omega_0 n} = \frac{i}{\omega_0 n T} \int_0^T \e^{\ii \omega_0 n t} \dot{x} \dd t.\]
+But $\dot{x} \dd t = \dd x = -a \sin \xi \dd \xi$; transforming from an integral over $t$ to one over $\xi$, we have
+\[x_n = -\frac{ia}{2\pi n} \int_0^{2\pi} \e^{in(\xi - \varepsilon \sin \xi)} \sin \xi \dd \xi.\]
+Similarly, we find
+\[y_n = \frac{ia\sqrt{1-\varepsilon^2}}{2\pi n} \int_0^{2\pi} \e^{in(\xi - \varepsilon \sin \xi)} \cos \xi \dd \xi = \frac{ia\sqrt{1-\varepsilon^2}}{2\pi n\varepsilon} \int_0^{2\pi} \e^{in(\xi - \varepsilon \sin \xi)} \dd \xi\]
+(in going from the first to the second integral, we write the integrand as $\cos \xi \equiv (\cos \xi - 1/\varepsilon) + 1/\varepsilon$; then the integral with $\cos \xi - 1/\varepsilon$ can be done, and gives identically zero). Finally, we use a formula of the theory of Bessel functions,
+\[\frac{1}{2\pi} \int_0^{2\pi} \e^{i(n\xi - x \sin \xi)} \dd \xi = \frac{1}{\pi} \int_0^\pi \cos(n\xi - x \sin \xi) \dd \xi = J_n(x),\tag{70.6}\]
+where $J_n(x)$ is the Bessel function of integral order $n$. As a final result, we obtain the following expression for the required Fourier components:
+\[x_n = \frac{a}{n} J_n'(n\varepsilon), \quad y_n = \frac{ia\sqrt{1-\varepsilon^2}}{n\varepsilon} J_n(n\varepsilon)\tag{70.7}\]
+(the prime on the Bessel function means differentiation with respect to its argument).
+
+The expression for the intensity of the monochromatic components of the radiation is obtained by substituting $x_n$ and $y_n$ into the formula
+\[I_n = \frac{4\omega_0^4 n^4}{3c^3} \mu^2 \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 (|x_n|^2 + |y_n|^2)\]
+[see (67.11)]. Expressing $a$ and $\omega_0$ in terms of the characteristics of the particles, we obtain finally:
+\[I_n = -\frac{64n^2 \mathcal{E}^4}{3c^3 \alpha^2} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \left[ J_n'^2(n\varepsilon) + \frac{1-\varepsilon^2}{\varepsilon^2} J_n^2(n\varepsilon) \right].\tag{70.8}\]
+In particular, we shall give the asymptotic formula for the intensity of very high harmonics (large $n$) for motion in an orbit which is close to a parabola ($\varepsilon$ close to 1). For this purpose,
+% Source PDF 196
+\origpage{184}%
+we use the formula
+\[J_n(n\epsilon) \cong \frac{1}{\sqrt{\pi}} \left(\frac{2}{n}\right)^{1/3} \Phi \left[ \left(\frac{n}{2}\right)^{2/3} (1-\epsilon^2) \right]\tag{70.9}\]
+\[n \gg 1, \quad 1-\epsilon \ll 1,\]
+where $\Phi$ is the Airy function defined on p. 149.\fn{For $n \gg 1$, the main contributions to the integral
+\[J_n(n\epsilon) = \frac{1}{\pi} \int_0^\pi \cos [n(\xi - \epsilon \sin \xi)] \dd \xi\]
+come from small values of $\xi$ (for larger values of $\xi$, the integrand oscillates rapidly). In accordance with this, we expand the argument of the cosine in powers of $\xi$:
+\[J_n(n\epsilon) = \frac{1}{\pi} \int_0^\infty \cos \left[ n \left( \frac{1-\epsilon^2}{2} \xi + \frac{\xi^3}{6} \right) \right] \dd \xi;\]
+because of the rapid convergence of the integral, the upper limit has been replaced by $\infty$; the term in $\xi^3$ must be kept because the first order term contains the small coefficient $1-\epsilon \cong (1-\epsilon^2)/2$. The integral above is reduced to the form (70.9) by an obvious substitution.}
+
+Substituting in (70.8) gives:
+\[I_n = \frac{64 \cdot 2^{2/3}}{3\pi} \frac{n^{4/3} \mathcal{E}^4}{c^3 \alpha^2} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \left\{ (1-\epsilon^2) \Phi^2 \left[ \left(\frac{n}{2}\right)^{2/3} (1-\epsilon^2) \right] + \left(\frac{2}{n}\right)^{2/3} \Phi^{2/3} \left[ \left(\frac{n}{2}\right)^{2/3} (1-\epsilon^2) \right] \right\}.\tag{70.10}\]
+This result can also be expressed in terms of the MacDonald function $K_y$:
+\[I_n = (1-\epsilon^2)^2 \frac{64}{9\pi^2} \frac{n^2 \mathcal{E}^4}{c^3 \alpha^2} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \left\{ K_{1/3}^2 \left[ \frac{n}{3} (1-\epsilon^2)^{3/2} \right] + K_{2/3}^2 \left[ \frac{n}{3} (1-\epsilon^2)^{3/2} \right] \right\}\]
+(the necessary formulas are given in the footnote on p. 202).
+
+Next, we consider the collision of two attracting charged particles. Their relative motion is described as the motion of a particle with mass $\mu$ in the hyperbola
+\[1 + \epsilon \cos \phi = -\frac{a(\epsilon^2 - 1)}{r},\tag{70.11}\]
+where
+\[a = \frac{\alpha}{2\mathcal{E}}, \quad \epsilon = \sqrt{1 + \frac{2\mathcal{E}M^2}{\mu \alpha^2}}\tag{70.12}\]
+(now $\mathcal{E} > 0$). The time dependence of $r$ is given by the parametric equations
+\[r = a(\epsilon \cosh \xi - 1), \quad t = \sqrt{\frac{\mu a^3}{\alpha}} (\epsilon \sinh \xi - \xi),\tag{70.13}\]
+where the parameter $\xi$ runs through values from $-\infty$ to $+\infty$. For the coordinates $x, y$, we have
+\[x = a(\epsilon - \cosh \xi), \quad y = a\sqrt{\epsilon^2 - 1} \sinh \xi.\tag{70.14}\]
+% Source PDF 197
+\origpage{185}%
+The calculation of the Fourier components (we are now dealing with expansion in a Fourier integral) proceeds in complete analogy to the preceding case. We find the result:
+\[x_\omega = \frac{\pi a}{\omega} H_{iv}^{(1)'}(iv\epsilon), \quad y_\omega = -\frac{\pi a\sqrt{\epsilon^2-1}}{\omega\epsilon} H_{iv}^{(1)}(iv\epsilon).\tag{70.15}\]
+where $H_{iv}^{(1)}$ is the Hankel function of the first kind, of order $iv$, and we have introduced the notation
+\[v = \frac{\omega}{\sqrt{\frac{\alpha}{\mu a^3}}} = \frac{\omega\alpha}{\mu v_0^3}\tag{70.16}\]
+($v_0$ is the relative velocity of the particles at infinity; the energy $\epsilon = \mu v_0^2/2$).\fn{Note that the function $H_{iv}^{(1)}(iv\epsilon)$ is purely imaginary, while its derivative $H_{iv}^{(1)'}(iv\epsilon)$ is real.} In the calculation we have used the formula from the theory of Bessel functions:
+\[\int_{-\infty}^{+\infty} e^{p\zeta - ix \sinh^2 \zeta} \dd \zeta = \ii \pi H_p^{(1)}(ix).\tag{70.17}\]
+Substituting (70.15) in the formula
+\[\dd \epsilon_\omega = \frac{4\omega^4\mu^2}{3c^3} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 (|x_\omega|^2 + |y_\omega|^2) \frac{\dd \omega}{2\pi}\]
+[see (67.10)], we get:
+\[\dd \epsilon_\omega = \frac{\pi\mu^2\alpha^2\omega^2}{6c^3\epsilon^2} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \left\{ [H_{iv}^{(1)'}(iv\epsilon)]^2 + \frac{\epsilon^2-1}{\epsilon^2} [H_{iv}^{(1)}(iv\epsilon)]^2 \right\} \dd \omega.\tag{70.18}\]
+A quantity of greater interest is the ``effective radiation'' during the scattering of a parallel beam of particles (see \S{}68). To calculate it, we multiply $\dd \epsilon_\omega$ by $2\pi\rho \dd \rho$ and integrate over all $\rho$ from zero to infinity. We transform from an integral over $\rho$ to one over $\epsilon$ (between the limits 1 and $\infty$) using the fact that $2\pi\rho \dd \rho = 2\pi a^2\epsilon \dd \epsilon$; this relation follows from the definition (70.12), in which the angular momentum $M$ and the energy $\epsilon$ are related to the impact parameter $\rho$ and the velocity $v_0$ by
+\[M = \mu\rho v_0, \quad \epsilon = \mu \frac{v_0^2}{2}.\]
+The resultant integral can be directly integrated with the aid of the formula
+\[z \left[ Z_p'^2 + \left( \frac{p^2}{z^2} - 1 \right) Z_p^2 \right] = \frac{\dd }{\dd z} (zZ_p Z_p'),\]
+where $Z_p(z)$ is an arbitrary solution of the Bessel equation of order $p$.\fn{This formula is a direct consequence of the Bessel equation
+\[Z'' + \frac{1}{z} Z' + \left( 1 - \frac{p^2}{z^2} \right) Z = 0.\]} Keeping in mind that for $\epsilon \rightarrow \infty$, the Hankel function $H_{iv}^{(1)}(iv\epsilon)$ goes to zero, we get as our result the following formula:
+\[\dd x_\omega = \frac{4\pi^2\alpha^3\omega}{3c^3\mu v_0^5} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 |H_{iv}^{(1)}(iv)| H_{iv}^{(1)'}(iv) \dd \omega.\tag{70.19}\]
+% Source PDF 198
+\origpage{186}%
+Let us consider the limiting cases of low and high frequencies. In the integral
+\[\int_{-\infty}^{+\infty} \e^{iv(\xi - \sin \hbar \xi)} \dd \xi = \ii \pi H_{iv}^{(1)}(iv)\tag{70.20}\]
+defining the Hankel function, the only important range of the integration parameter $\xi$ is that in which the exponent is of order unity. For low frequencies ($v \ll 1$), only the region of large $\xi$ is important. But for large $\xi$ we have $\sinh \xi \gg \xi$. Thus, approximately,
+\[H_{iv}^{(1)}(iv) \cong -\frac{i}{\pi} \int_{-\infty}^{+\infty} \e^{-iv \sin \hbar \xi} \dd \xi = H_0^{(1)}(iv).\]
+Similarly, we find that
+\[H_{iv}^{(1)'}(iv) \cong H_0^{(1)'}(iv).\]
+Using the approximate expression (for small $x$) from the theory of Bessel functions:
+\[iH_0^{(1)}(ix) \cong \frac{2}{\pi} \ln \frac{2}{\gamma x}\]
+($\gamma = e^C$, where $C$ is the Euler constant; $\gamma = 1.781\dots$), we get the following expression for the effective radiation at low frequencies:
+\[\dd x_\omega = \frac{16x^2}{3v_0^2 c^3} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \ln \left( \frac{2\mu v_0^3}{\gamma \omega \alpha} \right) \dd \omega \quad \text{for } \omega \ll \frac{\mu v_0^3}{\alpha}.\tag{70.21}\]
+It depends logarithmically on the frequency.
+
+For high frequencies ($v \gg 1$), on the other hand, the region of small $\xi$ is important in the integral (70.20). In accordance with this, we expand the exponent of the integrand in powers of $\xi$ and get, approximately,
+\[H_{iv}^{(1)}(iv) \cong -\frac{i}{\pi} \int_{-\infty}^{+\infty} e^{-\frac{iv\xi^3}{6}} \dd \xi = -\frac{2i}{\pi} \operatorname{Re} \left( \int_0^\infty e^{-\frac{iv\xi^3}{6}} \dd \xi \right).\]
+By the substitution $iv\xi^3/6 = \eta$, the integral goes over into the $\Gamma$-function, and we obtain the result:
+\[H_{iv}^{(1)}(iv) \cong -\frac{i}{\pi\sqrt{3}} \binom{6}{v}^{1/3} \Gamma\left(\frac{1}{3}\right).\]
+Similarly, we find
+\[H_{iv}^{(1)'}(iv) \cong \frac{1}{\pi\sqrt{3}} \binom{6}{v}^{2/3} \Gamma\left(\frac{2}{3}\right).\]
+Next, using the formula of the theory of the $\Gamma$-function,
+\[\Gamma(x)\Gamma(1-x) = \frac{\pi}{\sin \pi x},\]
+we obtain for the effective radiation at high frequencies:
+\[\dd x_\omega = \frac{16\pi\alpha^2}{3^{3/2}v_0^2 c^3} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \dd \omega, \quad \text{for } \omega \gg \frac{\mu v_0^3}{\alpha},\tag{70.22}\]
+that is, an expression which is independent of the frequency.
+
+We now proceed to the radiation accompanying the collision of two particles repelling
+% Source PDF 199
+\origpage{187}%
+each other according to the Coulomb law $U = \alpha/r(\alpha > 0)$. The motion occurs in a hyperbola,
+\[-1 + \epsilon \cos \phi = \frac{a(\epsilon^2 - 1)}{r},\tag{70.23}\]
+\[x = a(\epsilon + \cosh \xi), \quad y = a\sqrt{\epsilon^2 - 1} \sinh \xi,\]
+\[t = \sqrt{\frac{\mu a^3}{\alpha}} (\epsilon \sinh \xi + \xi)\tag{70.24}\]
+[$a$ and $\epsilon$ as in (70.12)]. All the calculations for this case reduce immediately to those given above, so it is not necessary to present them. Namely, the integral
+\[x_\omega = \frac{ia}{\omega} \int_{-\infty}^{+\infty} \e^{iv(\epsilon \sinh \xi + \xi)} \sinh \xi \dd \xi\]
+for the Fourier component of the coordinate $x$ reduces, by making the substitution $\xi \rightarrow \ii \pi - \xi$, to the integral for the case of attraction, multiplied by $-e^{-\pi v}$; the same holds for $y_\omega$.
+
+Thus the expressions for the Fourier components $x_\omega, y_\omega$ in the case of repulsion differ from the corresponding expressions for the case of attraction by the factor $e^{-\pi v}$. So the only change in the formulas for the radiation is an additional factor $e^{-2\pi v}$. In particular, for low frequencies we get the previous formula (70.21) (since for $v \ll 1$, $e^{-2\pi v} \cong 1$). For high frequencies, the effective radiation has the form
+\[\dd x_\omega = \frac{16\pi\alpha^2}{3^{3/2}v_0^2c^3} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \exp \left( -\frac{2\pi\omega\alpha}{\mu v_0^3} \right) \dd \omega, \quad \text{for } \omega \gg \frac{\mu v_0^3}{\alpha}.\tag{70.25}\]
+It drops exponentially with increasing frequency.
+
+\problems
+
+\problem Calculate the average total intensity of the radiation for elliptical motion of two attracting charges.
+
+\solution From the expression (70.1) for the dipole moment, we have for the total intensity of the radiation:
+\[I = \frac{2\mu^2}{3c^3} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \mathbb{P}^2 = \frac{2\alpha^2}{3c^3} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \frac{1}{r^4},\]
+where we have used the equation of motion $\mu \ddot{r} = -\alpha r/r^3$. We express the coordinate $r$ in terms of $\phi$ from the orbit equation (70.2) and, by using the equation $\dd t = \mu r^2 \dd \phi/M$, we replace the time integration by an integration over the angle $\phi$ (from 0 to $2\pi$). As a result, we find for the average intensity:
+\[I = \frac{1}{T} \int_0^T I \dd t = \frac{2^{3/2}}{3c^3} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \frac{\mu^{5/2} \alpha^3 |\mathcal{E}|^{3/2}}{M^5} \left( 3 - \frac{2|\mathcal{E}|M^2}{\mu \alpha^2} \right).\]
+\problem Calculate the total radiation $\Delta \mathcal{E}$ for the collision of two charged particles.
+
+\solution In the case of attraction the trajectory is the hyperbola (70.11) and in the case of repulsion, (70.23). The angle between the asymptotes of the hyperbola and its axis is $\phi_0$, determined from $\pm \cos \phi_0 = 1/\epsilon$, and the angle of deflection of the particles (in the system of coordinates in which the center of mass is at rest) is $\chi = |\pi - 2\phi_0|$. The calculation proceeds the same as in Problem
+% Source PDF 200
+\origpage{188}%
+1 (the integral over $\phi$ is taken between the limits $-\phi_0$ and $+\phi_0$). The result for the case of attraction is
+\[\Delta \epsilon = \frac{\mu^3 v_0^5}{3c^3 |\alpha|} \tan^3 \frac{\chi}{2} \left\{ (\pi - \chi) \left( 1 + 3 \tan^2 \frac{\chi}{2} \right) - 6 \tan \frac{\chi}{2} \right\} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2,\]
+and for the case of repulsion:
+\[\Delta \epsilon = \frac{\mu^3 v_0^5}{3c^3 \alpha} \tan^3 \frac{\chi}{2} \left\{ (\pi - \chi) \left( 1 + 3 \tan^2 \frac{\chi}{2} \right) - 6 \tan \frac{\chi}{2} \right\} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2.\]
+In both, $\chi$ is understood to be a positive angle, determined from the relation
+\[\cot \frac{\chi}{2} = \frac{\mu v_0^2 \rho}{\alpha}\]
+Thus for a head-on collision ($\rho \rightarrow 0$, $\chi \rightarrow \pi$) of charges repelling each other:
+\[\Delta \epsilon = \frac{8\mu^3 v_0^5}{45c^3 \alpha} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2.\]
+\problem Calculate the total effective radiation in the scattering of a beam of particles in a repulsive Coulomb field.
+
+\solution The required quantity is
+\[x = \int_0^{\infty} \int_{-\infty}^{+\infty} I \dd t 2\pi \rho \dd \rho = \frac{2\alpha^2}{3c^3} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 2\pi \int_0^{\infty} \int_{-\infty}^{+\infty} \frac{1}{r^4} \dd t \rho \dd \rho.\]
+We replace the time integration by integration over $r$ along the trajectory of the charge, writing $\dd t = \dd r/v_r$, where the radial velocity $v_r \equiv \dot{r}$ is expressed in terms of $r$ by the formula
+\[v_r = \sqrt{\frac{2}{\mu} \left[ \epsilon - \frac{M^2}{2\mu r^2} - U(r) \right]} = \sqrt{v_0^2 - \frac{\rho^2 v_0^2}{r^2} - \frac{2\alpha}{\mu r}}.\]
+The integration over $r$ goes between the limits from $\infty$ to the distance of closest approach $r_0 = r_0(\rho)$ (the point at which $v_r = 0$), and then from $r_0$ once again to infinity; this reduces to twice the integral from $r_0$ to $\infty$. The calculation of the double integral is conveniently done by changing the order of integration---integrating first over $\rho$ and then over $r$. The result of the calculation is:
+\[x = \frac{8\pi}{9c^3} \alpha \mu v_0 \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2.\]
+\problem Calculate the angular distribution of the total radiation emitted when one charge passes by another, if the velocity is so large (though still small compared with the velocity of light) that the deviation from straight-line motion can be considered small.
+
+\solution The angle of deflection is small if the kinetic energy $\mu v^2/2$ is large compared to the potential energy, which is of order $\alpha/\rho(\mu v^2 \gg \alpha/\rho)$. We choose the plane of the motion as the $x$, $y$ plane, with the origin at the center of inertia and the $x$ axis along the direction of the velocity. In first approximation, the trajectory is the straight line $x = vt$, $y = \rho$. In the next approximation, the equations of motion give
+\[\mu\ddot{x} = \frac{\alpha}{r^2} \frac{x}{r} \cong \frac{\alpha v t}{r^3}, \quad \mu\ddot{y} = \frac{\alpha}{r^2} \frac{y}{r} \cong \frac{\alpha \rho}{r^3},\]
+with
+\[r = \sqrt{x^2 + y^2} \cong \sqrt{\rho^2 + v^2 t^2}.\]
+Using formula (67.7), we have:
+\[\dd \sigma_n = \dd o \frac{\mu^2}{4\pi c^3} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \int_{-\infty}^{\infty} [\ddot{x}^2 + \ddot{y}^2 - (\ddot{x}n_x + \ddot{y}n_y)^2] \dd t,\]
+% Source PDF 201
+\origpage{189}%
+where $\mathbf{n}$ is the unit vector in the direction of $\dd o$. Expressing the integrand in terms of $t$ and performing the integration, we get:
+\[\dd \mathcal{E}_{\mathbf{n}} = \frac{\alpha^2}{32vc^3} \psi^3 \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 (4 - n_z^2 - 3n_y^2) \dd o.\]
+\section{Quadrupole and magnetic dipole radiation}
+
+We now consider the radiation associated with the succeeding terms in the expansion of the vector potential in powers of the ratio $a/\lambda$ of the dimensions of the system to the wave length. Since $a/\lambda$ is assumed to be small, these terms are generally small compared with the first (dipole) term, but they are important in those cases where the dipole moment of the system is zero, so that dipole radiation does not occur.
+
+Expanding the integrand in (66.2),
+\[\mathbf{A} = \frac{1}{cR_0} \int \mathbf{j}_{t'} + \frac{\mathbf{r} \cdot \mathbf{n}}{c} \dd V,\]
+in powers of $\mathbf{r} \cdot \mathbf{n}/c$, we find, correct to terms of first order:
+\[\mathbf{A} = \frac{1}{cR_0} \int \mathbf{j}_{t'} \dd V + \frac{1}{c^2 R_0} \frac{\partial}{\partial t'} \int (\mathbf{r} \cdot \mathbf{n}) \mathbf{j}_{t'} \dd V.\]
+Substituting $\mathbf{j} = \rho \mathbf{v}$ and changing to point charges, we obtain:
+\[\mathbf{A} = \frac{\sum e\mathbf{v}}{cR_0} + \frac{1}{c^2 R_0} \frac{\partial}{\partial t} \sum e\mathbf{v}(\mathbf{r} \cdot \mathbf{n}).\tag{71.1}\]
+(From now on, as in \S{}67, we drop the index $t'$ in all quantities).
+
+In the second term we write
+\[\begin{aligned} \mathbf{v}(\mathbf{r} \cdot \mathbf{n}) &= \frac{1}{2} \frac{\partial}{\partial t} \mathbf{r}(\mathbf{n} \cdot \mathbf{r}) + \frac{1}{2} \mathbf{v}(\mathbf{n} \cdot \mathbf{r}) - \frac{1}{2} \mathbf{r}(\mathbf{n} \cdot \mathbf{v}) \\ &= \frac{1}{2} \frac{\partial}{\partial t} \mathbf{r}(\mathbf{n} \cdot \mathbf{r}) + \frac{1}{2} (\mathbf{r} \times \mathbf{v}) \times \mathbf{n}. \end{aligned}\]
+We then find for $\mathbf{A}$ the expression
+\[\mathbf{A} = \frac{\mathbf{d}}{cR_0} + \frac{1}{2c^2 R_0} \frac{\partial^2}{\partial t^2} \sum e\mathbf{r}(\mathbf{n} \cdot \mathbf{r}) + \frac{1}{cR_0} (\mathbf{v} \times \mathbf{n}),\tag{71.2}\]
+where $\mathbf{d}$ is the dipole moment of the system, and
+\[\mathbf{m} = \frac{1}{2c} \sum e\mathbf{r} \times \mathbf{v}\]
+is its magnetic moment. For further transformation, we note that we can, without changing the field, add to $\mathbf{A}$ any vector proportional to $\mathbf{n}$, since according to formula (66.3), $\mathbf{H}$ and $\mathbf{E}$ are unchanged by this. For this reason we can replace (71.2) by
+\[\mathbf{A} = \frac{\mathbf{d}}{cR_0} + \frac{1}{6c^2 R_0} \frac{\partial^2}{\partial t^2} \sum e[3\mathbf{r}(\mathbf{n} \cdot \mathbf{r}) - \mathbf{n}r^2] + \frac{1}{cR_0} \mathbf{v} \times \mathbf{n}.\]
+But the expression under the summation sign is just the product $n_\beta D_{\alpha\beta}$ of the vector $\mathbf{n}$ and the quadrupole moment tensor $D_{\alpha\beta} = \sum e(3x_\alpha x_\beta - \delta_{\alpha\beta} r^2)$ (see \S{}41). We introduce the vector
+% Source PDF 202
+\origpage{190}%
+$\mathbf{D}$ with components $D_\alpha = D_{\alpha\beta} n_\beta$, and get the final expression for the vector potential:
+\[\mathbf{A} = \frac{\mathbf{d}}{cR_0} + \frac{1}{6c^2R_0} \ddot{\mathbf{D}} + \frac{1}{cR_0} \dot{\mathbf{n}} \times \mathbf{n}.\tag{71.3}\]
+Knowing $\mathbf{A}$, we can now determine the fields $\mathbf{H}$ and $\mathbf{E}$ of the radiation, using the general formula (66.3):
+\[\begin{aligned} \mathbf{H} &= \frac{1}{c^2R_0} \left\{ \dot{\mathbf{d}} \times \mathbf{n} + \frac{1}{6c} \ddot{\mathbf{D}} \times \mathbf{n} + (\dot{\mathbf{n}} \times \mathbf{n}) \times \mathbf{n} \right\}, \\ \mathbf{E} &= \frac{1}{c^2R_0} \left\{ (\dot{\mathbf{d}} \times \mathbf{n}) \times \mathbf{n} + \frac{1}{6c} (\ddot{\mathbf{D}} \times \mathbf{n}) \times \mathbf{n} + \mathbf{n} \times \dot{\mathbf{n}} \right\}. \end{aligned}\tag{71.4}\]
+The intensity $\dd I$ of the radiation in the solid angle $\dd o$ is given by the general formula (66.6). We calculate here the total radiation, i.e., the energy radiated by the system in unit time in all directions. To do this, we average $\dd I$ over all directions of $\mathbf{n}$; the total radiation is equal to this average multiplied by $4\pi$. In averaging the square of the magnetic field, all the cross-products of the three terms in $\mathbf{H}$ vanish, so that there remain only the mean squares of the three. A simple calculation\fn{We present a convenient method for averaging the products of components of a unit vector. Since the tensor $n_\alpha n_\beta$ is symmetric, it can be expressed in terms of the unit tensor $\delta_{\alpha\beta}$. Also noting that its trace is 1, we have:
+\[\overline{n_\alpha n_\beta} = \frac{1}{3} \delta_{\alpha\beta}.\]} gives the following result for $I$:
+\[I = \frac{2}{3c^3} \ddot{\mathbf{d}}^2 + \frac{1}{180c^5} \ddot{D}_{\alpha\beta}^2 + \frac{2}{3c^3} \dot{\mathbf{n}}^2.\tag{71.5}\]
+Thus the total radiation consists of three independent parts; they are called, respectively, \emph{dipole}, \emph{quadrupole}, and \emph{magnetic dipole} radiation.
+
+We note that the magnetic dipole radiation is actually not present for many systems. Thus it is not present for a system in which the charge-to-mass ratio is the same for all the moving charges (in this case the dipole radiation also vanishes, as already shown in \S{}67). Namely, for such a system the magnetic moment is proportional to the angular momentum (see \S{}44) and therefore, since the latter is conserved, $\dot{\mathbf{n}} = 0$. For the same reason, magnetic dipole radiation does not occur for a system consisting of just two particles (cf.~the problem in \S{}44. In this case we cannot draw any conclusion concerning the dipole radiation).
+
+\problems
+
+\problem Calculate the total effective radiation in the scattering of a beam of charged particles by particles identical with them.
+
+\solution In the collision of identical particles, dipole radiation (and also magnetic dipole radiation) does not occur, so that we must calculate the quadrupole radiation. The quadrupole moment tensor of a system of two identical particles (relative to their center of mass) is
+\[D_{\alpha\beta} = \frac{e}{2} (3x_\alpha x_\beta - r^2 \delta_{\alpha\beta}),\]
+where $x_\alpha$ are the components of the radius vector $\mathbf{r}$ between the particles. After threefold differentia-
+
+The average value of the product of four components is:
+\[\overline{n_\alpha n_\beta n_\gamma n_\delta} = \frac{1}{3} (\delta_{\alpha\beta} \delta_{\gamma\delta} + \delta_{\alpha\gamma} \delta_{\beta\delta} + \delta_{\alpha\delta} \delta_{\beta\gamma}).\]
+The right side is constructed from unit tensors to give a fourth-rank tensor that is symmetric in all its indices; the overall coefficient is determined by contracting on two pairs of indices, which must give unity.
+
+% Source PDF 203
+\origpage{191}%
+tion of $D_{\alpha\beta}$, we express the first, second, and third derivatives with respect to time of $x_x$ in terms of the relative velocity of the particles $v_\alpha$ as:
+\[\dot{x}_x = v_\alpha, \quad \mu \ddot{x}_\alpha = \frac{m}{2} \ddot{x}_\alpha = \frac{e^2 x_x}{r^3}, \quad \frac{m}{2} \ddot{x}_\alpha = e^2 \frac{v_\alpha r - 3x_x v_r}{r^4},\]
+where $v_r = v \cdot r/r$ is the radial component of the velocity (the second equality is the equation of motion of the charge, and the third is obtained by differentiating the second). The calculation leads to the following expression for the intensity:
+\[I = \frac{\ddot{D}_{\alpha\beta}^2}{180c^5} = \frac{2e^6}{15m^2c^5} \frac{1}{r^4} (r^2 + 11v_\phi^2)\]
+($v^2 = v_r^2 + v_\phi^2$); $v$ and $v_\phi$ are expressible in terms of $r$ by using the equalities
+\[v^2 = v_0^2 - \frac{4e^2}{mr}, \quad v_\phi = \frac{\rho v_0}{r}.\]
+We replace the time integration by an integration over $r$ in the same way as was done in Problem 3 of \S{}70, namely, we write
+\[\dd t = \frac{\dd r}{v_r} = \frac{\dd r}{\sqrt{v_0^2 - \frac{\rho^2 v_0^2}{r^2} - \frac{4e^2}{mr}}}.\]
+In the double integral (over $\rho$ and $r$), we first carry out the integration over $\rho$ and then over $r$. The result of the calculation is:
+\[x = \frac{4\pi}{9} \frac{e^4 v_0^3}{mc^5}.\]
+\problem Find the force reacting on a radiating system of particles which is carrying out a stationary finite motion.
+
+\solution The required force $F$ is obtained by calculating the loss of momentum of the system per unit time, i.e.~it is the momentum flux carried off by the electromagnetic waves radiated by the system:
+\[F_x = - \int \sigma_{\alpha\beta} \dd f_\beta = - \int \sigma_{\beta x} n_\beta R_0^2 \dd o;\]
+the integration is over a large sphere of radius $R_0$. The stress tensor is given by formula (33.3) and the fields $E$ and $H$ by (71.4). In view of the transversality of these fields, the integral reduces to
+\[F = - \frac{1}{8\pi} \int 2H^2 n R_0^2 \dd o.\]
+The average over the direction of $n$ is done using the formulas in the fotonote on p. 189 (where the product of an odd number of components of $n$ gives zero). The result is:\fn{We note that this force is of higher order in $1/c$ than the Lorentz frictional forces (\S{}75). The latter give no contribution to the total force of recoil: the sum of the forces (75.5) acting on the particles of an electrically neutral system is zero.}
+\[F_x = - \frac{1}{4\pi c^4} \left\{ \frac{1}{15c} \ddot{D}_{\alpha\beta} \ddot{d}_\beta + \frac{2}{3} (\ddot{\mathbf{d}} \times \ddot{\mathbf{n}})_x \right\}.\]
+\section{The field of the radiation at near distances}
+
+The formulas for the dipole radiation were derived by us for the field at distances large compared with the wavelength (and, all the more, large compared with the dimensions of the radiating system). In this section we shall assume, as before, that the wavelength is large compared with the dimensions of the system, but shall consider the field at distances which are not large compared with, but \emph{of the same order as}, the wavelength.
+
+% Source PDF 204
+\origpage{192}%
+The formula (67.4) for the vector potential
+\[\mathbf{A} = \frac{1}{c} \mathbf{R}_0 \cdot \mathbf{d}\tag{72.1}\]
+is still valid, since in deriving it we used only the fact that $\mathbf{R}_0$ was large compared with the dimensions of the system. However, now the field cannot be considered to be a plane wave even over small regions. Therefore the formulas (67.5) and (67.6) for the electric and magnetic fields are no longer applicable, so that to calculate them, we must first determine both $\mathbf{A}$ and $\phi$.
+
+The formula for the scalar potential can be derived directly from that for the vector potential, using the general condition (62.1),
+\[\nabla\cdot \mathbf{A} + \frac{1}{c} \frac{\partial \phi}{\partial t} = 0,\]
+imposed on the potentials. Substituting (72.1) in this, and integrating over the time, we get
+\[\phi = -\nabla\cdot \frac{\mathbf{d}}{\mathbf{R}_0}.\tag{72.2}\]
+The integration constant (an arbitrary function of the coordinates) is omitted, since we are interested only in the variable part of the potential. We recall that in the formula (72.2) as well as in (72.1) the value of $\mathbf{d}$ must be taken at the time $t' = t - (\mathbf{R}_0/c)t$.
+
+Now it is no longer difficult to calculate the electric and magnetic field. From the usual formulas, relating $\mathbf{E}$ and $\mathbf{H}$ to the potentials,
+\[\mathbf{H} = \frac{1}{c} \nabla\times  \frac{\mathbf{d}}{\mathbf{R}_0},\tag{72.3}\]
+\[\mathbf{E} = \nabla  \nabla\cdot \frac{\mathbf{d}}{\mathbf{R}_0} - \frac{1}{c^2} \frac{\mathbf{d}}{\mathbf{R}_0}.\tag{72.4}\]
+The expression for $\mathbf{E}$ can be rewritten in another form, noting that $\mathbf{d}_{r'}/\mathbf{R}_0$ [just as any function of coordinates and time of the form $\frac{1}{\mathbf{R}_0} f\left(t - \frac{\mathbf{R}_0}{c}\right)$] satisfies the wave equation:
+\[\frac{1}{c^2} \frac{\partial^2}{\partial t^2} \left( \frac{\mathbf{d}}{\mathbf{R}_0} \right) = \Delta \left( \frac{\mathbf{d}}{\mathbf{R}_0} \right).\]
+Also using the formula
+\[\nabla\times  \nabla\times  \mathbf{a} = \nabla  \nabla\cdot \mathbf{a} - \Delta \mathbf{a},\]
+we find that
+\[\mathbf{E} = \nabla\times  \nabla\times  \frac{\mathbf{d}}{\mathbf{R}_0}.\tag{72.5}\]
+The results obtained determine the field at distances of the order of the wavelength. It is\fn{Sometimes one introduces the so-called Hertz vector, defined by
+\[\mathbf{Z} = -\frac{1}{\mathbf{R}_0} \mathbf{d} \left( t - \frac{\mathbf{R}_0}{c} \right).\]
+Then
+\[\mathbf{A} = -\frac{1}{c} \dot{\mathbf{Z}}, \quad \phi = \nabla\cdot \mathbf{Z}.\]}
+
+% Source PDF 205
+\origpage{193}%
+understood that in all these formulas it is not permissible to take $l/R_0$ out from under the differentiation sign, since the ratio of terms containing $l/R_0^2$ to terms with $l/R_0$ is just of the same order as $\lambda/R_0$.
+
+Finally, we give the formulas for the Fourier components of the field. To determine $\mathbf{H}_\omega$, we substitute in (72.3) for $\mathbf{H}$ and $\mathbf{d}$ their monochromatic components $\mathbf{H}_\omega \e^{-\ii \omega t}$ and $\mathbf{d}_\omega \e^{-\ii \omega t}$, respectively. However, we must remember that the quantities on the right sides of equations (72.1) to (72.5) refer to the time $t' = t - (R_0/c)$. Therefore we must substitute in place of $\mathbf{d}$ the expression
+\[\mathbf{d}_\omega \e^{-\ii \omega \left( t - \frac{R_0}{c} \right)} = \mathbf{d}_\omega \e^{-\ii \omega t + ikR_0}.\]
+Making the substitution and dividing by $\e^{-\ii \omega t}$, we get
+\[\mathbf{H}_\omega = -ik \nabla\times  \left( \mathbf{d}_\omega \frac{\e^{ikR_0}}{R_0} \right) = ik \mathbf{d}_\omega \times \nabla \frac{\e^{ikR_0}}{R_0}.\]
+or, performing the differentiation,
+\[\mathbf{H}_\omega = ik \mathbf{d}_\omega \times \mathbf{n} \left( \frac{ik}{R_0} - \frac{1}{R_0^2} \right) \e^{ikR_0},\tag{72.6}\]
+where $\mathbf{n}$ is a unit vector along $\mathbf{R}_0$.
+
+In similar fashion, we find from (72.4):
+\[\mathbf{E}_\omega = k^2 \mathbf{d}_\omega \frac{\e^{ikR_0}}{R_0} + (\mathbf{d}_\omega \cdot \nabla) \nabla \frac{\e^{ikR_0}}{R_0},\]
+and differentiation gives
+\[\mathbf{E}_\omega = \mathbf{d}_\omega \left( \frac{k^2}{R_0} + \frac{ik}{R_0^2} - \frac{1}{R_0^3} \right) \e^{ikR_0} + \mathbf{n}(\mathbf{n} \cdot \mathbf{d}_\omega) \left( -\frac{k^2}{R_0} - \frac{3ik}{R_0^2} + \frac{3}{R_0^3} \right) \e^{ikR_0}.\tag{72.7}\]
+At distances large compared to the wave length ($kR_0 \gg 1$), we can neglect the terms in $1/R_0^2$ and $1/R_0^3$ in formulas (72.7) and (72.6), and we arrive at the field in the ``wave zone'',
+\[\mathbf{E}_\omega = \frac{k^2}{R_0} \mathbf{n} \times (\mathbf{d}_\omega \times \mathbf{n}) \e^{ikR_0}, \quad \mathbf{H}_\omega = -\frac{k^2}{R_0} \mathbf{d}_\omega \times \mathbf{n} \e^{ikR_0}.\]
+At distances which are small compared to the wave length ($kR_0 \ll 1$), we neglect the terms in $1/R_0$ and $1/R_0^2$ and set $\e^{ikR_0} \cong 1$; then
+\[\mathbf{E}_\omega = \frac{1}{R_0^3} \{ 3\mathbf{n}(\mathbf{d}_\omega \cdot \mathbf{n}) - \mathbf{d}_\omega \},\]
+which corresponds to the static field of an electric dipole (\S{}40); in this approximation, the magnetic field vanishes.
+
+\problems
+
+\problem Calculate the quadrupole and magnetic dipole radiation fields at near distances.
+
+\solution Assuming, for brevity, that dipole radiation is not present, we have (see the calculation carried out in \S{}71)
+\[\mathbf{A} = \frac{1}{c} \int \mathbf{j}_{t-\frac{R_0}{c}} \frac{\dd V}{R} \cong -\frac{1}{c} \int (\mathbf{r} \cdot \nabla) \frac{\mathbf{j}_{t-\frac{R_0}{c}}}{R_0} \dd V\]
+where we have expanded in powers of $\mathbf{r} = \mathbf{R}_0 - \mathbf{R}$. In contrast to what was done in \S{}71, the factor $1/R_0$ cannot here be taken out from under the differentiation sign. We take the differential operator
+% Source PDF 206
+\origpage{194}%
+out of the integral and rewrite the integral in tensor notation:
+\[A_\alpha = -\frac{1}{c} \frac{\partial}{\partial X_\beta} \int \frac{x_\beta j_\alpha}{R_0} \dd V\]
+($X_\beta$ are the components of the radius vector $\mathbf{R}_0$). Transforming from the integral to a sum over the charges, we find
+\[A_\alpha = -\frac{1}{c} \frac{\partial}{\partial X_\beta} \frac{(\sum e v_\alpha x_\beta)_{t'}}{R_0}.\]
+In the same way as in \S{}71, this expression breaks up into a quadrupole part and a magnetic dipole part. The corresponding scalar potentials are calculated from the vector potentials in the same way as in the text. As a result, we obtain for the quadrupole radiation:
+\[A_\alpha = -\frac{1}{6c} \frac{\partial}{\partial X_\beta} \frac{\dot{D}_{\alpha\beta}}{R_0}, \quad \phi = \frac{1}{6} \frac{\partial^2}{\partial X_\alpha \partial X_\beta} \frac{D_{\alpha\beta}}{R_0},\]
+and for the magnetic dipole radiation:
+\[\mathbf{A} = \nabla\times  \frac{m}{R_0}, \quad \phi = 0\]
+[all quantities on the right sides of the equations refer as usual to the time $t' = t - (R_0/c)$].
+
+The field intensities for magnetic dipole radiation are:
+\[\mathbf{E} = -\frac{1}{c} \nabla\times  \frac{m}{R_0}, \quad \mathbf{H} = \nabla\times  \nabla\times  \frac{m}{R_0}.\]
+Comparing with (72.3), (72.5), we see that in the magnetic dipole case, $\mathbf{E}$ and $\mathbf{H}$ are expressed in terms of $m$ in the same way as---$\mathbf{H}$ and $\mathbf{E}$ are expressed in terms of $d$ for the electric dipole case.
+
+The spectral components of the potentials of the quadrupole radiation are:
+\[A_\alpha^{(\omega)} = \frac{ik}{6} D_{\alpha\beta}^{(\omega)} \frac{\partial}{\partial X_\beta} \frac{\e^{ikR_0}}{R_0}, \quad \phi^{(\omega)} = \frac{1}{6} D_{\alpha\beta}^{(\omega)} \frac{\partial^2}{\partial X_\alpha \partial X_\beta} \frac{\e^{ikR_0}}{R_0}.\]
+Because of their complexity, we shall not give the expressions for the field.
+
+\problem Find the rate of loss of angular momentum of a system of charges through dipole radiation of electromagnetic waves.
+
+\solution According to (32.9) the density of flux of angular momentum of the electromagnetic field is given by the spatial components of the four-tensor $x^i T^{kl} - x^k T^{li}$. Changing to three-dimensional notation, we introduce the three-dimensional angular momentum vector with components $\frac{1}{2} e_{\alpha\beta} M^{\beta\gamma}$; the flux density is given by the three-dimensional tensor
+\[\frac{1}{2} e_{\alpha\beta} (x_\beta \sigma_{\gamma\delta} - x_\gamma \sigma_{\beta\delta}) = e_{\alpha\beta} x_\beta \sigma_{\gamma\delta},\]
+where $\sigma_{\alpha\beta} \equiv T^{\alpha\beta}$ is the three-dimensional Maxwell stress tensor (and we write all indices as subscripts in accordance with the usual three-dimensional notation). The total angular momentum lost by the system per unit time is equal to the flux of angular momentum of the radiation field through a spherical surface of radius $R_0$:
+\[-\frac{\dd M_\alpha}{\dd t} = \oint e_{\alpha\beta} \gamma x_\beta \sigma_{\gamma\delta} n_\delta \dd f,\]
+where $\dd f = R_0^2 \dd o$, and $n$ is a unit vector in the direction of $\mathbf{R}_0$. Using the tensor $\sigma_{\alpha\beta}$ from (33.3), we find:
+\[\frac{\dd M}{\dd t} = \frac{R_0^3}{4\pi} \int \{(\mathbf{n} \cdot \mathbf{E})(\mathbf{n} \cdot \mathbf{E}) + (\mathbf{n} \cdot \mathbf{H})(\mathbf{n} \cdot \mathbf{H})\} \dd o.\tag{1}\]
+In applying this formula to the radiation field at large distances from the system, we must not, however, stop at terms $\sim 1 R_0$; in this approximation $\mathbf{n} \cdot \mathbf{E} = \mathbf{n} \cdot \mathbf{H} = 0$, so that the integrand vanishes. These terms [given by (67.5--6)] are sufficient only for calculating the factors $\mathbf{n} \times \mathbf{E}$ and $\mathbf{n} \cdot \mathbf{H}$; the longitudinal field components $\mathbf{n} \cdot \mathbf{E}$ and $\mathbf{n} \cdot \mathbf{H}$ arise from terms $\sim 1 R_0^2$ (as a result, the integrand in (1) becomes $\sim 1 R_0^3$, and the distance $R_0$ drops out of the answer, as it should). In
+% Source PDF 207
+\origpage{195}%
+the dipole approximation $i \gg a$, and we must distinguish between terms containing additional factors [relative to $(67.5-6) \sim i R_0$ or $\sim a R_0$; it is sufficient to keep only the former. These terms can be obtained from (72.3) and (72.5); a calculation to second order in $1 R_0$ gives:\fn{A nonzero value of $\mathbf{n} \cdot \mathbf{H}$ would be obtained only if one included terms of higher order in $a/R_0$.}
+\[\mathbf{E} \cdot \mathbf{n} = \frac{2}{cR_0^2} \mathbf{n} \cdot \dot{\mathbf{d}}, \quad \mathbf{H} \cdot \mathbf{n} = 0.\tag{2}\]
+Substituting (2) and (7.6) in (1), we find:
+\[\frac{\dd \mathbf{M}}{\dd t} = \frac{1}{2\pi c^3} \int (\mathbf{n} \cdot \dot{\mathbf{d}})(\mathbf{n} \cdot \dot{\mathbf{d}}) \dd v.\]
+Finally, writing the integrand in the form $e_{\alpha\beta} n_\beta d_y n_\delta d_\delta$ and averaging over the direction of $\mathbf{n}$, we obtain:
+\[\frac{\dd \mathbf{M}}{\dd t} = \frac{2}{3c^3} \dot{\mathbf{d}} \cdot \dot{\mathbf{d}},\tag{3}\]
+We note that for a linear oscillator ($\dot{\mathbf{d}} = \mathbf{d}_0 \cos \omega t$ with real amplitude $\mathbf{d}_0$) the expression (3) vanishes; there is no loss of angular momentum in the radiation.
+
+\section{Radiation from a rapidly moving charge}
+
+Now we consider a charged particle moving with a velocity which is not small compared with the velocity of light.
+
+The formulas of \S{}67, derived under the assumption that $v \ll c$, are not immediately applicable to this case. We can, however, consider the particle in that system of reference in which the particle is at rest at a given moment; in this system of reference the formulas referred to are of course valid (we call attention to the fact that this can be done only for the case of a \emph{single} moving particle; for a system of several particles there is generally no system of reference in which all the particles are at rest simultaneously).
+
+Thus in this particular system of reference the particle radiates, in time $\dd t$, the energy
+\[\dd \mathcal{E} = \frac{2e^2}{3c^3} w^2 \dd t\tag{73.1}\]
+[in accordance with formula (67.9), where $w$ is the acceleration of the particle in this system of reference. In this system of reference, the total radiated momentum is zero:
+\[\dd \mathbf{P} = 0.\tag{73.2}\]
+In fact, the radiated momentum is given by the integral of the momentum flux density in the radiation field over a closed surface surrounding the particle. But because of the symmetry of the dipole radiation, the momenta carried off in opposite directions are equal in magnitude and opposite in direction; therefore the integral is identically zero.
+
+For the transformation to an arbitrary reference system, we rewrite formulas (73.1) and (73.2) in four-dimensional form. It is easy to see that the ``radiated four-momentum'' $\dd P_i$ must be written as
+\[\dd P^i = -\frac{2e^2}{3c} \frac{\dd u^k}{\dd s} \frac{\dd u_k}{\dd s} \dd x^i = -\frac{2e^2}{3c} \frac{\dd u^k}{\dd s} \frac{\dd u_k}{\dd s} u^i \dd s.\tag{73.3}\]
+In fact, in the reference frame in which the particle is at rest, the space components of the
+% Source PDF 208
+\origpage{196}%
+four-velocity $u^i$ are equal to zero, and
+\[\frac{\dd u^k}{\dd s} \frac{\dd u_k}{\dd s} = -\frac{w^2}{c^4};\]
+therefore the space components of $\dd P^i$ become zero and the time component gives equation (73.1).
+
+The total four-momentum radiated during the time of passage of the particle through a given electromagnetic field is equal to the integral of (73.3), that is,
+\[\Delta P^i = -\frac{2e^2}{3c} \int \frac{\dd u^k}{\dd s} \frac{\dd u_k}{\dd s} \dd x^i.\tag{73.4}\]
+We rewrite this formula in another form, expressing the four-acceleration $\dd u^i/\dd s$ in terms of the electromagnetic field tensor, using the equation of motion (23.4):
+\[mc \frac{\dd u_k}{\dd s} = \frac{e}{c} F_{kl} u^l.\]
+We then obtain
+\[\Delta P^i = -\frac{2e^4}{3m^2c^3} \int (F_{kl} u^l)(F^{km} u_m) \dd x^i.\tag{73.5}\]
+The time component of (73.4) or (73.5) gives the total radiated energy $\Delta\mathcal{E}$. Substituting for all the four-dimensional quantities their expressions in terms of three-dimensional quantities, we find
+\[\Delta\mathcal{E} = \frac{2e^2}{3c^3} \int_{-\infty}^{\infty} \frac{w^2 - \frac{(\mathbf{v} \times \mathbf{w})^2}{c^2}}{\left(1 - \frac{v^2}{c^2}\right)^3} \dd t\tag{73.6}\]
+($\mathbf{w} = \dot{\mathbf{v}}$ is the acceleration of the particle), or, in terms of the external electric and magnetic fields:
+\[\Delta\mathcal{E} = \frac{2e^4}{3m^2c^3} \int_{-\infty}^{\infty} \frac{\left\{ \mathbf{E} + \frac{1}{c} \mathbf{v} \times \mathbf{H} \right\}^2 - \frac{1}{c^2} (\mathbf{E} \cdot \mathbf{v})^2}{1 - \frac{v^2}{c^2}} \dd t.\tag{73.7}\]
+The expressions for the total radiated momentum differ by having an extra factor $\mathbf{v}$ in the integrand.
+
+It is clear from formula (73.7) that for velocities close to the velocity of light, the total energy radiated per unit time varies with the velocity essentially like $[1 - (v^2/c^2)]^{-1}$, that is, proportionally to the square of the energy of the moving particle. The only exception is motion in an electric field, along the direction of the field. In this case the factor $[1 - (v^2/c^2)]$ standing in the denominator is cancelled by an identical factor in the numerator, and the radiation does not depend on the energy of the particle.
+
+Finally there is the question of the angular distribution of the radiation from a rapidly moving charge. To solve this problem, it is convenient to use the Lienard--Wiechert expressions for the fields, (63.8) and (63.9). At large distances we must retain only the term of lowest order in $1/R$ [the second term in (63.8)]. Introducing the unit vector $\mathbf{n}$ in the direction of the radiation ($\mathbf{R} = \mathbf{n}R$), we get the formulas
+% Source PDF 209
+\origpage{197}%
+\[\mathbf{E} = \frac{e}{c^2 R} \frac{\dot{\mathbf{n}} \times \left\{ \left( \mathbf{n} - \frac{\mathbf{v}}{c} \right) \times \mathbf{w} \right\}}{\left( 1 - \frac{\mathbf{n} \cdot \mathbf{v}}{c} \right)^3}, \quad \mathbf{H} = \mathbf{n} \times \mathbf{E},\tag{73.8}\]
+where all the quantities on the right sides of the equations refer to the retarded time $t' = t - (R/c)$.
+
+The intensity radiated into the solid angle $\dd o$ is $\dd I = (c/4\pi)E^2 R^2 \dd o$. Expanding $E^2$, we get
+\[\dd I = \frac{e^2}{4\pi c^3} \left\{ \frac{2(\mathbf{n} \cdot \mathbf{w})(\mathbf{v} \cdot \mathbf{w})}{c \left( 1 - \frac{\mathbf{v} \cdot \mathbf{n}}{c} \right)^5} + \frac{\mathbf{w}^2}{\left( 1 - \frac{\mathbf{v} \cdot \mathbf{n}}{c} \right)^4} - \frac{\left( 1 - \frac{v^2}{c^2} \right) (\mathbf{n} \cdot \mathbf{w})^2}{\left( 1 - \frac{\mathbf{v} \cdot \mathbf{n}}{c} \right)^6} \right\} \dd o.\tag{73.9}\]
+If we want to determine the angular distribution of the total radiation throughout the whole motion of the particle, we must integrate the intensity over the time. In doing this, it is important to remember that the integrand is a function of $t'$; therefore we must write
+\[\dd t = \frac{\partial t}{\partial t'} \dd t' = \left( 1 - \frac{\mathbf{n} \cdot \mathbf{v}}{c} \right) \dd t'\tag{73.10}\]
+[see (63.6)], after which the integration over $t'$ is immediately done. Thus we have the following expression for the total radiation into the solid angle $\dd o$:
+\[\dd \sigma_{\mathbf{n}} = \frac{e^2}{4\pi c^3} \dd o \int \left\{ \frac{2(\mathbf{n} \cdot \mathbf{w})(\mathbf{v} \cdot \mathbf{w})}{c \left( 1 - \frac{\mathbf{v} \cdot \mathbf{n}}{c} \right)^4} + \frac{\mathbf{w}^2}{\left( 1 - \frac{\mathbf{v} \cdot \mathbf{n}}{c} \right)^3} - \frac{\left( 1 - \frac{v^2}{c^2} \right) (\mathbf{n} \cdot \mathbf{w})^2}{\left( 1 - \frac{\mathbf{n} \cdot \mathbf{v}}{c} \right)^5} \right\} \dd t'.\tag{73.11}\]
+As we see from (73.9), in the general case the angular distribution of the radiation is quite complicated. In the ultrarelativistic case, $(1 - (v/c) \ll 1)$ it has a characteristic appearance, which is related to the presence of high powers of the difference $1 - (\mathbf{v} \cdot \mathbf{n}/c)$ in the denominators of the various terms in this expression. Thus, the intensity is large within the narrow range of angles in which the difference $1 - (\mathbf{v} \cdot \mathbf{n}/c)$ is small. Denoting by $\theta$ the small angle between $\mathbf{n}$ and $\mathbf{v}$, we have:
+\[1 - \frac{v}{c} \cos \theta \cong 1 - \frac{v}{c} + \frac{\theta^2}{2} \cong \frac{1}{2} \left( 1 - \frac{v^2}{c^2} + \theta^2 \right);\]
+this difference is small for
+\[\theta \sim \sqrt{1 - \frac{v^2}{c^2}}.\tag{73.12}\]
+Thus an ultrarelativistic particle radiates mainly along the direction of its own motion, within the small range (73.12) of angles around the direction of its velocity.
+
+We also point out that, for arbitrary velocity and acceleration of the particle, there are always two directions for which the radiated intensity is zero. These are the directions for which the vector $\mathbf{n} - (\mathbf{v}/c)$ is parallel to the vector $\mathbf{w}$, so that the field (73.8) becomes zero. (See also problem 2 of this section.)
+
+Finally, we give the simpler formulas to which (73.9) reduces in two special cases.
+
+% Source PDF 210
+\origpage{198}%
+If the velocity and acceleration of the particle are parallel,
+\[\mathbf{H} = \frac{e}{c^2 R} \left( 1 - \frac{\mathbf{n} \cdot \mathbf{v}}{c} \right)^{3/2}\]
+and the intensity is
+\[\dd I = \frac{e^2}{4\pi c^3} \frac{w^2 \sin^2 \theta}{\left( 1 - \frac{v}{c} \cos \theta \right)^6} \dd o.\tag{73.13}\]
+It is naturally, symmetric around the common direction of $\mathbf{v}$ and $\mathbf{w}$, and vanishes along ($\theta = 0$) and opposite to ($\theta = \pi$) the direction of the velocity. In the ultrarelativistic case, the intensity as a function of $\theta$ has a sharp double maximum in the region (73.12), with a steep drop to zero for $\theta = 0$.
+
+If the velocity and acceleration are perpendicular to one another, we have from (73.9):
+\[\dd I = \frac{e^2 w^2}{4\pi c^3} \left[ \frac{1}{\left( 1 - \frac{v}{c} \cos \theta \right)^4} - \frac{\left( 1 - \frac{v^2}{c^2} \right) \sin^2 \theta \cos^2 \phi}{\left( 1 - \frac{v}{c} \cos \theta \right)^6} \right] \dd o,\tag{73.14}\]
+where $\theta$ is again the angle between $\mathbf{n}$ and $\mathbf{v}$, and $\phi$ is the azimuthal angle of the vector $\mathbf{n}$ relative to the plane passing through $\mathbf{v}$ and $\mathbf{w}$. This intensity is symmetric only with respect to the plane of $\mathbf{v}$ and $\mathbf{w}$, and vanishes along the two directions in this plane which form the angle $\theta = \cos^{-1}(v/c)$ with the velocity.
+
+\problems
+
+\problem Find the total radiation from a relativistic particle with charge $e_1$, which passes with impact parameter $\rho$ through the Coulomb field of a fixed center (with potential $\phi = e_2/r$).
+
+\solution In passing through the field, the relativistic particle is hardly deflected at all.\fn{For $v \sim c$, deviations through sizable angles can occur only for impact parameters $\rho \sim e^2/mc^2$, which cannot in general be treated classically.} We may therefore regard the velocity $\mathbf{v}$ in (73.7) as constant, so that the field at the position of the particle is
+\[\mathbf{E} = \frac{e_2 \mathbf{r}}{r^3} \cong \frac{e_2 \mathbf{r}}{(\rho^2 + v^2 t^2)^{3/2}},\]
+\begin{figure}[htbp]
+  \centering\input{figures/fig015}
+  \caption{}\label{fig:15}
+\end{figure}
+
+% Source PDF 211
+\origpage{199}%
+with $x = vt$, $y = \rho$. Performing the time integration in (73.7), we obtain:
+\[\Delta \sigma = \frac{\pi e_1^4 e_2^2}{12m^2 c^3 \rho^3 v} \frac{4c^2 - v^2}{c^2 - v^2}.\]
+\problem Find the directions along which the intensity of the radiation from a moving particle vanishes.
+
+\solution From the geometrical construction (Fig.~15) we find that the required directions $n$ lie in the plane passing through $v$ and $w$, and form an angle $\chi$ with the direction of $w$ where
+\[\sin \chi = \frac{v}{c} \sin \alpha,\]
+and $\alpha$ is the angle between $v$ and $w$.
+
+\problem Find the intensity of the radiation from a particle which is carrying out a stationary motion in the field of a circularly polarized plane electromagnetic wave.
+
+\solution According to the results of problem 3 of \S{}48, the particle moves in a circle, and its velocity at each moment is parallel to $H$ and perpendicular to $E$. Its kinetic energy is
+\[\frac{mc^2}{\sqrt{1 - v^2} c^2} = c \sqrt{\frac{p^2 - m^2 c^2}{mc^2}} = c\gamma\]
+(where we use the notation of the problem cited). From formula (73.7) we find the intensity of the radiation:
+\[I = \frac{2e^4}{3m^2 c^3} \frac{E^2}{1 - v^2} c^2 = \frac{2e^4 E_0^2}{3m^2 c^3} \left[ 1 - \left( \frac{e E_0}{mcv} \right)^2 \right].\]
+\problem The same problem in the field of a linearly polarized wave.
+
+\solution According to the results of problem 2 of \S{}48, the motion occurs in the plane $xy$, passing through the direction of propagation of the wave (the $x$ axis) and the direction of $E$ (the $y$ axis); the field $H$ is along the $z$ direction (and $H_z = E_y$). From (73.7) we find:
+\[I = \frac{2e^4 E^2}{3m^2 c^3} \left[ 1 - \frac{v_x c}{v^2} c^2 \right].\]
+The average over the period of the motion, which was done using a parametric representation in the problem cited, gives the result
+\[\bar{I} = \frac{e^4 E_0^2}{3m^2 c^3} \left[ 1 - \frac{3}{8} \left( \frac{e E_0}{mcv} \right)^2 \right].\]
+\section{Synchrotron radiation (magnetic bremsstrahlung)}
+
+We consider the radiation from a charge moving with arbitrary velocity in a circle in a uniform constant magnetic field; such radiation is called magnetic bremsstrahlung. The radius of the orbit $r$ and the cyclic frequency of the motion $\omega_H$ are expressible in terms of the field intensity $H$ and the velocity of the particle $v$, by the formulas (see \S{}21):
+\[r = \frac{mcv}{eH} \sqrt{1 - \frac{v^2}{c^2}}, \quad \omega_H = \frac{v}{r} = \frac{eH}{mc} \sqrt{1 - \frac{v^2}{c^2}}.\tag{74.1}\]
+The total intensity of the radiation over all directions is given directly by (73.7), omitting the time integration, in which we must set $E = 0$ and $H \perp v$:
+\[I = \frac{2e^4 H^2 v^2}{3m^2 c^5 \left( 1 - \frac{v^2}{c^2} \right)}.\tag{74.2}\]
+% Source PDF 212
+\origpage{200}%
+We see that the total intensity is proportional to the square of the momentum of the particle.
+
+If we are interested in the angular distribution of the radiation, then we must use formula (73.11). One quantity of interest is the average intensity during a period of the motion. For this we integrate (73.11) over the time of revolution of the particle in the circle and divide the result by the period $T = 2\pi/\omega_H$.
+
+We choose the plane of the orbit as the $XY$ plane (the origin is at the center of the circle), and we draw the $YZ$ plane to pass through the direction $\mathbf{n}$ of the radiation (Fig.~16). The
+\begin{figure}[htbp]
+  \centering\input{figures/fig016}
+  \caption{}\label{fig:16}
+\end{figure}
+magnetic field is along the negative $Z$ axis (the direction of motion of the particle in Fig.~16 corresponds to a positive charge $e$). Further, let $\theta$ be the angle between the direction $\mathbf{k}$ of the radiation and the $Y$ axis, and $\phi = \omega_H t$ be the angle between the radius vector of the particle and the $X$ axis. Then the cosine of the angle between $\mathbf{k}$ and the velocity $\mathbf{v}$ is $\cos \theta \cos \phi$ (the vector $\mathbf{v}$ lies in the $XY$ plane, and at each moment is perpendicular to the radius vector of the particle). We express the acceleration $\mathbf{w}$ of the particle in terms of the field $\mathbf{H}$ and the velocity $\mathbf{v}$ by means of the equation of motion [see (21.1)]:
+\[\mathbf{w} = \frac{e}{mc} \sqrt{1 - \frac{v^2}{c^2}} \mathbf{v} \times \mathbf{H}.\]
+After a simple calculation, we get:
+\[\bar{\dd I} = \dd o \frac{e^4 H^2 v^2}{8\pi^2 m^2 c^5} \left(1 - \frac{v^2}{c^2}\right) \int_0^{2\pi} \frac{\left(1 - \frac{v^2}{c^2}\right) \sin^2 \theta + \left(\frac{v}{c} - \cos \theta \cos \phi\right)^2}{\left(1 - \frac{v}{c} \cos \theta \cos \phi\right)^5} \dd \phi\tag{74.3}\]
+(the time integration has been converted into integration over $\phi = \omega_H t$). The integration is elementary, though rather lengthy. As a result one finds the following formula:
+\[\dd I = \dd o \frac{e^4 H^2 v^2 \left(1 - \frac{v^2}{c^2}\right)}{8\pi m^2 c^5} \left[ \frac{2 + \frac{v^2}{c^2} \cos^2 \theta}{\left(1 - \frac{v^2}{c^2} \cos^2 \theta\right)^{5/2}} - \frac{\left(1 - \frac{v^2}{c^2}\right) \left(4 + \frac{v^2}{c^2} \cos^2 \theta\right) \cos^2 \theta}{4 \left(1 - \frac{v^2}{c^2} \cos^2 \theta\right)^{7/2}} \right].\tag{74.4}\]
+The ratio of the intensity of radiation for $\theta = \pi/2$ (perpendicular to the plane of the orbit)
+% Source PDF 213
+\origpage{201}%
+to the intensity for $\theta = 0$ (in the plane of the orbit) is
+\[\frac{\left(\frac{\dd I}{\dd o}\right)_0}{\left(\frac{\dd I}{\dd o}\right)_{\pi/2}} = \frac{4 + 3 \frac{v^2}{c^2}}{8 \left(1 - \frac{v^2}{c^2}\right)^{5/2}}.\tag{74.5}\]
+As $v \rightarrow 0$, this ratio approaches $\frac{1}{2}$, but for velocities close to the velocity of light, it becomes very large.
+
+Next we consider the spectral distribution of the radiation. Since the motion of the charge is periodic, we are dealing with expansion in a Fourier series. The calculation starts conveniently with the vector potential. For the Fourier components of the vector potential we have the formula [see (66.12)]:
+\[\mathbf{A}_n = e \frac{\e^{ikR_0}}{cR_0T} \oint \e^{\ii (\omega_{Hnt} - \mathbf{k} \cdot \mathbf{r})} \dd \mathbf{r},\]
+where the integration is taken along the trajectory of the particle (the circle). For the coordinates of the particle we have $x = r \cos \omega_H t$, $y = r \sin \omega_H t$. As integration variable we choose the angle $\phi = \omega_H t$. Noting that
+\[\mathbf{k} \cdot \mathbf{r} = kr \cos \theta \sin \phi = (nv/c) \cos \theta \sin \phi\]
+($k = n\omega_H/c = nv/cr$), we find for the Fourier components of the $x$-component of the vector potential:
+\[A_{xn} = - \frac{ev}{2\pi cR_0} \e^{ikR_0} \int_0^{2\pi} \e^{in\left(\phi - \frac{v}{c} \cos \theta \sin \phi\right)} \sin \phi \dd \phi.\]
+We have already had to deal with such an integral in \S{}70. It can be expressed in terms of the derivative of a Bessel function:
+\[A_{xn} = - \frac{iev}{cR_0} \e^{ikR_0} J_n' \left( \frac{nv}{c} \cos \theta \right).\tag{74.6}\]
+Similarly, one calculates $A_{yn}$:
+\[A_{yn} = \frac{e}{R_0 \cos \theta} \e^{ikR_0} J_n \left( \frac{nv}{c} \cos \theta \right).\tag{74.7}\]
+The component along the $Z$ axis obviously vanishes.
+
+From the formulas of \S{}66 we have for the intensity of radiation with frequency $\omega = n\omega_H$, in the element of solid angle $\dd o$:
+\[\dd I_n = \frac{c}{2\pi} |\mathbf{H}_n|^2 R_0^2 \dd o = \frac{c}{2\pi} |\mathbf{k} \times \mathbf{A}_n|^2 R_0^2 \dd o.\]
+Noting that
+\[|\mathbf{A} \times \mathbf{k}|^2 = A_x^2 k^2 + A_y^2 k^2 \sin^2 \theta,\]
+and substituting (74.6) and (74.7), we get for the intensity of radiation the following formula (G. A. Schott, 1912):
+\[\dd I_n = \frac{n^2 e^4 H^2}{2\pi c^3 m^2} \left(1 - \frac{v^2}{c^2}\right) \left[ \tan^2 \theta \cdot J_n^2 \left( \frac{nv}{c} \cos \theta \right) + \frac{v^2}{c^2} J_n^2 \left( \frac{nv}{c} \cos \theta \right) \right] \dd o.\tag{74.8}\]
+To determine the total intensity over all directions of the radiation with frequency $\omega = n\omega_H$, this expression must be integrated over all angles. However, the integration cannot be carried
+% Source PDF 214
+\origpage{202}%
+out in finite form. By a series of transformations, making use of certain relations from the theory of Bessel functions, the required integral can be written in the following form:
+\[I_n = \frac{2e^4 H^2 \left(1 - \frac{v^2}{c^2}\right)}{m^2 c^2 v} \left[ \frac{nv^2}{c^2} J_{2n}' \left( \frac{2nv}{c} \right) - n^2 \left(1 - \frac{v^2}{c^2}\right) \int_0^c J_{2n}(2n\xi) \dd \xi \right].\tag{74.9}\]
+We consider in more detail the ultrarelativistic case where the velocity of motion of the particle is close to the velocity of light.
+
+Setting $v = c$ in the numerator of (74.2), we find that in the ultrarelativistic case the total intensity of the synchrotron radiation is proportional to the square of the particle energy $\mathcal{E}$:
+\[I = \frac{2e^4 H^2}{3m^2 c^3} \left( \frac{\mathcal{E}}{mc^2} \right)^2.\tag{74.10}\]
+The angular distribution of the radiation is highly anisotropic. The radiation is concentrated mainly in the plane of the orbit. The ``width'' $\Delta\theta$ of the angular range within which most of the radiation is included is easily evaluated from the condition $1 - (v^2/c^2) \cos^2 \theta \sim 1 - (v^2/c^2)$, writing $\theta = \pi/2 \pm \Delta\theta$, $\sin \theta \cong 1 - (\Delta\theta)^2/2$. It is clear that\fn{This result is, of course, in agreement with the angular distribution of the instantaneous intensity which we found in the preceding section [see (73.12)]; however, the reader should not confuse the angle $\theta$ of this section with the angle $\theta$ between $\mathbf{n}$ and $\mathbf{v}$ in \S{}73!}
+\[\Delta\theta \sim \sqrt{1 - \frac{v^2}{c^2}} = \frac{mc^2}{\mathcal{E}}.\tag{74.11}\]
+We shall see below that in the ultrarelativistic case the main role in the radiation is played by frequencies with large $n$ (Arzimovich and Pomeranchuk, 1945). We can therefore use the asymptotic formula (70.9), according to which:
+\[J_{2n}(2n\xi) \cong \frac{1}{\sqrt{\pi n^3}} \Phi[n^3(1 - \xi^2)].\tag{74.12}\]
+Substituting in (74.9), we get the following formula for the spectral distribution of the radiation for large values of $n$:\fn{In making the substitution, the limit $n^{2/3}$ of the integral can be changed to infinity, to within the required accuracy; we have also set $v = c$ wherever possible. Even though values of $\xi$ close to 1 are important in the integral (74.9), the use of formula (74.12) is still permissible, since the integral converges rapidly at the lower limit.}
+\[I_n = - \frac{2e^4 H^2 \frac{mc^2}{\mathcal{E}} u^4}{\sqrt{\pi m^2 c^3}} \left\{ \Phi'(u) + \frac{u}{2} \int_u^\infty \Phi(u) \dd u \right\},\tag{74.13}\]
+\[u = n^3 \left( \frac{mc^2}{\mathcal{E}} \right)^2.\]
+For $u \rightarrow 0$ the function in the curly brackets approaches the constant limit $\Phi'(0) = -0.4587 \dots$ Therefore for $u \ll 1$, we have\fn{From the definition of the Airy function, we have:
+\[\Phi'(0) = - \frac{1}{\sqrt{\pi}} \int_0^\infty \xi \sin \frac{\xi^3}{3} \dd \xi = - \frac{1}{\sqrt{\pi} \cdot 3^{1/3}} \int_0^\infty x^{-1/3} \sin x \dd x = - \frac{3^{1/6} \Gamma(\frac{3}{2})}{2\sqrt{\pi}}.\]}
+
+% Source PDF 215
+\origpage{203}%
+\[I_n = 0.52 \frac{e^4 H^2}{m^2 c^3} \left( \frac{mc^2}{\mathcal{E}} \right)^2 n^\dagger, \quad 1 \ll n \ll \left( \frac{\mathcal{E}}{mc^2} \right)^3.\tag{74.14}\]
+For $u \gg 1$, we can use the asymptotic expression for the Airy function (see the footnote on p. 149, and obtain):
+\[I_n = \frac{e^4 H^2 \left( \frac{mc^2}{\mathcal{E}} \right)^\dagger n^\dagger}{2\sqrt{\pi m^2 c^3}} \exp \left\{ -\frac{2}{3} n \left( \frac{mc^2}{\mathcal{E}} \right)^3 \right\}, \quad n \gg \left( \frac{\mathcal{E}}{mc^2} \right)^3\tag{74.15}\]
+that is, the intensity drops exponentially for large $n$.
+
+Consequently the spectrum has a maximum for
+\[n \sim \left( \frac{\mathcal{E}}{mc^2} \right)^3,\]
+and the main part of the radiation is concentrated in the region of frequencies for which
+\[\omega \sim \omega_H \left( \frac{\mathcal{E}}{mc^2} \right)^3 = \frac{eH}{mc} \left( \frac{\mathcal{E}}{mc^2} \right)^2.\tag{74.16}\]
+These values of $\omega$ are very large, compared to the distance $\omega_H$ between neighboring frequencies. We may say that the spectrum has a ``quasicontinuous'' character, consisting of a large number of closely spaced lines.
+
+In place of the distribution function $I_n$ we can therefore introduce a distribution over the continuous series of frequencies $\omega = n\omega_H$, writing
+\[\dd I = I_n \dd n = I_n \frac{\dd \omega}{\omega_H}.\]
+For numerical computations it is convenient to express this distribution in terms of the MacDonald function $K_\nu$.\fn{The connection between the Airy function and the function $K_{1/3}$ is given by formula (4) of the footnote on p. 149. In the further transformations one uses the recursion relations
+\[K_{\nu-1}(x) - K_{\nu+1}(x) = -\frac{2\nu}{x} K_\nu, \quad 2K'_\nu(x) = -K_{\nu-1}(x) - K_{\nu+1}(x),\]} After some simple transformations of formula (74.13), it can be written as
+\[\dd I = \dd \omega \frac{\sqrt{3} e^3 H}{2\pi mc^2} F \left( \frac{\omega}{\omega_c} \right), \quad F(\xi) = \xi \int_{\xi}^{\infty} K_{\frac{1}{2}}(\xi) \dd \xi,\tag{74.17}\]
+where we use the notation
+\[\omega_c = \frac{3eH}{2mc} \left( \frac{\mathcal{E}}{mc^2} \right)^2.\tag{74.18}\]
+Figure 17 shows a graph of the function $F(\xi)$.
+
+where $K_{-\nu}(x) = K_\nu(x)$. In particular, it is easy to show that
+\[\Phi'(t) = -\frac{t}{\sqrt{3\pi}} K_{2/3} \left( \frac{2}{3} t^{3/2} \right).\]
+
+% Source PDF 216
+\origpage{204}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig017}
+  \caption{}\label{fig:17}
+\end{figure}
+Finally, a few comments on the case when the particle moves, not in a plane orbit, but in a helical trajectory, i.e.~has a longitudinal velocity (along the field) $v_{\parallel} = v \cos \chi$ (where $\chi$ is the angle between $\mathbf{H}$ and $\mathbf{v}$). The frequency of the rotational motion is given by the same formula (74.1), but now the vector $\mathbf{v}$ moves, not in a circle, but on the surface of a cone with its axis along $\mathbf{H}$ and with vertex angle $2\chi$. The total intensity of the radiation (defined as the total energy loss per sec from the particle) will differ from (74.2) in having $\mathbf{H}$ replaced by $H_{\perp} = H \sin \chi$.
+
+In the ultrarelativistic case the radiation is concentrated in directions near the generators of the ``velocity cone''. The spectral distribution and the total intensity (in the same sense as above) are obtained from (74.17) and (74.10) by the substitution $H \rightarrow H_{\perp}$. If we are talking about the intensity as seen in these directions by an observer at rest, then we must introduce an additional factor which takes into account the approach or moving away of the radiator (a particle moving in a circle). This factor is given by the ratio $\dd t/\dd t_{\text{obs}}$, where $\dd t_{\text{obs}}$ is the time interval between arrival at the observer of signals emitted by the source at an interval $\dd t$. It is obvious that
+\[\dd t_{\text{obs}} = \dd t \left( 1 - \frac{1}{c} v_{\parallel} \cos \vartheta \right),\]
+where $\vartheta$ is the angle between the directions of $\mathbf{k}$ and $\mathbf{H}$ (the latter being taken as the positive direction of the velocity $v_{\parallel}$). In the ultrarelativistic case, when the direction of $\mathbf{k}$ is close to the direction of $\mathbf{v}$, we have $\vartheta \approx \chi$, so that
+\[\frac{\dd t}{\dd t_{\text{obs}}} = \left( 1 - \frac{v_{\parallel}}{c} \cos \chi \right)^{-1} \approx \frac{1}{\sin^2 \chi}.\tag{74.19}\]
+\problems
+
+\problem Find the law of variation of energy with time for a charge moving in a circular orbit in a constant uniform magnetic field, and losing energy by radiation.
+
+\solution According to (74.2), we have for the energy loss per unit time:
+\[-\frac{\dd \mathcal{E}}{\dd t} = \frac{2e^4 H^2}{3m^4 c^7} (\mathcal{E}^2 - m^2 c^4)\]
+$\mathcal{E}$ is the energy of the particle). From this we find:
+\[\frac{\mathcal{E}}{mc^2} = \coth \left( \frac{2e^4 H^2}{3m^3 c^5} t - \text{const} \right)\]
+% Source PDF 217
+\origpage{205}%
+As $t$ increases, the energy decreases monotonically, approaching the value $\epsilon - mc^2$ (for complete stopping of the particle) asymptotically as $t \rightarrow \infty$.
+
+\problem Find the asymptotic formula for the spectral distribution of the radiation at large values of $n$ for a particle moving in a circle with a velocity which is not close to the velocity of light.
+
+\solution We use the well known asymptotic formula of the theory of Bessel functions
+\[J_n(n\epsilon) = \frac{1}{\sqrt{2\pi n}(1-\epsilon^2)^{1/4}} \left[ \frac{\epsilon}{1 + \sqrt{1-\epsilon^2}} e^{\sqrt{1-\epsilon^2}} \right]^n,\]
+which is valid for $n(1-\epsilon^2)^{3/2} \gg 1$. Using this formula, we find from (74.9):
+\[I_n = \frac{e^4 H^2 n^{1/2}}{2\sqrt{\pi m}^2 c^3} \left( 1 - \frac{v^2}{c^2} \right)^{5/4} \left[ \frac{v}{c} e^{\sqrt{1-v^2}} \right]^{2n} \left[ 1 + \sqrt{1 - \frac{v^2}{c^2}} \right]^{2n}.\]
+This formula is applicable for $n[1-(v^2/c^2)]^{3/2} \gg 1$; if in addition $1-(v^2/c^2)$ is small, the formula goes over into (74.15).
+
+\problem Find the polarization of the synchrotron radiation.
+
+\solution The electric field $E_n$ is calculated from the vector potential $A_n$ (74.6-7) according to the formula
+\[E_n = \frac{i}{k} (\mathbf{k} \times A_n) \cdot \mathbf{k} = -\frac{i}{k} \mathbf{k} (\mathbf{k} \cdot A_n) ; ik A_n.\]
+Let $\mathbf{e}_1, \mathbf{e}_2$ be unit vectors in the plane perpendicular to $\mathbf{k}$, where $\mathbf{e}_1$ is parallel to the $x$ axis and $\mathbf{e}_2$ lies in the $yz$ plane (their components are $\mathbf{e}_1 = (1, 0, 0)$, $\mathbf{e}_2 = (0, \sin \theta, -\cos \theta)$; the vectors $\mathbf{e}_1, \mathbf{e}_2$ and $\mathbf{k}$ form a right-hand system. Then the electric field will be:
+\[E_n = ik A_{xn} \mathbf{e}_1 + ik \sin \theta A_{yn} \mathbf{e}_2,\]
+or, dropping the unimportant common factors:
+\[E_n \sim \frac{v}{c} J_n \left( \frac{nv}{c} \cos \theta \right) \mathbf{e}_1 + \tan \theta J_n \left( \frac{nv}{c} \cos \theta \right) \ii \mathbf{e}_2.\]
+The wave is elliptically polarized (see \S{}48).
+
+In the ultrarelativistic case, for large $n$ and small angles $\theta$, the functions $J_n$ and $J_n'$ are expressed in terms of $K_{1/3}$ and $K_{2/3}$, where we set
+\[1 - \frac{v^2}{c^2} \cos^2 \theta \approx 1 - \frac{v^2}{c^2} ; \theta^2 = \left( \frac{mc^2}{\epsilon} \right)^2 ; \theta^2\]
+in the arguments. As a result we get:
+\[E_n = \mathbf{e}_1 \psi K_{2/3} \left( \frac{n}{3} \psi^3 \right) ; \ii \mathbf{e}_2 / \theta K_{1/3} \left( \frac{n}{3} \psi^3 \right), \quad \psi = \sqrt{\left( \frac{mc^2}{\epsilon} \right)^2 + \theta^2}.\]
+For $\theta = 0$ the elliptical polarization degenerates into linear polarization along $\mathbf{e}_1$. For large $\theta(|\theta| \gg mc^2/\epsilon, n\theta^3 \gg 1)$, we have $K_{1/3}(x) \approx K_{2/3}(x) \approx \sqrt{\pi/2x} e^{-x^2}$, and the polarization tends to become circular: $E_n \sim \mathbf{e}_1 + \ii \mathbf{e}_2$; the intensity of the radiation, however, also becomes exponentially small. In the intermediate range of angles the minor axis of the ellipse lies along $\mathbf{e}_2$ and the major axis along $\mathbf{e}_1$. The direction of rotation depends on the sign of the angle $\theta$ ($\theta > 0$ if the directions of $\mathbf{H}$ and $\mathbf{k}$ lie on opposite sides of the orbit plane, as shown in Fig.~16).
+
+\section{Radiation damping}
+
+In \S{}65 we showed that the expansion of the potentials of the field of a system of charges in a series of powers of $v/c$ leads in the second approximation to a Lagrangian completely describing (in this approximation) the motion of the charges. We now continue the expansion of the field to terms of higher order and discuss the effects to which these terms lead.
+
+% Source PDF 218
+\origpage{206}%
+In the expansion of the scalar potential
+\[\phi = \int \frac{1}{R} \rho_t - \frac{R}{c} \dd V,\]
+the term of third order in $1/c$ is
+\[\phi^{(3)} = -\frac{1}{6c^3} \frac{\partial^3}{\partial t^3} \int R^2 \rho \dd V,\tag{75.1}\]
+For the same reason as in the derivation following (65.3), in the expansion of the vector potential we need only take the term of second order in $1/c$, that is,
+\[\mathbf{A}^{(2)} = -\frac{1}{c^2} \frac{\partial}{\partial t} \int \mathbf{j} \dd V.\tag{75.2}\]
+We make a transformation of the potentials:
+\[\phi' = \phi - \frac{1}{c} \frac{\partial f}{\partial t}, \quad \mathbf{A}' = \mathbf{A} + \nabla  f,\]
+choosing the function $f$ so that the scalar potential $\phi'^{(3)}$ becomes zero:
+\[f = -\frac{1}{6c^2} \frac{\partial^2}{\partial t^2} \int R^2 \rho \dd V.\]
+Then the new vector potential is equal to
+\[\begin{aligned} \mathbf{A}'^{(2)} &= -\frac{1}{c^2} \frac{\partial}{\partial t} \int \mathbf{j} \dd V - \frac{1}{6c^2} \frac{\partial^2}{\partial t^2} \nabla \int R^2 \rho \dd V \\ &= -\frac{1}{c^2} \frac{\partial}{\partial t} \int \mathbf{j} \dd V - \frac{1}{3c^2} \frac{\partial^2}{\partial t^2} \int \mathbf{R} \rho \dd V. \end{aligned}\]
+Making the transition from the integral to a sum over individual charges, we get for the first term on the right the expression
+\[-\frac{1}{c^2} \sum e\dot{\mathbf{v}}.\]
+In the second term, we write $\mathbf{R} = \mathbf{R}_0 - \mathbf{r}$, where $\mathbf{R}_0$ and $\mathbf{r}$ have their usual meaning (see \S{}66); then $\dot{\mathbf{R}} = -\dot{\mathbf{r}} = -\mathbf{v}$ and the second term takes the form
+\[\frac{1}{3c^2} \sum e\dot{\mathbf{v}}.\]
+Thus,
+\[\mathbf{A}'^{(2)} = -\frac{2}{3c^2} \sum e\dot{\mathbf{v}}.\tag{75.3}\]
+The magnetic field corresponding to this potential is zero ($\mathbf{H} = \nabla\times  \mathbf{A}'^{(2)} = 0$), since $\mathbf{A}'^{(2)}$ does not contain the coordinates explicitly. The electric field $\mathbf{E} = -(1/c)\dot{\mathbf{A}}'^{(2)}$ is
+\[\mathbf{E} = \frac{2}{3c^3} \mathbf{d},\tag{75.4}\]
+where $\mathbf{d}$ is the dipole moment of the system.
+
+% Source PDF 219
+\origpage{207}%
+Thus the third order terms in the expansion of the field lead to certain additional forces acting on the charges, not contained in the Lagrangian (65.7); these forces depend on the time derivatives of the accelerations of the charges.
+
+Let us consider a system of charges carrying out a stationary motion\fn{More precisely, a motion which, although it would have been stationary if radiation were neglected, proceeds with continual slowing down.} and calculate the average work done by the field (75.4) per unit time. The force acting on each charge $\mathbf{e}$ is $\mathbf{f} = e\mathbf{E}$, that is,
+\[\mathbf{f} = \frac{2e}{3c^3} d \mathbf{d}.\tag{75.5}\]
+The work done by this force in unit time is $\mathbf{f} \cdot \mathbf{v}$, so that the total work performed on all the charges is equal to the sum, taken over all the charges:
+\[\sum \mathbf{f} \cdot \mathbf{v} = \frac{2}{3c^3} d \cdot \sum e\mathbf{v} = \frac{2}{3c^3} d \cdot \mathbf{d} = \frac{2}{3c^3} \frac{\dd }{\dd t} (d \cdot d) - \frac{2}{3c^3} (d)^2.\]
+When we average over the time, the first term vanishes, so that the average work is equal to
+\[\overline{\sum \mathbf{f} \cdot \mathbf{v}} = -\frac{2}{3c^3} \dd ^2.\tag{75.6}\]
+The expression standing on the right is (except for a sign reversal) just the average energy radiated by the system in unit time [see (67.8)]. Thus, the forces (75.5) appearing in third approximation, describe the reaction of the radiation on the charges. These forces are called \emph{radiation damping} or \emph{Lorentz frictional forces}.
+
+Simultaneously with the energy loss from a radiating system of charges, there also occurs a certain loss of angular momentum. The decrease in angular momentum per unit time, $\dd \mathbf{M}/\dd t$, is easily calculated with the aid of the expression for the damping forces. Taking the time derivative of the angular momentum $\mathbf{M} = \sum \mathbf{r} \times \mathbf{p}$, we have $\dot{\mathbf{M}} = \sum \mathbf{r} \times \dot{\mathbf{p}}$, since $\sum \mathbf{r} \times \mathbf{p} = \sum m(\mathbf{v} \times \mathbf{v}) \equiv 0$. We replace the time derivative of the momentum of the particle by the friction force (75.5) acting on it, and find
+\[\dot{\mathbf{M}} = \sum \mathbf{r} \times \mathbf{f} = \frac{2}{3c^3} \sum e\mathbf{r} \times d \mathbf{d} = \frac{2}{3c^3} d \times d \mathbf{d}.\]
+We are interested in the time average of the loss of angular momentum for a stationary motion, just as before, we considered the time average of the energy loss. Writing
+\[d \times d \mathbf{d} = \frac{\dd }{\dd t} (d \times d) - d \times d \mathbf{d}\]
+and noting that the time derivative (first term) vanishes on averaging, we finally obtain the following expression for the average loss of angular momentum of a radiating system:\fn{In agreement with the result (3) obtained in problem 2 of \S{}72.}
+\[\frac{\overline{\dd \mathbf{M}}}{\dd t} = -\frac{2}{3c^3} \overline{d \times d}.\tag{75.7}\]
+Radiation damping occurs also for a single charge moving in an external field. It is equal to
+\[\mathbf{f} = \frac{2e^2}{3c^3} \ddot{\mathbf{v}}.\tag{75.8}\]
+% Source PDF 220
+\origpage{208}%
+For a single charge, we can always choose such a system of reference that the charge at the given moment is at rest in it. If, in this reference frame, we calculate the higher terms in the expansion of the field produced by the charge, it turns out that they have the following property. As the radius vector $R$ from the charge to the field point approaches zero, all these terms become zero. Thus in the case of a single charge, formula (75.8) is an exact formula for the reaction of the radiation, in the system of reference in which the charge is at rest.
+
+Nevertheless, we must keep in mind that the description of the action of the charge ``on itself'' with the aid of the damping force is unsatisfactory in general, and contains contradictions. The equation of motion of a charge, in the absence of an external field, on which only the force (75.8) acts, has the form
+\[m\dot{v} = \frac{2e^2}{3c^3} \ddot{v}.\]
+This equation has, in addition to the trivial solution $v = \text{const}$, another solution in which the acceleration $\dot{v}$ is proportional to $\exp(3mc^3 t/2e^2)$, that is, increases indefinitely with the time. This means, for example, that a charge passing through any field, upon emergence from the field, would have to be infinitely ``self-accelerated''. The absurdity of this result is evidence for the limited applicability of formula (75.8).
+
+One can raise the question of how electrodynamics, which satisfies the law of conservation of energy, can lead to the absurd result that a free charge increases its energy without limit. Actually the root of this difficulty lies in the earlier remarks (\S{}37) concerning the infinite electromagnetic ``intrinsic mass'' of elementary particles. When in the equation of motion we write a finite mass for the charge, then in doing this we essentially assign to it formally an infinite negative ``intrinsic mass'' of nonelectromagnetic origin, which together with the electromagnetic mass should result in a finite mass for the particle. Since, however, the subtraction of one infinity from another is not an entirely correct mathematical operation, this leads to a series of further difficulties, among which is the one mentioned here.
+
+In a system of coordinates in which the velocity of the particle is small, the equation of motion when we include the radiation damping has the form
+\[m\dot{v} = e\mathbf{E} + \frac{e}{c} \mathbf{v} \times \mathbf{H} + \frac{2}{3} \frac{e^2}{c^3} \ddot{v}.\tag{75.9}\]
+From our discussion, this equation is applicable only to the extent that the damping force is small compared with the force exerted on the charge by the external field.
+
+To clarify the physical meaning of this condition, we proceed as follows. In the system of reference in which the charge is at rest at a given moment, the second time derivative of the velocity is equal, neglecting the damping force, to
+\[\ddot{v} = \frac{e}{m} \dot{\mathbf{E}} + \frac{e}{mc} \dot{v} \times \mathbf{H}.\]
+In the second term we substitute (to the same order of accuracy) $\dot{v} = (e/m)\mathbf{E}$, and obtain
+\[\ddot{v} = \frac{e}{m} \dot{\mathbf{E}} + \frac{e^2}{m^2 c} \mathbf{E} \times \mathbf{H}.\]
+Corresponding to this, the damping force consists of two terms:
+\[\mathbf{f} = \frac{2e^3}{3mc^3} \dot{\mathbf{E}} + \frac{2e^4}{3m^2 c^4} \mathbf{E} \times \mathbf{H}.\tag{75.10}\]
+% Source PDF 221
+\origpage{209}%
+If $\omega$ is the frequency of the motion, then $\dot{E}$ is proportional to $\omega E$ and, consequently, the first term is of order $(e^3\omega/mc^3)E$; the second is of order $(e^4/m^2c^4)EH$. Therefore the condition for the damping force to be small compared with the force $eE$ exerted by the external field on the charge gives, first of all,
+\[\frac{e^2}{mc^3} \omega \ll 1,\]
+or, introducing the wavelength $\lambda \sim c/\omega$,
+\[\lambda \gg \frac{e^2}{mc^2}.\tag{75.11}\]
+Thus formula (75.8) for the radiation damping is applicable only if the wavelength of the radiation incident on the charge is large compared with the ``\emph{radius}'' of the charge $e^2/mc^2$. We see that once more a distance of order $e^2/mc^2$ appears as the limit at which electrodynamics leads to internal contradictions (see \S{}37).
+
+Secondly, comparing the second term in the damping force to the force $eE$, we find the condition
+\[H \ll \frac{m^2c^4}{e^3}.\tag{75.12}\]
+Thus it is also necessary that the field itself be not too large. A field of order $m^2c^4/e^3$ also represents a limit at which classical electrodynamics leads to internal contradictions. Also we must remember here that actually, because of quantum effects, electrodynamics is already not applicable for considerably smaller fields.\fn{For fields of order $m^2c^3/\hbar e$, i.e., when $\hbar\omega_H \sim mc^2$. This limit is $\hbar c/e^2 = 137$ times smaller than the limit set by the condition (75.12). The ratio of these distances to $R_0$ is of order $\hbar c/e^2 \sim 137$.}
+
+To avoid misunderstanding, we remind the reader that the wavelength in (75.11) and the field value in (75.12) refer to the system of reference in which the particle is at rest at the given moment.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Calculate the time in which two attracting charges, performing an elliptic motion (with velocity small compared with the velocity of light) and losing energy due to radiation, ``fall in'' toward each other.
+
+\solution Assuming that the relative energy loss in one revolution is small, we can equate the time derivative of the energy to the average intensity of the radiation (which was determined in problem 1 of \S{}70):
+\[\frac{\dd |\mathcal{E}|}{\dd t} = \frac{(2|\mathcal{E}|)^{3/2}\mu^{5/2}\alpha^3}{3c^3M^5} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \left( 3 - \frac{2|\mathcal{E}|M^2}{\mu\alpha^2} \right),\tag{1}\]
+where $\alpha = |e_1 e_2|$. Together with the energy, the particles lose angular momentum. The loss of angular momentum per unit time is given by formula (75.7); substituting the expression (70.1) for $\mathbf{d}$, and noting that $\mu\ddot{r} = -\alpha r/r^3$ and $\mathbf{M} = \mu r \times \mathbf{v}$, we find:
+\[\frac{\dd \mathbf{M}}{\dd t} = -\frac{2\alpha}{3c^3} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \frac{\mathbf{M}}{r^3}.\]
+We average this expression over a period of the motion. Because of the slowness of the changes in $\mathbf{M}$, it is sufficient to average on the right only over $r^{-3}$; this average value is computed in precisely the same way as the average of $r^{-4}$ was found in problem 1 of \S{}70. As a result we find for the
+% Source PDF 222
+\origpage{210}%
+average loss of angular momentum per unit time the following expression:
+\[\frac{\dd M}{\dd t} = - \frac{2\alpha(2\mu|\epsilon|)^{3/2}}{3c^3M^2} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2\tag{2}\]
+[as in equation (1), we omit the average sign]. Dividing (1) by (2), we get the differential equation
+\[\frac{\dd |\epsilon|}{\dd M} = - \frac{\mu\alpha^2}{2M^3} \left( 3 - 2 \frac{|\epsilon|M^2}{\mu\alpha^2} \right),\]
+which, on integration, gives:
+\[|\epsilon| = \frac{\mu\alpha^2}{2M^2} \left( 1 - \frac{M^3}{M_0^3} \right) \pm \frac{|\epsilon_0|}{M_0} M.\tag{3}\]
+The constant of integration is chosen so that for $M = M_0$, we have $\epsilon = \epsilon_0$, where $M_0$ and $\epsilon_0$ are the initial angular momentum and energy of the particles.
+
+The ``falling in'' of the particles toward one another corresponds to $M \rightarrow 0$. From (3) we see that then $\epsilon \rightarrow -\infty$.
+
+We note that the product $|\epsilon|M^2$ tends toward $\mu\alpha^2/2$, and from formula (70.3) it is clear that the eccentricity $\epsilon \rightarrow 0$, i.e.~as the particles approach one another, the orbit approaches a circle. Substituting (3) in (2), we determine the derivative $\dd t/\dd M$ expressed as a function of $M$, after which integration with respect to $M$ between the limits $M_0$ and 0 gives the time of fall:
+\[t_{\text{fall}} = \frac{c^3M_0^5}{\alpha\sqrt{2}|\epsilon_0|\mu^3} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^{-2} (\sqrt{\mu\alpha^2} \cdot \sqrt{2M_0^2|\epsilon_0|})^{-2}.\]
+\section{Radiation damping in the relativistic case}
+
+We derive the relativistic expression for the radiation damping (for a single charge), which is applicable also to motion with velocity comparable to that of light. This force is now a four-vector $g^i$, which must be included in the equation of motion of the charge, written in four-dimensional form:
+\[mc \frac{\dd u^i}{\dd s} = \frac{e}{c} F^{ik} u_k + g^i.\tag{76.1}\]
+To determine $g^i$ we note that for $v \ll c$, its three space components must go over into the components of the vector $\mathbf{f}/c$ (75.8). It is easy to see that the vector $(2e^2/3c)/(\dd ^2u^i/\dd s^2)$ has this property. However, it does not satisfy the identity $g^i u_i = 0$, which is valid for any force four-vector. In order to satisfy this condition, we must add to the expression given, a certain auxiliary four-vector, made up from the four-velocity $u^i$ and its derivatives. The three space components of this vector must become zero in the limiting case $v = 0$, in order not to change the correct values of $\mathbf{f}$ which are already given by $(2e^2/3c)/(\dd ^2u^i/\dd s^2)$. The four-vector $u^i$ has this property, and therefore the required auxiliary term has the form $\alpha u^i$. The scalar $\alpha$ must be chosen so that we satisfy the auxiliary relation $g^i u_i = 0$. As a result we find
+\[g^i = \frac{2e^2}{3c} \left( \frac{\dd ^2u^i}{\dd s^2} - u^i u^k \frac{\dd ^2u_k}{\dd s^2} \right).\tag{76.2}\]
+In accordance with the equations of motion, this expression can be written in another form, by expressing $\dd ^2u^i/\dd s^2$ directly in terms of the field tensor of the external field acting on the
+% Source PDF 223
+\origpage{211}%
+particle:
+\[\frac{\dd u^i}{\dd s} = \frac{e}{mc^2} F^{ik} u_k,\]
+\[\frac{\dd ^2u^i}{\dd s^2} = \frac{e}{mc^2} \frac{\partial F^{ik}}{\partial x^l} u_k u^l + \frac{e^2}{m^2 c^4} F^{ik} F_{kl} u^l.\]
+In making substitutions, we must keep in mind that the product of the tensor $\partial F^{ik}/\partial x^l$, which is antisymmetric in the indices $i, k$, and the symmetric tensor $u_i u_k$ gives identically zero. So,
+\[g^i = \frac{2e^3}{3mc^3} \frac{\partial F^{ik}}{\partial x^l} u_k u^l - \frac{2e^4}{3m^2 c^5} F^{il} F_{kl} u^k + \frac{2e^4}{3m^2 c^5} (F_{kl} u^l)(F^{km} u_m) u^i.\tag{76.3}\]
+The integral of the four-force $g^i$ over the world line of the motion of a charge, passing through a given field, must coincide (except for opposite sign) with the total four-momentum $\Delta P^i$ of the radiation from the charge [just as the average value of the work of the force $\mathbf{f}$ in the nonrelativistic case coincides with the intensity of dipole radiation; see (75.6)]. It is easy to check that this is actually so. The first term in (76.2) goes to zero on performing the integration, since at infinity the particle has no acceleration, i.e.~$(\dd u^i/\dd s) = 0$. We integrate the second term by parts and get:
+\[- \int g^l \dd s = \frac{2e^2}{3c} \int u^k u^l \frac{\dd ^2 u_k}{\dd s^2} \dd s = - \frac{2e^2}{3c} \int \frac{\dd u_k}{\dd s} \frac{\dd u^k}{\dd s} \dd x^l\]
+which coincides exactly with (73.4).
+
+When the velocity of the particle approaches the velocity of light, those terms in the space components of the four-vector (76.3) increase most rapidly which contain the components of the four-velocity in the third degree. Therefore, keeping only these terms in (76.3) and using the relation (9.18) between the space components of the four-vector $g^i$ and the three-dimensional force $\mathbf{f}$, we find for the latter:
+\[\mathbf{f} = \frac{2e^4}{3m^2 c^5} (F_{kl} u^l)(F^{km} u_m) \mathbf{n},\]
+where $\mathbf{n}$ is a unit vector in the direction of $\mathbf{v}$. Consequently, in this case the force $\mathbf{f}$ is opposite to the velocity of the particle; choosing the latter as the $X$ axis, and writing out the four-dimensional expressions, we obtain:
+\[f_x = - \frac{2e^4}{3m^2 c^4} \frac{(E_y - H_z)^2 + (E_z + H_y)^2}{1 - \frac{v^2}{c^2}}\tag{76.4}\]
+(where we have set $v = c$ everywhere except in the denominator).
+
+We see that for an ultrarelativistic particle, the radiation damping is proportional to the square of its energy.
+
+Let us call attention to the following interesting situation. Earlier we pointed out that the expression obtained for the radiation damping is applicable only to fields which (in the reference system $K_0$, in which the particle is at rest) are small compared with $m^2 c^4/e^3$. Let $F$ be the order of magnitude of the external field in the reference system $K$, in which the particle moves with velocity $v$. Then in the $K_0$ frame, the field has the order of magnitude
+% Source PDF 224
+\origpage{212}%
+$F/\sqrt{1-v^2/c^2}$ (see the transformation formulas in \S{}24). Therefore $F$ must satisfy the condition
+\[\frac{e^3 F}{m^2 c^4 \sqrt{1 - \frac{v^2}{c^2}}} \ll 1.\tag{76.5}\]
+At the same time, the ratio of the damping force (76.4) to the external force ($\sim eF$) is of the order of
+\[\frac{e^3 F}{m^2 c^4 \left(1 - \frac{v^2}{c^2}\right)},\]
+and we see that, even though the condition (76.5) is satisfied, it may happen (for sufficiently high energy of the particle) that the damping force is large compared with the ordinary Lorentz force acting on the particle in the electromagnetic field.\fn{We should emphasize that this result does not in any way contradict the derivation given earlier of the relativistic expression for the four-force $g^i$, in which it was assumed to be ``small'' compared with the four-force $(e/c)F^{ik}u_k$. It is sufficient to satisfy the requirement that the components of one vector be small compared to those of another in just one frame of reference; by virtue of relativistic invariance, the four-dimensional formulas obtained on the basis of such an assumption will be valid in any other reference frame.} Thus for an ultrarelativistic particle we can have the case where the radiation damping is the main force acting on the particle.
+
+In this case the loss of (kinetic) energy of the particle per unit length of path can be equated to the damping force $f_x$ alone; keeping in mind that the latter is proportional to the square of the energy of the particle, we write
+\[\frac{\dd \mathcal{E}_{\text{kin}}}{\dd x} = -k(x) \mathcal{E}_{\text{kin}}^2,\]
+where we denote by $k(x)$ the coefficient, depending on the $x$ coordinate and expressed in terms of the transverse components of the field in accordance with (76.4). Integrating this differential equation, we find
+\[\frac{1}{\mathcal{E}_{\text{kin}}} = \frac{1}{\mathcal{E}_0} + \int_{-\infty}^x k(x) \dd x,\]
+where $\mathcal{E}_0$ represents the initial energy of the particle (its energy for $x \rightarrow -\infty$). In particular, the final energy $\mathcal{E}_1$ of the particle (after passage of the particle through the field) is given by the formula
+\[\frac{1}{\mathcal{E}_1} = \frac{1}{\mathcal{E}_0} + \int_{-\infty}^{+\infty} k(x) \dd x.\]
+We see that for $\mathcal{E}_0 \rightarrow \infty$, the final $\mathcal{E}_1$ approaches a constant limit independent of $\mathcal{E}_0$ (I. Pomeranchuk, 1939). In other words, after passing through the field, the energy of the particle cannot exceed the energy $\mathcal{E}_{\text{crit}}$, defined by the equation
+\[\frac{1}{\mathcal{E}_{\text{crit}}} = \int_{-\infty}^{+\infty} k(x) \dd x,\]
+% Source PDF 225
+\origpage{213}%
+or, substituting the expression for $k(x)$,
+\[\delta_{\text{crit}}^{-1} = \frac{2}{3m^2c^4} \left( \frac{e^2}{mc^2} \right)^2 \int_{-\infty}^{+\infty} [(E_y - H_z)^2 + (E_z + H_y)^2] \dd x.\tag{76.6}\]
+\problems
+
+\problem Calculate the limiting energy which a particle can have after passing through the field of a magnetic dipole $m$; the vector $m$ and the direction of motion lie in a plane.
+
+\solution We choose the plane passing through the vector $m$ and the direction of motion as the $XZ$ plane, where the particle moves parallel to the $X$ axis at a distance $\rho$ from it. For the transverse components of the field of the magnetic dipole we have (see 44.4):
+\[H_y = 0,\]
+\[H_z = \frac{3(m \cdot r)_z - m_z r^2}{r^2} = \frac{m}{(\rho^2 + x^2)^{5/2}} \{3(\rho \cos \phi + x \sin \phi)\rho - (\rho^2 + x^2) \cos \phi\}\]
+($\phi$ is the angle between $m$ and the $Z$ axis). Substituting in (76.6) and performing the integration, we obtain
+\[\frac{1}{\delta_{\text{crit}}} = \frac{m^2\pi}{64m^2c^4\rho^5} \left( \frac{e^2}{mc^2} \right)^2 (15 + 26 \cos^2 \phi).\]
+\problem Write the three-dimensional expression for the damping force in the relativistic case.
+
+\solution Calculating the space components of the four-vector (76.3), we find
+\[\begin{aligned} \mathbf{f} = \frac{2e^3}{3mc^3} \left( 1 - \frac{v^2}{c^2} \right)^{-1/2} \left\{ \left( \frac{\partial}{\partial t} + \mathbf{v} \cdot \nabla \right) \mathbf{E} + \frac{1}{c} \mathbf{v} \times \left( \frac{\partial}{\partial t} + \mathbf{v} \cdot \nabla \right) \mathbf{H} \right\} + \\ + \frac{2e^4}{3m^2c^4} \left\{ \mathbf{E} \times \mathbf{H} + \frac{1}{c} \mathbf{H} \times (\mathbf{H} \times \mathbf{v}) + \frac{1}{c} \mathbf{E}(\mathbf{v} \cdot \mathbf{E}) \right\} - \\ - \frac{2e^4}{3m^2c^5 \left( 1 - \frac{v^2}{c^2} \right)} \mathbf{v} \left\{ \left( \mathbf{E} + \frac{1}{c} \mathbf{v} \times \mathbf{H} \right)^2 - \frac{1}{c^2} (\mathbf{E} \cdot \mathbf{v})^2 \right\}. \end{aligned}\]
+\section{Spectral resolution of the radiation in the ultrarelativistic case}
+
+Earlier (in \S{}73) it was shown that the radiation from an ultrarelativistic particle is directed mainly in the forward direction, along the velocity of the particle: it is contained almost entirely within the small range of angles
+\[\Delta\theta \sim \sqrt{1 - \frac{v^2}{c^2}}\]
+around the direction of $\mathbf{v}$.
+
+In evaluating the spectral resolution of the radiation, the relation between the magnitude of the angular range $\Delta\theta$ and the angle of deflection $\alpha$ of the particle in passing through the external electromagnetic field is essential.
+
+The angle $\alpha$ can be calculated as follows. The change in the transverse (to the direction of motion) momentum of the particle is of the order of the product of the transverse force $e\mathbf{F}$\fn{If we choose the $X$ axis along the direction of motion of the particle, then $(e\mathbf{F})^2$ is the sum of the squares of the $y$ and $z$ components of the Lorentz force, $e\mathbf{E} + e\mathbf{v}/c \times \mathbf{H}$, in which we can here set $\mathbf{v} \cong c$:
+\[\mathbf{F}^2 = (E_y - H_z)^2 + (E_z + H_y)^2.\]}
+
+% Source PDF 226
+\origpage{214}%
+and the time of passage through the field, $t \sim a/v \cong a/c$ (where $a$ is the distance within which the field is significantly different from 0). The ratio of this quantity to the momentum
+\[p = \frac{mv}{\sqrt{1-v^2/c^2}} \cong \frac{mc}{\sqrt{1-v^2/c^2}}\]
+determines the order of magnitude of the small angle $\alpha$:
+\[\alpha \sim \frac{eFa}{mc^2} \sqrt{1 - \frac{v^2}{c^2}}.\]
+Dividing by $\Delta\theta$, we find:
+\[\frac{\alpha}{\Delta\theta} \sim \frac{eFa}{mc^2}.\tag{77.1}\]
+We call attention to the fact that the ratio does not depend on the velocity of the particle, and is completely determined by the properties of the external field itself.
+
+We assume first that
+\[eFa \gg mc^2,\tag{77.2}\]
+that is, the total deflection of the particle is large compared with $\Delta\theta$. Then we can say that radiation in a given direction occurs mainly from that portion of the trajectory in which the velocity of the particle is almost parallel to that direction (subtending with it an angle in the interval $\Delta\theta$) and the length of this segment is small compared with $a$. The field $F$ can be considered constant within this segment, and since a small segment of a curve can be considered as an arc of a circle, we can apply the results obtained in \S{}74 for radiation during uniform motion in a circle (replacing $H$ by $F$). In particular, we may state that the main part of the radiation is concentrated in the frequency range
+\[\omega \sim \frac{eF}{mc \left(1 - \frac{v^2}{c^2}\right)}\tag{77.3}\]
+[see (74.16)].
+
+In the opposite limiting case,
+\[eFa \ll mc^2,\tag{77.4}\]
+the total angle of deflection of the particle is small compared with $\Delta\theta$. In this case the radiation is directed mainly into the narrow angular range $\Delta\theta$ around the direction of motion, while radiation arrives at a given point from the whole trajectory.
+
+To compute the spectral distribution of the intensity, it is convenient to start in this case from the Lienard--Wiechert expressions (73.8) for the field in the wave zone. Let us compute the Fourier component
+\[\mathbf{E}_\omega = \frac{1}{2\pi} \int_{-\infty}^{\infty} \mathbf{E} \e^{\ii \omega t} \dd t.\]
+The expression on the right of formula (73.8) is a function of the retarded time $t'$, which is determined by the condition $t' = t - R(t')/c$. At large distances from a particle which is moving with an almost constant velocity $v$, we have:
+\[t' \cong t - \frac{R_0}{c} + \frac{1}{c} \mathbf{n} \cdot \mathbf{r}(t') \cong t - \frac{R_0}{c} + \frac{1}{c} \mathbf{n} \cdot \mathbf{v}t'\]
+% Source PDF 227
+\origpage{215}%
+($\mathbf{r} = \mathbf{r}(t') \cong \mathbf{v}t'$ is the radius vector of the particle), or
+\[t = t' \left( 1 - \frac{\mathbf{n} \cdot \mathbf{v}}{c} \right) + \frac{R_0}{c}.\]
+We replace the $t$ integration by an integration over $t'$, by setting
+\[\dd t = \dd t' \left( 1 - \frac{\mathbf{n} \cdot \mathbf{v}}{c} \right),\]
+and obtain:
+\[\mathbf{E}_\omega = \frac{e}{c^2} \frac{\e^{ikR_0}}{R_0 \left( 1 - \frac{\mathbf{n} \cdot \mathbf{v}}{c} \right)^2} \int_{-\infty}^{\infty} \mathbf{n} \times \left\{ \left( \mathbf{n} - \frac{\mathbf{v}}{c} \right) \times \mathbf{w}(t') \right\} \e^{\ii \omega t'} \left( 1 - \frac{\mathbf{n} \cdot \mathbf{v}}{c} \right) \dd t'.\]
+We treat the velocity $\mathbf{v}$ as constant; only the acceleration $\mathbf{w}(t')$ is variable. Introducing the notation
+\[\omega' = \omega \left( 1 - \frac{\mathbf{n} \cdot \mathbf{v}}{c} \right),\tag{77.5}\]
+and the corresponding frequency component of the acceleration, we write $\mathbf{E}_\omega$ in the form
+\[\mathbf{E}_\omega = \frac{e}{c^2} \frac{\e^{ikR_0}}{R_0} \left( \frac{\omega}{\omega'} \right)^2 \mathbf{n} \times \left\{ \left( \mathbf{n} - \frac{\mathbf{v}}{c} \right) \times \mathbf{w}_\omega \right\}.\]
+Finally from (66.9) we get for the energy radiated into solid angle $\dd \omega$, with frequency in $\dd \omega$:
+\[\dd \mathcal{E}_{\mathbf{n}\omega} = \frac{e^2}{2\pi c^3} \left( \frac{\omega}{\omega'} \right)^4 \left| \mathbf{n} \times \left\{ \left( \mathbf{n} - \frac{\mathbf{v}}{c} \right) \times \mathbf{w}_\omega \right\} \right|^2 \dd \omega \frac{\dd \omega}{2\pi}.\tag{77.6}\]
+An estimate of the order of magnitude of the frequencies in which the radiation is mainly concentrated in the case of (77.4) is easily made by noting that the Fourier component $\mathbf{w}_\omega$ is significantly different from zero only if the time $1/\omega'$, or
+\[\frac{1}{\omega \left( 1 - \frac{v^2}{c^2} \right)}\]
+is of the same order as the time $a/v \sim a/c$ during which the acceleration of the particle changes significantly. Therefore we find:
+\[\omega \sim \frac{c}{a \left( 1 - \frac{v^2}{c^2} \right)}.\tag{77.7}\]
+The energy dependence of the frequency is the same as in (77.3), but the coefficient is different.
+
+In the treatment of both cases (77.2) and (77.4) it was assumed that the total loss of energy by the particle during its passage through the field was relatively small. We shall now show that the first of these cases also covers the problem of the radiation by an ultrarelativistic particle, whose total loss of energy is comparable with its initial energy.
+
+% Source PDF 228
+\origpage{216}%
+The total loss of energy by the particle in the field can be determined from the work of the Lorentz frictional force. The work done by the force (76.4) over the path $\sim a$ is of order
+\[af \sim \frac{e^4 F^2 a}{m^2 c^4 \left(1 - \frac{v^2}{c^2}\right)}.\]
+In order for this to be comparable with the total energy of the particle,
+\[mc^2 / \sqrt{1 - \frac{v^2}{c^2}},\]
+the field must exist at distances
+\[a \sim \frac{m^3 c^6}{e^4 F^2} \sqrt{1 - \frac{v^2}{c^2}}.\]
+But then condition (77.2) is satisfied automatically:
+\[aeF \sim \frac{m^3 c^6}{e^3 F} \sqrt{1 - \frac{v^2}{c^2}} \gg mc^2,\]
+since the field $F$ must necessarily satisfy condition (76.5)
+\[\frac{F}{\sqrt{1 - \frac{v^2}{c^2}}} \ll \frac{m^2 c^4}{e^3},\]
+since otherwise we could not even apply ordinary electrodynamics.
+
+\problems
+
+\problem Determine the spectral distribution of the total (over all directions) radiation intensity for the condition (77.2).
+
+\solution For each element of length of the trajectory, the radiation is determined by (74.13), where we must replace $H$ by the value of the transverse force $F$ at the given point and, in addition, we must go over from a discrete to a continuous frequency spectrum. This transformation is accomplished by formally multiplying by $\dd n$ and the replacement
+\[I_n \dd n = I_n \frac{\dd n}{\dd \omega} \dd \omega = I_n \frac{\dd \omega}{\omega_0}.\]
+Next, integrating over all time, we obtain the spectral distribution of the total radiation in the following form:
+\[\dd \sigma_\omega = -\dd \omega \frac{2e^2\omega}{\sqrt{\pi c}} \left(1 - \frac{v^2}{c^2}\right) \int_{-\infty}^{+\infty} \left[ \frac{1}{u} \Phi'(u) + \frac{1}{2} \int_u^\infty \Phi(u) \dd u \right] \dd t,\]
+where $\Phi(u)$ is the Airy function of the argument
+\[u = \left[ \frac{mc\omega}{eF} \left(1 - \frac{v^2}{c^2}\right) \right]^{2/3}.\]
+The integrand depends on the integration variable $t$ implicitly through the quantity $u$ ($F$ and with it $u$, varies along the trajectory of the particle; for a given motion this variation can be considered as a time dependence).
+
+% Source PDF 229
+\origpage{217}%
+\problem Determine the spectral distribution of the total (over all directions) radiated energy for the condition (77.4).
+
+\solution Keeping in mind that the main role is played by the radiation at small angles to the direction of motion, we write:
+\[\omega' = \omega \left( 1 - \frac{v}{c} \cos \theta \right) \cong \omega \left( 1 - \frac{v}{c} + \frac{\theta^2}{2} \right) \cong \frac{\omega}{2} \left( 1 - \frac{v^2}{c^2} + \theta^2 \right).\]
+We replace the integration over angles $\dd \phi = \sin \theta \dd \theta \dd \phi \cong \theta \dd \theta \dd \phi$ in (77.6) by an integration over $\dd \phi \dd \omega'/\omega$. In writing out the square of the vector triple product in (77.6) it must be remembered that in the ultrarelativistic case the longitudinal component of the acceleration is small compared with the transverse component [in the ratio $1 - (v^2/c^2)$], and that in the present case we can, to sufficient accuracy, consider $\mathbf{w}$ and $\mathbf{v}$ to be mutually perpendicular. As a result, we find for the spectral distribution of the total radiation the following formula:
+\[\dd \sigma_\omega = \frac{e^2 \omega \dd \omega}{2\pi c^3} \int_{\frac{\omega}{2} \left( 1 - \frac{v^2}{c^2} \right)}^{\infty} \frac{|\mathbf{w}_\omega|^2}{\omega'^2} \left[ 1 - \frac{\omega}{\omega'} \left( 1 - \frac{v^2}{c^2} \right) + \frac{\omega'^2}{2\omega'^2} \left( 1 - \frac{v^2}{c^2} \right)^2 \right] \dd \omega'.\]
+\section{Scattering by free charges}
+
+If an electromagnetic wave falls on a system of charges, then under its action the charges are set in motion. This motion in turn produces radiation in all directions; there occurs, we say, a \emph{scattering} of the original wave.
+
+The scattering is most conveniently characterized by the ratio of the amount of energy emitted by the scattering system in a given direction per unit time, to the energy flux density of the incident radiation. This ratio clearly has dimensions of area, and is called the \emph{effective scattering cross-section} (or simply the \emph{cross-section}).
+
+Let $\dd I$ be the energy radiated by the system into solid angle $\dd \phi$ per second for an incident wave with Poynting vector $\mathbf{S}$. Then the effective cross-section for scattering (into the solid angle $\dd \phi$) is
+\[\dd \sigma = \frac{\dd I}{S}\tag{78.1}\]
+(the dash over a symbol means a time average). The integral $\sigma$ of $\dd \sigma$ over all directions is the \emph{total} scattering cross-section.
+
+Let us consider the scattering produced by a free charge at rest. Suppose there is incident on this charge a plane monochromatic linearly polarized wave. Its electric field can be written in the form
+\[\mathbf{E} = \mathbf{E}_0 \cos(\mathbf{k} \cdot \mathbf{r} - \omega t + \alpha).\]
+We shall assume that the velocity acquired by the charge under the influence of the incident wave is small compared with the velocity of light (which is usually the case). Then we can consider the force acting on the charge to be $e\mathbf{E}$, while the force $(e/c)\mathbf{v} \times \mathbf{H}$ due to the magnetic field can be neglected. In this case we can also neglect the effect of the displacement of the charge during its vibrations under the influence of the field. If the charge carries out vibrations around the coordinate origin, then we can assume that the field which acts on the charge at all times is the same as that at the origin, that is,
+\[\mathbf{E} = \mathbf{E}_0 \cos(\omega t - \alpha).\]
+Since the equation of motion of the charge is
+\[m\ddot{\mathbf{r}} = e\mathbf{E}\]
+% Source PDF 230
+\origpage{218}%
+and its dipole moment $\mathbf{d} = e\mathbf{r}$, then
+\[\ddot{\mathbf{d}} = \frac{e^2}{m} \mathbf{E}.\tag{78.2}\]
+To calculate the scattered radiation, we use formula (67.7) for dipole radiation (this is justified, since the velocity acquired by the charge is assumed to be small). We also note that the frequency of the wave radiated by the charge (i.e., scattered by it) is clearly the same as the frequency of the incident wave.
+
+Substituting (78.2) in (67.7), we find
+\[\dd I = \frac{e^4}{4\pi m^2 c^3} (\mathbf{E} \times \mathbf{n}')^2 \dd o.\]
+where $\mathbf{n}'$ is a unit vector in the scattering direction. On the other hand, the Poynting vector of the incident wave is
+\[S = \frac{c}{4\pi} E^2.\tag{78.3}\]
+From this we find, for the cross-section for scattering into the solid angle $\dd o$,
+\[\dd \sigma = \left(\frac{e^2}{mc^2}\right)^2 \sin^2 \theta \dd o,\tag{78.4}\]
+where $\theta$ is the angle between the direction of scattering (the vector $\mathbf{n}$), and the direction of the electric field $\mathbf{E}$ of the incident wave. We see that the effective scattering cross-section of a free charge is independent of frequency.
+
+We determine the total cross-section $\sigma$. To do this, we choose the polar axis along $\mathbf{E}$. Then $\dd o = \sin \theta \dd \theta \dd \phi$; substituting this and integrating with respect to $\theta$ from 0 to $\pi$, and over $\phi$ from 0 to $2\pi$, we find
+\[\sigma = \frac{8\pi}{3} \left(\frac{e^2}{mc^2}\right)^2.\tag{78.5}\]
+(This is the \emph{Thomson formula}.)
+
+Finally, we calculate the differential cross-section $\dd \sigma$ in the case where the incident wave is unpolarized (ordinary light). To do this we must average (78.4) over all directions of the vector $\mathbf{E}$ in a plane perpendicular to the direction of propagation of the incident wave (direction of the wave vector $\mathbf{k}$). Denoting by $\mathbf{e}$ the unit vector along the direction of $\mathbf{E}$, we write:
+\[\overline{\sin^2 \theta} = 1 - (\overline{\mathbf{n} \cdot \mathbf{e}})^2 = 1 - n_\alpha n_\beta \overline{e_\alpha e_\beta}.\]
+The averaging is done using the formula\fn{In fact, $e_\alpha e_\beta$ is a symmetric tensor with trace equal to 1, which gives zero when multiplied by $k_\alpha$, because $\mathbf{e}$ and $\mathbf{k}$ are perpendicular. The expression given here satisfies these conditions.}
+\[\overline{e_x e_\beta} = \frac{1}{2} \left( \delta_{x\beta} - \frac{k_\alpha k_\beta}{k^2} \right),\tag{78.6}\]
+and gives
+\[\overline{\sin^2 \theta} = \frac{1}{2} \left( 1 + \frac{(\mathbf{n} \cdot \mathbf{k})^2}{k^2} \right) = \frac{1}{2} (1 + \cos^2 \Theta)\]
+where $\Theta$ is the angle between the directions of the incident and scattered waves (the scattering angle). Thus the effective cross-section for scattering of an unpolarized wave by a free charge
+% Source PDF 231
+\origpage{219}%
+is
+\[\dd \sigma = \frac{1}{2} \left( \frac{e^2}{mc^2} \right)^2 (1 + \cos^2 \Theta) \dd o,\tag{78.7}\]
+The occurrence of scattering leads, in particular, to the appearance of a certain force acting on the scattering particle. One can verify this by the following considerations. On the average, in unit time, the wave incident on the particle loses energy $c \bar{W}\sigma$, where $\bar{W}$ is the average energy density, and $\sigma$ is the total effective scattering cross-section. Since the momentum of the field is equal to its energy divided by the velocity of light, the incident wave loses momentum equal in magnitude to $\bar{W}\sigma$. On the other hand, in a system of reference in which the charge carries out only small vibrations under the action of the force $e\mathbf{E}$, and its velocity $v$ is small, the total flux of momentum in the scattered wave is zero, to terms of higher order in $v/c$ (in \S{}73 it was shown that in a reference system in which $v = 0$, radiation of momentum by the particle does not occur). Therefore all the momentum lost by the incident wave is ``absorbed'' by the scattering particle. The average force $\bar{\mathbf{f}}$ acting on the particle is equal to the average momentum absorbed per unit time, i.e.
+\[\bar{\mathbf{f}} = \sigma \bar{W} \mathbf{n}_0\tag{78.8}\]
+($\mathbf{n}_0$ is a unit vector in the direction of propagation of the incident wave). We note that the average force appears as a second order quantity in the field of the incident wave, while the ``instantaneous'' force (the main part of which is $e\mathbf{E}$) is of first order in the field.
+
+Formula (78.8) can also be obtained directly by averaging the damping force (75.10). The first term, proportional to $\bar{\mathbf{E}}$, goes to zero on averaging, as does the average of the main part of the force, $e\mathbf{E}$. The second term gives
+\[\bar{\mathbf{f}} = \frac{2e^4}{3m^2c^4} \bar{E}^2 \mathbf{n}_0 = \frac{8\pi}{3} \left( \frac{e^2}{mc^2} \right)^2 \frac{\bar{E}^2}{4\pi} \mathbf{n}_0,\]
+which, using (78.5), coincides with (78.8).
+
+\problems
+
+\problem Determine the effective cross-section for scattering of an elliptically polarized wave by a free charge.
+
+\solution The field of the wave has the form $\mathbf{E} = \mathbf{A} \cos(\omega t \nabla\cdot \alpha) + \mathbf{B} \sin(\omega t \nabla\cdot \alpha)$, where $\mathbf{A}$ and $\mathbf{B}$ are mutually perpendicular vectors (see \S{}48). By a derivation similar to the one in the text, we find
+\[\dd \sigma = \left( \frac{e^2}{mc^2} \right)^2 \frac{(\mathbf{A} \times \mathbf{n})^2 + (\mathbf{B} \times \mathbf{n})^2}{\mathbf{A}^2 + \mathbf{B}^2} \dd o.\]
+\problem Determine the effective cross-section for scattering of a linearly polarized wave by a charge carrying out small vibrations under the influence of an elastic force (oscillator).
+
+\solution The equation of motion of the charge in the incident field $\mathbf{E} = \mathbf{E}_0 \cos(\omega t \nabla\cdot \alpha)$ is
+\[\ddot{\mathbf{r}} + \omega_0^2 \mathbf{r} = \frac{e}{m} \mathbf{E}_0 \cos(\omega t \nabla\cdot \alpha),\]
+where $\omega_0$ is the frequency of its free vibrations. For the forced vibrations, we then have
+\[\mathbf{r} = \frac{e\mathbf{E}_0 \cos(\omega t \nabla\cdot \alpha)}{m(\omega_0^2 - \omega^2)}.\]
+Calculating $\mathbf{d}$ from this, we find
+\[\dd \sigma = \left( \frac{e^2}{mc^2} \right)^2 \frac{\omega^4}{(\omega_0^2 - \omega^2)^2} \sin^2 \theta \dd o\]
+($\theta$ is the angle between $\mathbf{E}$ and $\mathbf{n}'$).
+
+% Source PDF 232
+\origpage{220}%
+\problem Determine the total effective cross-section for scattering of light by an electric dipole which, mechanically, is a rotator. The frequency $\omega$ of the wave is assumed to be large compared with the frequency $\Omega_0$ of free rotation of the rotator.
+
+\solution Because of the condition $\omega \gg \Omega_0$, we can neglect the free rotation of the rotator, and consider only the forced rotation under the action of the moment of the forces $\mathbf{d} \times \mathbf{E}$ exerted on it by the scattered wave. The equation for this motion is: $\mathbf{J}\dot{\bm{\Omega}} = \mathbf{d} \times \mathbf{E}$, where $\mathbf{J}$ is the moment of inertia of the rotator and $\bm{\Omega}$ is the angular velocity of rotation. The change in the dipole moment vector, as it rotates without changing its absolute value, is given by the formula $\mathbf{d} = \bm{\Omega} \times \mathbf{d}$. From these two equations, we find (omitting the quadratic term in the small quantity $\bm{\Omega}$):
+\[\dot{\mathbf{d}} = \frac{1}{J} (\mathbf{d} \times \mathbf{E}) \times \mathbf{d} = \frac{1}{J} [\mathbf{E} \dd ^2 - (\mathbf{E} \cdot \mathbf{d}) \mathbf{d}].\]
+Assuming that all orientations of the dipole in space are equally probable, and averaging $\dot{\mathbf{d}}^2$ over them, we find for the total effective cross-section,
+\[\sigma = \frac{16\pi \dd ^4}{9c^4 J^2}.\]
+\problem Determine the degree of depolarization in the scattering of ordinary light by a free charge.
+
+\solution From symmetry considerations, it is clear that the two incoherent polarized components of the scattered light (see \S{}50) will be linearly polarized: one in the plane of scattering (the plane passing through the incident and scattered waves) and the other perpendicular to this plane. The intensities of these components are determined by the components of the field of the incident wave in the plane of scattering ($\mathbf{E}_{\parallel}$) and perpendicular to it ($\mathbf{E}_{\perp}$), and, according to (78.4), are proportional respectively to
+\[(\mathbf{E}_{\parallel} \times \mathbf{n})^2 = E_{\parallel}^2 \cos^2 \Theta \quad \text{and} \quad (\mathbf{E}_{\perp} \times \mathbf{n}')^2 = E_{\perp}^2\]
+(where $\Theta$ is the angle of scattering). Since for the ordinary incident light, $\overline{\mathbf{E}_{\parallel}^2} = \overline{\mathbf{E}^2}$, the degree of depolarization [see the definition in (50.9)] is:
+\[\rho = \cos^2 \Theta.\]
+\problem Determine the frequency $\omega'$ of the light scattered by a moving charge.
+
+\solution In a system of coordinates in which the charge is at rest, the frequency of the light does not change on scattering ($\omega = \omega'$). This relation can be written in invariant form as
+\[k'_{\parallel} u'^4 = k_{\parallel} u^4,\]
+where $u^4$ is the four-velocity of the charge. From this we find without difficulty
+\[\omega' \left( 1 - \frac{v}{c} \cos \theta' \right) = \omega \left( 1 - \frac{v}{c} \cos \theta \right),\]
+where $\theta$ and $\theta'$ are the angles made by the incident and scattered waves with the direction of motion ($v$ is the velocity of the charge).
+
+\problem Determine the angular distribution of the scattering of a linearly polarized wave by a charge moving with velocity $v$ in the direction of propagation of the wave.
+
+\solution The velocity of the particle is perpendicular to the fields $\mathbf{E}$ and $\mathbf{H}$ of the incident wave, and is therefore also perpendicular to the acceleration $\mathbf{w}$ given to the particle. The scattered intensity is given by (73.14), where the acceleration $\mathbf{w}$ of the particle must be expressed in terms of the fields $\mathbf{E}$ and $\mathbf{H}$ of the incident wave by the formulas obtained in the problem in \S{}17. Dividing the intensity $\dd I$ by the Poynting vector of the incident wave, we get the following expression for the scattering cross-section:
+\[\dd \sigma = \left( \frac{e^2}{mc^2} \right)^2 \frac{\left( 1 - \frac{v^2}{c^2} \right) \left( 1 - \frac{v}{c} \right)^2}{\left( 1 - \frac{v}{c} \sin \theta \cos \phi \right)^6} \left[ \left( 1 - \frac{v}{c} \sin \theta \cos \phi \right)^2 - \left( 1 - \frac{v^2}{c^2} \right) \cos^2 \theta \right] \dd o,\]
+where $\theta$ and $\phi$ are the polar angle and azimuth of the direction $\mathbf{n}'$ relative to a system of coordinates with $Z$ axis along $\mathbf{E}$, and $X$ axis along $\mathbf{v}$ ($\cos(\mathbf{n}', \mathbf{E}) = \cos \theta$; $\cos(\mathbf{n}', \mathbf{v}) = \sin \theta \cos \phi$).
+
+% Source PDF 233
+\origpage{221}%
+\problem Calculate the motion of a charge under the action of the average force exerted upon it by the wave scattered by it.
+
+\solution The force (78.8), and therefore the velocity of the motion under consideration, is along the direction of propagation of the incident wave ($X$ axis). In the auxiliary reference system $K_0$, in which the particle is at rest (we recall that we are dealing with the motion averaged over the period of the small vibrations), the force acting on it is $\sigma W_0$, and the acceleration acquired by it under the action of this force is
+\[w_0 = \frac{\sigma}{m} \bar{W}_0\]
+(the index zero refers to the reference system $K_0$). The transformation to the original reference system $K$ (in which the charge moves with velocity $v$) is given by the formulas obtained in the problem of \S{}7 and by formula (47.7), and gives:
+\[\frac{\dd }{\dd t} \frac{v}{\sqrt{1 - \frac{v^2}{c^2}}} = \left( \frac{1}{1 - \frac{v^2}{c^2}} \right)^{3/2} \frac{\dd v}{\dd t} = \frac{\bar{W}_\sigma}{m} \frac{1 - \frac{v}{c}}{1 + \frac{v}{c}}.\]
+Integrating this expression, we find
+\[\frac{\bar{W}_\sigma}{mc} t = \frac{1}{3} \sqrt{\frac{1 + \frac{v}{c}}{1 - \frac{v}{c}}} \cdot \frac{2 - \frac{v}{c}}{1 - \frac{v}{c}} - \frac{2}{3},\]
+which determines the velocity $v = \dd x/\dd t$ as an implicit function of the time (the integration constant has been chosen so that $v = 0$ at $t = 0$).
+
+\problem Determine the effective cross-section for scattering of a linearly polarized wave by an oscillator, taking into account the radiation damping.
+
+\solution We write the equation of motion of the charge in the incident field in the form
+\[\dot{\mathbf{r}} + \omega_0^2 \mathbf{r} = \frac{e}{m} \mathbf{E}_0 \e^{-\ii \omega t} \cdot \frac{2e^2}{3mc^3} \dot{\mathbf{r}}.\]
+In the damping force, we can substitute approximately $\dot{\mathbf{r}} = -\omega_0^2 \dot{\mathbf{r}}$; then we find
+\[\dot{\mathbf{r}} + \gamma \dot{\mathbf{r}} + \omega_0^2 \mathbf{r} = \frac{e}{m} \mathbf{E}_0 \e^{-\ii \omega t},\]
+where $\gamma = (2e^2/3mc^3)\omega_0^2$. From this we obtain
+\[\mathbf{r} = \frac{e}{m} \mathbf{E}_0 \frac{\e^{-\ii \omega t}}{\omega_0^2 - \omega^2 - \ii \omega\gamma}.\]
+The effective cross-section is
+\[\sigma = \frac{8\pi}{3} \left( \frac{e^2}{mc^2} \right)^2 \frac{\omega^4}{(\omega_0^2 - \omega^2)^2 + \omega^2\gamma^2}.\]
+\section{Scattering of low-frequency waves}
+
+The scattering of a wave by a system of charges differs from the scattering by a single charge (at rest), first of all in the fact that because of the presence of internal motion of the charges of the system, the frequency of the scattered radiation can be different from the frequency of the incident wave. Namely, in the spectral resolution of the scattered wave there appear, in addition to the frequency $\omega$ of the incident wave, frequencies $\omega'$ differing from $\omega$ by one of the internal frequencies of motion of the scattering system. The scattering with changed frequency is called \emph{incoherent} (or \emph{combinational}), in contrast to the \emph{coherent} scattering without change in frequency.
+
+% Source PDF 234
+\origpage{222}%
+Assuming that the field of the incident wave is weak, we can represent the current density in the form $\mathbf{j} = \mathbf{j}_0 + \mathbf{j}'$, where $\mathbf{j}_0$ is the current density in the absence of the external field, and $\mathbf{j}'$ is the change in the current under the action of the incident wave. Correspondingly, the vector potential (and other quantities) of the field of the system also has the form $\mathbf{A} = \mathbf{A}_0 + \mathbf{A}'$, where $\mathbf{A}_0$ and $\mathbf{A}'$ are determined by the currents $\mathbf{j}_0$ and $\mathbf{j}'$. Clearly, $\mathbf{A}'$ describes the wave scattered by the system.
+
+Let us consider the scattering of a wave whose frequency $\omega$ is small compared with all the internal frequencies of the system. The scattering will consist of an incoherent as well as a coherent part, but we shall here consider only the coherent scattering.
+
+In calculating the field of the scattered wave, for sufficiently low frequency $\omega$, we can use the expansion of the retarded potentials which was presented in \S{}\S{}67 and 71, even if the velocities of the particles of the system are not small compared with the velocity of light. Namely, for the validity of the expansion of the integral
+\[\mathbf{A}' = \frac{1}{cR_0} \int \mathbf{j}'_c \frac{\mathbf{r}_0}{c} + \frac{\mathbf{r}' \cdot \mathbf{n}}{c} \dd V,\]
+it is necessary only that the time $\mathbf{r} \cdot \mathbf{n}'/c \sim a/c$ be small compared with the time $1/\omega$; for sufficiently low frequencies ($\omega \ll c/a$), this condition is fulfilled independently of the velocities of the particles of the system.
+
+The first terms in the expansion give
+\[\mathbf{H}' = \frac{1}{c^2 R_0} \{ \ddot{\mathbf{d}}' \times \mathbf{n}' + (\ddot{\mathbf{n}}' \times \mathbf{n}') \times \mathbf{n}' \},\]
+where $\mathbf{d}'$, $\mathbf{n}'$ are the parts of the dipole and magnetic moments of the system which are produced by the radiation falling on the system. The succeeding terms contain higher time derivatives than the second, and we drop them.
+
+The component $\mathbf{H}'_\omega$ of the spectral resolution of the field of the scattered wave, with frequency equal to that of the incident wave, is given by this same formula, when we substitute for all quantities their Fourier components: $\ddot{\mathbf{d}}'_\omega = -\omega^2 \ddot{\mathbf{d}}'_\omega$, $\ddot{\mathbf{n}}'_\omega = -\omega^2 \mathbf{n}'_\omega$. Then we obtain
+\[\mathbf{H}'_\omega = \frac{\omega^2}{c^2 R_0} \{ \mathbf{n}' \times \ddot{\mathbf{d}}'_\omega + \mathbf{n}' \times (\mathbf{n}'_\omega \times \mathbf{n}') \}.\tag{79.1}\]
+The later terms in the expansion of the field would give quantities proportional to higher powers of the small frequency. If the velocities of all the particles of the system are small ($v \ll c$), then in (79.1) we can neglect the second term in comparison to the first, since the magnetic moment contains the ratio $v/c$. Then
+\[\mathbf{H}'_\omega = \frac{1}{c^2 R_0} \omega^2 \mathbf{n}' \times \ddot{\mathbf{d}}'_\omega.\tag{79.2}\]
+If the total charge of the system is zero, then for $\omega \rightarrow 0$, $\ddot{\mathbf{d}}'_\omega$ and $\mathbf{n}'_\omega$ approach constant limits (if the sum of the charges were different from zero, then for $\omega = 0$, i.e.~for a constant field, the system would begin to move as a whole). Therefore for low frequencies ($\omega \ll v/a$) we can consider $\ddot{\mathbf{d}}'_\omega$ and $\mathbf{n}'_\omega$ as independent of frequency, so that the field of the scattered wave is proportional to the square of the frequency. Its intensity is consequently proportional to $\omega^4$. Thus for the scattering of a low-frequency wave, the effective cross-section for (coherent) scattering is proportional to the fourth power of the frequency of the incident radiation.\fn{This also applies to the scattering of light by ions as well as by neutral atoms. Because of the large mass of the nucleus, the scattering resulting from the motion of the ion as a whole can be neglected.}
+
+% Source PDF 235
+\origpage{223}%
+\section{Scattering of high-frequency waves}
+
+We consider the scattering of a wave by a system of charges in the opposite limit, when the frequency $\omega$ of the wave is large compared with the fundamental internal frequencies of the system. The latter have the order of magnitude $\omega_0 \sim v/a$, so that $\omega$ must satisfy the condition
+\[\omega \gg \omega_0 \sim \frac{v}{a}.\tag{80.1}\]
+In addition, we assume that the velocities of the charges of the system are small ($v \ll c$).
+
+According to condition (80.1), the periods of the motion of the charges of the system are large compared with the period of the wave. Therefore during a time interval of the order of the period of the wave, the motion of the charges of the system can be considered uniform. This means that in considering the scattering of short waves, we need not take into account the interaction of the charges of the system with each other, that is, we can consider them as free.
+
+Thus in calculating the velocity $v'$, acquired by a charge in the field of the incident wave, we can consider each of the charges in the system separately, and write for it an equation of motion of the form
+\[m \frac{\dd v'}{\dd t} = e\mathbf{E} = e\mathbf{E}_0 \e^{-\ii (\omega t - \mathbf{k} \cdot \mathbf{r})},\]
+where $\mathbf{k} = (\omega/c)\mathbf{n}$ is the wave vector of the incident wave. The radius vector of the charge is, of course, a function of the time. In the exponent on the right side of this equation the time rate of change of the first term is large compared with that of the second (the first is $\omega$, while the second is of order $kv \sim v(\omega/c) \ll \omega$). Therefore in integrating the equation of motion, we can consider the term $\mathbf{r}$ on the right side as constant. Then
+\[\mathbf{v}' = -\frac{e}{\ii \omega m} \mathbf{E}_0 \e^{-\ii (\omega t - \mathbf{k} \cdot \mathbf{r})}.\tag{80.2}\]
+For the vector potential of the scattered wave (at large distances from the system), we have from (79.1):
+\[\mathbf{A}' = \frac{1}{cR_0} \sum_t (e\mathbf{v}')_t - \frac{R_0}{c} + \frac{\mathbf{r} \cdot \mathbf{n}'}{c},\]
+where the sum goes over all the charges of the system. Substituting (80.2), we find
+\[\mathbf{A}' = -\frac{1}{icR_0\omega} \e^{-\ii \omega(t - \frac{R_0}{c})} \mathbf{E}_0 \sum_m \frac{e^2}{m} \e^{-\ii \mathbf{q} \cdot \mathbf{r}},\tag{80.3}\]
+where $\mathbf{q} = \mathbf{k}' - \mathbf{k}$ is the difference between the wave vector $\mathbf{k} = (\omega/c)\mathbf{n}$ of the incident wave, and the wave vector $\mathbf{k}' = (\omega/c)\mathbf{n}'$ of the scattered wave.\fn{Strictly speaking, the wave vector $\mathbf{k}' = \omega \mathbf{n}'/c$, where the frequency $\omega'$ of the scattered wave may differ from $\omega$. However, in the present case of high frequencies the difference $\omega' - \omega \sim \omega_0$ can be neglected.} The value of the sum in (80.3) must be taken at the time $t' = t - (R_0/c)$ (for brevity as usual, we omit the index $t'$ on $\mathbf{r}$); the change of $\mathbf{r}$ in the time $\mathbf{r} \cdot \mathbf{n}'/c$ can be neglected in view of our assumption that the velocities of the particles are small. The absolute value of the vector $\mathbf{q}$ is
+\[q = 2 \frac{\omega}{c} \sin \frac{\Theta}{2},\tag{80.4}\]
+where $\Theta$ is the scattering angle.
+
+% Source PDF 236
+\origpage{224}%
+For scattering by an atom (or molecule), we can neglect the terms in the sum in (80.3) which come from the nuclei, because their masses are large compared with the electron mass. Later we shall be looking at just this case, so that we remove the factor $e^2/m$ from the summation sign, and understand by $e$ and $m$ the charge and mass of the electron.
+
+For the field $\mathbf{H}'$ of the scattered wave we find from (66.3):
+\[\mathbf{H}' = \frac{\mathbf{E}_0 \times \mathbf{n}'}{c^2 R_0} \e^{-\ii \omega} \left( t - \frac{R_0}{c} \right) \frac{e^2}{m} \sum \e^{-\ii \mathbf{q} \cdot \mathbf{r}}.\tag{80.5}\]
+The energy flux into an element of solid angle in the direction $\mathbf{n}'$ is
+\[\frac{c|\mathbf{H}'|^2}{8\pi} R_0^2 \dd \omega = \frac{e^4}{8\pi c^3 m^2} (\mathbf{n}' \times \mathbf{E}_0)^2 \left| \sum \e^{-\ii \mathbf{q} \cdot \mathbf{r}} \right|^2 \dd \omega.\]
+Dividing this by the energy flux $c|\mathbf{E}_0|^2/8\pi$ of the incident wave, and introducing the angle $\theta$ between the direction of the field $\mathbf{E}$ of the incident wave and the direction of scattering, we finally obtain the effective scattering cross-section in the form
+\[\dd \sigma = \left( \frac{e^2}{mc^2} \right)^2 \left| \sum \e^{-\ii \mathbf{q} \cdot \mathbf{r}} \right|^2 \sin^2 \theta \dd \omega.\tag{80.6}\]
+The dash means a time average, i.e.~an average over the motion of the charges of the system; it appears because the scattering is observed over a time interval large compared with the periods of motion of the charges of the system.
+
+For the wavelength of the incident radiation, there follows from the condition (80.1) the inequality $\lambda \ll ac/v$. As for the relative values of $\lambda$ and $a$, both the limiting cases $\lambda \gg a$ and $\lambda \ll a$ are possible. In both these cases the general formula (80.6) simplifies considerably.
+
+In the case of $\lambda \gg a$, in the expression (80.6) $\mathbf{q} \cdot \mathbf{r} \ll 1$, since $q \sim 1/\lambda$, and $\mathbf{r}$ is of order of $a$. Replacing $\e^{-\ii \mathbf{q} \cdot \mathbf{r}}$ by unity in accordance with this, we have:
+\[\dd \sigma = \left( \frac{Ze^2}{mc^2} \right)^2 \sin^2 \theta \dd \omega\tag{80.7}\]
+that is, the scattering is proportional to the square of the atomic number $Z$.
+
+We now go over to the case of $\lambda \ll a$. In the square of the sum which appears in (80.6), in addition to the square modulus of each term, there appear products of the form $\e^{-\ii \mathbf{q} \cdot (\mathbf{r}_1 - \mathbf{r}_2)}$.
+
+In averaging over the motion of the charges, i.e.~over their mutual separations, $\mathbf{r}_1 - \mathbf{r}_2$ takes on values in an interval of order $a$. Since $q \sim 1/\lambda$, $\lambda \ll a$, the exponential factor $\e^{-\ii \mathbf{q} \cdot (\mathbf{r}_1 - \mathbf{r}_2)}$ is a rapidly oscillating function in this interval, and its average value vanishes. Thus for $\lambda \ll a$, the effective scattering cross-section is
+\[\dd \sigma = Z \left( \frac{e^2}{mc^2} \right)^2 \sin^2 \theta \dd \omega,\tag{80.8}\]
+that is, the scattering is proportional to the first power of the atomic number. We note that this formula is not applicable for small angles of scattering ($\Theta \sim \lambda/a$), since in this case $q \sim \Theta/\lambda \sim 1/a$ and the exponent $\mathbf{q} \cdot \mathbf{r}$ is not large compared to unity.
+
+To determine the effective coherent scattering cross-section, we must separate out that part of the field of the scattered wave which has the frequency $\omega$. The expression (80.5) depends on the time through the factor $\e^{-\ii \omega t}$, and also involves the time in the sum $\sum \e^{-\ii \mathbf{q} \cdot \mathbf{r}}$. This latter dependence leads to the result that in the field of the scattered wave there
+% Source PDF 237
+\origpage{225}%
+are contained, along with the frequency $\omega$, other (though close to $\omega$) frequencies. That part of the field which has the frequency $\omega$ (i.e.~depends on the time only through the factor $\e^{-\ii \omega t}$), is obtained if we average the sum $\sum \e^{-\ii \mathbf{q}\cdot\mathbf{r}}$ over time. In accordance with this, the expression for the effective coherent scattering cross-section $\dd \sigma_{\text{coh}}$, differs from the total cross-section $\dd \sigma$ in that it contains, in place of the average value of the square modulus of the sum, the square modulus of the average value of the sum,
+\[\dd \sigma_{\text{coh}} = \left( \frac{e^2}{mc^2} \right)^2 \left| \sum \e^{-\ii \mathbf{q}\cdot\mathbf{r}} \right|^2 \sin^2 \theta \dd o.\tag{80.9}\]
+It is useful to note that this average value of the sum is (except for a factor) just the space Fourier component of the average distribution $\rho(\mathbf{r})$ of the electric charge density in the atom:
+\[e \overline{\sum \e^{-\ii \mathbf{q}\cdot\mathbf{r}}} = \int \rho(\mathbf{r}) \e^{-\ii \mathbf{q}\cdot\mathbf{r}} \dd V = \rho_{\mathbf{q}}.\tag{80.10}\]
+In case $\lambda \gg a$, we can again replace $\e^{\ii \mathbf{q}\cdot\mathbf{r}}$ by unity, so that
+\[\dd \sigma_{\text{coh}} = \left( Z \frac{e^2}{mc^2} \right)^2 \sin^2 \theta \dd o.\tag{80.11}\]
+Comparing this with the total effective cross-section (80.7), we see that $\dd \sigma_{\text{coh}} = \dd \sigma$, that is, all the scattering is coherent.
+
+If $\lambda \ll a$, then when we average in (80.9) all the terms of the sum (being rapidly oscillating functions of the time) vanish, so that $\dd \sigma_{\text{coh}} = 0$. Thus in this case the scattering is completely incoherent.

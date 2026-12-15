@@ -1,0 +1,628 @@
+% Source PDF 142
+\chapter{The Propagation of Light}
+\origpage{130}%
+\section{Geometrical optics}
+
+A plane wave is characterized by the property that its direction of propagation and amplitude are the same everywhere. Arbitrary electromagnetic waves, of course, do not have this property. Nevertheless, a great many electromagnetic waves, which are not plane, have the property that within each small region of space they can be considered to be plane. For this, it is clearly necessary that the amplitude and direction of the wave remain practically constant over distances of the order of the wavelength. If this condition is satisfied, we can introduce the so-called \emph{wave surface}, i.e.~a surface at all of whose points the phase of the wave is the same (at a given time). (The wave surfaces of a plane wave are obviously planes perpendicular to the direction of propagation of the wave.) In each small region of space we can speak of a direction of propagation of the wave, normal to the wave surface. In this way we can introduce the concept of \emph{rays}---curves whose tangents at each point coincide with the direction of propagation of the wave.
+
+The study of the laws of propagation of waves in this case constitutes the domain of \emph{geometrical optics}. Consequently, geometrical optics considers the propagation of waves, in particular of light, as the propagation of rays, completely divorced from their wave properties. In other words, geometrical optics corresponds to the limiting case of small wavelength, $\lambda \rightarrow 0$.
+
+We now take up the derivation of the fundamental equation of geometrical optics---the equation determining the direction of the rays. Let $f$ be any quantity describing the field of the wave (any component of $\mathbf{E}$ or $\mathbf{H}$). For a plane monochromatic wave, $f$ has the form
+\[f = ae^{i(k \cdot \mathbf{r} - \omega t + \alpha)} = ae^{i(-k_x x' + \alpha)}\tag{53.1}\]
+(we omit the Re; it is understood that we take the real part of all expressions).
+
+We write the expression for the field in the form
+\[f = ae^{i\psi}.\tag{53.2}\]
+In case the wave is not plane, but geometrical optics is applicable, the amplitude $\alpha$ is, generally speaking, a function of the coordinates and time, and the phase $\psi$, which is called the \emph{eikonal}, does not have a simple form, as in (53.1). It is essential, however, that $\psi$ be a large quantity. This is clear immediately from the fact that it changes by $2\pi$ when we move through one wavelength, and geometrical optics corresponds to the limit $\lambda \rightarrow 0$.
+
+Over small space regions and time intervals the eikonal $\psi$ can be expanded in series; to
+% Source PDF 143
+\origpage{131}%
+terms of first order, we have
+\[\psi = \psi_0 + \mathbf{r} \cdot \frac{\partial \psi}{\partial \mathbf{r}} + t \frac{\partial \psi}{\partial t}\]
+(the origin for coordinates and time has been chosen within the space region and time interval under consideration; the derivatives are evaluated at the origin). Comparing this expression with (53.1), we can write
+\[\mathbf{k} = \frac{\partial \psi}{\partial \mathbf{r}} \equiv \nabla  \psi, \quad \omega = -\frac{\partial \psi}{\partial t},\tag{53.3}\]
+which corresponds to the fact that in each small region of space (and each small interval of time) the wave can be considered as plane. In four-dimensional form, the relation (53.3) is expressed as
+\[k_i = -\frac{\partial \psi}{\partial x^i},\tag{53.4}\]
+where $k_i$ is the wave four-vector.
+
+We saw in \S{}48 that the components of the four-vector $k^i$ are related by $k_i k^i = 0$. Substituting (53.4), we obtain the equation
+\[\frac{\partial \psi}{\partial x_i} \frac{\partial \psi}{\partial x^i} = 0.\tag{53.5}\]
+This equation, the \emph{eikonal equation}, is the fundamental equation of geometrical optics.
+
+The eikonal equation can also be derived by direct transition to the limit $\lambda \rightarrow 0$ in the wave equation. The field $f$ satisfies the wave equation
+\[\frac{\partial^2 f}{\partial x_i \partial x^i} = 0.\]
+Substituting $f = ae^{i\psi}$, we obtain
+\[\frac{\partial^2 a}{\partial x_i \partial x^i} \e^{i\psi} + 2i \frac{\partial a}{\partial x_i} \frac{\partial \psi}{\partial x^i} \e^{i\psi} + if \frac{\partial^2 \psi}{\partial x_i \partial x^i} - \frac{\partial \psi}{\partial x_i} \cdot \frac{\partial \psi}{\partial x^i} f = 0.\tag{53.6}\]
+But the eikonal $\psi$, as we pointed out above, is a large quantity; therefore we can neglect the first three terms compared with the fourth, and we arrive once more at equation (53.5).
+
+We shall give certain relations which, in their application to the propagation of light in vacuum, lead only to completely obvious results. Nevertheless, they are important because, in their general form, these derivations apply also to the propagation of light in material media.
+
+From the form of the eikonal equation there results a remarkable analogy between geometrical optics and the mechanics of material particles. The motion of a material particle is determined by the Hamilton-Jacobi equation (16.11). This equation, like the eikonal equation, is an equation in the first partial derivatives and is of second degree. As we know, the action $S$ is related to the momentum $\mathbf{p}$ and the Hamiltonian $\mathcal{H}$ of the particle by the relations
+\[\mathbf{p} = \frac{\partial S}{\partial \mathbf{r}}, \quad \mathcal{H} = -\frac{\partial S}{\partial t}.\]
+Comparing these formulas with the formulas (53.3), we see that the wave vector plays the same role in geometrical optics as the momentum of the particle in mechanics, while the frequency plays the role of the Hamiltonian, i.e., the energy of the particle. The absolute
+% Source PDF 144
+\origpage{132}%
+magnitude $k$ of the wave vector is related to the frequency by the formula $k = \omega/c$. This relation is analogous to the relation $p = \mathcal{E}/c$ between the momentum and energy of a particle with zero mass and velocity equal to the velocity of light.
+
+For a particle, we have the Hamilton equations
+\[\dot{\mathbf{p}} = -\frac{\partial \mathcal{H}}{\partial \mathbf{r}}, \quad \mathbf{v} = \dot{\mathbf{r}} = \frac{\partial \mathcal{H}}{\partial \mathbf{p}}.\]
+In view of the analogy we have pointed out, we can immediately write the corresponding equations for rays:
+\[\dot{\mathbf{k}} = -\frac{\partial \omega}{\partial \mathbf{r}}, \quad \dot{\mathbf{r}} = \frac{\partial \omega}{\partial \mathbf{k}}.\tag{53.7}\]
+In vacuum, $\omega = ck$, so that $\dot{\mathbf{k}} = 0$, $\mathbf{v} = \mathbf{cn}$ ($\mathbf{n}$ is a unit vector along the direction of propagation); in other words, as it must be, in vacuum the rays are straight lines, along which the light travels with velocity $c$.
+
+The analogy between the wave vector of a wave and the momentum of a particle is made especially clear by the following consideration. Let us consider a wave which is a superposition of monochromatic waves with frequencies in a certain small interval and occupying some finite region in space (this is called a \emph{wave packet}). We calculate the four-momentum of the field of this wave, using formula (32.6) with the energy-momentum tensor (48.15) (for each monochromatic component). Replacing $k^i$ in this formula by some average value, we obtain an expression of the form
+\[P^i = Ak^i,\tag{53.8}\]
+where the coefficient of proportionality $A$ between the two four-vectors $P^i$ and $k^i$ is some scalar. In three-dimensional form this relation gives:
+\[\mathbf{P} = A\mathbf{k}, \quad \mathcal{E} = A\omega.\tag{53.9}\]
+Thus we see that the momentum and energy of a wave packet transform, when we go from one reference system to another, like the wave vector and the frequency
+
+Pursuing the analogy, we can establish for geometrical optics a principle analogous to the principle of least action in mechanics. However, it cannot be written in Hamiltonian form as $\delta \int L \dd t = 0$, since it turns out to be impossible to introduce, for rays, a function analogous to the Lagrangian of a particle. Since the Lagrangian of a particle is related to the Hamiltonian $\mathcal{H}$ by the equation $L = \mathbf{p} \cdot \partial \mathcal{H} / \partial \mathbf{p} - \mathcal{H}$, replacing the Hamiltonian $\mathcal{H}$ by the frequency $\omega$ and the momentum by the wave vector $\mathbf{k}$, we should have to write for the Lagrangian in optics $\mathbf{k} \cdot \partial \omega / \partial \mathbf{k} - \omega$. But this expression is equal to zero, since $\omega = ck$. The impossibility of introducing a Lagrangian for rays is also clear directly from the consideration mentioned earlier that the propagation of rays is analogous to the motion of particles with zero mass.
+
+If the wave has a definite constant frequency $\omega$, then the time dependence of its field is given by a factor of the form $\e^{-\ii \omega t}$. Therefore for the eikonal of such a wave we can write
+\[\psi = -\omega t + \psi_0(x, y, z),\tag{53.10}\]
+where $\psi_0$ is a function only of the coordinates. The eikonal equation (53.5) now takes the form
+\[(\nabla  \psi_0)^2 = \frac{\omega^2}{c^2}.\tag{53.11}\]
+The wave surfaces are the surfaces of constant eikonal, i.e.~the family of surfaces of the form
+% Source PDF 145
+\origpage{133}%
+$\psi_0(x, y, z) = \text{const.}$ The rays themselves are at each point normal to the corresponding wave surface; their direction is determined by the gradient $\nabla\psi_0$.
+
+As is well known, in the case where the energy is constant, the principle of least action for particles can also be written in the form of the so-called \emph{principle of Maupertuis}:
+\[\delta S = \delta \int \mathbf{p} \cdot \dd \mathbf{l} = 0,\]
+where the integration extends over the trajectory of the particle between two of its points. In this expression the momentum is assumed to be a function of the energy and the coordinates. The analogous principle for rays is called \emph{Fermat's principle}. In this case, we can write by analogy:
+\[\delta\psi = \delta \int \mathbf{k} \cdot \dd \mathbf{l} = 0.\tag{53.12}\]
+In vacuum, $\mathbf{k} = (\omega/c)\mathbf{n}$, and we obtain $(\dd \mathbf{l} \cdot \mathbf{n} = \dd l)$:
+\[\delta \int \dd l = 0,\tag{53.13}\]
+which corresponds to rectilinear propagation of the rays.
+
+\section{Intensity}
+
+In geometrical optics, the light wave can be considered as a bundle of rays. The rays themselves, however, determine only the direction of propagation of the light at each point; there remains the question of the distribution of the light intensity in space.
+
+On some wave surface of the bundle of rays under consideration, we isolate an infinitesimal surface element. From differential geometry it is known that every surface has, at each of its points, two (generally different) principal radii of curvature. Let $ac$ and $bd$ (Fig.~7) be elements of the principal circles of curvature, constructed at a given element of
+\begin{figure}[htbp]
+  \centering\input{figures/fig007}
+  \caption{}\label{fig:7}
+\end{figure}
+the wave surface. Then the rays passing through $a$ and $c$ meet at the corresponding center of curvature $O_1$, while the rays passing through $b$ and $d$ meet at the other center of curvature $O_2$.
+
+For fixed angular openings of the beams starting from $O_1$ and $O_2$, the lengths of the arcs $ac$ and $bd$ are, clearly, proportional to the corresponding radii of curvature $R_1$ and $R_2$ (i.e.~to the lengths $O_1 O$ and $O_2 O$). The area of the surface element is proportional to the product
+% Source PDF 146
+\origpage{134}%
+of the lengths $ac$ and $bd$, i.e., proportional to $R_1 R_2$. In other words, if we consider the element of the wave surface bounded by a definite set of rays, then as we move along them the area of the element will change proportionally to $R_1 R_2$.
+
+On the other hand, the intensity, i.e.~the energy flux density, is inversely proportional to the surface area through which a given amount of light energy passes. Thus we arrive at the result that the intensity is
+\[I = \frac{\text{const}}{R_1 R_2}.\tag{54.1}\]
+This formula must be understood as follows. On each ray ($AB$ in Fig.~7) there are definite points $O_1$ and $O_2$, which are the centers of curvature of all the wave surfaces intersecting the given ray. The distances $OO_1$ and $OO_2$ from the point $O$ where the wave surface intersects the ray, to the points $O_1$ and $O_2$, are the radii of curvature $R_1$ and $R_2$ of the wave surface at the point $O$. Thus formula (54.1) determines the change in intensity of the light along a given ray as a function of the distances from definite points on this ray. We emphasize that this formula cannot be used to compare intensities at different points on a single wave surface.
+
+Since the intensity is determined by the square modulus of the field, we can write for the change of the field itself along the ray
+\[f = \frac{\text{const}}{\sqrt{R_1 R_2}} \e^{ikR},\tag{54.2}\]
+where in the phase factor $\e^{ikR}$ we can write either $\e^{ikR_1}$ or $\e^{ikR_2}$. The quantities $\e^{ikR_1}$ and $\e^{ikR_2}$ (for a given ray) differ from each other only by a constant factor, since the difference $R_1 - R_2$, the distance between the two centers of curvature, is a constant.
+
+If the two radii of curvature of the wave surface coincide, then (54.1) and (54.2) have the form:
+\[I = \frac{\text{const}}{R^2}, \quad f = \frac{\text{const}}{R} \e^{ikR}.\tag{54.3}\]
+This happens always when the light is emitted from a point source (the wave surfaces are then concentric spheres and $R$ is the distance from the light source).
+
+From (54.1) we see that the intensity becomes infinite at the points $R_1 = 0$, $R_2 = 0$, i.e.~at the centers of curvature of the wave surface. Applying this to all the rays in a bundle, we find that the intensity of the light in the given bundle becomes infinite, generally, on two surfaces---the geometrical loci of all the centers of curvature of the wave surfaces. These surfaces are called \emph{caustics}. In the special case of a beam of rays with spherical wave surfaces, the two caustics fuse into a single point (\emph{focus}).
+
+We note from well-known results of differential geometry concerning the properties of the loci of centers of curvature of a family of surfaces, that the rays are tangent to the caustic.
+
+It is necessary to keep in mind that (for convex wave surfaces) the centers of curvature of the wave surfaces can turn out to lie not on the rays themselves, but on their extensions beyond the optical system from which they emerge. In such cases we speak of \emph{imaginary caustics} (or foci). In this case the intensity of the light does not become infinite anywhere.
+
+As for the increase of intensity to infinity, in actuality we must understand that the intensity does become large at points on the caustic, but it remains finite (see the problem in \S{}59). The formal increase to infinity means that the approximation of geometrical optics is never applicable in the neighborhood of the caustic. To this is related the fact that the
+% Source PDF 147
+\origpage{135}%
+change in phase along the ray can be determined from formula (54.2) only over sections of the ray which do not include its point of tangency to the caustic. Later (in \S{}59), we shall show that actually in passing through the caustic the phase of the field decreases by $\pi/2$. This means that if, on the section of the ray before its first intersection with the caustic, the field is proportional to the factor $e^{\ii kx}$ ($x$ is the coordinate along the ray), then after passage through the caustic the field will be proportional to $\e^{i(kx - (\pi/2))}$. The same thing occurs in the neighborhood of the point of tangency to the second caustic, and beyond that point the field is proportional to $\e^{i(kx - \pi)}$.\fn{Although formula (54.2) itself is not valid near the caustic, the change in phase of the field corresponds formally to a change in sign (i.e.~multiplication by $\e^{\ii \pi}$) of $R_1$ or $R_2$ in this formula.}
+
+\section{The angular eikonal}
+
+A light ray traveling in vacuum and impinging on a transparent body will, on its emergence from this body, generally have a direction different from its initial direction. This change in direction will, of course, depend on the specific properties of the body and on its form. However, it turns out that one can derive general laws relating to the change in direction of a light ray on passage through an arbitrary material body. In this it is assumed only that geometrical optics is applicable to rays propagating in the interior of the body under consideration. As is customary, we shall call such transparent bodies, through which rays of light propagate, \emph{optical systems}.
+
+Because of the analogy mentioned in \S{}53, between the propagation of rays and the motion of particles, the same general laws are valid for the change in direction of motion of a particle, initially moving in a straight line in vacuum, then passing through some electromagnetic field, and once more emerging into vacuum. For definiteness, we shall, however, always speak later of the propagation of light rays.
+
+We saw in a previous section that the eikonal equation, describing the propagation of the rays, can be written in the form (53.11) (for light of a definite frequency). From now on we shall, for convenience, designate by $\psi$ the eikonal $\psi_0$ divided by the constant $\omega/c$. Then the basic equation of geometrical optics has the form:
+\[(\nabla\psi)^2 = 1.\tag{55.1}\]
+Each solution of this equation describes a definite beam of rays, in which the direction of the rays passing through a given point in space is determined by the gradient of $\psi$ at that point. However, for our purposes this description is insufficient, since we are seeking general relations determining the passage through an optical system not of a single definite bundle of rays, but of arbitrary rays. Therefore we must use an eikonal expressed in such a form that it describes all the generally possible rays of light, i.e.~rays passing through any pair of points in space. In its usual form the eikonal $\psi(\mathbf{r})$ is the phase of the rays in a certain bundle passing through the point $\mathbf{r}$. Now we must introduce the eikonal as a function $\psi(\mathbf{r}, \mathbf{r}')$ of the coordinates of two points $(\mathbf{r}, \mathbf{r}')$ are the radius vectors of the initial and end points of the ray. A ray can pass through each pair of points $\mathbf{r}, \mathbf{r}'$, and $\psi(\mathbf{r}, \mathbf{r}')$ is the phase difference (or, as it is called, the \emph{optical path length}) of this ray between the points $\mathbf{r}$ and $\mathbf{r}'$. From now on we shall always understand by $\mathbf{r}$ and $\mathbf{r}'$ the radius vectors to points on the ray before and after its passage through the optical system.
+
+% Source PDF 148
+\origpage{136}%
+If in $\psi(\mathbf{r}, \mathbf{r}')$ one of the radius vectors, say $\mathbf{r}'$, is fixed, then $\psi$ as a function of $\mathbf{r}$ describes a definite bundle of rays, namely, the bundle of rays passing through the point $\mathbf{r}'$. Then $\psi$ must satisfy equation (55.1), where the differentiations are applied to the components of $\mathbf{r}$. Similarly, if $\mathbf{r}$ is assumed fixed, we again obtain an equation for $\psi(\mathbf{r}, \mathbf{r}')$, so that
+\[(\nabla_{\mathbf{r}} \psi)^2 = 1, \quad (\nabla_{\mathbf{r}} \psi)^2 = 1.\tag{55.2}\]
+The direction of the ray is determined by the gradient of its phase. Since $\psi(\mathbf{r}, \mathbf{r}')$ is the difference in phase at the points $\mathbf{r}$ and $\mathbf{r}'$, the direction of the ray at the point $\mathbf{r}'$ is given by the vector $\mathbf{n}' = \partial\psi/\partial\mathbf{r}'$, and at the point $\mathbf{r}$ by the vector $\mathbf{n} = -\partial\psi/\partial\mathbf{r}$. From (55.2) it is clear that $\mathbf{n}$ and $\mathbf{n}'$ are unit vectors:
+\[\mathbf{n}^2 = \mathbf{n}'^2 = 1.\tag{55.3}\]
+The four vectors $\mathbf{r}$, $\mathbf{r}'$, $\mathbf{n}$, $\mathbf{n}'$ are interrelated, since two of them ($\mathbf{n}$, $\mathbf{n}'$) are derivatives of a certain function $\psi$ with respect to the other two ($\mathbf{r}$, $\mathbf{r}'$). The function $\psi$ itself satisfies the auxiliary conditions (55.2).
+
+To obtain the relation between $\mathbf{n}$, $\mathbf{n}'$, $\mathbf{r}$, $\mathbf{r}'$, it is convenient to introduce, in place of $\psi$, another quantity, on which no auxiliary condition is imposed (i.e., is not required to satisfy any differential equations). This can be done as follows. In the function $\psi$ the independent variables are $\mathbf{r}$ and $\mathbf{r}'$, so that for the differential $\dd \psi$ we have
+\[\dd \psi = \frac{\partial\psi}{\partial\mathbf{r}} \cdot \dd \mathbf{r} + \frac{\partial\psi}{\partial\mathbf{r}'} \cdot \dd \mathbf{r}' = -\mathbf{n} \cdot \dd \mathbf{r} + \mathbf{n}' \cdot \dd \mathbf{r}'.\]
+We now make a Legendrè transformation from $\mathbf{r}$, $\mathbf{r}'$ to the new independent variables $\mathbf{n}$, $\mathbf{n}'$, that is, we write
+\[\dd \psi = -\dd (\mathbf{n} \cdot \mathbf{r}) + \mathbf{r} \cdot \dd \mathbf{n} + \dd (\mathbf{n}' \cdot \mathbf{r}') - \mathbf{r}' \cdot \dd \mathbf{n}',\]
+from which, introducing the function
+\[\chi = \mathbf{n}' \cdot \mathbf{r}' - \mathbf{n} \cdot \mathbf{r} - \psi,\tag{55.4}\]
+we have
+\[\dd \chi = -\mathbf{r} \cdot \dd \mathbf{n} + \mathbf{r}' \cdot \dd \mathbf{n}'.\tag{55.5}\]
+The function $\chi$ is called the \emph{angular eikonal}; as we see from (55.5), the independent variables in it are $\mathbf{n}$ and $\mathbf{n}'$. No auxiliary conditions are imposed on $\chi$. In fact, equation (55.3) now states only a condition referring to the independent variables: of the three components $n_x$, $n_y$, $n_z$, of the vector $\mathbf{n}$ (and similarly for $\mathbf{n}'$), only two are independent. As independent variables we shall use $n_y$, $n_z$, $n'_y$, $n'_z$; then
+\[n_x = \sqrt{1 - n_y^2 - n_z^2}, \quad n'_x = \sqrt{1 - n'_y^2 - n'_z^2}.\]
+Substituting these expressions in
+\[\dd \chi = -x \dd n_x - y \dd n_y - z \dd n_z + x' \dd n'_x + y' \dd n'_y + z' \dd n'_z,\]
+we obtain for the differential $\dd \chi$:
+\[\dd \chi = -\left(y - \frac{n_y}{n_x} x\right) \dd n_y - \left(z - \frac{n_z}{n_x} x\right) \dd n_z + \left(y' - \frac{n'_y}{n'_x} x'\right) \dd n'_y + \left(z' - \frac{n'_z}{n'_x} x'\right) \dd n'_z.\]
+From this we obtain, finally, the following equations:
+\[\begin{aligned} y - \frac{n_y}{n_x} x &= -\frac{\partial\chi}{\partial n_y}, & z - \frac{n_z}{n_x} x &= -\frac{\partial\chi}{\partial n_z}, \\ y' - \frac{n'_y}{n'_x} x' &= \frac{\partial\chi}{\partial n'_y}, & z' - \frac{n'_z}{n'_x} x' &= \frac{\partial\chi}{\partial n'_z}, \end{aligned}\tag{55.6}\]
+% Source PDF 149
+\origpage{137}%
+which is the relation sought between $\mathbf{n}$, $\mathbf{n}'$, $\mathbf{r}$, $\mathbf{r}'$. The function $\chi$ characterizes the special properties of the body through which the rays pass (or the properties of the field, in the case of the motion of a charged particle).
+
+For fixed values of $\mathbf{n}$, $\mathbf{n}'$, each of the two pairs of equations (55.6) represent a straight line. These lines are precisely the rays before and after passage through the optical system. Thus the equation (55.6) directly determines the path of the ray on the two sides of the optical system.
+
+\section{Narrow bundles of rays}
+
+In studying the passage of beams of rays through optical systems, special interest attaches to bundles whose rays all pass through one point (such bundles are said to be \emph{homocentric}).
+
+After passage through an optical system, homocentric bundles in general cease to be homocentric, i.e.~after passing through a body the rays no longer come together in any one point. Only in exceptional cases will the rays starting from a luminous point come together after passage through an optical system and all meet at one point (the image of the luminous point).\fn{The point of intersection can lie either on the rays themselves or on their continuations; depending on this, the image is said to be \emph{real} or \emph{virtual}.}
+
+One can show (see \S{}57) that the only case for which all homocentric bundles remain strictly homocentric after passage through the optical system is the case of identical imaging, i.e., the case where the image differs from the object only in its position or orientation, or is mirror inverted.
+
+Thus no optical system can give a completely sharp image of an object (having finite dimensions) except in the trivial case of identical imaging.\fn{Such imaging can be produced with a plane mirror.} Only approximate, but not completely sharp images can be produced of an extended body, in any case other than for identical imaging.
+
+The most important case where there is approximate transition of homocentric bundles into homocentric bundles is that of sufficiently narrow beams (i.e.~beams with a small opening angle) passing close to a particular line (for a given optical system). This line is called the \emph{optic axis} of the system.
+
+Nevertheless, we must note that even infinitely narrow bundles of rays (in the three-dimensional case) are in general not homocentric; we have seen (Fig.~7) that even in such a bundle different rays intersect at different points (this phenomenon is called \emph{astigmatism}). Exceptions are those points of the wave surface at which the two principal radii of curvature are equal---a small region of the surface in the neighborhood of such points can be considered as spherical, and the corresponding narrow bundle of rays is homocentric.
+
+We consider an optical system having axial symmetry.\fn{It can be shown that the problem of image formation with the aid of narrow bundles, moving in the neighborhood of the optical axis in a nonaxially-symmetric system, can be reduced to image formation in an axially-symmetric system plus a subsequent rotation of the image thus obtained, relative to the object.} The axis of symmetry of the system is also its optical axis. The wave surface of a bundle of rays traveling along this axis also has axial symmetry; as we know, surfaces of rotation have equal radii of curvature at their points of intersection with the symmetry axis. Therefore a narrow bundle moving in this direction remains homocentric.
+
+% Source PDF 150
+\origpage{138}%
+To obtain general quantitative relations, determining image formation with the aid of narrow bundles, passing through an axially-symmetric optical system, we use the general equations (55.6) after determining first of all the form of the function $\chi$ in the case under consideration.
+
+Since the bundles of rays are narrow and move in the neighborhood of the optical axis, the vectors $\mathbf{n}$, $\mathbf{n}'$ for each bundle are directed almost along this axis. If we choose the optical axis as the $X$ axis, then the components $n_y$, $n_z$, $n'_y$, $n'_z$ will be small compared with unity. As for the components $n_x$, $n'_x$; $n_x \approx 1$ and $n'_x$ can be approximately equal to either $+1$ or $-1$. In the first case the rays continue to travel almost in their original direction, emerging into the space on the other side of the optical system, which in this case is called a \emph{lens}. In the second the rays change their direction to almost the reverse; such an optical system is called a \emph{mirror}.
+
+Making use of the smallness of $n_y$, $n_z$, $n'_y$, $n'_z$, we expand the angular eikonal $\chi$ ($n_y$, $n_z$, $n'_y$, $n'_z$) in series and stop at the first terms. Because of the axial symmetry of the whole system, $\chi$ must be invariant with respect to rotations of the coordinate system around the optical axis. From this it is clear that in the expansion of $\chi$ there can be no terms of first order, proportional to the first powers of the $y$- and $z$-components of the vectors $\mathbf{n}$ and $\mathbf{n}'$; such terms would not have the required invariance. The terms of second order which have the required property are the squares $\mathbf{n}^2$ and $\mathbf{n}'^2$ and the scalar product $\mathbf{n} \cdot \mathbf{n}'$. Thus, to terms of second order, the angular eikonal of an axially-symmetric optical system has the form
+\[\chi = \text{const} + \frac{g}{2} (n_y^2 + n_z^2) + f(n_y n'_y + n_z n'_z) + \frac{h}{2} (n'_y^2 + n_z^2),\tag{56.1}\]
+where $f$, $g$, $h$ are constants.
+
+For definiteness, we now consider a lens, so that we set $n'_x \approx 1$; for a mirror, as we shall show later, all the formulas have a similar appearance. Now substituting the expression (56.1) in the general equations (55.6), we obtain:
+\[\begin{aligned} n_y(x-g) - fn'_y &= y, & fn_y + n'_y(x'+h) &= y', \\ n_z(x-g) - fn'_z &= z, & fn_z + n'_z(x'+h) &= z'. \end{aligned}\tag{56.2}\]
+We consider a homocentric bundle emanating from the point $x, y, z$; let the point $x', y', z'$ be the point in which all the rays of the bundle intersect after passing through the lens. If the first and second pairs of equations (56.2) were independent, then these four equations, for given $x, y, z, x', y', z'$, would determine one definite set of values $n_y$, $n_z$, $n'_y$, $n'_z$, that is, there would be just \emph{one} ray starting from the point $x, y, z$, which would pass through the point $x', y', z'$. In order that all rays starting from $x, y, z$ shall pass through $x', y', z'$, it is consequently necessary that the equations (56.2) not be independent, that is, one pair of these equations must be a consequence of the other. The necessary condition for this dependence is that the coefficients in the one pair of equations be proportional to the coefficients of the other pair. Thus we must have
+\[\frac{x-g}{f} = - \frac{f}{x'+h} = \frac{y}{y'} = \frac{z}{z'},\tag{56.3}\]
+In particular,
+\[(x-g)(x'+h) = -f^2.\tag{56.4}\]
+The equations we have obtained give the required connection between the coordinates of the image and object for image formation using narrow bundles.
+
+% Source PDF 151
+\origpage{139}%
+The points $x = g$ and $x' = -h$ on the optical axis are called the \emph{principal foci} of the optical system. Let us consider bundles of rays parallel to the optical axis. The source point of such rays is, clearly, located at infinity on the optical axis, that is, $x = \infty$. From (56.3) we see that in this case, $x' = -h$. Thus a parallel bundle of rays, after passage through the optical system, intersects at the principal focus. Conversely, a bundle of rays emerging from the principal focus becomes parallel after passage through the system.
+
+In the equation (56.3) the coordinates $x$ and $x'$ are measured from the same origin of coordinates, lying on the optical axis. It is, however, more convenient to measure the coordinates of object and image from different origins, choosing them at the corresponding principal foci. As positive direction of the coordinates we choose the direction from the corresponding focus toward the side to which the light travels. Designating the new coordinates of object and image by capital letters, we have
+\[X = x - g, \quad X' = x' + h, \quad Y = y, \quad Y' = y', \quad Z = z, \quad Z' = z'.\]
+The equations of image formation (56.3) and (56.4) in the new coordinates take the form
+\[XX' = -f^2,\tag{56.5}\]
+\[\frac{Y'}{Y} = \frac{Z'}{Z} = \frac{f}{X} = -\frac{X'}{f}.\tag{56.6}\]
+The quantity $f$ is called the \emph{principal focal length} of the system.
+
+The ratio $Y'/Y$ is called the \emph{lateral magnification}. As for the \emph{longitudinal magnification}, since the coordinates are not simply proportional to each other, it must be written in differential form, comparing the length of an element of the object (along the direction of the axis) with the length of the corresponding element in the image. From (56.5) we get for the ``longitudinal magnification''
+\[\left| \frac{\dd X'}{\dd X} \right| = \frac{f^2}{X^2} = \left( \frac{Y'}{Y} \right)^2.\tag{56.7}\]
+We see from this that even for an infinitely small object, it is impossible to obtain a geometrically similar image. The longitudinal magnification is never equal to the transverse (except in the trivial case of identical imaging).
+
+A bundle passing through the point $X = f$ on the optical axis intersects once more at the point $X' = -f$ on the axis; these two points are called \emph{principal points}. From equation (56.2) ($n_y X - fn'_y = Y$, $n_z X - fn'_z = Z$) it is clear that in this case ($X = f$, $Y = Z = 0$), we have the equations $n_y = n'_y$, $n_z = n'_z$. Thus every ray starting from a principal point crosses the optical axis again at the other principal point in a direction parallel to its original direction.
+
+If the coordinates of object and image are measured from the principal points (and not from the principal foci), then for these coordinates $\xi$ and $\xi'$, we have
+\[\xi' = X' + f, \quad \xi = X - f.\]
+Substituting in (56.5) it is easy to obtain the equations of image formation in the form
+\[\frac{1}{\xi} - \frac{1}{\xi'} = -\frac{1}{f}.\tag{56.8}\]
+One can show that for an optical system with small thickness (for example, a mirror or a thin lens), the two principal points almost coincide. In this case the equation (56.8) is particularly convenient, since in it $\xi$ and $\xi'$ are then measured practically from one and the same point.
+
+% Source PDF 152
+\origpage{140}%
+If the focal distance is positive, then objects located in front of the focus ($X > 0$) are imaged erect ($Y'/Y > 0$); such optical systems are said to be \emph{converging}. If $f < 0$, then for $X > 0$ we have $Y'/Y < 0$, that is, the object is imaged in inverted form; such systems are said to be \emph{diverging}.
+
+There is one limiting case of image formation which is not contained in the formulas (56.8); this is the case where all three coefficients $f, g, h$ are infinite (i.e.~the optical system has an infinite focal distance and its principal foci are located at infinity). Going to the limit of infinite $f, g, h$ in (56.4) we obtain
+\[x' = \frac{h}{g} x + \frac{f^2 - gh}{g}.\]
+Since we are interested only in the case where the object and its image are located at finite distances from the optical system, $f, g, h$ must approach infinity in such fashion that the ratios $h/g, (f^2 - gh)/g$ are finite. Denoting them, respectively, by $\alpha^2$ and $\beta$, we have
+\[x' = \alpha^2 x + \beta.\]
+For the other two coordinates we now have from the general equation (56.7):
+\[\frac{y'}{y} = \frac{z'}{z} = \pm \alpha.\]
+Finally, again measuring the coordinates $x$ and $x'$ from different origins, namely from some arbitrary point on the axis and from the image of this point, respectively, we finally obtain the equations of image formation in the simple form
+\[X' = \alpha^2 X, \quad Y' = \pm \alpha Y, \quad Z' = \pm \alpha Z.\tag{56.9}\]
+Thus the longitudinal and transverse magnifications are constants (but not equal to each other). This case of image formation is called \emph{telescopic}.
+
+All the equations (56.5) through (56.9), derived by us for lenses, apply equally to mirrors, and even to an optical system without axial symmetry, if only the image formation occurs by means of narrow bundles of rays traveling near the optical axis. In this, the reference points for the $x$ coordinates of object and image must always be chosen along the optical axis from corresponding points (principal foci or principal points) in the direction of propagation of the ray. In doing this, we must keep in mind that for an optical system not possessing axial symmetry, the directions of the optical axis in front of and beyond the system do not lie in the same plane.
+
+\problems
+
+\problem Find the focal distance for image formation with the aid of two axially-symmetric optical systems whose optical axes coincide.
+
+\solution Let $f_1$ and $f_2$ be the focal lengths of the two systems. For each system separately, we have
+\[X_1 X_1' = -f_1^2, \quad X_2 X_2' = -f_2^2.\]
+Since the image produced by the first system acts as the object for the second, then denoting by $l$ the distance between the rear principal focus of the first system and the front focus of the second, we have $X_2 = X_1' - l$; expressing $X_2'$ in terms of $X_1$, we obtain
+\[X_2' = \frac{X_1 f_2^2}{f_1^2 + l X_1}\]
+% Source PDF 153
+\origpage{141}%
+or
+\[\left( X_1 + \frac{f_1^2}{l} \right) \left( X_2' - \frac{f_2^2}{l} \right) = - \left( \frac{f_1 f_2}{l} \right)^2,\]
+from which it is clear that the principal foci of the composite system are located at the points $X_1 = -f_1^2/l$, $X_2' = f_2^2/l$ and the focal length is
+\[f = - \frac{f_1 f_2}{l}\]
+(to choose the sign of this expression, we must write the corresponding equation for the transverse magnification).
+\begin{figure}[htbp]
+  \centering\input{figures/fig008}
+  \caption{}\label{fig:8}
+\end{figure}
+In case $l = 0$, the focal length $f = \infty$, that is, the composite system gives telescopic image formation. In this case we have $X_2' = X_1(f_2/f_1)^2$, that is, the parameter $\alpha$ in the general formula (56.9) is $\alpha = f_2/f_1$.
+
+\problem Find the focal length for charged particles of a ``magnetic lens'' in the form of a longitudinal homogeneous field in the section of length $l$ (Fig.~8).\fn{This might be the field inside a long solenoid, when we neglect the disturbance of the homogeneity of the field near the ends of the solenoid.}
+
+\solution The kinetic energy of the particle is conserved during its motion in a magnetic field; therefore the Hamilton-Jacobi equation for the reduced action $S_0(r)$ (where the total action is $S = -\mathcal{E}t + S_0$) is
+\[\left( \nabla S_0 - \frac{e}{c} \mathbf{A} \right)^2 = p^2,\]
+where
+\[p^2 = \frac{\mathcal{E}^2}{c^2} - m^2 c^2 = \text{const.}\]
+Using formula (19.4) for the vector potential of the homogeneous magnetic field, choosing the $x$ axis along the field direction and considering this axis as the optical axis of an axially-symmetric optical system, we get the Hamilton-Jacobi equation in the form:
+\[\left( \frac{\partial S_0}{\partial x} \right)^2 + \left( \frac{\partial S_0}{\partial r} \right)^2 + \frac{e^2}{4c^2} H^2 r^2 = p^2,\tag{1}\]
+where $r$ is the distance from the $x$ axis, and $S_0$ is a function of $x$ and $r$.
+
+For narrow beams of particles propagating close to the optical axis, the coordinate $r$ is small, so that accordingly we try to find $S_0$ as a power series in $r$. The first two terms of this series are
+\[S_0 = px + \frac{1}{2} \sigma(x) r^2,\tag{2}\]
+where $\sigma(x)$ satisfies the equation
+\[p \sigma'(x) + \sigma^2 + \frac{e^2}{4c^2} H^2 = 0.\tag{3}\]
+In region 1 in front of the lens, we have:
+\[\sigma^{(1)} = \frac{p}{x - x_1},\]
+where $x_1 < 0$ is a constant. This solution corresponds to a free beam of particles, emerging along straight line rays from the point $x = x_1$ on the optical axis in region 1. In fact, the action function
+% Source PDF 154
+\origpage{142}%
+for the free motion of a particle with a momentum $p$ in a direction out from the point $x = x_1$ is
+\[S_0 = p\sqrt{r^2 + (x - x_1)^2} \simeq p(x - x_1) + \frac{pr^2}{2(x - x_1)}\]
+Similarly, in region 2 behind the lens we write:
+\[\sigma^{(2)} = \frac{p}{x - x_2},\]
+where the constant $x_2$ is the coordinate of the image of the point $x_1$.
+
+In region 3 inside the lens, the solution of equation (3) is obtained by separation of variables, and gives:
+\[\sigma^{(3)} = \frac{eH}{2c} \cot\left(\frac{eH}{2cp} x + C\right),\]
+where $C$ is an arbitrary constant.
+
+The constant $C$ and $x_2$ (for given $x_1$) are determined by the requirements of continuity of $\sigma(x)$ for $x = 0$ and $x \sim l$:
+\[-\frac{p}{x_1} = \frac{eH}{2c} \cot C, \quad \frac{p}{l - x_2} = \frac{eH}{2c} \cot\left(\frac{eH}{2cp} l + C\right).\]
+Eliminating the constant $C$ from these equations, we find:
+\[(x_1 - g)(x_2 + h) = -f^2,\]
+where\fn{The value of $f$ is given with the correct sign. However, to show this requires additional investigation.}
+\[g = -\frac{2cp}{eH} \cot \frac{eHl}{2cp}, \quad h = g + l,\]
+\[f = \frac{2cp}{eH \sin \frac{eHl}{2cp}}\]
+\section{Image formation with broad bundles of rays}
+
+The formation of images with the aid of narrow bundles of rays, which was considered in the previous section, is approximate; it is the more exact (i.e.~the sharper) the narrower the bundles. We now go over to the question of image formation with bundles of rays of arbitrary breadth.
+
+In contrast to the formation of an image of an object by narrow beams, which can be achieved for any optical system having axial symmetry, image formation with broad beams is possible only for specially constituted optical systems. Even with this limitation, as already pointed out in \S{}56, image formation is not possible for all points in space.
+
+The later derivations are based on the following essential remark. Suppose that all rays, starting from a certain point $O$ and traveling through the optical system, intersect again at some other point $O'$. It is easy to see that the optical path length $\psi$ is the same for all these rays. In the neighborhood of each of the points $O$, $O'$, the wave surfaces for the rays intersecting in them are spheres with centers at $O$ and $O'$, respectively, and, in the limit as we approach $O$ and $O'$, degenerate to these points. But the wave surfaces are the surfaces of constant phase, and therefore the change in phase along different rays, between their points of intersection with two given wave surfaces, is the same. From what has been said, it follows that the total change in phase between the points $O$ and $O'$ is the same (for the different rays).
+
+% Source PDF 155
+\origpage{143}%
+Let us consider the conditions which must be fulfilled in order to have formation of an image of a small line segment using broad beams; the image is then also a small line segment. We choose the directions of these segments as the directions of the $\xi$ and $\xi'$ axes, with origins at any two corresponding points $O$ and $O'$ of the object and image. Let $\psi$ be the optical path length for the rays starting from $O$ and reaching $O'$. For the rays starting from a point infinitely near to $O$ with coordinate $\dd \xi$, and arriving at a point of the image with coordinate $\dd \xi'$, the optical path length is $\psi + \dd \psi$, where
+\[\dd \psi = \frac{\partial \psi}{\partial \xi} \dd \xi + \frac{\partial \psi}{\partial \xi'} \dd \xi'.\]
+We introduce the ``magnification''
+\[\alpha_\xi = \frac{\dd \xi'}{\dd \xi}\]
+as the ratio of the length $\dd \xi'$ of the element of the image to the length $\dd \xi$ of the imaged element. Because of the smallness of the line segment which is being imaged, the quantity $\alpha$ can be considered constant along the line segment. Writing, as usual, $\partial \psi / \partial \xi = -n_\xi$, $\partial \psi / \partial \xi' = n'_\xi$ ($n_\xi, n'_\xi$ are the cosines of the angles between the directions of the ray and the corresponding axes $\xi$ and $\xi'$), we obtain
+\[\dd \psi = (\alpha_\xi n'_\xi - n_\xi) \dd \xi.\]
+As for every pair of corresponding points of object and image, the optical path length $\psi + \dd \psi$ must be the same for all rays starting from the point $\dd \xi$ and arriving at the point $\dd \xi'$. From this we obtain the condition:
+\[\alpha_\xi n'_\xi - n_\xi = \text{const.}\tag{57.1}\]
+This is the condition we have been seeking, which the paths of the rays in the optical system must satisfy in order to have image formation for a small line segment using broad beams. The relation (57.1) must be fulfilled for all rays starting from the point $O$.
+
+Let us apply this condition to image formation by means of an axially-symmetric optical system. We start with the image of a line segment coinciding with the optical axis ($x$ axis); clearly the image also coincides with the axis. A ray moving along the optical axis ($n_x = 1$), because of the axial symmetry of the system, does not change its direction after passing through it, that is, $n'_x$ is also 1. From this it follows that $\text{const}$ in (57.1) is equal in this case to $\alpha_x - 1$, and we can rewrite (57.1) in the form
+\[\frac{1 - n_x}{1 - n'_x} = \alpha_x.\]
+Denoting by $\theta$ and $\theta'$ the angles subtended by the rays with the optical axis at points of the object and image, we have
+\[1 - n_x = 1 - \cos \theta = 2 \sin^2 \frac{\theta}{2}, \quad 1 - n'_x = 1 - \cos \theta' = 2 \sin^2 \frac{\theta'}{2}.\]
+Thus we obtain the condition for image formation in the form
+\[\frac{\sin \frac{\theta}{2}}{\sin \frac{\theta'}{2}} = \text{const} = \sqrt{\alpha_x}.\tag{57.2}\]
+% Source PDF 156
+\origpage{144}%
+Next, let us consider the imaging of a small portion of a plane perpendicular to the optical axis of an axially symmetric system; the image will obviously also be perpendicular to this axis. Applying (57.1) to an arbitrary segment lying in the plane which is to be imaged, we get:
+\[\alpha_r \sin \theta' - \sin \theta = \text{const},\]
+where $\theta$ and $\theta'$ are again the angles made by the beam with the optical axis. For rays emerging from the point of intersection of the object plane with the optical axis, and directed along this axis ($\theta = 0$), we must have $\theta' = 0$, because of symmetry. Therefore $\text{const}$ is zero, and we obtain the condition for imaging in the form
+\[\frac{\sin \theta}{\sin \theta'} = \text{const} = \alpha_r.\tag{57.3}\]
+As for the formation of an image of a three-dimensional object using broad beams, it is easy to see that this is impossible even for a small volume, since the conditions (57.2) and (57.3) are incompatible.
+
+\section{The limits of geometrical optics}
+
+From the definition of a monochromatic plane wave, its amplitude is the same everywhere and at all times. Such a wave is infinite in extent in all directions in space, and exists over the whole range of time from $-\infty$ to $+\infty$. Any wave whose amplitude is not constant everywhere at all times can only be more or less monochromatic. We now take up the question of the ``degree of non-monochromaticity'' of a wave.
+
+Let us consider an electromagnetic wave whose amplitude at each point is a function of the time. Let $\omega_0$ be some average frequency of the wave. Then the field of the wave, for example the electric field, at a given point has the form $\mathbf{E}_0(t)\e^{-\ii \omega_0 t}$. This field, although it is of course not monochromatic, can be expanded in monochromatic waves, that is, in a Fourier integral. The amplitude of the component in this expansion, with frequency $\omega$, is proportional to the integral
+\[\int_{-\infty}^{+\infty} \mathbf{E}_0(t)\e^{\ii (\omega - \omega_0)t} \dd t.\]
+The factor $\e^{\ii (\omega - \omega_0)t}$ is a periodic function whose average value is zero. If $\mathbf{E}_0$ were exactly constant, then the integral would be exactly zero, for $\omega \neq \omega_0$. If, however, $\mathbf{E}_0(t)$ is variable, but hardly changes over a time interval of order $1/|\omega - \omega_0|$, then the integral is almost equal to zero, the more exactly the slower the variation of $\mathbf{E}_0$. In order for the integral to be significantly different from zero, it is necessary that $\mathbf{E}_0(t)$ vary significantly over a time interval of the order of $1/|\omega - \omega_0|$.
+
+We denote by $\Delta t$ the order of magnitude of the time interval during which the amplitude of the wave at a given point in space changes significantly. From these considerations, it now follows that the frequencies deviating most from $\omega_0$, which appear with reasonable intensity in the spectral resolution of this wave, are determined by the condition $1/|\omega - \omega_0| \sim \Delta t$. If we denote by $\Delta\omega$ the frequency interval (around the average frequency $\omega_0$) which enters in the spectral resolution of the wave, then we have the relation
+\[\Delta\omega \Delta t \sim 1.\]
+\[\tag{58.1}\]
+% Source PDF 157
+\origpage{145}%
+We see that a wave is the more monochromatic (i.e.~the smaller $\Delta\omega$) the larger $\Delta\tau$, i.e.~the slower the variation of the amplitude at a given point in space.
+
+Relations similar to (58.1) are easily derived for the wave vector. Let $\Delta x, \Delta y, \Delta z$ be the orders of magnitude of distances along the $X, Y, Z$ axes, in which the wave amplitude changes significantly. At a given time, the field of the wave as a function of the coordinates has the form
+\[\mathbf{E}_0(\mathbf{r})\e^{\ii \mathbf{k}_0 \cdot \mathbf{r}},\]
+where $\mathbf{k}_0$ is some average value of the wave vector. By a completely analogous derivation to that for (58.1) we can obtain the interval $\Delta\mathbf{k}$ of values contained in the expansion of the wave into a Fourier integral:
+\[\Delta k_x \Delta x \sim 1, \quad \Delta k_y \Delta y \sim 1, \quad \Delta k_z \Delta z \sim 1.\tag{58.2}\]
+Let us consider, in particular, a wave which is radiated during a finite time interval. We denote by $\Delta t$ the order of magnitude of this interval. The amplitude at a given point in space changes significantly during the time $\Delta t$ in the course of which the wave travels completely past the point. Because of the relations (58.1) we can now say that the ``lack of monochromaticity'' of such a wave, $\Delta\omega$, cannot be smaller than $1/\Delta t$ (it can of course be larger):
+\[\Delta\omega \gtrsim \frac{1}{\Delta t}.\tag{58.3}\]
+Similarly, if $\Delta x, \Delta y, \Delta z$ are the orders of magnitude of the extension of the wave in space, then for the spread in the values of components of the wave vector, entering in the resolution of the wave, we obtain
+\[\Delta k_x \gtrsim \frac{1}{\Delta x}, \quad \Delta k_y \gtrsim \frac{1}{\Delta y}, \quad \Delta k_z \gtrsim \frac{1}{\Delta z}.\tag{58.4}\]
+From these formulas it follows that if we have a beam of light of finite width, then the direction of propagation of the light in such a beam cannot be strictly constant. Taking the $X$ axis along the (average) direction of light in the beam, we obtain
+\[\theta_y \gtrsim \frac{1}{k \Delta y} \sim \frac{\lambda}{\Delta y},\tag{58.5}\]
+where $\theta_y$ is the order of magnitude of the deviation of the beam from its average direction in the $XY$ plane and $\lambda$ is the wavelength.
+
+On the other hand, the formula (58.5) answers the question of the limit of sharpness of optical image formation. A beam of light whose rays, according to geometrical optics, would all intersect in a point, actually gives an image not in the form of a point but in the form of a spot. For the width $\Delta$ of this spot, we obtain, according to (58.5),
+\[\Delta \sim \frac{1}{k\theta} \sim \frac{\lambda}{\theta},\tag{58.6}\]
+where $\theta$ is the opening angle of the beam. This formula can be applied not only to the image but also to the object. Namely, we can state that in observing a beam of light emerging from a luminous point, this point cannot be distinguished from a body of dimensions $\lambda/\theta$. In this way formula (58.6) determines the limiting \emph{resolving power} of a microscope. The minimum value of $\Delta$, which is reached for $\theta \sim 1$, is $\lambda$, in complete agreement with the fact that the limit of geometrical optics is determined by the wavelength of the light.
+
+% Source PDF 158
+\origpage{146}%
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the order of magnitude of the smallest width of a light beam produced from a parallel beam at a distance $l$ from a diaphragm.
+
+\solution Denoting the size of the aperture in the diaphragm by $d$, we have from (58.5) for the angle of diffraction of the beam (the ``diffraction angle''), $\lambda/d$, so that the width of the beam is of order $d \cdots (\lambda/d)l$. The smallest value of this quantity $\sim \sqrt{\lambda l}$.
+
+\section{Diffraction}
+
+The laws of geometrical optics are strictly correct only in the ideal case when the wavelength can be considered to be infinitely small. The more poorly this condition is fulfilled, the greater are the deviations from geometrical optics. Phenomenon which are the consequence of such deviations are called \emph{diffraction phenomena}.
+
+Diffraction phenomena can be observed. for example, if along the path of propagation of the light\fn{In what follows, in discussing diffraction we shall talk of the diffraction of light; all these same considerations also apply, of course, to any electromagnetic wave.} there is an obstacle---an opaque body (we call it a \emph{screen}) of arbitrary form or, for example, if the light passes through holes in opaque screens. If the laws of geometrical optics were strictly satisfied, there would be beyond the screen regions of ``shadow'' sharply delineated from regions where light falls. The diffraction has the consequence that, instead of a sharp boundary between light and shadow, there is a quite complex distribution of the intensity of the light. These diffraction phenomena appear the more strongly the smaller the dimensions of the screens and the apertures in them, or the greater the wavelength.
+
+The problem of the theory of diffraction consists in determining, for given positions and shapes of the objects (and locations of the light sources), the distribution of the light, that is, the electromagnetic field over all space. The exact solution of this problem is possible only through solution of the wave equation with suitable boundary conditions at the surface of the body, these conditions being determined also by the optical properties of the material. Such a solution usually presents great mathematical difficulties.
+
+However, there is an approximate method which for many cases is a satisfactory solution of the problem of the distribution of light near the boundary between light and shadow. This method is applicable to cases of small deviation from geometrical optics, i.e.~when firstly, the dimensions of all bodies are large compared with the wavelength (this requirement applies both to the dimensions of screens and apertures and also to the distances from the bodies to the points of emission and observation of the light); and secondly when there are only small deviations of the light from the directions of the rays given by geometrical optics.
+
+Let us consider a screen with an aperture through which the light passes from given sources. Figure 9 shows the screen in profile (the heavy line); the light travels from left to right. We denote by $u$ some one of the components of $\mathbf{E}$ or $\mathbf{H}$. Here we shall understand $u$ to mean a function only of the coordinates, i.e.~without the factor $\e^{-\ii \omega t}$ determining the time dependence. Our problem is to determine the light intensity, that is, the field $u$, at any point of observation $P$ beyond the screen. For an approximate solution of this problem in cases where the deviations from geometrical optics are small, we may assume that at the points of the aperture the field is the same as it would have been in the absence of the screen. In other words, the values of the field here are those which follow directly from geometrical
+% Source PDF 159
+\origpage{147}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig009}
+  \caption{}\label{fig:9}
+\end{figure}
+optics. At all points immediately behind the screen, the field can be set equal to zero. In this the properties of the screen (i.e.~of the screen material) obviously play no part. It is also obvious that in the cases we are considering, what is important for the diffraction is only the shape of the edge of the aperture, while the shape of the opaque screen is unimportant.
+
+We introduce some surface which covers the aperture in the screen and is bounded by its edges (a profile of such a surface is shown in Fig.~9 as a dashed line). We break up this surface into sections with area $\dd f$, whose dimensions are small compared with the size of the aperture, but large compared with the wavelength of the light. We can then consider each of these sections through which the light passes as if it were itself a source of light waves spreading out on all sides from this section. We shall consider the field at the point $P$ to be the result of superposition of the fields produced by all the sections $\dd f$ of the surface covering the aperture. (This is called \emph{Huygens' principle}.)
+
+The field produced at the point $P$ by the section $\dd f$ is obviously proportional to the value $u$ of the field at the section $\dd f$ itself (we recall that the field at $\dd f$ is assumed to be the same as it would have been in the absence of the screen). In addition, it is proportional to the projection $\dd f_n$ of the area $\dd f$ on the plane perpendicular to the direction $n$ of the ray coming from the light source to $\dd f$. This follows from the fact that no matter what shape the element $\dd f$ has, the same rays will pass through it provided its projection $\dd f_n$ remain fixed, and therefore its effect on the field at $P$ will be the same.
+
+Thus the field produced at the point $P$ by the section $\dd f$ is proportional to $u \dd f_n$. Furthermore, we must still take into account the change in the amplitude and phase of the wave during its propagation from $\dd f$ to $P$. The law of this change is determined by formula (54.3). Therefore $u \dd f_n$ must be multiplied by $(1/R)\e^{ikR}$ (where $R$ is the distance from $\dd f$ to $P$, and $k$ is the absolute value of the wave vector of the light), and we find that the required field is
+\[au \frac{\e^{ikR}}{R} \dd f_n,\]
+where $a$ is an as yet unknown constant. The field at the point $P$, being the result of the addition of the fields produced by all the elements $\dd f$, is consequently equal to
+\[u_p = a \int u \frac{\e^{ikR}}{R} \dd f_n,\tag{59.1}\]
+where the integral extends over the surface bounded by the edge of the aperture. In the approximation we are considering, this integral cannot, of course, depend on the form of this surface. Formula (59.1) is, obviously, applicable not only to diffraction by an aperture
+% Source PDF 160
+\origpage{148}%
+in a screen, but also to diffraction by a screen around which the light passes freely. In that case the surface of integration in (59.1) extends on all sides from the edge of the screen.
+
+To determine the constant $a$, we consider a plane wave propagating along the $X$ axis; the wave surfaces are parallel to the plane $YZ$. Let $u$ be the value of the field in the $YZ$ plane. Then at the point $P$, which we choose on the $X$ axis, the field is equal to $u_p = ue^{\ii kx}$. On the other hand, the field at the point $P$ can be determined starting from formula (59.1), choosing as surface of integration, for example, the $YZ$ plane. In doing this, because of the smallness of the angle of diffraction, only those points of the $YZ$ plane are important in the integral which lie close to the origin, i.e.~the points for which $y, z \ll x$ ($x$ is the coordinate of the point $P$). Then
+\[R = \sqrt{x^2 + y^2 + z^2} \approx x + \frac{y^2 + z^2}{2x},\]
+and (59.1) gives
+\[u_p = au \frac{e^{\ii kx}}{x} \int_{-\infty}^{+\infty} \e^{i\frac{ky^2}{2x}} \dd y \int_{-\infty}^{+\infty} \e^{i\frac{kz^2}{2x}} \dd z,\]
+where $u$ is a constant (the field in the $YZ$ plane); in the factor $1/R$, we can put $R \simeq x = \text{const}$. By the substitution $y' = \xi\sqrt{2x/k}$ these two integrals can be transformed to the integral
+\[\int_{-\infty}^{+\infty} \e^{i\xi^2} \dd \xi = \int_{-\infty}^{+\infty} \cos \xi^2 \dd \xi + i \int_{-\infty}^{+\infty} \sin \xi^2 \dd \xi = \sqrt{\frac{\pi}{2}} (1+i),\]
+and we get
+\[u_p = aue^{\ii kx} \frac{2\ii \pi}{k}.\]
+On the other hand, $u_p = ue^{\ii kx}$, and consequently
+\[a = \frac{k}{2\pi i}.\]
+Substituting in (59.1), we obtain the solution to our problem in the form
+\[u_p = \int \frac{ku}{2\pi iR} \e^{ikR} \dd f_n.\tag{59.2}\]
+In deriving formula (59.2), the light source was assumed to be essentially a point, and the light was assumed to be strictly monochromatic. The case of a real, extended source, which emits non-monochromatic light, does not, however, require special treatment. Because of the complete independence (incoherence) of the light emitted by different points of the source, and the incoherence of the different spectral components of the emitted light, the total diffraction pattern is simply the sum of the intensity distributions obtained from the diffraction of the independent components of the light.
+
+Let us apply formula (59.2) to the solution of the problem of the change in phase of a ray on passing through its point of tangency to the caustic (see the end of \S{}54). We choose as our surface of integration in (59.2) any wave surface, and determine the field $u_p$ at a point $P$, lying on some given ray at a distance $x$ from its point of intersection with the wave surface we have chosen (we choose this point as coordinate origin $O$, and as $YZ$ plane the plane tangent to the wave surface at the point $O$). In the integration of (59.2) only a small area of the wave surface in the neighborhood of $O$ is important. If the $XY$ and $XZ$ planes are chosen
+% Source PDF 161
+\origpage{149}%
+to coincide with the principal planes of curvature of the wave surface at the point $O$, then near this point the equation of the surface is
+\[X = \frac{y^2}{2R_1} + \frac{z^2}{2R_2},\]
+where $R_1$ and $R_2$ are the radii of curvature. The distance $R$ from the point on the wave surface with coordinates $X, y, z$, to the point $P$ with coordinates $x, 0, 0$, is
+\[R = \sqrt{(x-X)^2 + y^2 + z^2} \simeq x + \frac{y^2}{2} \left( \frac{1}{x} - \frac{1}{R_1} \right) + \frac{z^2}{2} \left( \frac{1}{x} - \frac{1}{R_2} \right).\]
+On the wave surface, the field $u$ can be considered constant; the same applies to the factor $1/R$. Since we are interested only in changes in the phase of the wave, we drop coefficients and write simply
+\[u_p \sim \frac{1}{i} \int \e^{ikR} \dd f_n \simeq \frac{e^{\ii kx}}{i} \int_{-\infty}^{+\infty} \dd y \e^{ik \frac{y^2}{2} \left( \frac{1}{x-R_1} \right) + \frac{y}{2}} \int_{-\infty}^{+\infty} \dd z \e^{ik \frac{z^2}{2} \left( \frac{1}{x-R_2} \right)}.\tag{59.3}\]
+The centers of curvature of the wave surface lie on the ray we are considering, at the points $x = R_1$ and $x = R_2$; these are the points where the ray is tangent to the caustic. Suppose $R_2 < R_1$. For $x < R_2$, the coefficients of $i$ in the exponentials appearing in the two integrands are positive, and each of these integrals is proportional to $(1+i)$. Therefore on the part of the ray before its first tangency to the caustic, we have $u_p \sim e^{\ii kx}$. For $R_2 < x < R_1$, that is, on the segment of the ray between its two points of tangency, the integral over $y$ is proportional to $1+i$, but the integral over $z$ is proportional to $1-i$, so that their product does not contain $i$. Thus we have here $u_p \sim -ie^{\ii kx} = \e^{i(kx - (\pi/2))}$, that is, as the ray passes in the neighborhood of the first caustic, its phase undergoes an additional change of $-\pi/2$. Finally, for $x > R_1$, we have $u_p \sim -e^{\ii kx} = \e^{i(kx - \pi)}$, that is, on passing in the neighborhood of the second caustic, the phase once more changes by $-\pi/2$.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the distribution of the light intensity in the neighborhood of the point where the ray is tangent to the caustic.
+
+\solution To solve the problem, we use formula (59.2), taking the integral in it over any wave surface which is sufficiently far from the point of tangency of the ray to the caustic. In Fig.~10, $ab$ is a section of this wave surface, and $a'b'$ is a section of the caustic; $a'b'$ is the evolute of the curve
+\begin{figure}[htbp]
+  \centering\input{figures/fig010}
+  \caption{}\label{fig:10}
+\end{figure}
+
+% Source PDF 162
+\origpage{150}%
+\emph{ab.} We are interested in the intensity distribution in the neighborhood of the point $O$ where the ray $QO$ is tangent to the caustic; we assume the length $D$ of the segment $QO$ of the ray to be large. We denote by $x$ the distance from the point $O$ along the normal to the caustic, and assume positive values $x$ for points on the normal in the direction of the center of curvature.
+
+The integrand in (59.2) is a function of the distance $R$ from the arbitrary point $Q'$ on the wave surface to the point $P$. From a well-known property of the evolute, the sum of the length of the segment $Q'O'$ of the tangent at the point $O'$ and the length of the arc $OO'$ is equal to the length $QO$ of the tangent at the point $O$. For points $O$ and $O'$ which are near to each other we have $OO' = \theta \rho$ ($\rho$ is the radius of curvature of the caustic at the point $O$). Therefore the length $Q'O' = D - \theta \rho$. The distance $Q'O$ (along a straight line) is approximately (the angle $\theta$ is assumed to be small)
+\[Q'O \cong Q'O' - \rho \sin \theta = D - \theta \rho + \rho \sin \theta \cong D - \rho \frac{\theta^3}{6}.\]
+Finally, the distance $R = Q'P$ is equal to $R \cong Q'O - x \sin \theta \cong Q'O - x\theta$, that is,
+$R \cong D - x\theta - \frac{1}{6}\rho\theta^3$.
+
+Substituting this expression in (59.2), we obtain
+\[u_p \sim \int_{-\infty}^{+\infty} e^{-\frac{1}{6}x\theta - \frac{1}{6}\frac{k\rho}{6}\theta^3} \dd \theta = 2 \int_0^\infty \cos\left(kx\theta + \frac{k\rho}{6}\theta^3\right) \dd \theta\]
+(the slowly varying factor $1/D$ in the integrand is unimportant compared with the exponential factor, so we assume it constant). Introducing the new integration variable $\xi = (k\rho/2)^{1/3}\theta$, we get
+\[u_p \sim \Phi\left(x\left(\frac{2k^2}{\rho}\right)^{1/3}\right),\]
+where $\Phi(t)$ is the Airy function.\fn{The Airy function $\Phi(t)$ is defined as
+\[\Phi(t) = \frac{1}{\sqrt{\pi}} \int_0^\infty \cos\left(\frac{\xi^3}{3} - \xi t\right) \dd \xi.\tag{1}\]
+(see \emph{Quantum Mechanics}, Mathematical Appendices, }
+
+For the intensity $I \sim |u_p|^2$, we write:
+\[I = 2A\left(\frac{2k^2}{\rho}\right)^{1/6}\Phi^2\left(x\left(\frac{2k^2}{\rho}\right)^{1/3}\right)\]
+(concerning the choice of the constant factor, cf.~below).
+
+For large positive values of $x$, we have from this the asymptotic formula
+\[I \approx \frac{A}{2\sqrt{x}} \exp\left\{-\frac{4x^{3/2}}{3}\sqrt{\frac{2k^2}{\rho}}\right\},\]\fn{b). For large positive values of the argument, the asymptotic expression for $\Phi(t)$ is
+\[\Phi(t) \approx \frac{1}{2t^{1/4}} \exp\left(-\frac{2}{3}t^{3/2}\right),\tag{2}\]
+that is, $\Phi(t)$ goes exponentially to zero. For large negative values of $t$, the function $\Phi(t)$ oscillates with decreasing amplitude according to the law:
+\[\Phi(t) \approx \frac{1}{(-t)^{1/4}} \sin\left(\frac{2}{3}(-t)^{3/2} - \frac{\pi}{4}\right).\tag{3}\]
+The Airy function is related to the MacDonald function (modified Hankel function) of order $1/3$:
+\[\Phi(t) = \sqrt{t/3\pi} K_{1,3}(\frac{2}{3}t^{3/2}).\tag{4}\]
+Formula (2) corresponds to the asymptotic expansion of $K_v(t)$:
+\[K_v(t) \approx \sqrt{\frac{\pi}{2t}} e^{-t}.\]}
+
+% Source PDF 163
+\origpage{151}%
+that is, the intensity drops exponentially (shadow region). For large negative values of $x$, we have
+\[I \approx \frac{2A}{\sqrt{-x}} \sin^2 \left\{ \frac{2(-x)^{3/2}}{3} \sqrt{\frac{2k^2}{\rho} + \frac{\pi}{4}} \right\},\]
+that is, the intensity oscillates rapidly; its average value over these oscillations is
+\[\bar{I} = \frac{A}{\sqrt{-x}}.\]
+From this meaning of the constant $A$ is clear---it is the intensity far from the caustic which would be obtained from geometrical optics neglecting diffraction effects.
+
+The function $\Phi(t)$ attains its largest value, 0.949, for $t = -1.02$; correspondingly, the maximum intensity is reached at $x(2k^2/\rho)^{1/3} = -1.02$, where
+\[I = 2.03 Ak^{1/3} \rho^{-1/6}.\]
+At the point where the ray is tangent to the caustic ($x = 0$), we have $I = 0.89 Ak^{-1/3} \rho^{-1/6}$ [since $\Phi(0) = 0.629$].
+
+Thus near the caustic the intensity is proportional to $k^{1/3}$, that is, to $\lambda^{-1/3}$ ($\lambda$ is the wavelength). For $\lambda \rightarrow 0$, the intensity goes to infinity, as it should (see \S{}54).
+
+\section{Fresnel diffraction}
+
+If the light source and the point $P$ at which we determine the intensity of the light are located at finite distances from the screen, then in determining the intensity at the point $P$, only those points are important which lie in a small region of the wave surface over which we integrate in (59.2)---the region which lies near the line joining the source and the point $P$. In fact, since the deviations from geometrical optics are small, the intensity of the light arriving at $P$ from various points of the wave surface decreases very rapidly as we move away from this line. Diffraction phenomena in which only a small portion of the wave surface plays a role are called \emph{Fresnel diffraction} phenomena.
+
+Let us consider the Fresnel diffraction by a screen. From what we have just said, for a given point $P$ only a small region at the edge of the screen is important for this diffraction. But over sufficiently small regions, the edge of the screen can always be considered to be a straight line. We shall therefore, from now on, understand the edge of the screen to mean just such a small straight line segment.
+
+We choose as the $XY$ plane a plane passing through the light source $Q$ (Fig.~11) and through the line of the edge of the screen. Perpendicular to this, we choose the plane $XZ$ so that it passes through the point $Q$ and the point of observation $P$, at which we try to determine the light intensity. Finally, we choose the origin of coordinates $O$ on the line of the edge of the screen, after which the positions of all three axes are completely determined.
+\begin{figure}[htbp]
+  \centering\input{figures/fig011}
+  \caption{}\label{fig:11}
+\end{figure}
+
+% Source PDF 164
+\origpage{152}%
+Let the distance from the light source $Q$ to the origin be $D_q$. We denote the $x$-coordinate of the point of observation $P$ by $D_p$, and its $z$-coordinate, i.e.~its distance from the $XY$ plane, by $d$. According to geometrical optics, the light should pass only through points lying above the $XY$ plane; the region below the $XY$ plane is the region which according to geometrical optics should be in shadow (region of geometrical shadow).
+
+We now determine the distribution of light intensity on the screen near the edge of the geometrical shadow, i.e.~for values of $d$ small compared with $D_p$ and $D_q$. A negative $d$ means that the point $P$ is located within the geometrical shadow.
+
+As the surface of integration in (59.2) we choose the half-plane passing through the line of the edge of the screen and perpendicular to the $XY$ plane. The coordinates $x$ and $y$ of points on this surface are related by the equation $x = y \tan \alpha$ ($\alpha$ is the angle between the line of the edge of the screen and the $Y$ axis), and the $z$-coordinate is positive. The field of the wave produced by the source $Q$, at the distance $R_q$ from it, is proportional to the factor $\e^{ikR_q}$. Therefore the field $u$ on the surface of integration is proportional to
+\[u \sim \exp \{ik\sqrt{y^2 + z^2 + (D_q + y \tan \alpha)^2}\}.\]
+In the integral (59.2) we must now substitute for $R$,
+\[R = \sqrt{y^2 + (z - d)^2 + (D_p - y \tan \alpha)^2}.\]
+The slowly varying factors in the integrand are unimportant compared with the exponential. Therefore we may consider $1/R$ constant, and write $\dd y \dd z$ in place of $\dd f_n$. We then find that the field at the point $P$ is
+\[u_p \sim \int_{-\infty}^{+\infty} \int_0^\infty \exp \{ik(\sqrt{(D_q + y \tan \alpha)^2 + y^2 + z^2} + \sqrt{(D_p - y \tan \alpha)^2 + (z - d)^2 + y^2})\} \dd y \dd z.\tag{60.1}\]
+As we have already said, the light passing through the point $P$ comes mainly from points of the plane of integration which are in the neighborhood of $O$. Therefore in the integral (60.1) only values of $y$ and $z$ which are small (compared with $D_q$ and $D_p$) are important. For this reason we can write
+\[\begin{aligned} \sqrt{(D_q + y \tan \alpha)^2 + y^2 + z^2} &\simeq D_q + \frac{y^2 + z^2}{2D_q} + y \tan \alpha, \\ \sqrt{(D_p - y \tan \alpha)^2 + (z - d)^2 + y^2} &\simeq D_p + \frac{(z - d)^2 + y^2}{2D_p} - y \tan \alpha. \end{aligned}\]
+We substitute this in (60.1). Since we are interested only in the field as a function of the distance $d$, the constant factor $\exp \{ik(D_p + D_q)\}$ can be omitted; the integral over $y$ also gives an expression not containing $d$, so we omit it also. We then find
+\[u_p \sim \int_0^\infty \exp \left\{ ik \left( \frac{1}{2D_q} z^2 + \frac{1}{2D_p} (z - d)^2 \right) \right\} \dd z.\]
+This expression can also be written in the form
+\[u_p \sim \exp \left\{ ik \frac{\dd ^2}{2(D_p + D_q)} \right\} \int_0^\infty \exp \left\{ ik \frac{\frac{1}{2} \left[ \left( \frac{1}{D_p} + \frac{1}{D_q} \right) z - \frac{d}{D_p} \right]^2}{\frac{1}{D_p} + \frac{1}{D_q}} \right\} \dd z.\tag{60.2}\]
+% Source PDF 165
+\origpage{153}%
+The light intensity is determined by the square of the field, that is, by the square modulus $|u_p|^2$. Therefore, when calculating the intensity, the factor standing in front of the integral is irrelevant, since when multiplied by the complex conjugate expression it gives unity. An obvious substitution reduces the integral to
+\[u_p \sim \int_{-w}^{\infty} \e^{i\eta^2} \dd \eta,\tag{60.3}\]
+where
+\[w = d \sqrt{\frac{kD_q}{2D_p(D_q + D_p)}}.\tag{60.4}\]
+Thus, the intensity $I$ at the point $P$ is:
+\[I = \frac{I_0}{2} \left| \sqrt{\frac{2}{\pi}} \int_{-w}^{\infty} \e^{i\eta^2} \dd \eta \right|^2 = \frac{I_0}{2} \left\{ \left( C(w^2) + \frac{1}{2} \right)^2 + \left( S(w^2) + \frac{1}{2} \right)^2 \right\},\tag{60.5}\]
+where
+\[C(z) = \sqrt{\frac{2}{\pi}} \int_0^{\sqrt{z}} \cos \eta^2 \dd \eta, \quad S(z) = \sqrt{\frac{2}{\pi}} \int_0^{\sqrt{z}} \sin \eta^2 \dd \eta\]
+are called the \emph{Fresnel integrals}. Formula (60.5) solves our problem of determining the light intensity as a function of $d$. The quantity $I_0$ is the intensity in the illuminated region at points not too near the edge of the shadow; more precisely, at those points with $w \gg 1$ ($C(\infty) = S(\infty) = \frac{1}{2}$ in the limit $w \rightarrow \infty$).
+
+The region of geometrical shadow corresponds to negative $w$. It is easy to find the asymptotic form of the function $I(w)$ for large negative values of $w$. To do this we proceed as follows. Integrating by parts, we have
+\[\int_{|w|}^{\infty} \e^{i\eta^2} \dd \eta = -\frac{1}{2i|w|} \e^{iw^2} + \frac{1}{2i} \int_{|w|}^{\infty} \e^{i\eta^2} \frac{\dd \eta}{\eta^2}.\]
+Integrating by parts once more on the right side of the equation and repeating this process, we obtain an expansion in powers of $1/|w|$:
+\[\int_{|w|}^{\infty} \e^{i\eta^2} \dd \eta = \e^{iw^2} \left[ -\frac{1}{2i|w|} + \frac{1}{4|w|^3} - \dots \right].\tag{60.6}\]
+Although an infinite series of this type does not converge, nevertheless, because the successive terms decrease very rapidly for large values of $|w|$, the first term already gives a good representation of the function on the left for sufficiently large $|w|$ (such a series is said to be \emph{asymptotic}). Thus, for the intensity $I(w)$, (60.5), we obtain the following asymptotic formula, valid for large negative values of $w$:
+\[I = \frac{I_0}{4\pi w^2}.\tag{60.7}\]
+We see that in the region of geometric shadow, far from its edge, the intensity goes to zero as the inverse square of the distance from the edge of the shadow.
+
+% Source PDF 166
+\origpage{154}%
+We now consider positive values of $w$, that is, the region above the $XY$ plane. We write
+\[\int_{-w}^{\infty} \e^{i\eta^2} \dd \eta = \int_{-\infty}^{+\infty} \e^{i\eta^2} \dd \eta - \int_{-\infty}^{-w} \e^{i\eta^2} \dd \eta = (1+i) \sqrt{\frac{\pi}{2}} - \int_w^{\infty} \e^{i\eta^2} \dd \eta.\]
+For sufficiently large $w$, we can use an asymptotic representation for the integral standing on the right side of the equation, and we have
+\[\int_{-w}^{\infty} \e^{i\eta^2} \dd \eta \cong (1+i) \sqrt{\frac{\pi}{2}} + \frac{1}{2iw} \e^{iw^2}.\tag{60.8}\]
+Substituting this expression in (60.5), we obtain
+\[I = I_0 \left( 1 + \sqrt{\frac{1}{\pi} \frac{\sin\left(w^2 - \frac{\pi}{4}\right)}{w}} \right).\tag{60.9}\]
+Thus in the illuminated region, far from the edge of the shadow, the intensity has an infinite sequence of maxima and minima, so that the ratio $I/I_0$ oscillates on both sides of unity. With increasing $w$, the amplitude of these oscillations decreases inversely with the distance from the edge of the geometric shadow, and the positions of the maxima and minima steadily approach one another.
+
+For small $w$, the function $I(w)$ has qualitatively this same character (Fig.~12). In the region of the geometric shadow, the intensity decreases monotonically as we move away from the boundary of the shadow. (On the boundary itself, $I/I_0 = \frac{1}{4}$.) For positive $w$, the intensity has alternating maxima and minima. At the first (largest) maximum, $I/I_0 = 1.37$.
+
+\section{Fraunhofer diffraction}
+
+Of special interest for physical applications are those diffraction phenomena which occur when a plane parallel bundle of rays is incident on a screen. As a result of the diffraction, the beam ceases to be parallel, and there is light propagation along directions other than the initial one. Let us consider the problem of determining the distribution over direction of the intensity of the diffracted light at large distances beyond the screen (this formulation of the problem corresponds to \emph{Fraunhofer diffraction}). Here we shall again restrict ourselves to the case of small deviations from geometrical optics, i.e.~we shall assume that the angles of deviation of the rays from the initial direction (the diffraction angles) are small.
+\begin{figure}[htbp]
+  \centering\input{figures/fig012}
+  \caption{}\label{fig:12}
+\end{figure}
+
+% Source PDF 167
+\origpage{155}%
+This problem can be solved by starting from the general formula (59.2) and passing to the limit where the light source and the point of observation are at infinite distances from the screen. A characteristic feature of the case we are considering is that, in the integral which determines the intensity of the diffracted light, the whole wave surface over which the integral is taken is important (in contrast to the case of Fresnel diffraction, where only the portions of the wave surface near the edge of the screens are important).\fn{The criteria for Fresnel and Fraunhofer diffraction are easily found by returning to formula (60.2) and applying it, for example, to a slit of width $a$ (instead of to the edge of an isolated screen). The integration over $z$ in (60.2) should then be taken between the limits from 0 to $a$. Fresnel diffraction corresponds to the case when the term containing $z^2$ in the exponent of the integrand is important, and the upper limit of the integral can be replaced by $\infty$. For this to be the case, we must have
+\[ka^2 \left( \frac{1}{D_p} \nabla\cdot \frac{1}{D_0} \right) \gg 1.\]
+On the other hand, if this inequality is reversed, the term in $z^2$ can be dropped; this corresponds to the case of Fraunhofer diffraction.}
+
+However, it is simpler to treat this problem anew, without recourse to the general formula (59.2).
+
+Let us denote by $u_0$ the field which would exist beyond the screens if geometrical optics were rigorously valid. This field is a plane wave, but its cross section has certain regions (corresponding to the ``shadows'' of opaque screens) in which the field is zero. We denote by $S$ the part of the plane cross-section on which the field $u_0$ is different from zero; since each such plane is a wave surface of the plane wave, $u_0 = \text{const}$ over the whole surface $S$.
+
+Actually, however, a wave with a limited cross-sectional area cannot be strictly plane (see \S{}58). In its spatial Fourier expansion there appear components with wave vectors having different directions, and this is precisely the origin of the diffraction.
+
+Let us expand the field $u_0$ into a two-dimensional Fourier integral with respect to the coordinates $y, z$ in the plane of the transverse cross-section of the wave. For the Fourier components, we have:
+\[u_q = \int \int u_0 \e^{-iq \cdot r} \dd y \dd z,\tag{61.1}\]
+where the vectors $q$ are constant vectors in the $y, z$ plane; the integration actually extends only over that portion $S$ of the $y, z$ plane on which $u_0$ is different from zero. If $k$ is the wave vector of the incident wave, the field component $u_q \e^{iq \cdot r}$ gives the wave vector $k' = k + q$. Thus the vector $q = k' - k$ determines the change in the wave vector of the light in the diffraction. Since the absolute values $k = k' = \omega/c$, the small diffraction angles $\theta_y, \theta_z$ in the $xy$- and $xz$-planes are related to the components of the vector $q$ by the equations
+\[q_y = \frac{\omega}{c} \theta_y, \quad q_z = \frac{\omega}{c} \theta_z.\tag{61.2}\]
+For small deviations from geometrical optics, the components in the expansion of the field $u_0$ can be assumed to be identical with the components of the actual field of the diffracted light, so that formula (61.1) solves our problem.
+
+The intensity distribution of the diffracted light is given by the square $|u_q|^2$ as a function of the vector $q$. The quantitative connection with the intensity of the incident light is established by the formula
+\[\int \int u_0^2 \dd y \dd z = \int \int |u_q|^2 \frac{\dd q_y \dd q_z}{(2\pi)^2}\tag{61.3}\]
+% Source PDF 168
+\origpage{156}%
+[compare (49.8)]. From this we see that the relative intensity diffracted into the solid angle $\dd o = \dd \theta_y \dd \theta_z$ is given by
+\[\frac{|u_q|^2}{u_0^2} \frac{\dd q_y \dd q_z}{(2\pi)^2} = \left( \frac{\omega}{2\pi c} \right)^2 \left| \frac{u_q}{u_0} \right|^2 \dd o.\tag{61.4}\]
+Let us consider the Fraunhofer diffraction from two screens which are ``complementary'': the first screen has holes where the second is opaque and conversely. We denote by $u^{(1)}$ and $u^{(2)}$ the field of the light diffracted by these screens (when the same light is incident in both cases). Since $u_q^{(1)}$ and $u_q^{(2)}$ are expressed by integrals (61.1) taken over the surfaces of the apertures in the screens, and since the apertures in the two screens complement one another to give the whole plane, the sum $u_q^{(1)} + u_q^{(2)}$ is the Fourier component of the field obtained in the absence of the screens, i.e.~it is simply the incident light. But the incident light is a rigorously plane wave with definite direction of propagation, so that $u_q^{(1)} + u_q^{(2)} = 0$ for all nonzero values of $q$. Thus we have $u_q^{(1)} = -u_q^{(2)}$, or for the corresponding intensities,
+\[|u_q^{(1)}|^2 = |u_q^{(2)}|^2 \text{ for } q \neq 0.\tag{61.5}\]
+This means that complementary screens give the same distribution of intensity of the diffracted light (this is called \emph{Babinet's principle}).
+
+We call attention here to one interesting consequence of the Babinet principle. Let us consider a blackbody, i.e.~one which absorbs completely all the light falling on it. According to geometrical optics, when such a body is illuminated, there is produced behind it a region of geometrical shadow, whose cross-sectional area is equal to the area of the body in the direction perpendicular to the direction of incidence of the light. However, the presence of diffraction causes the light passing by the body to be partially deflected from its initial direction. As a result, at large distances behind the body there will not be complete shadow but, in addition to the light propagating in the original direction, there will also be a certain amount of light propagating at small angles to the original direction. It is easy to determine the intensity of this scattered light. To do this, we point out that according to Babinet's principle, the amount of light deviated because of diffraction by the body under consideration is equal to the amount of light which would be deviated by diffraction from an aperture cut in an opaque screen, the shape and size of the aperture being the same as that of the transverse section of the body. But in Fraunhofer diffraction from an aperture \emph{all} the light passing through the aperture is deflected. From this it follows that the total amount of light scattered by a blackbody is equal to the amount of light falling on its surface and absorbed by it.
+
+\problems
+
+\problem Calculate the Fraunhofer diffraction of a plane wave normally incident on an infinite slit (of width $2a$) with parallel sides cut in an opaque screen.
+
+\solution We choose the plane of the slit as the $yz$ plane, with the $z$ axis along the slit (Fig.~13 shows a section of the screen). For normally incident light, the plane of the slit is one of the wave surfaces, and we choose it as the surface of integration in (61.1). Since the slit is infinitely long, the light is deflected only in the $xy$ plane [since the integral (61.1) becomes zero for $q_z \neq 0$].
+
+Therefore the field should be expanded only in the $y$ coordinate:
+\[u_q = u_0 \int_{-a}^a e^{-iqv} \dd y = \frac{2u_0}{q} \sin qa.\]
+
+% Source PDF 169
+\origpage{157}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig013}
+  \caption{}\label{fig:13}
+\end{figure}
+The intensity of the diffracted light in the angular range $\dd \theta$ is
+\[\dd I = \frac{I_0}{2a} \left| \frac{u_q}{u_0} \right|^2 \frac{\dd q}{2\pi} = \frac{I_0}{\pi a k} \frac{\sin^2 ka\theta}{\theta^2} \dd \theta,\]
+where $k = \omega/c$, and $I_0$ is the total intensity of the light incident on the slit.
+
+$\dd I/\dd \theta$ as a function of diffraction angle has the form shown in Fig.~14. As $\theta$ increases toward either side from $\theta = 0$, the intensity goes through a series of maxima with rapidly decreasing height. The successive maxima are separated by minima at the points $\theta = n\pi/ka$ (where $n$ is an integer); at the minima, the intensity falls to zero.
+\begin{figure}[htbp]
+  \centering\input{figures/fig014}
+  \caption{}\label{fig:14}
+\end{figure}
+\problem Calculate the Fraunhofer diffraction by a diffraction grating---a plane screen in which are cut a series of identical parallel slits (the width of the slits is $2a$, the width of opaque screen between neighboring slits is $2b$, and the number of slits is $N$).
+
+\solution We choose the plane of the grating as the $yz$ plane, with the $z$ axis parallel to the slits. Diffraction occurs only in the $xy$ plane, and integration of (61.1) gives:
+\[u_q = u_q' \sum_{n=0}^{N-1} e^{-2inqd} = u_q' \frac{1 - e^{-2iNqd}}{1 - e^{-2iqd}},\]
+where $d = a + b$, and $u_q'$ is the result of the integration over a single slit. Using the results of problem 1, we get:
+\[\dd I = \frac{I_0 a}{N\pi} \left( \frac{\sin Nqd}{\sin qd} \right)^2 \left( \frac{\sin qa}{qa} \right)^2 \dd q = \frac{I_0}{N\pi a k} \left( \frac{\sin Nk\theta d}{\sin k\theta d} \right)^2 \frac{\sin^2 ka\theta}{\theta^2} \dd \theta\]
+($I_0$ is the total intensity of the light passing through all the slits).
+
+% Source PDF 170
+\origpage{158}%
+For the case of a large number of slits ($N \rightarrow \infty$), this formula can be written in another form. For values $q = \pi n/d$, where $n$ is an integer, $\dd I/\dd q$ has a maximum; near such a maximum (i.e.~for $qd = n\pi \nabla\cdot \varepsilon$, with $\varepsilon$ small)
+\[\dd I = I_0 a \left( \frac{\sin qa}{qa} \right)^2 \frac{\sin^2 N\varepsilon}{\pi N\varepsilon^2} \dd q.\]
+But for $N \rightarrow \infty$, we have the formula\fn{For $x \neq 0$ the function on the left side of the equation is zero, while according to a well-known formula of the theory of Fourier series.
+\[\lim_{N \rightarrow \infty} \left( \frac{1}{\pi} \int_{-a}^a f(x) \frac{\sin^2 Nx}{Nx^2} \dd x \right) = f(0).\]}
+\[\lim_{N \rightarrow \infty} \frac{\sin^2 N\varepsilon}{\pi N\varepsilon^2} = \delta(x).\]
+We therefore have, in the neighborhood of each maximum:
+\[\dd I = I_0 \frac{a}{d} \left( \frac{\sin qa}{qa} \right)^2 \delta(\varepsilon) \dd \varepsilon,\]
+i.e., in the limit the widths of the maxima are infinitely narrow and the total light intensity in the $n$'th maximum is
+\[I^{(n)} = I_0 \frac{d}{\pi^2 a} \frac{\sin^2(n\pi a/d)}{n^2}.\]
+\problem Find the distribution of intensity over direction for the diffraction of light which is incident normal to the plane of a circular aperture of radius $a$.
+
+\solution We introduce cylindrical coordinates $z$, $r$, $\phi$ with the $z$ axis passing through the center of the aperture and perpendicular to its plane. It is obvious that the diffraction is symmetric about the $z$ axis, so that the vector $\mathbf{q}$ has only a radial component $q$, $= q = k\theta$. Measuring the angle $\phi$ from the direction $\mathbf{q}$, and integrating in (61.1) over the plane of the aperture, we find:
+\[u_q = u_0 \int_0^a \int_0^{2\pi} e^{-iqr \cos \phi} r \dd \phi \dd r = 2\pi u_0 \int_0^a J_0(qr) r \dd r,\]
+where $J_0$ is the zero'th order Bessel function. Using the well-known formula
+\[\int_0^a J_0(qr) r \dd r = \frac{a}{q} J_1(aq),\]
+we then have
+\[u_q = 2\pi \frac{u_0 a}{q} J_1(aq),\]
+and according to (61.4) we obtain for the intensity of the light diffracted into the element of solid angle $\dd o$:
+\[\dd I = I_0 \frac{J_1^2(ak\theta)}{\pi\theta^2} \dd o,\]
+where $I_0$ is the total intensity of the light incident on the aperture.
+
+From this we see that the properties of this function actually coincide with those of the $\delta$-function (see the footnote on p. 70).

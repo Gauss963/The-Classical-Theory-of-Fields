@@ -1,0 +1,80 @@
+<div data-bbox="28 18 93 37" data-label="Page-Header">
+<p>§ 106</p>
+</div>
+<div data-bbox="225 19 757 35" data-label="Page-Header">
+<p>EQUATIONS OF MOTION, SECOND APPROXIMATION</p>
+</div>
+<div data-bbox="920 18 960 35" data-label="Page-Header">
+<p>343</p>
+</div>
+<div data-bbox="27 47 960 133" data-label="Equation-Block">
+<math display="block">
+ \begin{aligned}
+ \boldsymbol{\varepsilon} = \frac{1}{2} \left( \frac{1}{m_1} + \frac{1}{m_2} \right) \left( p_r^2 + \frac{M^2}{r^2} \right) - \frac{km_1 m_2}{r} - \frac{1}{8c^2} \left( \frac{1}{m_1^3} + \frac{1}{m_2^3} \right) \left( \frac{2m_1 m_2}{m_1 + m_2} \right)^2 \left( \boldsymbol{\varepsilon} + \frac{km_1 m_2}{r} \right)^2 - \\
+ - \frac{k}{2c^2 r} \left[ 3 \left( \frac{m_2}{m_1} + \frac{m_1}{m_2} \right) + 7 \right] \frac{2m_1 m_2}{m_1 + m_2} \left( \boldsymbol{\varepsilon} + \frac{km_1 m_2}{r} \right) - \frac{k}{2c^2 r} p_r^2 + \frac{k^2 m_1 m_2 (m_1 + m_2)}{2c^2 r^2}.
+ \end{aligned}
+ </math>
+</div>
+<div data-bbox="25 138 960 173" data-label="Text">
+<p>The further course of the computations is analogous to that used in § 98. Having determined <math>p</math>, from the algebraic equation given above, we make a transformation of the variable <math>r</math> in the integral</p>
+</div>
+<div data-bbox="432 177 551 205" data-label="Equation-Block">
+<math display="block">S_r = \int p_r dr,</math>
+</div>
+<div data-bbox="25 208 960 243" data-label="Text">
+<p>so that the term containing <math>M^2</math> is brought to the form <math>M^2/r^2</math>. Then expanding the expression under the square root in terms of the small relativistic corrections, we obtain:</p>
+</div>
+<div data-bbox="280 247 703 289" data-label="Equation-Block">
+<math display="block">S_r = \int \sqrt{A + \frac{B}{r} - \left( M^2 - \frac{6k^2 m_1^2 m_2^2}{c^2} \right) \frac{1}{r^2}} dr</math>
+</div>
+<div data-bbox="28 293 960 312" data-label="Text">
+<p>[see (101.6)], where <math>A</math> and <math>B</math> are constant coefficients whose explicit computation is not necessary.</p>
+</div>
+<div data-bbox="50 310 854 327" data-label="Text">
+<p>As a result we find for the shift in the perihelion of the orbit of the relative motion:</p>
+</div>
+<div data-bbox="336 331 651 369" data-label="Equation-Block">
+<math display="block">\delta\varphi = \frac{6\pi k^2 m_1^2 m_2^2}{c^2 M^2} = \frac{6\pi k (m_1 + m_2)}{c^2 a(1-e^2)}.</math>
+</div>
+<div data-bbox="28 375 960 427" data-label="Text">
+<p>Comparing with (101.7) we see that for given dimensions and shape of the orbit, the shift in the perihelion will be the same as it would be for the motion of one body in the field of a fixed center of mass <math>m_1 + m_2</math>.</p>
+</div>
+<div data-bbox="28 426 960 460" data-label="Text">
+<p>4. Determine the frequency of precession of a spherical top, performing an orbital motion in the gravitational field of a central body that is rotating about its axis.</p>
+</div>
+<div data-bbox="28 459 960 510" data-label="Text">
+<p><i>Solution:</i> In the first approximation the effect is the sum of two independent parts, one of which is related to the non-Newtonian character of the centrally symmetric field (H. Weyl, 1923) and the other to the rotation of the central body (L. Schiff, 1960).</p>
+</div>
+<div data-bbox="28 510 960 611" data-label="Text">
+<p>The first part is described by an additional term in the Lagrangian of the top, corresponding to the second term in (106.17). We write the velocities of individual elements of the top (with mass <math>dm</math>) in the form <math>\mathbf{v} = \mathbf{V} + \boldsymbol{\omega} \times \mathbf{r}</math>, where <math>\mathbf{V}</math> is the velocity of the orbital motion, <math>\boldsymbol{\omega}</math> is the angular velocity, and <math>\mathbf{r}</math> is the radius vector of the element <math>dm</math> relative to the center of the top (so that the integral over the volume of the top <math>\int \mathbf{r} dm = 0</math>). Dropping terms independent of <math>\boldsymbol{\omega}</math> and also neglecting terms quadratic in <math>\boldsymbol{\omega}</math>, we have:</p>
+</div>
+<div data-bbox="350 610 639 651" data-label="Equation-Block">
+<math display="block">\delta^{(1)}L = \frac{3km'}{2c^2} \int 2 \frac{\mathbf{V} \cdot \boldsymbol{\omega} \times \mathbf{r}}{R} dm,</math>
+</div>
+<div data-bbox="28 658 960 727" data-label="Text">
+<p>where <math>m'</math> is the mass of the central body, <math>R = |\mathbf{R}_0 + \mathbf{r}|</math> is the distance from the center of the field to the element <math>dm</math>, <math>\mathbf{R}_0</math> is the radius vector of the center of inertia of the top. In the expansion <math>1/R \approx 1/R_0 - (\mathbf{n} \cdot \mathbf{r})/R_0^2</math> (where <math>\mathbf{n} = \mathbf{R}_0/R_0</math>) the integral of the first term vanishes, while integration of the second term is done using the formula</p>
+</div>
+<div data-bbox="401 731 583 762" data-label="Equation-Block">
+<math display="block">\int x_a x_b dm = \frac{1}{2} I \delta_{ab}</math>
+</div>
+<div data-bbox="28 767 636 784" data-label="Text">
+<p>where <math>I</math> is the moment of inertia of the top. As a result we get:</p>
+</div>
+<div data-bbox="387 787 608 825" data-label="Equation-Block">
+<math display="block">\delta^{(1)}L = \frac{3km'}{2c^2 R_0^2} \mathbf{M} \cdot \mathbf{v} \times \mathbf{n},</math>
+</div>
+<div data-bbox="28 829 531 847" data-label="Text">
+<p>where <math>\mathbf{M} = I\boldsymbol{\omega}</math> is the angular momentum of the top.</p>
+</div>
+<div data-bbox="28 846 960 881" data-label="Text">
+<p>The additional term in the Lagrangian, due to the rotation of the central body, can also be found from (106.17), but it is even simpler to calculate it using formula (1) of the problem in § 105:</p>
+</div>
+<div data-bbox="334 885 647 924" data-label="Equation-Block">
+<math display="block">\delta^{(2)}L = \frac{2k}{c^2} \int \frac{\mathbf{M}' \cdot (\boldsymbol{\omega} \times \mathbf{r}) \times \mathbf{R}}{R^3} dm,</math>
+</div>
+<div data-bbox="28 928 687 946" data-label="Text">
+<p>where <math>\mathbf{M}'</math> is the angular momentum of the central body. Expanding,</p>
+</div>
+<div data-bbox="368 950 626 986" data-label="Equation-Block">
+<math display="block">\frac{\mathbf{R}}{R^3} \approx \frac{\mathbf{n}}{R_0^2} + \frac{1}{R_0^3} (\mathbf{r} - 3\mathbf{n}(\mathbf{n} \cdot \mathbf{r}))</math>
+</div>

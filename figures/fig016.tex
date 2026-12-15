@@ -1,0 +1,18 @@
+\begin{tikzpicture}[mechanics]
+% Orthographic projection with foreshortening 0.56 in the vertical direction.
+\draw[axisline](0,0)--(-2.82,-2.26)node[left]{$x$};
+\draw[axisline](0,0)--(5.13,0)node[right]{$y$};
+\draw[axisline](0,0)--(0,4.05)node[left]{$z$};
+\draw[track](0,0)ellipse(2 and 1.12);
+\draw[alt](0,0)--(0,-2.13)node[right]{$\mathbf H$};
+\draw[vec](0,0)--(63:2.36)node[right]{$\mathbf k$};
+\draw[ang](.84,0)arc(0:63:.84);
+\node at(29:.57){$\theta$};
+\begin{scope}[y=.56cm]
+\coordinate (R)at(-46:2);
+\draw[Guide,thick,->](0,0)--(R)node[pos=.64,above]{$\mathbf r$};
+\draw[ang](-125:1.17)arc(-125:-46:1.17);
+\node at(-105:1.61){$\phi$};
+\draw[vec](R)--++(44:1.58)node[below right]{$\mathbf v$};
+\end{scope}
+\end{tikzpicture}

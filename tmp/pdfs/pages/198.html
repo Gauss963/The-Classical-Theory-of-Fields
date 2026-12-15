@@ -1,0 +1,72 @@
+<div data-bbox="36 6 78 23" data-label="Page-Header">186</div>
+<div data-bbox="267 9 738 24" data-label="Page-Header">RADIATION OF ELECTROMAGNETIC WAVES</div>
+<div data-bbox="922 6 970 25" data-label="Page-Header">§ 70</div>
+<div data-bbox="61 37 863 57" data-label="Text">
+<p>Let us consider the limiting cases of low and high frequencies. In the integral</p>
+</div>
+<div data-bbox="343 61 970 112" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{+\infty} e^{iv(\xi - \sin \hbar \xi)} d\xi = i\pi H_{iv}^{(1)}(iv) \quad (70.20)</math>
+</div>
+<div data-bbox="35 117 973 179" data-label="Text">
+<p>defining the Hankel function, the only important range of the integration parameter <math>\xi</math> is that in which the exponent is of order unity. For low frequencies (<math>v \ll 1</math>), only the region of large <math>\xi</math> is important. But for large <math>\xi</math> we have <math>\sinh \xi \gg \xi</math>. Thus, approximately,</p>
+</div>
+<div data-bbox="270 184 718 247" data-label="Equation-Block">
+<math display="block">H_{iv}^{(1)}(iv) \cong -\frac{i}{\pi} \int_{-\infty}^{+\infty} e^{-iv \sin \hbar \xi} d\xi = H_0^{(1)}(iv).</math>
+</div>
+<div data-bbox="35 248 272 267" data-label="Text">
+<p>Similarly, we find that</p>
+</div>
+<div data-bbox="391 267 609 288" data-label="Equation-Block">
+<math display="block">H_{iv}^{(1)'}(iv) \cong H_0^{(1)'}(iv).</math>
+</div>
+<div data-bbox="35 293 913 313" data-label="Text">
+<p>Using the approximate expression (for small <math>x</math>) from the theory of Bessel functions:</p>
+</div>
+<div data-bbox="390 318 593 359" data-label="Equation-Block">
+<math display="block">iH_0^{(1)}(ix) \cong \frac{2}{\pi} \ln \frac{2}{\gamma x}</math>
+</div>
+<div data-bbox="35 365 970 406" data-label="Text">
+<p>(<math>\gamma = e^C</math>, where <math>C</math> is the Euler constant; <math>\gamma = 1.781\dots</math>), we get the following expression for the effective radiation at low frequencies:</p>
+</div>
+<div data-bbox="200 412 970 457" data-label="Equation-Block">
+<math display="block">dx_\omega = \frac{16x^2}{3v_0^2 c^3} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 \ln \left( \frac{2\mu v_0^3}{\gamma \omega \alpha} \right) d\omega \quad \text{for } \omega \ll \frac{\mu v_0^3}{\alpha}. \quad (70.21)</math>
+</div>
+<div data-bbox="35 466 500 485" data-label="Text">
+<p>It depends logarithmically on the frequency.</p>
+</div>
+<div data-bbox="35 485 970 546" data-label="Text">
+<p>For high frequencies (<math>v \gg 1</math>), on the other hand, the region of small <math>\xi</math> is important in the integral (70.20). In accordance with this, we expand the exponent of the integrand in powers of <math>\xi</math> and get, approximately,</p>
+</div>
+<div data-bbox="200 550 766 613" data-label="Equation-Block">
+<math display="block">H_{iv}^{(1)}(iv) \cong -\frac{i}{\pi} \int_{-\infty}^{+\infty} e^{-\frac{iv\xi^3}{6}} d\xi = -\frac{2i}{\pi} \operatorname{Re} \left( \int_0^\infty e^{-\frac{iv\xi^3}{6}} d\xi \right).</math>
+</div>
+<div data-bbox="35 621 970 661" data-label="Text">
+<p>By the substitution <math>iv\xi^3/6 = \eta</math>, the integral goes over into the <math>\Gamma</math>-function, and we obtain the result:</p>
+</div>
+<div data-bbox="318 662 658 706" data-label="Equation-Block">
+<math display="block">H_{iv}^{(1)}(iv) \cong -\frac{i}{\pi\sqrt{3}} \binom{6}{v}^{1/3} \Gamma\left(\frac{1}{3}\right).</math>
+</div>
+<div data-bbox="35 710 222 729" data-label="Text">
+<p>Similarly, we find</p>
+</div>
+<div data-bbox="348 728 662 772" data-label="Equation-Block">
+<math display="block">H_{iv}^{(1)'}(iv) \cong \frac{1}{\pi\sqrt{3}} \binom{6}{v}^{2/3} \Gamma\left(\frac{2}{3}\right).</math>
+</div>
+<div data-bbox="35 785 621 804" data-label="Text">
+<p>Next, using the formula of the theory of the <math>\Gamma</math>-function,</p>
+</div>
+<div data-bbox="364 815 597 852" data-label="Equation-Block">
+<math display="block">\Gamma(x)\Gamma(1-x) = \frac{\pi}{\sin \pi x},</math>
+</div>
+<div data-bbox="35 863 622 883" data-label="Text">
+<p>we obtain for the effective radiation at high frequencies:</p>
+</div>
+<div data-bbox="246 889 970 933" data-label="Equation-Block">
+<math display="block">dx_\omega = \frac{16\pi\alpha^2}{3^{3/2}v_0^2 c^3} \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 d\omega, \quad \text{for } \omega \gg \frac{\mu v_0^3}{\alpha}, \quad (70.22)</math>
+</div>
+<div data-bbox="35 942 664 962" data-label="Text">
+<p>that is, an expression which is independent of the frequency.</p>
+</div>
+<div data-bbox="61 962 970 981" data-label="Text">
+<p>We now proceed to the radiation accompanying the collision of two particles repelling</p>
+</div>

@@ -1,0 +1,69 @@
+<div data-bbox="25 9 72 28" data-label="Page-Header">§ 72</div>
+<div data-bbox="206 12 780 28" data-label="Page-Header">THE FIELD OF THE RADIATION AT NEAR DISTANCES</div>
+<div data-bbox="922 9 964 27" data-label="Page-Header">193</div>
+<div data-bbox="25 39 964 100" data-label="Text">
+<p>understood that in all these formulas it is not permissible to take <math>l/R_0</math> out from under the differentiation sign, since the ratio of terms containing <math>l/R_0^2</math> to terms with <math>l/R_0</math> is just of the same order as <math>\lambda/R_0</math>.</p>
+</div>
+<div data-bbox="25 100 964 200" data-label="Text">
+<p>Finally, we give the formulas for the Fourier components of the field. To determine <math>\mathbf{H}_\omega</math>, we substitute in (72.3) for <math>\mathbf{H}</math> and <math>\mathbf{d}</math> their monochromatic components <math>\mathbf{H}_\omega e^{-i\omega t}</math> and <math>\mathbf{d}_\omega e^{-i\omega t}</math>, respectively. However, we must remember that the quantities on the right sides of equations (72.1) to (72.5) refer to the time <math>t' = t - (R_0/c)</math>. Therefore we must substitute in place of <math>\mathbf{d}</math> the expression</p>
+</div>
+<div data-bbox="329 198 632 232" data-label="Equation-Block">
+<math display="block">\mathbf{d}_\omega e^{-i\omega \left( t - \frac{R_0}{c} \right)} = \mathbf{d}_\omega e^{-i\omega t + ikR_0}.</math>
+</div>
+<div data-bbox="25 237 585 260" data-label="Text">
+<p>Making the substitution and dividing by <math>e^{-i\omega t}</math>, we get</p>
+</div>
+<div data-bbox="259 263 704 306" data-label="Equation-Block">
+<math display="block">\mathbf{H}_\omega = -ik \operatorname{curl} \left( \mathbf{d}_\omega \frac{e^{ikR_0}}{R_0} \right) = ik \mathbf{d}_\omega \times \nabla \frac{e^{ikR_0}}{R_0}.</math>
+</div>
+<div data-bbox="25 308 380 328" data-label="Text">
+<p>or, performing the differentiation,</p>
+</div>
+<div data-bbox="307 328 963 370" data-label="Equation-Block">
+<math display="block">\mathbf{H}_\omega = ik \mathbf{d}_\omega \times \mathbf{n} \left( \frac{ik}{R_0} - \frac{1}{R_0^2} \right) e^{ikR_0}, \quad (72.6)</math>
+</div>
+<div data-bbox="25 372 379 392" data-label="Text">
+<p>where <math>\mathbf{n}</math> is a unit vector along <math>\mathbf{R}_0</math>.</p>
+</div>
+<div data-bbox="51 399 458 419" data-label="Text">
+<p>In similar fashion, we find from (72.4):</p>
+</div>
+<div data-bbox="305 422 641 466" data-label="Equation-Block">
+<math display="block">\mathbf{E}_\omega = k^2 \mathbf{d}_\omega \frac{e^{ikR_0}}{R_0} + (\mathbf{d}_\omega \cdot \nabla) \nabla \frac{e^{ikR_0}}{R_0},</math>
+</div>
+<div data-bbox="25 468 279 488" data-label="Text">
+<p>and differentiation gives</p>
+</div>
+<div data-bbox="142 490 963 535" data-label="Equation-Block">
+<math display="block">\mathbf{E}_\omega = \mathbf{d}_\omega \left( \frac{k^2}{R_0} + \frac{ik}{R_0^2} - \frac{1}{R_0^3} \right) e^{ikR_0} + \mathbf{n}(\mathbf{n} \cdot \mathbf{d}_\omega) \left( -\frac{k^2}{R_0} - \frac{3ik}{R_0^2} + \frac{3}{R_0^3} \right) e^{ikR_0}. \quad (72.7)</math>
+</div>
+<div data-bbox="25 540 963 582" data-label="Text">
+<p>At distances large compared to the wave length (<math>kR_0 \gg 1</math>), we can neglect the terms in <math>1/R_0^2</math> and <math>1/R_0^3</math> in formulas (72.7) and (72.6), and we arrive at the field in the “wave zone”,</p>
+</div>
+<div data-bbox="212 584 753 628" data-label="Equation-Block">
+<math display="block">\mathbf{E}_\omega = \frac{k^2}{R_0} \mathbf{n} \times (\mathbf{d}_\omega \times \mathbf{n}) e^{ikR_0}, \quad \mathbf{H}_\omega = -\frac{k^2}{R_0} \mathbf{d}_\omega \times \mathbf{n} e^{ikR_0}.</math>
+</div>
+<div data-bbox="25 633 963 675" data-label="Text">
+<p>At distances which are small compared to the wave length (<math>kR_0 \ll 1</math>), we neglect the terms in <math>1/R_0</math> and <math>1/R_0^2</math> and set <math>e^{ikR_0} \cong 1</math>; then</p>
+</div>
+<div data-bbox="352 679 618 720" data-label="Equation-Block">
+<math display="block">\mathbf{E}_\omega = \frac{1}{R_0^3} \{ 3\mathbf{n}(\mathbf{d}_\omega \cdot \mathbf{n}) - \mathbf{d}_\omega \},</math>
+</div>
+<div data-bbox="25 726 963 766" data-label="Text">
+<p>which corresponds to the static field of an electric dipole (§ 40); in this approximation, the magnetic field vanishes.</p>
+</div>
+<div data-bbox="436 810 574 828" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="54 840 848 859" data-label="Text">
+<p>1. Calculate the quadrupole and magnetic dipole radiation fields at near distances.</p>
+</div>
+<div data-bbox="25 857 963 892" data-label="Text">
+<p><i>Solution:</i> Assuming, for brevity, that dipole radiation is not present, we have (see the calculation carried out in § 71)</p>
+</div>
+<div data-bbox="289 897 693 941" data-label="Equation-Block">
+<math display="block">\mathbf{A} = \frac{1}{c} \int \mathbf{j}_{t-\frac{R_0}{c}} \frac{dV}{R} \cong -\frac{1}{c} \int (\mathbf{r} \cdot \nabla) \frac{\mathbf{j}_{t-\frac{R_0}{c}}}{R_0} dV</math>
+</div>
+<div data-bbox="25 944 963 982" data-label="Text">
+<p>where we have expanded in powers of <math>\mathbf{r} = \mathbf{R}_0 - \mathbf{R}</math>. In contrast to what was done in § 71, the factor <math>1/R_0</math> cannot here be taken out from under the differentiation sign. We take the differential operator</p>
+</div>

@@ -1,0 +1,54 @@
+<div data-bbox="45 11 87 28" data-label="Page-Header">260</div>
+<div data-bbox="298 13 723 29" data-label="Page-Header">THE GRAVITATIONAL FIELD EQUATIONS</div>
+<div data-bbox="925 11 976 29" data-label="Page-Header">§ 91</div>
+<div data-bbox="44 41 977 141" data-label="Text">
+<p>these three curves. In moving along the line <math>AB</math>, the vector 1, always retaining its angle with the curve unchanged, goes over into the vector 2. In the same way, on moving along <math>BC</math> it goes over into 3. Finally, on moving from <math>C</math> to <math>A</math> along the curve <math>CA</math>, maintaining a constant angle with this curve, the vector under consideration goes over into 1', not coinciding with the vector 1.</p>
+</div>
+<div data-bbox="44 142 977 222" data-label="Text">
+<p>We derive the general formula for the change in a vector after parallel displacement around any infinitesimal closed contour. This change <math>\Delta A_k</math> can clearly be written in the form <math>\oint \delta A_k</math>, where the integral is taken over the given contour. Substituting in place of <math>\delta A_k</math> the expression (85.5), we have</p>
+</div>
+<div data-bbox="393 222 976 253" data-label="Equation-Block">
+<math display="block">\Delta A_k = \oint \Gamma_{kl}^i A_i dx^l \quad (91.1)</math>
+</div>
+<div data-bbox="44 258 933 278" data-label="Text">
+<p>(the vector <math>A_i</math> which appears in the integrand changes as we move along the contour).</p>
+</div>
+<div data-bbox="44 277 977 418" data-label="Text">
+<p>For the further transformation of this integral, we must note the following. The values of the vector <math>A_i</math> at points inside the contour are not unique; they depend on the path along which we approach the particular point. However, as we shall see from the result obtained below, this non-uniqueness is related to terms of second order. We may therefore, with the first-order accuracy which is sufficient for the transformation, regard the components of the vector <math>A_i</math> at points inside the infinitesimal contour as being uniquely determined by their values on the contour itself by the formulas <math>\delta A_i = \Gamma_{il}^n A_n dx^l</math>, i.e., by the derivatives</p>
+</div>
+<div data-bbox="415 424 976 463" data-label="Equation-Block">
+<math display="block">\frac{\partial A_i}{\partial x^l} = \Gamma_{il}^n A_n. \quad (91.2)</math>
+</div>
+<div data-bbox="44 474 974 513" data-label="Text">
+<p>Now applying Stokes' theorem (6.19) to the integral (91.1) and considering that the area enclosed by the contour has the infinitesimal value <math>\Delta f^{lm}</math>, we get:</p>
+</div>
+<div data-bbox="226 520 779 611" data-label="Equation-Block">
+<math display="block">\begin{aligned} \Delta A_k &amp;= \frac{1}{2} \left[ \frac{\partial(\Gamma_{km}^i A_i)}{\partial x^l} - \frac{\partial(\Gamma_{kl}^i A_i)}{\partial x^m} \right] \Delta f^{lm} \\ &amp;= \frac{1}{2} \left[ \frac{\partial \Gamma_{km}^i}{\partial x^l} A_i - \frac{\partial \Gamma_{kl}^i}{\partial x^m} A_i + \Gamma_{km}^i \frac{\partial A_i}{\partial x^l} - \Gamma_{kl}^i \frac{\partial A_i}{\partial x^m} \right] \Delta f^{lm}. \end{aligned}</math>
+</div>
+<div data-bbox="44 620 687 640" data-label="Text">
+<p>Substituting the values of the derivatives (91.2), we get finally:</p>
+</div>
+<div data-bbox="392 646 974 668" data-label="Equation-Block">
+<math display="block">\Delta A_k = \frac{1}{2} R_{klm}^i A_i \Delta f^{lm}, \quad (91.3)</math>
+</div>
+<div data-bbox="40 676 479 698" data-label="Text">
+<p>where <math>R_{klm}^i</math> is a tensor of the fourth rank:</p>
+</div>
+<div data-bbox="258 706 976 747" data-label="Equation-Block">
+<math display="block">R_{klm}^i = \frac{\partial \Gamma_{km}^i}{\partial x^l} - \frac{\partial \Gamma_{kl}^i}{\partial x^m} + \Gamma_{nl}^i \Gamma_{km}^n - \Gamma_{nm}^i \Gamma_{kl}^n. \quad (91.4)</math>
+</div>
+<div data-bbox="40 755 977 815" data-label="Text">
+<p>That <math>R_{klm}^i</math> is a tensor is clear from the fact that in (91.3) the left side is a vector—the difference <math>\Delta A_k</math> between the values of vectors at one and the same point. The tensor <math>R_{klm}^i</math> is called the <i>curvature tensor</i> or the <i>Riemann tensor</i>.</p>
+</div>
+<div data-bbox="40 813 972 875" data-label="Text">
+<p>It is easy to obtain a similar formula for a contravariant vector <math>A^k</math>. To do this we note, since under parallel displacement a scalar does not change, that <math>\Delta(A^k B_k) = 0</math>, where <math>B_k</math> is any covariant vector. With the help of (91.3), we then have</p>
+</div>
+<div data-bbox="192 881 829 928" data-label="Equation-Block">
+<math display="block">\begin{aligned} \Delta(A^k B_k) &amp;= A^k \Delta B_k + B_k \Delta A^k = \frac{1}{2} A^k B_i R_{klm}^i \Delta f^{lm} + B_k \Delta A^k \\ &amp;= B_k(\Delta A^k + \frac{1}{2} A^i R_{ilm}^i \Delta f^{lm}) = 0, \end{aligned}</math>
+</div>
+<div data-bbox="34 939 530 960" data-label="Text">
+<p>or, in view of the arbitrariness of the vector <math>B_k</math>,</p>
+</div>
+<div data-bbox="372 961 970 984" data-label="Equation-Block">
+<math display="block">\Delta A^k = -\frac{1}{2} R_{ilm}^i A^i \Delta f^{lm}. \quad (91.5)</math>
+</div>

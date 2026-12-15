@@ -1,0 +1,69 @@
+<div data-bbox="41 7 83 25" data-label="Page-Header">352</div>
+<div data-bbox="375 9 631 25" data-label="Page-Header">GRAVITATIONAL WAVES</div>
+<div data-bbox="907 6 970 26" data-label="Page-Header">§ 109</div>
+<div data-bbox="37 36 970 96" data-label="Text">
+<p>reference frame, "spoiled" by the passing gravitational wave, and can be eliminated by a suitable transformation; after passage of the gravitational wave, the space-time does actually become flat again.</p>
+</div>
+<div data-bbox="37 98 970 137" data-label="Text">
+<p>This can be shown directly. If we measure the variable <math>\eta</math> from its value corresponding to the singular point, <math>\chi = \eta</math>, so that</p>
+</div>
+<div data-bbox="314 145 693 168" data-label="Equation-Block">
+<math display="block">ds^2 = 2d\eta dx^1 - \eta^2 [(dx^2)^2 + (dx^3)^2].</math>
+</div>
+<div data-bbox="39 176 301 194" data-label="Text">
+<p>After the transformation</p>
+</div>
+<div data-bbox="295 196 708 241" data-label="Equation-Block">
+<math display="block">\eta x^2 = y, \quad \eta x^3 = z, \quad x^1 = \xi - \frac{y^2 + z^2}{2\eta},</math>
+</div>
+<div data-bbox="39 243 112 261" data-label="Text">
+<p>we get</p>
+</div>
+<div data-bbox="353 264 622 284" data-label="Equation-Block">
+<math display="block">ds^2 = 2d\eta d\xi - dy^2 - dz^2,</math>
+</div>
+<div data-bbox="37 295 970 337" data-label="Text">
+<p>and the substitution <math>\eta = (t+x)/\sqrt{2}</math>, <math>\xi = (t-x)/\sqrt{2}</math> finally brings the metric to galilean form.</p>
+</div>
+<div data-bbox="37 339 973 400" data-label="Text">
+<p>This property of the gravitational wave—the creation of a fictitious singularity, is, of course, not related to the fact that the wave is weak; it also applies to the general solution of (109.7); just as in the example considered, near the singularity <math>\chi \sim \eta</math>, i.e. <math>-g \sim \eta^4</math>.†</p>
+</div>
+<div data-bbox="455 463 580 480" data-label="Section-Header">
+<h2>PROBLEM</h2>
+</div>
+<div data-bbox="59 492 486 509" data-label="Text">
+<p>Find the condition for a metric of the form</p>
+</div>
+<div data-bbox="267 518 742 537" data-label="Equation-Block">
+<math display="block">ds^2 = dt^2 - dx^2 - dy^2 - dz^2 + f(t-x, y, z)(dt - dx)^2</math>
+</div>
+<div data-bbox="37 546 884 564" data-label="Text">
+<p>to be an exact solution of the Einstein equations for a field in vacuum (A. Peres, 1960).</p>
+</div>
+<div data-bbox="39 562 970 598" data-label="Text">
+<p><i>Solution:</i> The Ricci tensor is calculated most simply in the coordinates <math>u = (t-x)/\sqrt{2}</math>, <math>v = (t+x)/\sqrt{2}</math>, <math>y, z</math>, in which</p>
+</div>
+<div data-bbox="305 605 704 624" data-label="Equation-Block">
+<math display="block">ds^2 = -dy^2 - dz^2 + 2dudv + 2f(u, y, z)du^2.</math>
+</div>
+<div data-bbox="35 632 970 686" data-label="Text">
+<p>Aside from <math>g_{22} = g_{33} = -1</math>, the only nonzero components of the metric tensor are <math>g_{uu} = 2f</math>, <math>g_{uv} = 1</math>; then <math>g^{vv} = -2f</math>, <math>g^{uv} = 1</math>, while the determinant <math>g = -1</math>. A direct calculation with (92.1) gives for the nonzero components of the curvature tensor:</p>
+</div>
+<div data-bbox="269 693 739 731" data-label="Equation-Block">
+<math display="block">R_{yuyu} = \frac{\partial^2 f}{\partial y^2}, \quad R_{zuzu} = -\frac{\partial^2 f}{\partial z^2}, \quad R_{yuzu} = -\frac{\partial^2 f}{\partial y \partial z}.</math>
+</div>
+<div data-bbox="35 741 970 793" data-label="Text">
+<p>The only nonzero component of the Ricci tensor is <math>R_{uu} = \Delta f</math>, where <math>\Delta</math> is the Laplacian in the coordinates <math>y, z</math>. Thus the Einstein equation is <math>\Delta f = 0</math>, i.e. the function <math>f(t-x, y, z)</math> must be harmonic in the variables <math>y, z</math>.</p>
+</div>
+<div data-bbox="35 791 973 860" data-label="Text">
+<p>If <math>f</math> is independent of <math>y</math> and <math>z</math>, or linear in them, there is no field—the space time is flat (the curvature tensor vanishes). The function <math>f(u, y, z) = yzf_1(u) + \frac{1}{2}(y^2 - z^2)f_2(u)</math>, which is quadratic in <math>y</math> and <math>z</math>, corresponds to a plane wave propagating in the positive <math>x</math> direction; the curvature tensor in such a field depends only on <math>t</math>-<math>x</math>:</p>
+</div>
+<div data-bbox="289 862 723 882" data-label="Equation-Block">
+<math display="block">R_{yuzu} = -f_1(u), \quad R_{yuyu} = -R_{zuzu} = -f_2(u).</math>
+</div>
+<div data-bbox="35 882 973 918" data-label="Text">
+<p>Corresponding to the two possible polarizations of the wave, the metric contains two arbitrary functions <math>f_1(u)</math> and <math>f_2(u)</math>.</p>
+</div>
+<div data-bbox="37 937 973 985" data-label="Footnote">
+<p>† This can be shown using (109.7) in precisely the same way as in § 97 for the analogous three-dimensional equation in the synchronous reference frame. Just as there, the appearance of a fictitious singularity is related to the crossing of coordinate curves.</p>
+</div>

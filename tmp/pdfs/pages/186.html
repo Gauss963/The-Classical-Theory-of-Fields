@@ -1,0 +1,54 @@
+<div data-bbox="37 9 78 26" data-label="Page-Header">174</div>
+<div data-bbox="268 12 739 27" data-label="Page-Header">RADIATION OF ELECTROMAGNETIC WAVES</div>
+<div data-bbox="924 9 970 28" data-label="Page-Header">§ 67</div>
+<div data-bbox="34 39 970 80" data-label="Text">
+<p>the period <math>T</math> of the motion (see § 49). For the Fourier component of the magnetic field with frequency <math>\omega = n\omega_0 = n(2\pi/T)</math>, we have</p>
+</div>
+<div data-bbox="268 83 970 197" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathbf{H}_n &amp;= e \frac{2\pi i n e^{ikR_0}}{c^2 T^2 R_0} \int_0^1 e^{i[n\omega_0 t - \mathbf{k} \cdot \mathbf{r}_0(t)]} \mathbf{n} \times \mathbf{v}(t) dt \\ &amp;= e \frac{2\pi i n e^{ikR_0}}{c^2 T^2 R_0} \oint e^{i(n\omega_0 t - \mathbf{k} \cdot \mathbf{r}_0)} \mathbf{n} \times d\mathbf{r}_0. \end{aligned} \quad (66.14)</math>
+</div>
+<div data-bbox="37 203 860 224" data-label="Text">
+<p>In the second integral, the integration goes over the closed orbit of the particle.</p>
+</div>
+<div data-bbox="436 265 570 282" data-label="Section-Header">
+<h2>PROBLEM</h2>
+</div>
+<div data-bbox="37 292 970 328" data-label="Text">
+<p>Find the four-dimensional expression for the spectral resolution of the four-momentum radiated by a charge moving along a given trajectory.</p>
+</div>
+<div data-bbox="34 326 970 361" data-label="Text">
+<p><i>Solution:</i> Substituting (66.8) in (66.9), and using the fact that, because of the condition (62.1), <math>k\phi_{i\omega} = \mathbf{k} \cdot \mathbf{A}_{i\omega}</math>, we find:</p>
+</div>
+<div data-bbox="218 361 786 437" data-label="Equation-Block">
+<math display="block">\begin{aligned} d\mathcal{E}_{\mathbf{n}\omega} &amp;= \frac{c}{2\pi} (k^2 |\mathbf{A}_{i\omega}|^2 - |\mathbf{k} \cdot \mathbf{A}_{i\omega}|^2) R_0^2 d\omega \frac{d\omega}{2\pi} \\ &amp;= \frac{ck^2}{2\pi} (|\mathbf{A}_{i\omega}|^2 - |\phi_{i\omega}|^2) R_0^2 d\omega \frac{d\omega}{2\pi} = -\frac{ck^2}{2\pi} A_{i\omega} A_{i\omega}^* R_0^2 d\omega \frac{d\omega}{2\pi}. \end{aligned}</math>
+</div>
+<div data-bbox="37 442 759 463" data-label="Text">
+<p>Representing the four-potential <math>A_{i\omega}</math> in a form analogous to (66.12), we get:</p>
+</div>
+<div data-bbox="375 465 634 500" data-label="Equation-Block">
+<math display="block">d\mathcal{E}_{\mathbf{n}\omega} = -\frac{k^2 e^2}{4\pi^2} \chi_i \chi^{i*} d\omega dk,</math>
+</div>
+<div data-bbox="37 501 352 519" data-label="Text">
+<p>where <math>\chi^i</math> denotes the four-vector</p>
+</div>
+<div data-bbox="389 519 613 550" data-label="Equation-Block">
+<math display="block">\chi^i = \int \exp(-ik_i x^i) dx^i</math>
+</div>
+<div data-bbox="37 553 973 605" data-label="Text">
+<p>and the integration is performed along the world line of the trajectory of the particle. Finally, changing to four-dimensional notation [including the four-dimensional "volume element" in <math>k</math>-space, as in (10.1a)], we find for the radiated four-momentum:</p>
+</div>
+<div data-bbox="358 608 653 644" data-label="Equation-Block">
+<math display="block">dP^i = \frac{e^2 k^i}{2\pi^2 c} \chi_i \chi^{i*} \delta(k_m k^m) d^4 k.</math>
+</div>
+<div data-bbox="41 706 274 726" data-label="Section-Header">
+<h3>§ 67. Dipole radiation</h3>
+</div>
+<div data-bbox="39 736 977 935" data-label="Text">
+<p>The time <math>\mathbf{r} \cdot (\mathbf{n}/c)</math> in the integrands of the expressions (66.1) and (66.2) for the retarded potentials can be neglected in cases where the distribution of charges changes little during this time. It is easy to find the conditions for satisfying this requirement. Let <math>T</math> denote the order of magnitude of the time during which the distribution of the charges in the system changes significantly. The radiation of the system will obviously contain periods of order <math>T</math> (i.e. frequencies of order <math>1/T</math>). We further denote by <math>a</math> the order of magnitude of the dimensions of the system. Then the time <math>\mathbf{r} \cdot (\mathbf{n}/c) \sim a/c</math>. In order that the distribution of the charges in the system shall not undergo a significant change during this time, it is necessary that <math>a/c \ll T</math>. But <math>cT</math> is just the wavelength <math>\lambda</math> of the radiation. Thus the condition <math>a \ll cT</math> can be written in the form</p>
+</div>
+<div data-bbox="467 937 974 956" data-label="Equation-Block">
+<math display="block">a \ll \lambda, \quad (67.1)</math>
+</div>
+<div data-bbox="42 961 974 981" data-label="Text">
+<p>that is, the dimensions of the system must be small compared with the radiated wavelength.</p>
+</div>

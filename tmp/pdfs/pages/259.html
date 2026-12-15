@@ -1,0 +1,66 @@
+<div data-bbox="33 12 85 31" data-label="Page-Header">§ 87</div>
+<div data-bbox="214 14 780 30" data-label="Page-Header">MOTION OF A PARTICLE IN A GRAVITATIONAL FIELD</div>
+<div data-bbox="928 12 970 28" data-label="Page-Header">247</div>
+<div data-bbox="33 42 973 82" data-label="Text">
+<p>Comparing this with the expression <math>S = -mc \int ds</math>, we see that in the limiting case under consideration</p>
+</div>
+<div data-bbox="357 83 590 126" data-label="Equation-Block">
+<math display="block">ds = \left( c - \frac{v^2}{2c} + \frac{\phi}{c} \right) dt.</math>
+</div>
+<div data-bbox="33 138 681 158" data-label="Text">
+<p>Squaring and dropping terms which vanish for <math>c \rightarrow \infty</math>, we find</p>
+</div>
+<div data-bbox="358 166 970 187" data-label="Equation-Block">
+<math display="block">ds^2 = (c^2 + 2\phi) dt^2 - dr^2. \quad (87.11)</math>
+</div>
+<div data-bbox="33 198 477 217" data-label="Text">
+<p>where we have used the fact that <math>v dt = dr</math>.</p>
+</div>
+<div data-bbox="57 218 751 238" data-label="Text">
+<p>Thus in the limiting case the component <math>g_{00}</math> of the metric tensor is</p>
+</div>
+<div data-bbox="403 249 970 287" data-label="Equation-Block">
+<math display="block">g_{00} = 1 + \frac{2\phi}{c^2}. \quad (87.12)</math>
+</div>
+<div data-bbox="33 301 970 443" data-label="Text">
+<p>As for the other components, from (87.11) it would follow that <math>g_{\alpha\beta} = \delta_{\alpha\beta}</math>, <math>g_{0\alpha} = 0</math>. Actually, however, the corrections to them are, generally speaking, of the same order of magnitude as the corrections to <math>g_{00}</math> (for more detail, see § 106). The impossibility of determining these corrections by the method given above is related to the fact that the corrections to the <math>g_{\alpha\beta}</math>, though of the same order of magnitude as the correction to <math>g_{00}</math>, would give rise to terms in the Lagrangian of a higher order of smallness (because in the expression for <math>ds^2</math> the components <math>g_{\alpha\beta}</math> are not multiplied by <math>c^2</math>, while this is the case for <math>g_{00}</math>).</p>
+</div>
+<div data-bbox="427 493 562 510" data-label="Section-Header">
+<h2>PROBLEM</h2>
+</div>
+<div data-bbox="55 520 794 540" data-label="Text">
+<p>Derive the equation of motion (87.3) from the principle of least action (87.1).</p>
+</div>
+<div data-bbox="55 539 240 555" data-label="Text">
+<p><i>Solution:</i> We have:</p>
+</div>
+<div data-bbox="194 561 797 594" data-label="Equation-Block">
+<math display="block">\delta ds^2 = 2ds \delta ds = \delta(g_{ik} dx^i dx^k) = dx^i dx^k \frac{\partial g_{ik}}{\partial x^i} \delta x^i + 2g_{ik} dx^i d\delta x^k.</math>
+</div>
+<div data-bbox="33 598 130 615" data-label="Text">
+<p>Therefore</p>
+</div>
+<div data-bbox="231 617 761 710" data-label="Equation-Block">
+<math display="block">\begin{aligned} \delta S &amp;= -mc \int \left\{ \frac{1}{2} \frac{dx^i}{ds} \frac{dx^k}{ds} \frac{\partial g_{ik}}{\partial x^i} \delta x^i + g_{ik} \frac{dx^i}{ds} \frac{d\delta x^k}{ds} \right\} ds \\ &amp;= -mc \int \left\{ \frac{1}{2} \frac{dx^i}{ds} \frac{dx^k}{ds} \frac{\partial g_{ik}}{\partial x^i} \delta x^i - \frac{d}{ds} \left( g_{ik} \frac{dx^i}{ds} \right) \delta x^k \right\} ds \end{aligned}</math>
+</div>
+<div data-bbox="33 717 966 768" data-label="Text">
+<p>(in integrating by parts, we use the fact that <math>\delta x^k = 0</math> at the limits). In the second term in the integral, we replace the index <math>k</math> by the index <math>l</math>. We then find, by equating to zero the coefficient of the arbitrary variation <math>\delta x^l</math>:</p>
+</div>
+<div data-bbox="190 773 777 809" data-label="Equation-Block">
+<math display="block">\frac{1}{2} u^l u^k \frac{\partial g_{lk}}{\partial x^i} - \frac{d}{ds} (g_{ll} u^i) = \frac{1}{2} u^l u^k \frac{\partial g_{lk}}{\partial x^i} - g_{ll} \frac{du^i}{ds} - u^l u^k \frac{\partial g_{ll}}{\partial x^k} = 0.</math>
+</div>
+<div data-bbox="33 819 454 837" data-label="Text">
+<p>Noting that the third term can be written as</p>
+</div>
+<div data-bbox="383 846 605 885" data-label="Equation-Block">
+<math display="block">-\frac{1}{2} u^l u^k \left( \frac{\partial g_{ll}}{\partial x^k} + \frac{\partial g_{kl}}{\partial x^i} \right),</math>
+</div>
+<div data-bbox="33 892 802 912" data-label="Text">
+<p>and introducing the Christoffel symbols <math>\Gamma_{l,lk}</math> in accordance with (86.2), we have:</p>
+</div>
+<div data-bbox="383 920 600 954" data-label="Equation-Block">
+<math display="block">g_{ll} \frac{du^i}{ds} + \Gamma_{l,lk} u^i u^k = 0.</math>
+</div>
+<div data-bbox="33 964 598 984" data-label="Text">
+<p>Equation (87.3) is obtained from this by raising the index <math>l</math>.</p>
+</div>

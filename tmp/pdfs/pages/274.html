@@ -1,0 +1,81 @@
+<div data-bbox="41 7 83 25" data-label="Page-Header">262</div>
+<div data-bbox="284 10 704 26" data-label="Page-Header">THE GRAVITATIONAL FIELD EQUATIONS</div>
+<div data-bbox="911 9 964 27" data-label="Page-Header">§ 92</div>
+<div data-bbox="41 42 961 77" data-label="Text">
+<p>joining points on infinitely close geodesics (corresponding to parameter values <math>v</math> and <math>v+dv</math>) that have the same value of <math>s</math>.</p>
+</div>
+<div data-bbox="44 77 960 115" data-label="Text">
+<p>From the definition of a covariant derivative and the equality <math>\partial u^i / \partial v = \partial v^i / \partial s</math> (where <math>u^i = = \partial x^i / \partial s</math>), it follows that</p>
+</div>
+<div data-bbox="424 113 962 133" data-label="Equation-Block">
+<math display="block">u^i{}_{;k}v^k = v^i{}_{;k}u^k. \quad (1)</math>
+</div>
+<div data-bbox="41 144 387 161" data-label="Text">
+<p>Now consider the second derivative:</p>
+</div>
+<div data-bbox="245 170 756 206" data-label="Equation-Block">
+<math display="block">\frac{D^2 v^i}{ds^2} \equiv (v^i{}_{;k}u^k){}_{;i}u^i = (u^i{}_{;k}v^k){}_{;i}u^i = u^i{}_{;k}(v^k u^i + u^i{}_{;k}v^k){}_{;i}u^i.</math>
+</div>
+<div data-bbox="41 217 962 253" data-label="Text">
+<p>We use (1) again in the second term, and change the order of covariant differentiation in the first term using (91.7), and find:</p>
+</div>
+<div data-bbox="345 254 646 290" data-label="Equation-Block">
+<math display="block">\frac{D^2 v^i}{ds^2} = (u^i{}_{;i}u^i){}_{;k}v^k + u^m R_{m;k}^i u^k v^i.</math>
+</div>
+<div data-bbox="39 300 960 336" data-label="Text">
+<p>The first term is zero, since <math>u^i{}_{;i}u^i = 0</math> along geodesics. Introducing the constant factor <math>\delta v</math>, we get the final equation:</p>
+</div>
+<div data-bbox="389 336 963 378" data-label="Equation-Block">
+<math display="block">\frac{D^2 \eta^i}{ds^2} = R^i{}_{klm} u^k u^l \eta^m, \quad (2)</math>
+</div>
+<div data-bbox="41 387 405 405" data-label="Text">
+<p>which is called the geodesic deviation.</p>
+</div>
+<div data-bbox="56 442 962 460" data-label="Text">
+<p>2. Write the Maxwell equations in the absence of charges for the 4-potential in the Lorentz gauge.</p>
+</div>
+<div data-bbox="56 460 764 478" data-label="Text">
+<p><i>Solution:</i> The covariant generalization of the condition (46.9) has the form:</p>
+</div>
+<div data-bbox="458 484 963 504" data-label="Equation-Block">
+<math display="block">A_{;i}^i = 0. \quad (1)</math>
+</div>
+<div data-bbox="34 509 621 528" data-label="Text">
+<p>Using formula (91.7) the Maxwell equations can be written as</p>
+</div>
+<div data-bbox="270 533 720 554" data-label="Equation-Block">
+<math display="block">F_{;k}{}^i{}_k = A_{;k}{}^i{}_k - A_{;i}{}^i{}_k = A_k{}^i{}_{;i} + A^m R_{m;k} - A_{;i}{}^i{}_k = 0</math>
+</div>
+<div data-bbox="34 559 416 578" data-label="Text">
+<p>with <math>R_{;k}</math> from (92.6). Then from Eq. (1):</p>
+</div>
+<div data-bbox="408 583 963 603" data-label="Equation-Block">
+<math display="block">A_{;i}{}^i{}_k - R_{;k} A^k = 0. \quad (2)</math>
+</div>
+<div data-bbox="37 648 439 669" data-label="Section-Header">
+<h2>§ 92. Properties of the curvature tensor</h2>
+</div>
+<div data-bbox="39 680 970 721" data-label="Text">
+<p>The curvature tensor has symmetry properties which can be made completely apparent by changing from mixed components <math>R^i{}_{klm}</math> to covariant ones:</p>
+</div>
+<div data-bbox="409 730 567 751" data-label="Equation-Block">
+<math display="block">R_{iklm} = g_{in} R_{klm}^n.</math>
+</div>
+<div data-bbox="37 758 883 779" data-label="Text">
+<p>By means of simple transformations it is easy to obtain the following expression:</p>
+</div>
+<div data-bbox="129 785 965 830" data-label="Equation-Block">
+<math display="block">R_{iklm} = \frac{1}{2} \left( \frac{\partial^2 g_{lm}}{\partial x^k \partial x^i} + \frac{\partial^2 g_{kl}}{\partial x^i \partial x^m} - \frac{\partial^2 g_{il}}{\partial x^k \partial x^m} - \frac{\partial^2 g_{km}}{\partial x^i \partial x^l} \right) + g_{np} (\Gamma_{kl}^n \Gamma_{lm}^p - \Gamma_{km}^n \Gamma_{ll}^p). \quad (92.1)</math>
+</div>
+<div data-bbox="61 839 867 860" data-label="Text">
+<p>From this expression one sees immediately the following symmetry properties:</p>
+</div>
+<div data-bbox="362 869 965 891" data-label="Equation-Block">
+<math display="block">R_{iklm} = -R_{kllm} = -R_{ikml} \quad (92.2)</math>
+</div>
+<div data-bbox="409 895 965 916" data-label="Equation-Block">
+<math display="block">R_{iklm} = R_{lmik}, \quad (92.3)</math>
+</div>
+<div data-bbox="37 924 966 986" data-label="Text">
+<p>i.e. the tensor is antisymmetric in each of the index pairs <math>i, k</math> and <math>l, m</math>, and is symmetric under the interchange of the two pairs with one another. In particular, all components <math>R_{iklm}</math>, in which <math>i = k</math> or <math>l = m</math>, are zero.</p>
+</div>

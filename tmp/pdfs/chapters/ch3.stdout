@@ -1,0 +1,9 @@
+note: Running TeX ...
+note: Rerunning TeX because "ch3.out" changed ...
+note: Running xdvipdfmx ...
+note: Writing `tmp/pdfs/chapters/ch3.log` (35.16015625 KiB)
+note: Writing `tmp/pdfs/chapters/ch3.pdf` (178.130859375 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+warning: chapter3:22: Underfull \hbox (badness 1286) in paragraph at lines 21--22
+warning: chapter3:22: Underfull \hbox (badness 1286) in paragraph at lines 21--22
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.

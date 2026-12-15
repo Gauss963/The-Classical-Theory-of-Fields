@@ -1,10 +1,10 @@
 \begin{tikzpicture}[mechanics]
-\foreach \h/\a/\l in {0/1.52/a,-3.52/.51/b,-7.1/1/c}{
+\foreach \h/\a/\l in {0/1.52/a,-4.33/.51/b,-8.66/1/c}{
 \begin{scope}[yshift=\h cm,x=1.12cm,y=.86cm]
 \draw[axisline](-1.34,0)--(7.73,0)node[right]{$x$};
 \draw[axisline](0,-.18)--(0,3.49)node[above]{$y$};
 \node at(-1.43,1.43){(\l)};
 \draw[track,postaction={decorate},decoration={markings,mark=at position .29 with {\arrow{Stealth}},mark=at position .51 with {\arrow{Stealth}},mark=at position .71 with {\arrow{Stealth}}}]
-plot[domain=-114:474,samples=220]({rad(\x)-\a*sin(\x)},{\a*(1-cos(\x))});
+plot[domain={-62-36*\a}:{422+36*\a},samples=220]({rad(\x)-\a*sin(\x)},{\a*(1-cos(\x))});
 \end{scope}}
 \end{tikzpicture}

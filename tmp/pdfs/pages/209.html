@@ -1,0 +1,48 @@
+<div data-bbox="25 7 72 26" data-label="Page-Header">§ 73</div>
+<div data-bbox="228 9 757 25" data-label="Page-Header">RADIATION FROM A RAPIDLY MOVING CHARGE</div>
+<div data-bbox="922 7 964 25" data-label="Page-Header">197</div>
+<div data-bbox="255 34 963 125" data-label="Equation-Block">
+<math display="block">\mathbf{E} = \frac{e}{c^2 R} \frac{\dot{\mathbf{n}} \times \left\{ \left( \mathbf{n} - \frac{\mathbf{v}}{c} \right) \times \mathbf{w} \right\}}{\left( 1 - \frac{\mathbf{n} \cdot \mathbf{v}}{c} \right)^3}, \quad \mathbf{H} = \mathbf{n} \times \mathbf{E}, \quad (73.8)</math>
+</div>
+<div data-bbox="25 131 963 171" data-label="Text">
+<p>where all the quantities on the right sides of the equations refer to the retarded time <math>t' = t - (R/c)</math>.</p>
+</div>
+<div data-bbox="50 171 963 192" data-label="Text">
+<p>The intensity radiated into the solid angle <math>do</math> is <math>dI = (c/4\pi)E^2 R^2 do</math>. Expanding <math>E^2</math>, we get</p>
+</div>
+<div data-bbox="138 202 963 294" data-label="Equation-Block">
+<math display="block">dI = \frac{e^2}{4\pi c^3} \left\{ \frac{2(\mathbf{n} \cdot \mathbf{w})(\mathbf{v} \cdot \mathbf{w})}{c \left( 1 - \frac{\mathbf{v} \cdot \mathbf{n}}{c} \right)^5} + \frac{\mathbf{w}^2}{\left( 1 - \frac{\mathbf{v} \cdot \mathbf{n}}{c} \right)^4} - \frac{\left( 1 - \frac{v^2}{c^2} \right) (\mathbf{n} \cdot \mathbf{w})^2}{\left( 1 - \frac{\mathbf{v} \cdot \mathbf{n}}{c} \right)^6} \right\} do. \quad (73.9)</math>
+</div>
+<div data-bbox="29 305 965 366" data-label="Text">
+<p>If we want to determine the angular distribution of the total radiation throughout the whole motion of the particle, we must integrate the intensity over the time. In doing this, it is important to remember that the integrand is a function of <math>t'</math>; therefore we must write</p>
+</div>
+<div data-bbox="331 376 963 418" data-label="Equation-Block">
+<math display="block">dt = \frac{\partial t}{\partial t'} dt' = \left( 1 - \frac{\mathbf{n} \cdot \mathbf{v}}{c} \right) dt' \quad (73.10)</math>
+</div>
+<div data-bbox="29 429 963 470" data-label="Text">
+<p>[see (63.6)], after which the integration over <math>t'</math> is immediately done. Thus we have the following expression for the total radiation into the solid angle <math>do</math>:</p>
+</div>
+<div data-bbox="118 480 963 572" data-label="Equation-Block">
+<math display="block">d\sigma_{\mathbf{n}} = \frac{e^2}{4\pi c^3} do \int \left\{ \frac{2(\mathbf{n} \cdot \mathbf{w})(\mathbf{v} \cdot \mathbf{w})}{c \left( 1 - \frac{\mathbf{v} \cdot \mathbf{n}}{c} \right)^4} + \frac{\mathbf{w}^2}{\left( 1 - \frac{\mathbf{v} \cdot \mathbf{n}}{c} \right)^3} - \frac{\left( 1 - \frac{v^2}{c^2} \right) (\mathbf{n} \cdot \mathbf{w})^2}{\left( 1 - \frac{\mathbf{n} \cdot \mathbf{v}}{c} \right)^5} \right\} dt'. \quad (73.11)</math>
+</div>
+<div data-bbox="27 584 963 706" data-label="Text">
+<p>As we see from (73.9), in the general case the angular distribution of the radiation is quite complicated. In the ultrarelativistic case, <math>(1 - (v/c) \ll 1)</math> it has a characteristic appearance, which is related to the presence of high powers of the difference <math>1 - (\mathbf{v} \cdot \mathbf{n}/c)</math> in the denominators of the various terms in this expression. Thus, the intensity is large within the narrow range of angles in which the difference <math>1 - (\mathbf{v} \cdot \mathbf{n}/c)</math> is small. Denoting by <math>\theta</math> the small angle between <math>\mathbf{n}</math> and <math>\mathbf{v}</math>, we have:</p>
+</div>
+<div data-bbox="264 715 720 758" data-label="Equation-Block">
+<math display="block">1 - \frac{v}{c} \cos \theta \cong 1 - \frac{v}{c} + \frac{\theta^2}{2} \cong \frac{1}{2} \left( 1 - \frac{v^2}{c^2} + \theta^2 \right);</math>
+</div>
+<div data-bbox="27 765 294 784" data-label="Text">
+<p>this difference is small for</p>
+</div>
+<div data-bbox="400 784 963 828" data-label="Equation-Block">
+<math display="block">\theta \sim \sqrt{1 - \frac{v^2}{c^2}}. \quad (73.12)</math>
+</div>
+<div data-bbox="27 842 960 882" data-label="Text">
+<p>Thus an ultrarelativistic particle radiates mainly along the direction of its own motion, within the small range (73.12) of angles around the direction of its velocity.</p>
+</div>
+<div data-bbox="27 882 960 962" data-label="Text">
+<p>We also point out that, for arbitrary velocity and acceleration of the particle, there are always two directions for which the radiated intensity is zero. These are the directions for which the vector <math>\mathbf{n} - (\mathbf{v}/c)</math> is parallel to the vector <math>\mathbf{w}</math>, so that the field (73.8) becomes zero. (See also problem 2 of this section.)</p>
+</div>
+<div data-bbox="57 963 900 983" data-label="Text">
+<p>Finally, we give the simpler formulas to which (73.9) reduces in two special cases.</p>
+</div>

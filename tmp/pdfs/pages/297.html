@@ -1,0 +1,66 @@
+<div data-bbox="28 14 79 32" data-label="Page-Header">
+<p>§ 96</p>
+</div>
+<div data-bbox="273 17 714 32" data-label="Page-Header">
+<p>THE ENERGY-MOMENTUM PSEUDOTENSOR</p>
+</div>
+<div data-bbox="924 16 967 32" data-label="Page-Header">
+<p>285</p>
+</div>
+<div data-bbox="28 45 967 85" data-label="Text">
+<p>To derive the analogous formula for the angular momentum, we substitute (96.5) in (96.13) and write <math>h^{ikl}</math> in the form (96.2). Integrating by parts, we obtain:</p>
+</div>
+<div data-bbox="117 90 854 231" data-label="Equation-Block">
+<math display="block">\begin{aligned} M^{ik} &amp;= \frac{1}{c} \int \left( x^i \frac{\partial^2 \lambda^{klmn}}{\partial x^m \partial x^n} - x^k \frac{\partial^2 \lambda^{ilmn}}{\partial x^m \partial x^n} \right) dS_l \\ &amp;= \frac{1}{2c} \int \left( x^i \frac{\partial \lambda^{klmn}}{\partial x^n} - x^k \frac{\partial \lambda^{ilmn}}{\partial x^n} \right) df_{lm}^* - \frac{1}{c} \int \left( \delta_m^i \frac{\partial \lambda^{klmn}}{\partial x^n} - \delta_m^k \frac{\partial \lambda^{ilmn}}{\partial x^n} \right) dS_l \\ &amp;= \frac{1}{2c} \int (x^i h^{klm} - x^k h^{ilm}) df_{lm}^* - \frac{1}{c} \int \frac{\partial}{\partial x^n} (\lambda^{klin} - \lambda^{ilkn}) dS_l. \end{aligned}</math>
+</div>
+<div data-bbox="25 237 673 259" data-label="Text">
+<p>From the definition of the quantities <math>\lambda^{iklm}</math> it is easy to see that</p>
+</div>
+<div data-bbox="284 263 651 284" data-label="Equation-Block">
+<math display="block">\lambda^{ilkn} - \lambda^{klin} = \lambda^{ilnk}, \quad \lambda^{inlk} = -\lambda^{llnk}.</math>
+</div>
+<div data-bbox="25 290 523 311" data-label="Text">
+<p>Thus the remaining integral over <math>dS_l</math> is equal to</p>
+</div>
+<div data-bbox="327 316 647 360" data-label="Equation-Block">
+<math display="block">\frac{1}{c} \int \frac{\partial \lambda^{ilnk}}{\partial x^n} dS_l = \frac{1}{2c} \int \lambda^{ilnk} df_{lm}^*.</math>
+</div>
+<div data-bbox="25 367 840 388" data-label="Text">
+<p>Finally, again choosing a purely spatial surface for the integration, we obtain:</p>
+</div>
+<div data-bbox="282 395 962 436" data-label="Equation-Block">
+<math display="block">M^{ik} = \frac{1}{c} \int (x^i h^{koa} - x^k h^{ioa} + \lambda^{ioak}) df_{a}. \quad (96.17)</math>
+</div>
+<div data-bbox="424 492 558 509" data-label="Section-Header">
+<h3>PROBLEM</h3>
+</div>
+<div data-bbox="25 520 963 555" data-label="Text">
+<p>Find the expression for the total four-momentum of matter plus gravitational field, using formula (32.5).</p>
+</div>
+<div data-bbox="49 556 658 573" data-label="Text">
+<p><i>Solution:</i> In curvilinear coordinates one has, in place of (32.1),</p>
+</div>
+<div data-bbox="396 576 594 597" data-label="Equation-Block">
+<math display="block">S = \int \Lambda \sqrt{-g} dV dt,</math>
+</div>
+<div data-bbox="25 598 963 635" data-label="Text">
+<p>and therefore to obtain a quantity which is conserved we must in (32.5) write <math>\Lambda \sqrt{-g}</math> in place of <math>\Lambda</math>, so that the four-momentum has the form</p>
+</div>
+<div data-bbox="251 639 736 701" data-label="Equation-Block">
+<math display="block">P_i = \frac{1}{c} \int \left\{ -\Lambda \sqrt{-g} \delta_i^k + \Sigma \frac{\partial q^{(i)}}{\partial x^i} \frac{\partial(\sqrt{-g} \Lambda)}{\partial \frac{\partial q^{(i)}}{\partial x^k}} \right\} dS_k.</math>
+</div>
+<div data-bbox="25 708 963 802" data-label="Text">
+<p>In applying this formula to matter, for which the quantities <math>q^{(i)}</math> are different from the <math>g_{ik}</math>, we can take <math>\sqrt{-g}</math> out from under the sign of differentiation, and the integrand turns out to be equal to <math>\sqrt{-g} T_i^k</math>, where <math>T_i^k</math> is the energy-momentum tensor of the matter. When applying this same formula to the gravitational field, we must set <math>\Lambda = -(c^4/16\pi k)G</math>, while the quantities <math>q^{(i)}</math> are the components <math>g_{ik}</math> of the metric tensor. The total four-momentum of field plus matter is thus equal to</p>
+</div>
+<div data-bbox="161 805 822 866" data-label="Equation-Block">
+<math display="block">P_i = \frac{1}{c} \int T_i^k \sqrt{-g} dS_k + \frac{c^3}{16\pi k} \int \left[ G \sqrt{-g} \delta_i^k - \frac{\partial g^{lm}}{\partial x^i} \frac{\partial(G \sqrt{-g})}{\partial \frac{\partial g^{lm}}{\partial x^k}} \right] dS_k.</math>
+</div>
+<div data-bbox="25 870 766 889" data-label="Text">
+<p>Using the expression (93.3) for <math>G</math>, we can rewrite this expression in the form:</p>
+</div>
+<div data-bbox="86 892 894 933" data-label="Equation-Block">
+<math display="block">P_i = \frac{1}{c} \int \left\{ T_i^k \sqrt{-g} + \frac{c^4}{16\pi k} \left[ G \sqrt{-g} \delta_i^k + \Gamma_{lm}^k \frac{\partial(g^{lm} \sqrt{-g})}{\partial x^i} - \Gamma_{mi}^i \frac{\partial(g^{mk} \sqrt{-g})}{\partial x^i} \right] \right\} dS_k.</math>
+</div>
+<div data-bbox="25 936 960 988" data-label="Text">
+<p>The second term in the curly brackets gives the four-momentum of the gravitational field in the absence of matter. The integrand is not symmetric in the indices <math>i, k</math>, so that one cannot formulate a law of conservation of angular momentum.</p>
+</div>

@@ -1,0 +1,48 @@
+<div data-bbox="32 8 84 26" data-label="Page-Header">§ 94</div>
+<div data-bbox="315 10 676 25" data-label="Page-Header">THE ENERGY-MOMENTUM TENSOR</div>
+<div data-bbox="922 9 963 25" data-label="Page-Header">271</div>
+<div data-bbox="28 37 964 97" data-label="Text">
+<p>to (32.5) suitable terms of the form <math>(\partial/\partial x^i)\psi_{ikl}</math>, where <math>\psi_{ikl} = -\psi_{ilk}</math>. We shall now give another method of calculating the energy-momentum tensor which has the advantage of leading at once to the correct expression.</p>
+</div>
+<div data-bbox="28 97 964 157" data-label="Text">
+<p>In (94.1) we carry out a transformation from the coordinates <math>x^i</math> to the coordinates <math>x'^i = x^i + \xi^i</math>, where the <math>\xi^i</math> are small quantities. Under this transformation the <math>g^{ik}</math> are transformed according to the formulas:</p>
+</div>
+<div data-bbox="189 164 753 257" data-label="Equation-Block">
+<math display="block">\begin{aligned} g'^{ik}(x'^i) &amp;= g^{lm}(x^l) \frac{\partial x'^i}{\partial x^l} \frac{\partial x'^k}{\partial x^m} = g^{lm} \left( \delta_i^l + \frac{\partial \xi^i}{\partial x^l} \right) \left( \delta_m^k + \frac{\partial \xi^k}{\partial x^m} \right) \\ &amp;\approx g^{ik}(x^l) + g^{im} \frac{\partial \xi^k}{\partial x^m} + g^{kl} \frac{\partial \xi^i}{\partial x^l} \end{aligned}</math>
+</div>
+<div data-bbox="28 265 964 348" data-label="Text">
+<p>Here the tensor <math>g'^{ik}</math> is a function of the <math>x'^l</math>, while the tensor <math>g^{ik}</math> is a function of the original coordinates <math>x^l</math>. In order to represent all terms as functions of one and the same variables, we expand <math>g'^{ik}(x^l + \xi^l)</math> in powers of <math>\xi^l</math>. Furthermore, if we neglect terms of higher order in <math>\xi^l</math>, we can in all terms containing <math>\xi^l</math>, replace <math>g'^{ik}</math> by <math>g^{ik}</math>. Thus we find</p>
+</div>
+<div data-bbox="259 353 700 395" data-label="Equation-Block">
+<math display="block">g'^{ik}(x^l) = g^{ik}(x^l) - \xi^l \frac{\partial g^{ik}}{\partial x^l} + g^{il} \frac{\partial \xi^k}{\partial x^l} + g^{kl} \frac{\partial \xi^i}{\partial x^l}.</math>
+</div>
+<div data-bbox="26 404 962 464" data-label="Text">
+<p>It is easy to verify by direct trial that the last three terms on the right can be written as a sum <math>\xi^{i;k} + \xi^{k;i}</math> of contravariant derivatives of the <math>\xi^i</math>. Thus we finally obtain the transformation of the <math>g^{ik}</math> in the form</p>
+</div>
+<div data-bbox="283 468 962 490" data-label="Equation-Block">
+<math display="block">g'^{ik} = g^{ik} + \delta g^{ik}, \quad \delta g^{ik} = \xi^{i;k} + \xi^{k;i}. \quad (94.2)</math>
+</div>
+<div data-bbox="28 497 450 517" data-label="Text">
+<p>For the covariant components, we have:</p>
+</div>
+<div data-bbox="283 522 962 545" data-label="Equation-Block">
+<math display="block">g'_{ik} = g_{ik} + \delta g_{ik}, \quad \delta g_{ik} = -\xi_{i;k} - \dot{\xi}_{k;i} \quad (94.3)</math>
+</div>
+<div data-bbox="28 548 743 570" data-label="Text">
+<p>(so that, to terms of first order we satisfy the condition <math>g_{il}g'^{kl} = \delta_i^k</math>).†</p>
+</div>
+<div data-bbox="26 568 962 769" data-label="Text">
+<p>Since the action <math>S</math> is a scalar, it does not change under a transformation of coordinates. On the other hand, the change <math>\delta S</math> in the action under a transformation of coordinates can be written in the following form. As in § 32, let <math>q</math> denote the quantities defining the physical system to which the action <math>S</math> applies. Under coordinate transformation the quantities <math>q</math> change by <math>\delta q</math>. In calculating <math>\delta S</math> we need not write terms containing the changes in <math>q</math>. All such terms must cancel each other by virtue of the “equations of motion” of the physical system, since these equations are obtained by equating to zero the variation of <math>S</math> with respect to the quantities <math>q</math>. Therefore it is sufficient to write the terms associated with changes in the <math>g_{ik}</math>. Using Gauss’ theorem, and setting <math>\delta g^{ik} = 0</math> at the integration limits, we find <math>\delta S</math> in the form‡</p>
+</div>
+<div data-bbox="46 794 307 811" data-label="Footnote">
+<p>† We note that the equations</p>
+</div>
+<div data-bbox="431 809 554 826" data-label="Equation-Block">
+<math display="block">\xi^{i;k} + \xi^{k;i} = 0</math>
+</div>
+<div data-bbox="26 829 960 862" data-label="Text">
+<p>determine the infinitesimal coordinate transformations that do not change the metric. In the literature these are often called the <i>Killing equations</i>.</p>
+</div>
+<div data-bbox="26 860 960 984" data-label="Footnote">
+<p>‡ It is necessary to emphasize that the notation of differentiation with respect to the components of the symmetric tensor <math>g_{ik}</math>, which we introduce here, has in a certain sense a symbolic character. Namely, the derivative <math>\partial F/\partial g_{ik}</math> (<math>F</math> is some function of the <math>g_{ik}</math>) actually has a meaning only as the expression of the fact that <math>dF = (\partial F/\partial g_{ik})dg_{ik}</math>. But in the sum <math>(\partial F/\partial g_{ik})dg_{ik}</math>, the terms with differentials <math>dg_{ik}</math>, of components with <math>i \neq k</math>, appear twice. Therefore in differentiating the actual expression for <math>F</math> with respect to any definite component <math>g_{ik}</math> with <math>i \neq k</math>, we would obtain a value which is twice as large as that which we denote by <math>\partial F/\partial g_{ik}</math>. This remark must be kept in mind if we assign definite values to the indices <math>i, k</math>, in formulas in which the derivatives with respect to <math>g_{ik}</math> appear.</p>
+</div>

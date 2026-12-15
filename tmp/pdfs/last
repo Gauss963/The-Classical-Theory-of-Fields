@@ -1,0 +1,488 @@
+183 teed | 
+184 roll energv eikro isetmrav | 
+185 ikxa jedt ileot telor eikro efor | 
+186 mine ellnoot ninei elie rado awdis redo dbnw kmktm | aligned
+math 186 \dd \mathcal{E}_{\mathbf{n}\omega} = -\frac{k^2 e^2}{4\pi^2} \chi_l \chi^{l*} \dd o \
+math 186 \dd P^i = \frac{e^2 k^i}{2\pi^2 c} \chi_l \chi^{l*} \delta(k_m k^m) \dd ^4 k.
+187 ivay | 
+math 187 \sum e\mathbf{v} = \frac{\dd }{\dd t} \sum e\mathbf{r} = \dot{\mathbf{d}},
+math 187 \mathbf{d}
+math 187 \mathbf{A} = \frac{1}{cR_0} \dot{\mathbf{d}}.\tag{67.4}
+math 187 \mathbf{H} = \frac{1}{c^2R_0} \ddot{\mathbf{d}} \times \mathbf{n},\tag{67.5}
+math 187 \mathbf{E} = \frac{1}{c^2R_0} (\ddot{\mathbf{d}} \times \mathbf{n}) \times \mathbf{n}
+math 187 \mathbf{d} = \sum e\mathbf{r}
+math 187 \dot{\mathbf{d}} = \sum e\mathbf{v}
+188 smal | small
+math 188 \dd I = \frac{1}{4\pi c^3} (\ddot{\mathbf{d}} \times \mathbf{n})^2 \dd o = \frac{\ddo
+math 188 \ddot{\mathbf{d}}
+math 188 I = \frac{2}{3c^3} \ddot{\mathbf{d}}^2.\tag{67.8}
+math 188 \mathbf{d} = e\mathbf{r}
+math 188 \ddot{\mathbf{d}} = e\mathbf{w}
+math 188 I = \frac{2e^2 w^2}{3c^3},\tag{67.9}
+math 188 \mathbf{d} = \sum e\mathbf{r} = \sum \frac{e}{m} m\mathbf{r} = \text{const} \sum m\ma
+math 188 \ddot{\mathbf{d}}
+math 188 \ddot{\mathbf{d}}
+math 188 \ddot{\mathbf{d}}_\omega
+math 188 \dd \mathcal{E}_\omega = \frac{4}{3c^3} (\ddot{\mathbf{d}}_\omega)^2 \frac{\dd \omega
+math 188 \ddot{\mathbf{d}}_\omega \e^{-\ii \omega t} = \frac{\dd ^2}{\dd t^2} (\mathbf{d}_\ome
+math 188 \ddot{\mathbf{d}}_\omega = -\omega^2 \mathbf{d}_\omega
+math 188 \dd \mathcal{E}_\omega = \frac{4\omega^4}{3c^3} |\mathbf{d}_\omega|^2 \frac{\dd \omeg
+math 188 I_n = \frac{4\omega_0^4 n^4}{3c^3} |\mathbf{d}_n|^2.\tag{67.11}
+189 problems lina jira | problem
+math 189 \mathbf{d}
+math 189 \mathbf{d}
+math 189 \mathbf{d}
+math 189 \ddot{\mathbf{d}} \times \mathbf{n} = \omega^2 \mathbf{n} \times \mathbf{d}
+190 home nodo | 
+math 190 \mathbf{d}
+math 190 \ddot{\mathbf{d}}
+math 190 (\ddot{\mathbf{d}} \times \mathbf{n})^2 = \ddot{\mathbf{d}}^2 - (\mathbf{n} \cdot \dd
+math 190 (\mathbf{n} \cdot \ddot{\mathbf{d}})^2
+math 190 \overline{\ddot d_y^2} = \overline{\ddot d_z^2} = \frac{1}{2}[(\ddot{\mathbf{d}})^2 -
+191 nodo ngdg nede | 
+math 191 \overline{(\ddot{\mathbf{d}} \times \mathbf{n})^2} = \frac{1}{2}(\ddot{\mathbf{d}}^2 
+math 191 A = \frac{2}{3} \int_0^\infty \int_{-\infty}^{+\infty} \ddot{\mathbf{d}}^2 \dd t 2\pi
+math 191 \mathbf{n} \times (\ddot{\mathbf{d}} \times \mathbf{n}) = \mathbf{n}(\mathbf{n} \cdot
+math 191 \ddot{\mathbf{d}} \times \mathbf{n}
+math 191 \ddot{\mathbf{d}}
+math 191 \ddot d_z^2 = \frac{1}{2}(\ddot{\mathbf{d}}^2 - \ddot d_x^2)
+math 191 \dd \kappa_{\mathbf{n}}^\perp = \frac{\dd o}{4\pi c^3} \frac{1}{2} \int_0^\infty \int
+192 digo nodg batteaaces | 
+193 denn dodw | 
+math 193 \dd \mathcal{E}_\omega = \dd \omega \frac{e^2 v^2}{4\pi^2 c^3}\int_0^\pi \frac{\sin^2
+math 193 \dd \mathcal{E}_\omega = \frac{e^2}{\pi c} \left( \frac{c}{v} \ln \frac{c+v}{c-v} - 2
+math 193 \dd \mathcal{E}_\omega = \frac{2e^2 v^2}{3\pi c^3} \dd \omega,
+194 tray mechanicsf ecos aalze esin rcos rsin | 
+math 194 \mathbf{d} = e_1 \mathbf{r}_1 + e_2 \mathbf{r}_2
+math 194 \mathbf{d} = \frac{e_1 m_2 - e_2 m_1}{m_1 + m_2} \mathbf{r} = \mu \left( \frac{e_1}{m
+195 esin iwonx iwon asin eims eins esing | 
+196 ecos ecosh esinh cosh sinh feos | aligned
+197 ixsiobs mprarw nals | 
+math 197 \int_{-\infty}^{+\infty} e^{p\zeta - ix \sinh \zeta} \dd \zeta = \ii \pi H_p^{(1)}(ix
+198 eimsosinn sinh ewwvsinh ihsp voce ivgs payee | 
+math 198 H_{i\nu }^{(1)}(i\nu ) \cong -\frac{i}{\pi} \int_{-\infty}^{+\infty} e^{-\frac{i\nu \
+199 ecosg cosh sinh esinh acditional problems tegration | additional
+math 199 -e^{-\pi \nu }
+math 199 e^{-\pi \nu }
+math 199 e^{-2\pi \nu }
+math 199 e^{-2\pi \nu } \cong 1
+200 tanz undo | problem
+201 ruedv rxyv iitxn | aligned
+math 201 \mathbf{A} = \frac{\dot{\mathbf{d}}}{cR_0} + \frac{1}{2c^2 R_0} \frac{\partial^2}{\pa
+math 201 \mathbf{d}
+math 201 \mathbf{A} = \frac{\dot{\mathbf{d}}}{cR_0} + \frac{1}{6c^2 R_0} \frac{\partial^2}{\pa
+202 mhxn iixn calculationt problems xaxxg | aligned calculation
+math 202 \mathbf{A} = \frac{\dot{\mathbf{d}}}{cR_0} + \frac{1}{6c^2R_0} \ddot{\mathbf{D}} + \f
+math 202 \begin{aligned} \mathbf{H} &= \frac{1}{c^2R_0} \left\{ \ddot{\mathbf{d}} \times \math
+math 202 I = \frac{2}{3c^3} \ddot{\mathbf{d}}^2 + \frac{1}{180c^5} \dddot{D}_{\alpha\beta}^2 +
+203 pape jogangr fotnoote | footnote
+math 203 \dot{x}_\alpha = v_\alpha, \quad \mu \ddot{x}_\alpha = \frac{m}{2} \ddot{x}_\alpha = 
+math 203 I = \frac{\dddot{D}_{\alpha\beta}^2}{180c^5} = \frac{2e^6}{15m^2c^5} \frac{1}{r^4} (v
+math 203 v^2 = v_0^2 - \frac{4e^2}{mr}, \quad v_\phi = \frac{\rho v_0}{r}.
+math 203 \dd t = \frac{\dd r}{v_r} = \frac{\dd r}{\sqrt{v_0^2 - \frac{\rho^2 v_0^2}{r^2} - \fr
+math 203 \varkappa = \frac{4\pi}{9} \frac{e^4 v_0^3}{mc^5}.
+math 203 F_\alpha = - \frac{1}{4\pi c^4} \left\{ \frac{1}{15c} \dddot{D}_{\alpha\beta} \ddot{d
+204 azai curlcurl ficld | just
+math 204 \mathbf{A} = \frac{1}{cR_0}\dot{\mathbf{d}}\tag{72.1}
+math 204 \phi = -\nabla\cdot \frac{\mathbf{d}}{R_0}.\tag{72.2}
+math 204 \mathbf{d}
+math 204 \mathbf{Z} = -\frac{1}{R_0} \mathbf{d} \left( t - \frac{R_0}{c} \right).
+math 204 \mathbf{H} = \frac{1}{c} \nabla\times  \frac{\dot{\mathbf{d}}}{R_0},\tag{72.3}
+math 204 \mathbf{E} = \nabla  \nabla\cdot \frac{\mathbf{d}}{R_0} - \frac{1}{c^2} \frac{\ddot{\
+math 204 \mathbf{d}_{t'}/R_0
+math 204 \frac{1}{c^2} \frac{\partial^2}{\partial t^2} \left( \frac{\mathbf{d}}{R_0} \right) =
+math 204 \mathbf{E} = \nabla\times  \nabla\times  \frac{\mathbf{d}}{R_0}.\tag{72.5}
+205 cquations holy fott thro elkko cibro citko eikro xnje problems figs | equations problem
+math 205 \mathbf{d}
+math 205 \mathbf{d}_\omega \e^{-\ii \omega t}
+math 205 \mathbf{d}
+math 205 \mathbf{d}_\omega \e^{-\ii \omega \left( t - \frac{R_0}{c} \right)} = \mathbf{d}_\ome
+math 205 \mathbf{H}_\omega = -ik \nabla\times  \left( \mathbf{d}_\omega \frac{\e^{ikR_0}}{R_0}
+math 205 \mathbf{H}_\omega = ik \mathbf{d}_\omega \times \mathbf{n} \left( \frac{ik}{R_0} - \f
+math 205 \mathbf{E}_\omega = k^2 \mathbf{d}_\omega \frac{\e^{ikR_0}}{R_0} + (\mathbf{d}_\omega
+math 205 \mathbf{E}_\omega = \mathbf{d}_\omega \left( \frac{k^2}{R_0} + \frac{ik}{R_0^2} - \fr
+math 205 \mathbf{E}_\omega = \frac{k^2}{R_0} \mathbf{n} \times (\mathbf{d}_\omega \times \math
+math 205 \mathbf{E}_\omega = \frac{1}{R_0^3} \{ 3\mathbf{n}(\mathbf{d}_\omega \cdot \mathbf{n}
+206 xpla levexa elkro deagym capxp concert | problem
+207 capt pdynisds | 
+math 207 \mathbf{E} \cdot \mathbf{n} = \frac{2}{cR_0^2} \mathbf{n} \cdot \dot{\mathbf{d}}, \qu
+math 207 \frac{\dd \mathbf{M}}{\dd t} = \frac{1}{2\pi c^3} \int (\mathbf{n} \times \ddot{\math
+math 207 \frac{\dd \mathbf{M}}{\dd t} = \frac{2}{3c^3} \dot{\mathbf{d}} \times \ddot{\mathbf{d
+math 207 \mathbf{d} = \mathbf{d}_0 \cos \omega t
+math 207 \mathbf{d}_0
+math 207 \dd \mathcal{E} = \frac{2e^2}{3c^3} w^2 \dd t\tag{73.1}
+math 207 \dd P^i = -\frac{2e^2}{3c} \frac{\dd u^k}{\dd s} \frac{\dd u_k}{\dd s} \dd x^i = -\fr
+208 imes | 
+math 208 \Delta P^i = -\frac{2e^2}{3c} \int \frac{\dd u^k}{\dd s} \frac{\dd u_k}{\dd s} \dd x^
+math 208 \Delta P^i = -\frac{2e^4}{3m^2c^5} \int (F_{kl} u^l)(F^{km} u_m) \dd x^i.\tag{73.5}
+math 208 \Delta\mathcal{E} = \frac{2e^2}{3c^3} \int_{-\infty}^{\infty} \frac{w^2 - \frac{(\mat
+math 208 \Delta\mathcal{E} = \frac{2e^4}{3m^2c^3} \int_{-\infty}^{\infty} \frac{\left\{ \mathb
+math 209 \dd I = \frac{e^2}{4\pi c^3} \left\{ \frac{2(\mathbf{n} \cdot \mathbf{w})(\mathbf{v} 
+math 209 \dd \mathcal{E}_{\mathbf{n}} = \frac{e^2}{4\pi c^3} \dd o \int \left\{ \frac{2(\mathb
+210 problems gencral | problem general
+math 210 \dd I = \frac{e^2}{4\pi c^3} \frac{w^2 \sin^2 \theta}{\left( 1 - \frac{v}{c} \cos \th
+math 210 \dd I = \frac{e^2 w^2}{4\pi c^3} \left[ \frac{1}{\left( 1 - \frac{v}{c} \cos \theta \
+math 210 \rho \sim e^2/mc^2
+211 nese vfowe mpci | 
+math 211 I = \frac{2e^4}{3m^2 c^3} \frac{E^2}{1 - v^2/c^2} = \frac{2e^4 E_0^2}{3m^2 c^3} \left
+math 211 I=\frac{2e^4 E^2}{3m^2c^3}\frac{(1-v_x/c)^2}{1-v^2/c^2}.
+math 211 \bar{I} = \frac{e^4 E_0^2}{3m^2 c^3} \left[ 1 - \frac{3}{8} \left( \frac{e E_0}{mc\om
+math 211 I = \frac{2e^4 H^2 v^2}{3m^2 c^5 \left( 1 - \frac{v^2}{c^2} \right)}.\tag{74.2}
+212 cosocos auey samve | 
+math 212 \bar{\dd I} = \dd o \frac{e^4 H^2 v^2}{8\pi^2 m^2 c^5} \left(1 - \frac{v^2}{c^2}\righ
+math 212 \dd I = \dd o \frac{e^4 H^2 v^2 \left(1 - \frac{v^2}{c^2}\right)}{8\pi m^2 c^5} \left
+213 eikro rcosw rsin krcos cososing ncry eikroy | 
+math 213 \dd I_n = \frac{n^2 e^4 H^2}{2\pi c^3 m^2} \left(1 - \frac{v^2}{c^2}\right) \left[ \t
+214 thatt vani ouyaul vaan | 
+math 214 I_n = \frac{2e^4 H^2 \left(1 - \frac{v^2}{c^2}\right)}{m^2 c^2 v} \left[ \frac{nv^2}{
+math 214 I = \frac{2e^4 H^2}{3m^2 c^3} \left( \frac{\mathcal{E}}{mc^2} \right)^2.\tag{74.10}
+math 214 I_n = - \frac{2e^4 H^2 \frac{mc^2}{\mathcal{E}} u^{1/2}}{\sqrt{\pi}\,m^2 c^3} \left\{
+215 nowy kyeue | 
+math 215 I_n = 0.52 \frac{e^4 H^2}{m^2 c^3} \left( \frac{mc^2}{\mathcal{E}} \right)^2 n^{1/3},
+math 215 I_n = \frac{e^4 H^2 \left( \frac{mc^2}{\mathcal{E}} \right)^{5/2} n^{1/2}}{2\sqrt{\pi
+math 215 \dd I = \dd \omega \frac{\sqrt{3} e^3 H}{2\pi mc^2} F \left( \frac{\omega}{\omega_c} 
+216 hsiny algps dtavs problems smet sines | problem
+math 216 -\frac{\dd \mathcal{E}}{\dd t} = \frac{2e^4 H^2}{3m^4 c^7} (\mathcal{E}^2 - m^2 c^4)
+math 216 \frac{\mathcal{E}}{mc^2} = \coth \left( \frac{2e^4 H^2}{3m^3 c^5} t - \text{const} \r
+217 elcctric iaay | problem
+math 217 J_n(n\epsilon) = \frac{1}{\sqrt{2\pi n}(1-\epsilon^2)^{1/4}} \left[ \frac{\mathcal{E}
+math 217 I_n=\frac{e^4H^2n^{1/2}}{2\sqrt{\pi}\,m^2c^3}\left(1-\frac{v^2}{c^2}\right)^{5/4}\lef
+218 rroav aamfr cats redvv trom | aligned from
+math 218 \mathbf{E} = \frac{2}{3c^3} \dddot{\mathbf{d}},\tag{75.4}
+math 218 \mathbf{d}
+219 motiont zrxp srxf verxd | 
+math 219 \mathbf{f} = \frac{2e}{3c^3} \dddot{\mathbf{d}}.\tag{75.5}
+math 219 \dot{\mathbf{M}} = \sum \mathbf{r} \times \mathbf{f} = \frac{2}{3c^3} \sum e\mathbf{r
+math 219 \mathbf{f} = \frac{2e^2}{3c^3} \ddot{\mathbf{v}}.\tag{75.8}
+220 fizld | 
+math 220 m\dot{\mathbf{v}} = \frac{2e^2}{3c^3} \ddot{\mathbf{v}}.
+math 220 \exp(3mc^3 t/2e^2)
+math 220 m\dot{\mathbf{v}} = e\mathbf{E} + \frac{e}{c} \mathbf{v} \times \mathbf{H} + \frac{2}
+math 220 \ddot{\mathbf{v}} = \frac{e}{m} \dot{\mathbf{E}} + \frac{e^2}{m^2 c} \mathbf{E} \time
+math 220 \mathbf{f} = \frac{2e^3}{3mc^3} \dot{\mathbf{E}} + \frac{2e^4}{3m^2 c^4} \mathbf{E} \
+math 221 (e^3\omega/mc^3)E
+math 221 (e^4/m^2c^4)EH
+math 221 \frac{e^2}{mc^3} \omega \ll 1,
+math 221 \lambda \gg \frac{e^2}{mc^2}.\tag{75.11}
+math 221 e^2/mc^2
+math 221 e^2/mc^2
+math 221 H \ll \frac{m^2c^4}{e^3}.\tag{75.12}
+math 221 m^2c^4/e^3
+math 221 \hbar c/e^2 = 137
+math 221 \hbar c/e^2 \sim 137
+math 221 \mathbf{d}
+222 beye vimfzedi vela | 
+math 222 (2e^2/3c)(\dd ^2u^i/\dd s^2)
+math 222 (2e^2/3c)(\dd ^2u^i/\dd s^2)
+math 222 g^i = \frac{2e^2}{3c} \left( \frac{\dd ^2u^i}{\dd s^2} - u^i u^k \frac{\dd ^2u_k}{\dd
+223 imre stes gids fourdimensional | mind
+math 223 \frac{\dd ^2u^i}{\dd s^2} = \frac{e}{mc^2} \frac{\partial F^{ik}}{\partial x^l} u_k u
+math 223 g^i = \frac{2e^3}{3mc^3} \frac{\partial F^{ik}}{\partial x^l} u_k u^l - \frac{2e^4}{3
+math 223 - \int g^i \dd s = \frac{2e^2}{3c} \int u^k u^i \frac{\dd ^2 u_k}{\dd s^2} \dd s = - 
+math 223 \mathbf{f} = \frac{2e^4}{3m^2 c^5} (F_{kl} u^l)(F^{km} u_m) \mathbf{n},
+math 223 f_x = - \frac{2e^4}{3m^2 c^4} \frac{(E_y - H_z)^2 + (E_z + H_y)^2}{1 - \frac{v^2}{c^2
+math 223 m^2 c^4/e^3
+224 mect efins crcrit fourforce fourdimensional | dimensional crit
+math 224 \frac{e^3 F}{m^2 c^4 \sqrt{1 - \frac{v^2}{c^2}}} \ll 1.\tag{76.5}
+math 224 \frac{e^3 F}{m^2 c^4 \left(1 - \frac{v^2}{c^2}\right)},
+225 onit problems cort | crit problem aligned
+math 225 \mathcal{E}_{\text{crit}}^{-1} = \frac{2}{3m^2c^4} \left( \frac{e^2}{mc^2} \right)^2 
+math 225 \frac{1}{\mathcal{E}_{\text{crit}}} = \frac{\mathfrak m^2\pi}{64m^2c^4\rho^5} \left( 
+math 225 \begin{aligned} \mathbf{f} = \frac{2e^3}{3mc^3} \left( 1 - \frac{v^2}{c^2} \right)^{-
+227 ikro giat elkro | 
+math 227 \dd \mathcal{E}_{\mathbf{n}\omega} = \frac{e^2}{2\pi c^3} \left( \frac{\omega}{\omega
+228 problems poet omdul | problem
+math 228 af \sim \frac{e^4 F^2 a}{m^2 c^4 \left(1 - \frac{v^2}{c^2}\right)}.
+math 228 a \sim \frac{m^3 c^6}{e^4 F^2} \sqrt{1 - \frac{v^2}{c^2}}.
+math 228 aeF \sim \frac{m^3 c^6}{e^3 F} \sqrt{1 - \frac{v^2}{c^2}} \gg mc^2,
+math 228 \frac{F}{\sqrt{1 - \frac{v^2}{c^2}}} \ll \frac{m^2 c^4}{e^3},
+math 228 \dd \mathcal E_\omega = -\dd \omega \frac{2e^2\omega}{\sqrt{\pi}\, c} \left(1 - \frac
+229 aodm thereoccurs | problem occurs
+math 229 \dd \mathcal E_\omega = \frac{e^2 \omega \dd \omega}{2\pi c^3} \int_{\frac{\omega}{2}
+230 nuiltiplied cxpression | multiplied expression
+math 230 \mathbf{d} = e\mathbf{r}
+math 230 \ddot{\mathbf{d}} = \frac{e^2}{m} \mathbf{E}.\tag{78.2}
+math 230 \dd I = \frac{e^4}{4\pi m^2 c^3} (\mathbf{E} \times \mathbf{n}')^2 \dd o.
+math 230 \dd \sigma = \left(\frac{e^2}{mc^2}\right)^2 \sin^2 \theta \dd o,\tag{78.4}
+math 230 \sigma = \frac{8\pi}{3} \left(\frac{e^2}{mc^2}\right)^2.\tag{78.5}
+231 problems bsin scction | problem
+math 231 \dd \sigma = \frac{1}{2} \left( \frac{e^2}{mc^2} \right)^2 (1 + \cos^2 \Theta) \dd o,
+math 231 \bar{\mathbf{f}} = \frac{2e^4}{3m^2c^4} \overline{E^2} \mathbf{n}_0 = \frac{8\pi}{3} 
+math 231 \dd \sigma = \left( \frac{e^2}{mc^2} \right)^2 \frac{(\mathbf{A} \times \mathbf{n})^2
+math 231 \mathbf{d}
+math 231 \dd \sigma = \left( \frac{e^2}{mc^2} \right)^2 \frac{\omega^4}{(\omega_0^2 - \omega^2
+232 esin | 
+math 232 \mathbf{d} \times \mathbf{E}
+math 232 J\dot{\bm{\Omega}} = \mathbf{d} \times \mathbf{E}
+math 232 \dot{\mathbf{d}} = \bm{\Omega} \times \mathbf{d}
+math 232 \ddot{\mathbf{d}} = \frac{1}{J} (\mathbf{d} \times \mathbf{E}) \times \mathbf{d} = \f
+math 232 \ddot{\mathbf{d}}^2
+math 232 \dd \sigma = \left( \frac{e^2}{mc^2} \right)^2 \frac{\left( 1 - \frac{v^2}{c^2} \righ
+math 233 \ddot{\mathbf{r}} + \omega_0^2 \mathbf{r} = \frac{e}{m} \mathbf{E}_0 \e^{-\ii \omega 
+math 233 \gamma = (2e^2/3mc^3)\omega_0^2
+math 233 \sigma = \frac{8\pi}{3} \left( \frac{e^2}{mc^2} \right)^2 \frac{\omega^4}{(\omega_0^2
+234 radv tage | 
+math 234 \mathbf{H}' = \frac{1}{c^2 R_0} \{ \ddot{\mathbf{d}}' \times \mathbf{n}' + (\ddot{\ma
+math 234 \mathbf{d}'
+math 234 \ddot{\mathbf{d}}'_\omega = -\omega^2 \mathbf{d}'_\omega
+math 234 \mathbf{H}'_\omega = \frac{\omega^2}{c^2 R_0} \{ \mathbf{n}' \times \mathbf{d}'_\omeg
+math 234 \mathbf{H}'_\omega = \frac{1}{c^2 R_0} \omega^2 \mathbf{n}' \times \mathbf{d}'_\omega
+math 234 \mathbf{d}'_\omega
+math 234 \mathbf{d}'_\omega
+235 loom icrow | 
+math 235 \mathbf{A}' = -\frac{1}{icR_0\omega} \e^{-\ii \omega(t - \frac{R_0}{c})} \mathbf{E}_0
+236 eyxn ficld aare | 
+math 236 e^2/m
+math 236 \mathbf{H}' = \frac{\mathbf{E}_0 \times \mathbf{n}'}{c^2 R_0} \e^{-\ii \omega(t-R_0/c
+math 236 \frac{c|\mathbf{H}'|^2}{8\pi} R_0^2 \dd o = \frac{e^4}{8\pi c^3 m^2} (\mathbf{n}' \ti
+math 236 \dd \sigma = \left( \frac{e^2}{mc^2} \right)^2 \overline{\left| \sum \e^{-\ii \mathbf
+math 236 \dd \sigma = \left( \frac{Ze^2}{mc^2} \right)^2 \sin^2 \theta \dd o\tag{80.7}
+math 236 \dd \sigma = Z \left( \frac{e^2}{mc^2} \right)^2 \sin^2 \theta \dd o,\tag{80.8}
+237 high waves trav | 
+math 237 \dd \sigma_{\text{coh}} = \left( \frac{e^2}{mc^2} \right)^2 \left| \overline{\sum \e^
+math 237 \dd \sigma_{\text{coh}} = \left( Z \frac{e^2}{mc^2} \right)^2 \sin^2 \theta \dd o.\ta
+9 237 152 tags 15 sections 29 problems 32 solutions
+239 sinqt | 
+240 preassigned | assigned
+241 fourspace | 
+242 tmedium fourdimensional contrarariant | medium
+243 fourvector | 
+244 aims pseudotensor ekim eikim eiktm | pmatrix pseudo iklm prst
+math 244 e^{iklm}
+math 244 e^{iklm}
+math 244 e^{0123} = 1
+math 244 E^{iklm} = \frac{\partial x^i}{\partial x'^p} \cdot \frac{\partial x^k}{\partial x'^r
+math 244 E^{iklm} = J e^{iklm},
+math 244 E^{iklm} = \frac{1}{\sqrt{-g}} e^{iklm}.\tag{83.13}
+245 fisgm eirims exim sint eigim cisimlftm | prst iklm
+math 245 e^{prst} g_{ip} g_{kr} g_{ls} g_{mt} = -g e_{iklm},
+246 vgoodx oodx gyydx gyzdx | 
+247 goaiop goadx goai gjoaio tnfoe | aligned
+248 lyay late | vmatrix
+249 halfway | half
+251 bidx rias | 
+252 thag cifferentiation dcrivative bysa bldxtm aldxtm atmte atmti aint aterm | 
+253 axtm ties ocally tiado | 
+254 dgixcomparing gimv patli tiel axtm | comparing aligned
+255 cgmi ogme kipi qgim geue | 
+256 trait adiv rhat aisne | 
+257 fourvelocity meui icft | velocity left
+259 agin gual | aligned
+260 gast goal gosh gjou goof | 
+261 face | 
+262 mego | 
+263 threedimensional | aligned
+264 goui problems agus anos dome | problem aligned
+265 vhcurl gosh gouk napy casys exsy cuppa agyc diva | problem
+math 265 \eta_{ab\gamma} = \sqrt{\gamma} e_{ab\gamma}, \quad \eta^{ab\gamma} = \frac{1}{\sqrt{
+math 265 e_{123} = e^{123} = 1
+math 265 c_a = \frac{1}{2} \sqrt{\gamma} e_{a\beta\gamma} c^{\beta\gamma} = \sqrt{\gamma} e_{a
+math 265 c_{a\beta} = \sqrt{\gamma} e_{a\beta\gamma} c^\gamma, \quad c^{a\beta} = \frac{1}{\sq
+math 265 (\nabla\times  \mathbf{a})^\alpha = \frac{1}{2\sqrt{\gamma}} e^{a\beta\gamma} \left( 
+266 yank | 
+268 formt completcly dxiy goole finse faswt faas | completely
+269 tiutu foas vgoo goryum qgus ebay easyh cbas cbya eboy curle | aligned
+math 269 B^\alpha = -\frac{1}{2\sqrt{\gamma}} e^{\alpha\beta\gamma} B_{\beta\gamma}, \quad H_\
+270 particle divd curlh divs | 
+10 270 107 tags 10 sections 2 problems 5 solutions
+272 aidx atin orin riitm rigg nsor baas | aligned
+273 aiea aitn ikstsm aikemst ainr problems risim | iklm problem
+274 rint rikim ginriimby ruim belax sxkaxtm tinh ryaim reiim reim rims | problem iklm kllm ikml lmik
+275 rixim rigtim rimi ritm rime oxtm axtmdx rigim rintms rint | iklm imkl ilmk limk abcd
+276 ists yaol poket threc rikim ayas pass priore | iklm
+277 rixtm tensort cigtm rikim frit ramgi ergitgsm ijimgu rigim rixim roaop ayspinryoays ropys rois rikin hagg ibyg ibzg risim forl civim rakim germ jrms auni | iklm
+278 fourdimensional ezdea fiir pikim ritimrtm ritamri ritimr ritam hamper fava rixm | pmatrix lmpr ikpr
+279 problems pasye pyas pasys yaytpssyay yast rixim fidh eene feat fiifie finds teverett fini | pmatrix problem ikim iiii
+math 279 g_{ii} = e_i e^{2F_i}, \quad e_0 = 1, \quad e_\alpha = -1.
+math 279 R_{iik} = e_i e^{2F_i} [F_{i,k} F_{k,i} + F_{i,k} F_{i,i} - F_{i,i} F_{i,k} - F_{i,i,
+math 279 R_{iiii} = e_i e^{2F_i} (F_{i,i} F_{i,i} - F_{i,i}^2 - F_{i,i,i}) + e_i e^{2F_i} (F_{
+math 279 R_{ii} = \sum_{i \neq k} [F_{i,i} F_{i,i} - F_{i,i,i}^2 - F_{i,i,i} + e_i e_i e^{2(F_
+280 ficld neccessary clectromagnetic sectm | 
+281 aril chie ting thing | aligned
+282 woos | rule
+283 rihe stti satt sinan formt | aligned
+284 dgik lmyr aevagh formt tydy | aligned
+285 fufil ujuy poin gouu | 
+286 rormalized | normalized pmatrix
+287  | aligned
+288 tixs | 
+289 spacctime tnis | 
+290 rogog roqog | iklm
+291 threedimensional qanathgags bahio belin sees | aligned
+292 gleof roavh ptejvtv favpe pyiai | 
+293 gimgkogin oxtm axtm ikgim gilgkmy arteries gitg hikt jiklm jikin teak pitt ohik | iklm
+294 ohik cent vinump plat | aligned
+296 ping tenimaf | ikim
+297 akimn ailmn oxtm kimn oilman oakimnn ojitmn cotta akin pilkny pitkn gklin gilnk jintk glink oaitnk ailnk xipkor pion jioaky aagv agin agtmv | aligned klmn ilmn klin ilkn iklm ilnk inlk llnk ioak
+298 tiutu | 
+299 fourvector oyap | aligned
+300 harp sako wine | 
+301 inequalityt spacetime quantiti nonflat | quantities flat
+302 problems thastt cast tcyg bisa | problem
+303 ryim rasys pasysta roasy pxap | problem iklm
+304 nees contravariant eaviek navel efdx | contra variant
+math 304 e^{(a)i}
+math 304 e_i^{(a)} = g_{ii} e^{(a)i}
+305 yach ccarizk oyetey aabe yabe vacb ccayisk ccarksc caria sark derbyecey haabe avca acab yabo yvoacs zabe face ccayizkit ayizhsk clay rmikt rianonendy ccariskst craristikielby eytaythis arizk abel raye yabed yadae yarey y | aligned mikl
+11 306 103 tags 8 sections 7 problems 10 solutions
+numbering 103 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 114, 15, 16]
+307 nonrelativistic fori | relativistic
+309 xaxpy atptatl npabck meave oars | aligned abck
+310 cosh nuka inky | 
+math 311 -e^\lambda
+math 311 c^2 e^\nu
+math 311 \dd s^2 = e^\nu c^2 \dd t^2 - r^2(\dd \theta^2 + \sin^2 \theta \dd \phi^2) - e^\lambd
+math 311 g_{00} = e^\nu, \quad g_{11} = -e^\lambda, \quad g_{22} = -r^2, \quad g_{33} = -r^2 \
+math 311 g^{00} = e^{-\nu}, \quad g^{11} = -e^{-\lambda}, \quad g^{22} = -r^{-2}, \quad g^{33}
+312 roin tianet | aligned
+math 312 \begin{aligned}
+ \Gamma_{11}^1 &= \frac{\lambda'}{2}, & \Gamma_{10}^0 &= \frac{v'}{2}
+math 312 \frac{8\pi k}{c^4} T_1^1 = -e^{-\lambda} \left( \frac{v'}{r} + \frac{1}{r^2} \right) 
+math 312 \frac{8\pi k}{c^4} T_2^2 = \frac{8\pi k}{c^4} T_3^3 = -\frac{1}{2} e^{-\lambda} \left
+math 312 \frac{8\pi k}{c^4} T_0^0 = -e^{-\lambda} \left( \frac{1}{r^2} - \frac{\lambda'}{r} \r
+math 312 \frac{8\pi k}{c^4} T_0^1 = -e^{-\lambda} \frac{\lambda}{r}. \tag{100.7}
+math 312 e^{-\lambda} \left( \frac{v'}{r} + \frac{1}{r^2} \right) - \frac{1}{r^2} = 0, \tag{10
+math 312 e^{-\lambda} \left( \frac{\lambda'}{r} - \frac{1}{r^2} \right) + \frac{1}{r^2} = 0, \
+313 onmn acavity | 
+math 313 e^{-\lambda} = e^\nu = 1 + \frac{\text{const}}{r}.\tag{100.12}
+math 313 e^{-\lambda} = e^\nu = 1
+math 314 T_0^0 = e^{-\nu} T_{00} \geq 0
+math 314 e^\lambda \geq 1.\tag{100.20}
+math 314 \frac{e^{-\lambda}}{r} (v' + \lambda') = \frac{8\pi k}{c^4} (T_0^0 - T_1^1) = \frac{(
+math 314 e^\nu \leq 1.\tag{100.22}
+315 problems roioi risziz prove yoos prore posoo | aligned iklm
+math 315 \dd V = 4\pi r^2 e^{\lambda/2} \dd r
+math 315 e^{\lambda/2} > 1
+316 tplanes rdge | 
+math 316 -e^\lambda
+math 316 -e^\mu
+math 316 e^\nu
+math 316 \dd s^2 = c^2 e^\nu \dd \tau^2 - e^\lambda \dd R^2 - e^\mu (\dd \theta^2 + \sin^2 \th
+math 317 -\frac{8\pi k}{c^4} T_1' = \frac{8\pi k}{c^4} p = \frac{1}{2} e^{-\lambda} \left( \fr
+math 317 -\frac{8\pi k}{c^4} T_2' = \frac{8\pi k}{c^4} p = \frac{1}{2} e^{-\lambda} (2\nu'' + 
+math 317 \frac{8\pi k}{c^4} T_0' = \frac{8\pi k}{c^4} \varepsilon = -e^{-\lambda} \left( \mu''
+math 317 \frac{8\pi k}{c^4} T_1' = 0 = \frac{1}{2} e^{-\lambda} (2\dot{\mu}' + \dot{\mu} \dot{
+math 317 \dd s^2 = e^\nu c^2 \dd t^2 - e^\omega \dd \phi^2 - e^\mu (\dd \rho^2 + \dd z^2),
+math 317 R_0' = \frac{1}{2} e^{-\mu} [2\nu_{,\rho,\rho} + \nu_{,\rho}(\nu_{,\rho} + \omega_{,\
+math 317 R_1' = \frac{1}{2} e^{-\mu} [2\omega_{,\rho,\rho} + \omega_{,\rho}(\nu_{,\rho} + \ome
+math 317 \rho'(\rho, z) = e^{\frac{\nu+\omega}{2}}.
+math 317 e^\mu(\dd \rho^2 + \dd z^2) = e^{\mu'}(\dd \rho'^2 + \dd z'^2),
+math 318 e^{\omega} = \rho'^2 e^{-\nu}
+math 318 \dd s^2 = e^\nu c^2 \dd t^2 - \rho^2 e^{-\nu} \dd \phi^2 - e^{\gamma-\nu} (\dd \rho^2
+319 madr vaso | 
+math 319 \phi = \int \frac{Mdr}{r^2 \sqrt{\frac{\mathcal{E}_0^2}{c^2} - \left( m^2 c^2 + \frac
+320 heer cosh | 
+math 320 \frac{M^2}{km'm^2} = a(1-e^2),
+math 320 \delta\phi = \frac{6\pi km'}{c^2 a(1-e^2)}\tag{101.7}
+321 ters | 
+math 323 r - r_g = \text{const } e^{-(ct/r_g)}.\tag{102.6}
+324 wate | 
+325 problems | 
+326 redr energytm merg bmcerg formular | energy formula problem relativistic
+327 ohbe merg | 
+328 rere rrat synchronouscomoving teference | 
+math 328 \dd s^2 = \dd \tau^2 - e^{\lambda(\tau, R)} \dd R^2 - r^2(\tau, R)(\dd \theta^2 + \si
+math 328 e^\mu = r^2
+math 328 -e^{-\lambda} \dot{r}'^2 + 2r\ddot{r} + \dot{r}^2 + 1 = 0,\tag{103.2}
+math 328 -\frac{e^{-\lambda}}{r} (2r'' - r'\lambda') + \frac{\dot{r}\dot{\lambda}}{r} + \ddot{
+math 328 -\frac{e^{-\lambda}}{r^2} (2rr'' + r'^2 - rr'\lambda') + \frac{1}{r^2} (r\dot{r}\dot{
+329 rrtr sink coshn sinh cosy sovier | soviet
+math 329 e^\lambda = \frac{r'^2}{1+f(R)},\tag{103.6}
+math 329 e^\lambda
+330 fervar | 
+math 330 r \approx \left(\frac{9F}{4}\right)^{\frac{1}{2}} (\tau_0 - \tau)^{\frac{1}{2}}, \qua
+331 siin | 
+332 prgx aosin | 
+333 letely sinr cosy tsin sinh | 
+336 rgra rrta joox rjra ayer tartt asin coordit | gathered coordi
+337 rcos qmax minax | 
+338 aiong fourgradient ofjed | gradient
+339 rgra tmgo mgoo | 
+340 oothe problems osin | problem aligned
+341 sanra sind wany onal rain trin | 
+342 timelike pint shihk | like
+343 nyng sage sagem saati dxtm rime rims siete | iklm limk
+344 axis transformaxr tion | 
+345 baty dxax cower atienay hpodfa ajopwo irom | aligned
+346 googapy eons sumx mation | summation
+347 gers problems ghos sindd ohos sind | 
+348 ecos esin rape | 
+math 348 \overline{r^{-3}} = \frac{1}{T} \int_0^T \frac{\dd t}{r^3} = \frac{1}{2\pi a^3} \int_
+math 348 \frac{\dd \mathbf{M}}{\dd t} = \frac{2k\mathbf{M}' \times \mathbf{M}}{c^2 a^3(1 - e^2
+math 348 \frac{\dd \mathbf{A}}{\dd t} = \Omega \times \mathbf{A}, \quad \Omega = \frac{2kM'}{c
+math 349 \Omega = \frac{6\pi km'}{c^2 a(1-e^2)T} n.
+350 jooas mqcuqq riim rrin | aligned limk
+351 ahoo sxtdx grdxt aloe otax ahoot lyme tartan | 
+352 pore sata alta mate frxpvdv | 
+353 mama mare problems | gathered problem
+354 bank mygemy | 
+355 prdr xaxgdm blbasg | aligned
+math 355 \delta\varphi = \frac{6\pi k^2 m_1^2 m_2^2}{c^2 M^2} = \frac{6\pi k (m_1 + m_2)}{c^2 
+356 field gravitating bodies corr ction deipi cape | correction
+12 356 131 tags 8 sections 16 problems 18 solutions
+357 mmoa aylaym | 
+358 shag | 
+359 pripak problems rozo rosos roai rossi raisi rizai rosia rozsa higs nongalilean | iklm aligned pmatrix galilean
+360 enjmst histon nicks riis hixi hing frey gctt misia ayia niet nite aero | 
+361 pike jonk | aligned
+362 tgash goat guph | 
+363 vans mioaytm secondorder asolution | 
+364 neay meas yzfilu ryueu rewew polarizat reiated | yuyu zuzu yuzu polarizations
+365 obeg | 
+366 otay twxt pxtx expressionst | 
+367 cagng cagag dzglap nyngnng ngngd nngoag ngnjogg ngngog ngnzoq | aligned
+368 problems cosysiny kutwrt kwrosr mimy pmym ttecosy mimi | problem aligned
+math 368 \frac{a(1-e^2)}{r} = 1 + e \cos \psi, \quad \frac{\dd \psi}{\dd t} = \frac{1}{r^2} [k
+math 368 -\frac{\dd \mathcal{E}}{\dd t} = \frac{8k^4 m_1^2 m_2^2 (m_1 + m_2)}{15a^5 c^5 (1-e^2
+369 seea dyjmx cnty oxby fora | 
+math 369 -\frac{\dd \mathcal{E}}{\dd t} = \frac{32k^4m_1^2m_2^2(m_1+m_2)}{5c^5a^5} \frac{1}{(1
+math 369 -\frac{d\overline{M}_z}{\dd t} = \frac{32k^2m_1^2m_2^2\sqrt{m_1+m_2}}{5c^5a^2} \frac{
+13 369 48 tags 4 sections 4 problems 6 solutions
+371 threedimensional rjimin thetric ayap | 
+373 arnt asinzsin asinz asin | aligned
+374 sinh | 
+377 onkt cmtm fourmomentum | four momentum
+378 sinn sinh subsituation | substitution
+379 cosh sinh birk sinhn timedependent vert tanhy waza | aligned dependent
+380 ralst tdeptt bast coordinatest eula sinh cosh | aligned
+math 380 a = a_0 e^\eta = ct
+381 diagona threedimensional vavg frem | diagonal
+382 fourdimensional sinh | four dimensional
+383 mops sinh cosh | 
+384 sectm | 
+385 sinh coth coshn cosh saku agleosh sink fcosh | 
+386 sinh | 
+387 problems ettt theoshn | problem
+math 387 I_{abs} = \text{const} \cdot e^{at}
+math 387 I = \text{const} \cdot e^{a(t(\eta-\chi) - t(\eta))} \frac{a^2(\eta-\chi)}{a^4(\eta) 
+388 energymomentum ejou oxxap | energy momentum
+389 hess heyy nkea fast foie | aligned
+math 389 e^{m \cdot t}
+390 tensorst seitm ghetm nkea | problem
+391 ghoosing cynt cant cconst elnnv | 
+392 einn qeinn | 
+394 nalel | 
+395 calx jeta terete coan cele cobar | 
+396 chee coog coeg twoindex coan cara arey | 
+math 396 e_{abc} = e^{abc}
+math 396 e^{abc} X_b X_c = C^{ad} X_d.\tag{116.16}
+math 396 C^{ab} = n^{ab} + e^{abc} a_c.\tag{116.20}
+397 pray avap | aligned viii
+398 pays rrays toys xayo | eabc aligned
+math 398 \eta_{aa} \eta_{ba} \eta_{cf} e^{aaf} = \eta_{eabc}, \quad e_{abf} e^{c\,\dd f} = \de
+399 vapl watduhxs ayyp | 
+400 pitpotps pitpit sinh cosh | 
+401 problems goolgaal guys gray cgni abewor abcuoe pata pala | problem aligned abcu
+402 weuznu eusur | aligned
+403 bade hatt homogeneaus isuau ituau louaue pilu | aligned homogeneous
+math 403 a = e^\alpha, \quad b = e^\beta, \quad c = e^\gamma,\tag{118.5}
+404 vier | 
+math 404 \alpha_{,t,t} = -\frac{1}{2}e^{4\alpha}, \quad \beta_{,t,t} = \gamma_{,t,t} = \frac{1
+405 olprt olpst ipal | 
+math 405 e^\alpha \sim e^{-p_1 t}, \quad e^\beta \sim e^{(p_2 + 2p_1)t}, \quad e^\gamma \sim e
+math 405 t \sim e^{(1 + 2p_1)t},
+406  | gathered
+407 curll | 
+math 407 1 \cdot \nabla\times  l / l \cdot m \times n
+math 407 1 \cdot \nabla\times  l = 0
+14 409 136 tags 9 sections 8 problems 7 solutions

@@ -1,0 +1,42 @@
+<div data-bbox="27 18 80 36" data-label="Page-Header">§ 95</div>
+<div data-bbox="357 19 629 34" data-label="Page-Header">THE EINSTEIN EQUATIONS</div>
+<div data-bbox="918 17 962 33" data-label="Page-Header">279</div>
+<div data-bbox="25 48 960 147" data-label="Text">
+<p>physical arguments it is easy to see that this number is eight: the initial conditions must assign the distribution of the matter density and of its three velocity components, and also of four other quantities characterizing the free gravitational field in the absence of matter (see later in § 107); for the free gravitational field in vacuum only the last four quantities should be fixed by the initial conditions.</p>
+</div>
+<div data-bbox="422 194 555 211" data-label="Section-Header">
+<h2>PROBLEM</h2>
+</div>
+<div data-bbox="25 222 960 273" data-label="Text">
+<p>Write the equations for a constant gravitational field, expressing all the operations of differentiation with respect to the space coordinates as covariant derivatives in a space with the metric <math>\gamma_{\alpha\beta}</math> (84.7).</p>
+</div>
+<div data-bbox="25 272 960 340" data-label="Text">
+<p><i>Solution:</i> We introduce the notation <math>g_{00} := h</math>, <math>g_{0\alpha} = -hg_\alpha</math> (88.11) and the three-dimensional velocity <math>v^\alpha</math> (88.10). In the following all operations of raising and lowering indices and of covariant differentiation are carried out in the three-dimensional space with the metric <math>\gamma_{\alpha\beta}</math>, on the three-dimensional vectors <math>g_\alpha</math>, <math>v^\alpha</math> and the three-dimensional scalar <math>h</math>.</p>
+</div>
+<div data-bbox="50 339 767 357" data-label="Text">
+<p>The desired equations must be invariant with respect to the transformation</p>
+</div>
+<div data-bbox="357 360 962 378" data-label="Equation-Block">
+<math display="block">x^\alpha \rightarrow x^\alpha, \quad x^0 \rightarrow x^0 + f(x^\alpha), \quad (1)</math>
+</div>
+<div data-bbox="25 382 962 467" data-label="Text">
+<p>which does not change the stationary character of the field. But under such a transformation, as is easily shown (see the footnote on p. 248), <math>g_\alpha \rightarrow g_\alpha - \partial f / \partial x^\alpha</math>, while the scalar <math>h</math> and the tensor <math>\gamma_{\alpha\beta} = -g_{\alpha\beta} + hg_\alpha g_\beta</math> are unchanged. It is therefore clear that the required equations, when expressed in terms of <math>\gamma_{\alpha\beta}</math>, <math>h</math> and <math>g_\alpha</math>, can contain <math>g_\alpha</math> only in the form of combinations of derivatives that constitute a three-dimensional antisymmetric tensor:</p>
+</div>
+<div data-bbox="347 473 962 506" data-label="Equation-Block">
+<math display="block">f_{\alpha\beta} = g_{\beta;\alpha} - g_\alpha;\beta = \frac{\partial g_\beta}{\partial x^\alpha} - \frac{\partial g_\alpha}{\partial x^\beta}, \quad (2)</math>
+</div>
+<div data-bbox="25 513 963 565" data-label="Text">
+<p>which is invariant under such transformations. Taking this fact into account, we can drastically simplify the computations by setting (after computing all the derivatives appearing in <math>R_{ik}</math>) <math>g_\alpha = 0</math> and <math>g_\alpha;\beta + g_\beta;\alpha = 0</math>.†</p>
+</div>
+<div data-bbox="52 563 325 581" data-label="Text">
+<p>The Christoffel symbols are:</p>
+</div>
+<div data-bbox="213 584 763 818" data-label="Equation-Block">
+<math display="block">\begin{aligned} \Gamma_{00}^0 &amp;= \frac{1}{2} g^\alpha h;\alpha, \\ \Gamma_{00}^\alpha &amp;= \frac{1}{2} h^\alpha, \\ \Gamma_{\alpha 0}^0 &amp;= \frac{1}{2h} h;\alpha + \frac{h}{2} g^\beta f_{\alpha\beta} + \dots, \\ \Gamma_{0\beta}^\alpha &amp;= \frac{h}{2} f_\beta^\alpha - \frac{1}{2} g_\beta h^\alpha, \\ \Gamma_{\alpha\beta}^0 &amp;= -\frac{1}{2} \left( \frac{\partial g_\alpha}{\partial x^\beta} + \frac{\partial g_\beta}{\partial x^\alpha} \right) - \frac{1}{2h} (g_\alpha h;\beta + g_\beta h;\alpha) + g_\gamma \lambda_{\alpha\beta}^\gamma + \dots, \\ \Gamma_{\beta\gamma}^\alpha &amp;= \lambda_{\beta\gamma}^\alpha - \frac{h}{2} (g_\beta f_\gamma^\alpha + g_\gamma f_\beta^\alpha) + \dots. \end{aligned}</math>
+</div>
+<div data-bbox="30 823 964 892" data-label="Text">
+<p>The terms omitted (indicated by the dots) are quadratic in the components of <math>g_\alpha</math>; these terms do drop out when we set <math>g_\alpha = 0</math> after performing the differentiations in <math>R_{ik}</math> (92.10). In the calculations one uses formulas (84.9), (84.12–13); the <math>\lambda_\beta^\alpha</math> are three-dimensional Christoffel symbols constructed from the metric <math>\gamma_{\alpha\beta}</math>.</p>
+</div>
+<div data-bbox="32 910 964 989" data-label="Footnote">
+<p>† To avoid any misunderstanding we emphasize that this simplified method for making the computations, which gives the correct field equations, would not be applicable to the calculation of arbitrary components of the <math>R_{ik}</math> itself, since they are not invariant under the transformation (1). In equations (3)–(5) on the left are given those components of the Ricci tensor which are actually equal to the expressions given. These components are invariant under (1).</p>
+</div>

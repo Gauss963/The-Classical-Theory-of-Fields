@@ -1,0 +1,537 @@
+% Source PDF 78
+\chapter{The Electromagnetic Field Equations}
+\origpage{66}%
+\section{The first pair of Maxwell's equations}
+
+From the expressions
+\[\mathbf{H} = \nabla\times  \mathbf{A}, \quad \mathbf{E} = -\frac{1}{c} \frac{\partial \mathbf{A}}{\partial t} - \nabla  \phi\]
+it is easy to obtain equations containing only $\mathbf{E}$ and $\mathbf{H}$. To do this we find $\nabla\times  \mathbf{E}$:
+\[\nabla\times  \mathbf{E} = -\frac{1}{c} \frac{\partial}{\partial t} \nabla\times  \mathbf{A} - \text{\nabla\times  \nabla  } \phi.\]
+But the curl of any gradient is zero. Consequently,
+\[\nabla\times  \mathbf{E} = -\frac{1}{c} \frac{\partial \mathbf{H}}{\partial t}.\tag{26.1}\]
+Taking the divergence of both sides of the equation $\nabla\times  \mathbf{A} = \mathbf{H}$, and recalling that $\nabla\cdot \nabla\times  = 0$, we find
+\[\nabla\cdot \mathbf{H} = 0.\tag{26.2}\]
+The equations (26.1) and (26.2) are called the first pair of Maxwell's equations.\fn{Maxwell's equations (the fundamental equations of electrodynamics) were first formulated by him in the 1860's.} We note that these two equations still do not completely determine the properties of the fields. This is clear from the fact that they determine the change of the magnetic field with time (the derivative $\partial \mathbf{H} / \partial t$), but do not determine the derivative $\partial \mathbf{E} / \partial t$.
+
+Equations (26.1) and (26.2) can be written in integral form. According to Gauss' theorem
+\[\int \nabla\cdot \mathbf{H} \dd V = \oint \mathbf{H} \cdot \dd \mathbf{f},\]
+where the integral on the right goes over the entire closed surface surrounding the volume over which the integral on the left is extended. On the basis of (26.2), we have
+\[\oint \mathbf{H} \cdot \dd \mathbf{f} = 0.\tag{26.3}\]
+The integral of a vector over a surface is called the \emph{flux of the vector} through the surface. Thus the flux of the magnetic field through every closed surface is zero.
+
+According to Stokes' theorem,
+\[\int \nabla\times  \mathbf{E} \cdot \dd \mathbf{f} = \oint \mathbf{E} \cdot \dd \mathbf{l},\]
+where the integral on the right is taken over the closed contour bounding the surface over
+% Source PDF 79
+\origpage{67}%
+which the left side is integrated. From (26.1) we find, integrating both sides for any surface,
+\[\oint \mathbf{E} \cdot \dd l = - \frac{1}{c} \frac{\partial}{\partial t} \int \mathbf{H} \cdot \dd f.\tag{26.4}\]
+The integral of a vector over a closed contour is called the \emph{circulation} of the vector around the contour. The circulation of the electric field is also called the \emph{electromotive force} in the given contour. Thus the electromotive force in any contour is equal to minus the time derivative of the magnetic flux through a surface bounded by this contour.
+
+The Maxwell equations (26.1) and (26.2) can be expressed in four-dimensional notation. Using the definition of the electromagnetic field tensor
+\[F_{ik} = \partial A_k / \partial x^i - \partial A_i / \partial x^k,\]
+it is easy to verify that
+\[\frac{\partial F_{ik}}{\partial x^i} + \frac{\partial F_{kl}}{\partial x^i} + \frac{\partial F_{li}}{\partial x^k} = 0.\tag{26.5}\]
+The expression on the left is a tensor of third rank, which is antisymmetric in all three indices. The only components which are not identically zero are those with $i \neq k \neq l$. Thus there are altogether four different equations which we can easily show [by substituting from (23.5)] coincide with equations (26.1) and (26.2).
+
+We can construct the four-vector which is dual to this antisymmetric four-tensor of rank three by multiplying the tensor by $e^{iklm}$ and contracting on three pairs of indices (see \S{}6). Thus (26.5) can be written in the form
+\[e^{iklm} \frac{\partial F_{lm}}{\partial x^k} = 0,\tag{26.6}\]
+which shows explicitly that there are only four independent equations.
+
+\section{The action function of the electromagnetic field}
+
+The action function $S$ for the whole system, consisting of an electromagnetic field as well as the particles located in it, must consist of three parts:
+\[S = S_f + S_m + S_{mf},\tag{27.1}\]
+where $S_m$ is that part of the action which depends only on the properties of the particles, that is, just the action for free particles. For a single free particle, it is given by (8.1). If there are several particles, then their total action is the sum of the actions for each of the individual particles. Thus,
+\[S_m = - \sum mc \int \dd s.\tag{27.2}\]
+The quantity $S_{mf}$ is that part of the action which depends on the interaction between the particles and the field. According to \S{}16, we have for a system of particles:
+\[S_{mf} = - \sum \frac{e}{c} \int A_k \dd x^k.\tag{27.3}\]
+% Source PDF 80
+\origpage{68}%
+In each term of this sum, $A_k$ is the potential of the field at that point of spacetime at which the corresponding particle is located. The sum $S_m + S_{mf}$ is already familiar to us as the action (16.1) for charges in a field.
+
+Finally $S_f$ is that part of the action which depends only on the properties of the field itself, that is, $S_f$ is the action for a field in the absence of charges. Up to now, because we were interested only in the motion of charges in a \emph{given} electromagnetic field, the quantity $S_f$, which does not depend on the particles, did not concern us, since this term cannot affect the motion of the particles. Nevertheless this term is necessary when we want to find equations determining the field itself. This corresponds to the fact that from the parts $S_m + S_{mf}$ of the action we found only two equations for the field, (26.1) and (26.2), which are not yet sufficient for complete determination of the field.
+
+To establish the form of the action $S_f$ for the field, we start from the following very important property of electromagnetic fields. As experiment shows, the electromagnetic field satisfies the so-called \emph{principle of superposition}. This principle consists in the statement that the field produced by a system of charges is the result of a simple composition of the fields produced by each of the particles individually. This means that the resultant field intensity at each point is equal to the vector sum of the individual field intensities at that point.
+
+Every solution of the field equations gives a field that can exist in nature. According to the principle of superposition, the sum of any such fields must be a field that can exist in nature, that is, must satisfy the field equations.
+
+As is well known, linear differential equations have just this property, that the sum of any solutions is also a solution. Consequently the field equations must be linear differential equations.
+
+From the discussion, it follows that under the integral sign for the action $S_f$ there must stand an expression quadratic in the field. Only in this case will the field equations be linear; the field equations are obtained by varying the action, and in the variation the degree of the expression under the integral sign decreases by unity.
+
+The potentials cannot enter into the expression for the action $S_f$, since they are not uniquely determined (in $S_{mf}$ this lack of uniqueness was not important). Therefore $S_f$ must be the integral of some function of the electromagnetic field tensor $F_{ik}$. But the action must be a scalar and must therefore be the integral of some scalar. The only such quantity is the product $F_{ik} F^{ik}$.\fn{The function in the integrand of $S_f$ must not include derivatives of $F_{ik}$, since the Lagrangian can contain, aside from the coordinates, only their first time derivatives. The role of ``coordinates'' (i.e., parameters to be varied in the principle of least action) is in this case played by the field potential $A_k$; this is analogous to the situation in mechanics where the Lagrangian of a mechanical system contains only the coordinates of the particles and their first time derivatives.
+As for the quantity $e^{iktm} F_{ik} F_{im}$ (\S{}25), as pointed out in the footnote on p. 63, it is a complete four-divergence, so that adding it to the integrand in $S_f$ would have no effect on the ``equations of motion''. It is interesting that this quantity is already excluded from the action for a reason independent of the fact that it is a pseudoscalar and not a true scalar.}
+
+Thus $S_f$ must have the form:
+\[S_f = a \int \int F_{ik} F^{ik} \dd V \dd t, \quad \dd V = \dd x \dd y \dd z,\]
+where the integral extends over all of space and the time between two given moments; $a$ is some constant. Under the integral stands $F_{ik} F^{ik} = 2(H^2 - E^2)$. The field $E$ contains the derivative $\partial A / \partial t$; but it is easy to see that $(\partial A / \partial t)^2$ must appear in the action with the positive sign (and therefore $E^2$ must have a positive sign). For if $(\partial A / \partial t)^2$ appeared in $S_f$
+% Source PDF 81
+\origpage{69}%
+with a minus sign, then sufficiently rapid change of the potential with time (in the time interval under consideration) could always make $S_f$ a negative quantity with arbitrarily large absolute value. Consequently $S_f$ could not have a minimum, as is required by the principle of least action. Thus, $a$ must be negative.
+
+The numerical value of $a$ depends on the choice of units for measurement of the field. We note that after the choice of a definite value for $a$ and for the units of measurement of field, the units for measurement of all other electromagnetic quantities are determined.
+
+From now on we shall use the \emph{Gaussian system of units}; in this system $a$ is a dimensionless quantity, equal to $-(1/16\pi)$.\fn{In addition to the Gaussian system, one also uses the Heaviside system, in which $a = -\frac{1}{2}$. In this system of units the field equations have a more convenient form ($4\pi$ does not appear) but on the other hand, $\pi$ appears in the Coulomb law. Conversely, in the Gaussian system the field equations contain $4\pi$, but the Coulomb law has a simple form.}
+
+Thus the action for the field has the form
+\[S_f = -\frac{1}{16\pi c} \int F_{ik} F^{ik} \dd \Omega, \quad \dd \Omega = c \, \dd t \, \dd x \, \dd y \, \dd z.\tag{27.4}\]
+In three-dimensional form:
+\[S_f = \frac{1}{8\pi} \int (E^2 - H^2) \, \dd V \, \dd t.\tag{27.5}\]
+In other words, the Lagrangian for the field is
+\[L_f = \frac{1}{8\pi} \int (E^2 - H^2) \, \dd V.\tag{27.6}\]
+The action for field plus particles has the form
+\[S = - \sum \int m c \dd s - \sum \int \frac{e}{c} A_k \dd x^k - \frac{1}{16\pi c} \int F_{ik} F^{ik} \dd \Omega.\tag{27.7}\]
+We emphasize that now the charges are not assumed to be small, as in the derivation of the equation of motion of a charge in a given field. Therefore $A_k$ and $F_{ik}$ refer to the actual field, that is, the external field plus the field produced by the particles themselves; $A_k$ and $F_{ik}$ now depend on the positions and velocities of the charges.
+
+\section{The four-dimensional current vector}
+
+Instead of treating charges as points, for mathematical convenience we frequently consider them to be distributed continuously in space. Then we can introduce the ``charge density'' $\rho$ such that $\rho \dd V$ is the charge contained in the volume $\dd V$. The density $\rho$ is in general a function of the coordinates and the time. The integral of $\rho$ over a certain volume is the charge contained in that volume.
+
+Here we must remember that charges are actually pointlike, so that the density $\rho$ is zero everywhere except at points where the point charges are located, and the integral $\int \rho \dd V$ must be equal to the sum of the charges contained in the given volume. Therefore $\rho$ can be
+% Source PDF 82
+\origpage{70}%
+expressed with the help of the $\delta$-function in the following form\fn{The $\delta$-function $\delta(x)$ is defined as follows: $\delta(x) = 0$, for all nonzero values of $x$; for $x = 0$, $\delta(0) = \infty$, in such a way that the integral
+\[\int_{-\infty}^{+\infty} \delta(x) \dd x = 1. \quad (I)\]
+From this definition there result the following properties: if $f(x)$ is any continuous function, then
+\[\int_{-\infty}^{+\infty} f(x) \delta(x-a) \dd x = f(a), \quad (II)\]
+and in particular,
+\[\int_{-\infty}^{+\infty} f(x) \delta(x) \dd x = f(0). \quad (III)\]
+(The limits of integration, it is understood, need not be $\pm \infty$; the range of integration can be arbitrary, provided it includes the point at which the $\delta$-function does not vanish.)
+The meaning of the following equalities is that the left and right sides give the same result when introduced as factors under an integral sign:
+\[\delta(-x) = \delta(x), \quad \delta(ax) = \frac{1}{|a|} \delta(x). \quad (IV)\]
+The last equality is a special case of the more general relation
+\[\delta[\phi(x)] = \sum_i \frac{1}{|\phi'(a_i)|} \delta(x-a_i), \quad (V)\]
+where $\phi(x)$ is a single-valued function (whose inverse need not be single-valued) and the $a_i$ are the roots of the equation $\phi(x) = 0$.
+Just as $\delta(x)$ was defined for one variable $x$, we can introduce a three-dimensional $\delta$-function, $\delta(\mathbf{r})$, equal to zero everywhere except at the origin of the three-dimensional coordinate system, and whose integral over all space is unity. As such a function we can clearly use the product $\delta(x) \delta(y) \delta(z)$.}:
+\[\rho = \sum_a e_a \delta(\mathbf{r} - \mathbf{r}_a)\tag{28.1}\]
+where the sum goes over all the charges and $\mathbf{r}_a$ is the radius vector of the charge $e_a$.
+
+The charge on a particle is, from its very definition, an invariant quantity, that is, it does not depend on the choice of reference system. On the other hand, the density $\rho$ is not generally an invariant---only the product $\rho \dd V$ is invariant.
+
+Multiplying the equality $\dd e = \rho \dd V$ on both sides with $\dd x^i$:
+\[\dd e \dd x^i = \rho \dd V \dd x^i = \rho \dd V \dd t \frac{\dd x^i}{\dd t}.\]
+On the left stands a four-vector (since $\dd e$ is a scalar and $\dd x^i$ is a four-vector). This means that the right side must be a four-vector. But $\dd V \dd t$ is a scalar, and so $\rho(\dd x^i/\dd t)$ is a four-vector. This vector (we denote it by $j^i$) is called the \emph{current four-vector}:
+\[j^i = \rho \frac{\dd x^i}{\dd t}.\tag{28.2}\]
+The space components of this vector form the \emph{current density vector},
+\[\mathbf{j} = \rho \mathbf{v},\tag{28.3}\]
+where $\mathbf{v}$ is the velocity of the charge at the given point. The time component of the four%
+% Source PDF 83
+\origpage{71}%
+vector (28.2) is $c\rho$. Thus
+\[j^i = (c\rho, \mathbf{j}).\tag{28.4}\]
+The total charge present in all of space is equal to the integral $\int \rho \dd V$ over all space. We can write this integral in four-dimensional form:
+\[\int \rho \dd V = \frac{1}{c} \int j^0 \dd V = \frac{1}{c} \int j^i \dd S_i,\tag{28.5}\]
+where the integral is taken over the entire four-dimensional hyperplane perpendicular to the $x^0$ axis (clearly this integration means integration over the whole three-dimensional space). Generally, the integral
+\[\frac{1}{c} \int j^i \dd S_i\]
+over an arbitrary hypersurface is the sum of the charges whose world lines pass through this surface.
+
+Let us introduce the current four-vector into the expression (27.7) for the action and transform the second term in that expression. Introducing in place of the point charges $e$ a continuous distribution of charge with density $\rho$, we must write this term as
+\[-\frac{1}{c} \int \rho A_i \dd x^i \dd V,\]
+replacing the sum over the charges by an integral over the whole volume. Rewriting in the form
+\[-\frac{1}{c} \int \rho \frac{\dd x^i}{\dd t} A_i \dd V \dd t,\]
+we see that this term is equal to
+\[-\frac{1}{c^2} \int A_i j^i \dd \Omega.\]
+Thus the action $S$ takes the form
+\[S = - \sum \int mc \dd s - \frac{1}{c^2} \int A_i j^i \dd \Omega - \frac{1}{16\pi c} \int F_{ik} F^{ik} \dd \Omega.\tag{28.6}\]
+\section{The equation of continuity}
+
+The change with time of the charge contained in a certain volume is determined by the derivative
+\[\frac{\partial}{\partial t} \int \rho \dd V.\]
+On the other hand, the change in unit time, say, is determined by the quantity of charge which in unit time leaves the volume and goes to the outside or, conversely, passes to its interior. The quantity of charge which passes in unit time through the element $\dd \mathbf{f}$ of the surface bounding our volume is equal to $\rho v \cdot \dd \mathbf{f}$, where $v$ is the velocity of the charge at the point in space where the element $\dd \mathbf{f}$ is located. The vector $\dd \mathbf{f}$ is directed, as always, along the external normal to the surface, that is, along the normal toward the outside of the volume under consideration. Therefore $\rho v \cdot \dd \mathbf{f}$ is positive if charge leaves the volume, and negative if charge enters the volume. The total amount of charge leaving the given volume per
+% Source PDF 84
+\origpage{72}%
+unit time is consequently $\oint \rho v \cdot \dd \mathbf{f}$, where the integral extends over the whole of the closed surface bounding the volume.
+
+From the equality of these two expressions, we get
+\[\frac{\partial}{\partial t} \int \rho \dd V = - \oint \rho v \cdot \dd \mathbf{f}.\tag{29.1}\]
+The minus sign appears on the right, since the left side is positive if the total charge in the given volume increases. The equation (29.1) is the so-called \emph{equation of continuity}, expressing the conservation of charge in integral form. Noting that $\rho v$ is the current density, we can rewrite (29.1) in the form
+\[\frac{\partial}{\partial t} \int \rho \dd V = - \oint \mathbf{j} \cdot \dd \mathbf{f}.\tag{29.2}\]
+We also write this equation in differential form. To do this we apply Gauss' theorem to (29.2):
+\[\oint \mathbf{j} \cdot \dd \mathbf{f} = \int \nabla\cdot \mathbf{j} \dd V.\]
+and we find
+\[\int \left( \nabla\cdot \mathbf{j} + \frac{\partial \rho}{\partial t} \right) \dd V = 0.\]
+Since this must hold for integration over an arbitrary volume, the integrand must be zero:
+\[\nabla\cdot \mathbf{j} + \frac{\partial \rho}{\partial t} = 0.\tag{29.3}\]
+This is the equation of continuity in differential form.
+
+It is easy to check that the expression (28.1) for $\rho$ in $\delta$-function form automatically satisfies the equation (29.3). For simplicity we assume that we have altogether only one charge, so that
+\[\rho = e\delta(\mathbf{r} - \mathbf{r}_0).\]
+The current $\mathbf{j}$ is then
+\[\mathbf{j} = e\mathbf{v} \delta(\mathbf{r} - \mathbf{r}_0),\]
+where $\mathbf{v}$ is the velocity of the charge. We determine the derivative $\partial \rho / \partial t$. During the motion of the charge its coordinates change, that is, the vector $\mathbf{r}_0$ changes. Therefore
+\[\frac{\partial \rho}{\partial t} = \frac{\partial \rho}{\partial \mathbf{r}_0} \cdot \frac{\partial \mathbf{r}_0}{\partial t}.\]
+But $\partial \mathbf{r}_0 / \partial t$ is just the velocity $\mathbf{v}$ of the charge. Furthermore, since $\rho$ is a function of $\mathbf{r} - \mathbf{r}_0$,
+\[\frac{\partial \rho}{\partial \mathbf{r}_0} = - \frac{\partial \rho}{\partial \mathbf{r}}.\]
+Consequently
+\[\frac{\partial \rho}{\partial t} = -\mathbf{v} \cdot \nabla  \rho = -\nabla\cdot (\rho \mathbf{v})\]
+(the velocity $\mathbf{v}$ of the charge of course does not depend on $\mathbf{r}$). Thus we arrive at the equation (29.3).
+
+It is easily verified that, in four-dimensional form, the continuity equation (29.3) is expressed by the statement that the four-divergence of the current four-vector is zero:
+\[\frac{\partial j^i}{\partial x^i} = 0.\tag{29.4}\]
+% Source PDF 85
+\origpage{73}%
+In the preceding section we saw that the total charge present in all of space can be written as
+\[\frac{1}{c} \int j^i \dd S_i,\]
+where the integration is extended over the hyperplane $x^0 = \text{const}$. At each moment of time, the total charge is given by such an integral taken over a different hyperplane perpendicular to the $x^0$ axis. It is easy to verify that the equation (29.4) actually leads to conservation of charge, that is, to the result that the integral $\int j^i \dd S_i$ is the same no matter what hyperplane $x^0 = \text{const}$ we integrate over. The difference between the integrals $\int j^i \dd S_i$ taken over two such hyperplanes can be written in the form $\oint j^i \dd S_i$, where the integral is taken over the whole closed hypersurface surrounding the four-volume between the two hyperplanes under consideration (this integral differs from the required integral because of the presence of the integral over the infinitely distant ``sides'' of the hypersurface which, however, drop out, since there are no charges at infinity). Using Gauss' theorem (6.15) we can transform this to an integral over the four-volume between the two hyperplanes and verify that
+\[\oint j^i \dd S_i = \int \frac{\partial j^i}{\partial x^i} \dd \Omega = 0. \quad (2S.5)\]
+The proof presented clearly remains valid also for any two integrals $\int j^i \dd S_i$, in which the integration is extended over any two infinite hypersurfaces (and not just the hyperplanes $x^0 = \text{const}$) which each contain all of three-dimensional space. From this it follows that the integral
+\[\frac{1}{c} \int j^i \dd S_i\]
+is actually identical in value (and equal to the total charge in space) no matter over what such hypersurface the integration is taken.
+
+We have already mentioned (see the footnote on p. 50) the close connection between the gauge invariance of the equations of electrodynamics and the law of conservation of charge. Let us show this once again using the expression for the action in the form (28.6). On replacing $A_i$ by $A_i - (\partial f / \partial x^i)$, the integral
+\[\frac{1}{c^2} \int j^i \frac{\partial f}{\partial x^i} \dd \Omega\]
+is added to the second term in this expression. It is precisely the conservation of charge, as expressed in the continuity equation (29.4), that enables us to write the integrand as a four-divergence $\partial(fj^i)/\partial x^i$, after which, using Gauss' theorem, the integral over the four-volume is transformed into an integral over the bounding hypersurface; on varying the action, these integrals drop out and thus have no effect on the equations of motion.
+
+\section{The second pair of Maxwell equations}
+
+In finding the field equations with the aid of the principle of least action we must assume the motion of the charges to be given and vary only the potentials (which serve as the ``coordinates'' of the system); on the other hand, to find the equations of motion we assumed the field to be given and varied the trajectory of the particle.
+
+% Source PDF 86
+\origpage{74}%
+Therefore the variation of the first term in (28.6) is zero, and in the second we must not vary the current $j^i$. Thus,
+\[\delta S = - \int \frac{1}{c} \left\{ \frac{1}{c} j^i \delta A_i + \frac{1}{8\pi} F^{ik} \delta F_{ik} \right\} \dd \Omega = 0.\]
+(where we have used the fact that $F^{ik} \delta F_{ik} \equiv F_{ik} \delta F^{ik}$). Substituting $F_{ik} = \partial A_k / \partial x^i - \partial A_i / \partial x^k$ we have
+\[\delta S = - \int \frac{1}{c} \left\{ \frac{1}{c} j^i \delta A_i + \frac{1}{8\pi} F^{ik} \frac{\partial}{\partial x^i} \delta A_k - \frac{1}{8\pi} F^{ik} \frac{\partial}{\partial x^k} \delta A_i \right\} \dd \Omega.\]
+In the second term we interchange the indices $i$ and $k$, over which the expressions are summed, and in addition replace $F^{ik}$ by $-F^{ik}$. Then we obtain
+\[\delta S = - \int \frac{1}{c} \left\{ \frac{1}{c} j^i \delta A_i - \frac{1}{4\pi} F^{ik} \frac{\partial}{\partial x^k} \delta A_i \right\} \dd \Omega.\]
+The second of these integrals we integrate by parts, that is, we apply Gauss' theorem:
+\[\delta S = - \frac{1}{c} \int \left\{ \frac{1}{c} j^i + \frac{1}{4\pi} \frac{\partial F^{ik}}{\partial x^k} \right\} \delta A_i \dd \Omega - \frac{1}{4\pi c} \int F^{ik} \delta A_i \dd S_k.\tag{30.1}\]
+In the second term we must insert the values at the limits of integration. The limits for the coordinates are at infinity, where the field is zero. At the limits of the time integration, that is, at the given initial and final time values, the variation of the potentials is zero, since in accord with the principle of least action the potentials are given at these times. Thus the second term in (30.1) is zero, and we find
+\[\int \left( \frac{1}{c} j^i + \frac{1}{4\pi} \frac{\partial F^{ik}}{\partial x^k} \right) \delta A_i \dd \Omega = 0.\]
+Since according to the principle of least action, the variations $\delta A_i$ are arbitrary, the coefficients of the $\delta A_i$ must be set equal to zero:
+\[\frac{\partial F^{ik}}{\partial x^k} = - \frac{4\pi}{c} j^i.\tag{30.2}\]
+Let us express these four ($i = 0, 1, 2, 3$) equations in three-dimensional form. For $i = 1$:
+\[\frac{\partial F^{11}}{\partial x} + \frac{\partial F^{12}}{\partial y} + \frac{\partial F^{13}}{\partial z} + \frac{1}{c} \frac{\partial F^{10}}{\partial t} = - \frac{4\pi}{c} j^1.\]
+Substituting the values for the components of $F^{ik}$, we find
+\[\frac{\partial H_z}{\partial y} - \frac{\partial H_y}{\partial z} - \frac{1}{c} \frac{\partial E_x}{\partial t} = \frac{4\pi}{c} j_x.\]
+This together with the two succeeding equations ($i = 2, 3$) can be written as one vector equation:
+\[\nabla\times  \mathbf{H} = \frac{1}{c} \frac{\partial \mathbf{E}}{\partial t} + \frac{4\pi}{c} \mathbf{j}.\tag{30.3}\]
+Finally, the fourth equation ($i = 0$) gives
+\[\nabla\cdot \mathbf{E} = 4\pi \rho.\tag{30.4}\]
+Equations (30.3) and (30.4) are the second pair of Maxwell equations.\fn{The Maxwell equations in a form applicable to point charges in the electromagnetic field in vacuum were formulated by H. A. Lorentz.} Together with the
+% Source PDF 87
+\origpage{75}%
+first pair of Maxwell equations they completely determine the electromagnetic field, and are the fundamental equations of the theory of such fields, i.e.~of \emph{electrodynamics}.
+
+Let us write these equations in integral form. Integrating (30.4) over a volume and applying Gauss' theorem
+\[\int \nabla\cdot \mathbf{E} \dd V = \oint \mathbf{E} \cdot \dd \mathbf{f},\]
+we get
+\[\oint \mathbf{E} \cdot \dd \mathbf{f} = 4\pi \int \rho \dd V.\tag{30.5}\]
+Thus the flux of the electric field through a closed surface is equal to $4\pi$ times the total charge contained in the volume bounded by the surface.
+
+Integrating (30.3) over an open surface and applying Stokes' theorem
+\[\int \nabla\times  \mathbf{H} \cdot \dd \mathbf{f} = \oint \mathbf{H} \cdot \dd l,\]
+we find
+\[\oint \mathbf{H} \cdot \dd l = \frac{1}{c} \frac{\partial}{\partial t} \int \mathbf{E} \cdot \dd \mathbf{f} + \frac{4\pi}{c} \int \mathbf{j} \cdot \dd \mathbf{f}.\tag{30.6}\]
+The quantity
+\[\frac{1}{4\pi} \frac{\partial \mathbf{E}}{\partial t}\tag{30.7}\]
+is called the "\emph{displacement current}". From (30.6) written in the form
+\[\oint \mathbf{H} \cdot \dd l = \frac{4\pi}{c} \int \left( \mathbf{j} + \frac{1}{4\pi} \frac{\partial \mathbf{E}}{\partial t} \right) \cdot \dd \mathbf{f},\tag{30.8}\]
+we see that the circulation of the magnetic field around any contour is equal to $4\pi/c$ times the sum of the true current and displacement current passing through a surface bounded by this contour.
+
+From the Maxwell equations we can obtain the already familiar continuity equation (29.3). Taking the divergence of both sides of (30.3), we find
+\[\nabla\cdot \nabla\times  \mathbf{H} = \frac{1}{c} \frac{\partial}{\partial t} \nabla\cdot \mathbf{E} + \frac{4\pi}{c} \nabla\cdot \mathbf{j}.\]
+But $\nabla\cdot \nabla\times  \mathbf{H} = 0$ and $\nabla\cdot \mathbf{E} = 4\pi\rho$, according to (30.4). Thus we arrive once more at equation (29.3). In four-dimensional form, from (30.2), we have:
+\[\frac{\partial^2 F^{ik}}{\partial x^i \partial x^k} = - \frac{4\pi}{c} \frac{\partial j^i}{\partial x^i}.\]
+But when the operator $\partial^2/\partial x^i \partial x^k$, which is symmetric in the indices $i$ and $k$, is applied to the antisymmetric tensor $F^{ik}$, it gives zero identically and we arrive at the continuity equation (29.4) expressed in four-dimensional form.
+
+\section{Energy density and energy flux}
+
+Let us multiply both sides of (30.3) by $\mathbf{E}$ and both sides of (26.1) by $\mathbf{H}$ and combine the resultant equations. Then we get
+\[\frac{1}{c} \mathbf{E} \cdot \frac{\partial \mathbf{E}}{\partial t} + \frac{1}{c} \mathbf{H} \cdot \frac{\partial \mathbf{H}}{\partial t} = - \frac{4\pi}{c} \mathbf{j} \cdot \mathbf{E} - (\mathbf{H} \cdot \nabla\times  \mathbf{E} - \mathbf{E} \cdot \nabla\times  \mathbf{H}).\]
+
+% Source PDF 88
+\origpage{76}%
+Using the well-known formula of vector analysis,
+\[\nabla\cdot (\mathbf{a} \times \mathbf{b}) = \mathbf{b} \cdot \nabla\times  \mathbf{a} - \mathbf{a} \cdot \nabla\times  \mathbf{b},\]
+we rewrite this relation in the form
+\[\frac{1}{2c} \frac{\partial}{\partial t} (E^2 + H^2) = - \frac{4\pi}{c} \mathbf{j} \cdot \mathbf{E} - \nabla\cdot (\mathbf{E} \times \mathbf{H})\]
+or
+\[\frac{\partial}{\partial t} \left( \frac{E^2 + H^2}{8\pi} \right) = - \mathbf{j} \cdot \mathbf{E} - \nabla\cdot \mathbf{S}.\tag{31.1}\]
+The vector
+\[\mathbf{S} = \frac{c}{4\pi} \mathbf{E} \times \mathbf{H}\tag{31.2}\]
+is called the \emph{Poynting vector}.
+
+We integrate (31.1) over a volume and apply Gauss' theorem to the second term on the right. Then we obtain
+\[\frac{\partial}{\partial t} \int \frac{E^2 + H^2}{8\pi} \dd V = - \int \mathbf{j} \cdot \mathbf{E} \dd V - \oint \mathbf{S} \cdot \dd \mathbf{f}.\tag{31.3}\]
+If the integral extends over all space, then the surface integral vanishes (the field is zero at infinity). Furthermore, we can express the integral $\int \mathbf{j} \cdot \mathbf{E} \dd V$ as a sum $\sum \mathbf{e} v \cdot \mathbf{E}$ over all the charges, and substitute from (17.7):
+\[\mathbf{e} v \cdot \mathbf{E} = \frac{\dd }{\dd t} \mathcal{E}_{kin}.\]
+Then (31.3) becomes
+\[\frac{\dd }{\dd t} \left\{ \int \frac{E^2 + H^2}{8\pi} \dd V + \sum \mathcal{E}_{kin} \right\} = 0.\tag{31.4}\]
+Thus for the closed system consisting of the electromagnetic field and particles present in it, the quantity in brackets in this equation is conserved. The second term in this expression is the kinetic energy (including the rest energy of all the particles; see the footnote on p. 48), the first term is consequently the energy of the field itself. We can therefore call the quantity
+\[W = \frac{E^2 + H^2}{8\pi}\tag{31.5}\]
+the \emph{energy density} of the electromagnetic field; it is the energy per unit volume of the field.
+
+If we integrate over any finite volume, then the surface integral in (31.3) generally does not vanish, so that we can write the equation in the form
+\[\frac{\partial}{\partial t} \left\{ \int \frac{E^2 + H^2}{8\pi} \dd V + \sum \mathcal{E}_{kin} \right\} = - \oint \mathbf{S} \cdot \dd \mathbf{f},\tag{31.6}\]
+where now the second term in the brackets is summed only over the particles present in the volume under consideration. On the left stands the change in the total energy of field and particles per unit time. Therefore the integral $\oint \mathbf{S} \cdot \dd \mathbf{f}$ must be interpreted as the flux of field energy across the surface bounding the given volume, so that the Poynting vector $\mathbf{S}$ is this flux density---the amount of field energy passing through unit area of the surface in unit time.\fn{We assume that at the given moment there are no charges on the surface itself. If this were not the case, then on the right we would have to include the energy flux transported by particles passing through the surface.}
+
+% Source PDF 89
+\origpage{77}%
+\section{The energy-momentum tensor}
+
+In the preceding section we derived an expression for the energy of the electromagnetic field. Now we derive this expression, together with one for the field momentum, in four-dimensional form. In doing this we shall for simplicity consider for the present an electromagnetic field without charges. Having in mind later applications (to the gravitational field), and also to simplify the calculation, we present the derivation in a general form, not specializing the nature of the system. So we consider any system whose action integral has the form
+\[S = \int \Lambda \left( q, \frac{\partial q}{\partial x^i} \right) \dd V \dd t = \frac{1}{c} \int \Lambda \dd \Omega,\tag{32.1}\]
+where $\Lambda$ is some function of the quantities $q$, describing the state of the system, and of their first derivatives with respect to coordinates and time (for the electromagnetic field the components of the four-potential are the quantities $q$); for brevity we write here only one of the $q$'s. We note that the space integral $\int \Lambda \dd V$ is the Lagrangian of the system, so that $\Lambda$ can be considered as the \emph{Lagrangian ``density''}. The mathematical expression of the fact that the system is closed is the absence of any explicit dependence of $\Lambda$ on the $x^i$, similarly to the situation for a closed system in mechanics, where the Lagrangian does not depend explicitly on the time.
+
+The ``equations of motion'' (i.e.~the field equations, if we are dealing with some field) are obtained in accordance with the principle of least action by varying $S$. We have (for brevity we write $q_{,i} \equiv \partial q / \partial x^i$),
+\[\begin{aligned} \delta S &= \frac{1}{c} \int \left( \frac{\partial \Lambda}{\partial q} \delta q + \frac{\partial \Lambda}{\partial q_{,i}} \delta q_{,i} \right) \dd \Omega \\ &= \frac{1}{c} \int \left[ \frac{\partial \Lambda}{\partial q} \delta q + \frac{\partial}{\partial x^i} \left( \frac{\partial \Lambda}{\partial q_{,i}} \delta q \right) - \delta q \frac{\partial}{\partial x^i} \frac{\partial \Lambda}{\partial q_{,i}} \right] \dd \Omega = 0. \end{aligned}\]
+The second term in the integrand, after transformation by Gauss' theorem, vanishes upon integration over all space, and we then find the following ``equations of motion'':
+\[\frac{\partial}{\partial x^i} \frac{\partial \Lambda}{\partial q_{,i}} - \frac{\partial \Lambda}{\partial q} = 0\tag{32.2}\]
+(it is, of course, understood that we sum over any repeated index).
+
+The remainder of the derivation is similar to the procedure in mechanics for deriving the conservation of energy. Namely, we write:
+\[\frac{\partial \Lambda}{\partial x^i} = \frac{\partial \Lambda}{\partial q} \frac{\partial q}{\partial x^i} + \frac{\partial \Lambda}{\partial q_{,k}} \frac{\partial q_{,k}}{\partial x^i}.\]
+Substituting (32.2) and noting that $q_{,k,i} = q_{,i,k}$, we find
+\[\frac{\partial \Lambda}{\partial x^i} = \frac{\partial}{\partial x^k} \left( \frac{\partial \Lambda}{\partial q_{,k}} \right) q_{,i} + \frac{\partial \Lambda}{\partial q_{,k}} \frac{\partial q_{,i}}{\partial x^k} = \frac{\partial}{\partial x^k} \left( q_{,i} \frac{\partial \Lambda}{\partial q_{,k}} \right).\]
+On the other hand, we can write
+\[\frac{\partial \Lambda}{\partial x^i} = \delta_i^k \frac{\partial \Lambda}{\partial x^k},\]
+so that, introducing the notation
+\[T_i^k = q_{,i} \frac{\partial \Lambda}{\partial q_{,k}} - \delta_i^k \Lambda,\tag{32.3}\]
+% Source PDF 90
+\origpage{78}%
+we can express the relation in the form
+\[\frac{\partial T_i^k}{\partial x^k} = 0.\tag{32.4}\]
+We note that if there is not one but several quantities $q^{(i)}$, then in place of (32.3) we must write
+\[T_i^k = \sum_i q_{i,i}^{(i)} \frac{\partial \Lambda}{\partial q_{i,k}^{(i)}} - \delta_i^k \Lambda.\tag{32.5}\]
+But in \S{}29 we saw that an equation of the form $\partial A^k / \partial x^k = 0$, i.e.~the vanishing of the four-divergence of a vector, is equivalent to the statement that the integral $\int A^k \dd S_k$ of the vector over a hypersurface which contains all of three-dimensional space is conserved. It is clear that an analogous result holds for the divergence of a tensor; the equation (32.4) asserts that the vector $P^i = \text{const} \int T^{ik} \dd S_k$ is conserved.
+
+This vector must be identified with the four-vector of momentum of the system. We choose the constant factor in front of the integral so that, in accord with our previous definition, the time component $P^0$ is equal to the energy of the system multiplied by $1/c$. To do this we note that
+\[P^0 = \text{const} \int T^{0k} \dd S_k = \text{const} \int T^{00} \dd V\]
+if the integration is extended over the hyperplane $x^0 = \text{const}$. On the other hand, according to (32.3),
+\[T^{00} = \dot{q} \frac{\partial \Lambda}{\partial \dot{q}} - \Lambda. \quad \left( \dot{q} \equiv \frac{\partial q}{\partial t} \right)\]
+Comparing with the usual formulas relating the energy and the Lagrangian, we see that this quantity must be considered as the energy density of the system, and therefore $\int T^{00} \dd V$ is the total energy of the system. Thus we must set $\text{const} = 1/c$, and we get finally for the four-momentum of the system the expression
+\[P^i = \frac{1}{c} \int T^{ik} \dd S_k.\tag{32.6}\]
+The tensor $T^{ik}$ is called the \emph{energy-momentum tensor} of the system.
+
+It is necessary to point out that the definition of the tensor $T^{ik}$ is not unique. In fact, if $T^{ik}$ is defined by (32.3), then any other tensor of the form
+\[T^{ik} + \frac{\partial}{\partial x^i} \psi^{ikl}, \quad \psi^{ikl} = -\psi^{ilk}\tag{32.7}\]
+will also satisfy equation (32.4), since we have identically $\partial^2 \psi^{ikl} / \partial x^k \partial x^l = 0$. The total four-momentum of the system does not change, since according to (6.17) we can write
+\[\int \frac{\partial \psi^{ikl}}{\partial x^i} \dd S_k = \frac{1}{2} \int \left( \dd S_k \frac{\partial \psi^{ikl}}{\partial x^i} - \dd S_i \frac{\partial \psi^{ikl}}{\partial x^k} \right) = \frac{1}{2} \int \psi^{ikl} \dd f_{kl}^*,\]
+where the integration on the right side of the equation is extended over the (ordinary) surface which ``bounds'' the hypersurface over which the integration on the left is taken. This surface is clearly located at infinity in the three-dimensional space, and since neither field nor particles are present at infinity this integral is zero. Thus the four-momentum of the system is, as it must be, a uniquely determined quantity. To define the tensor $T^{ik}$ uniquely we can use the
+% Source PDF 91
+\origpage{79}%
+requirement that the four-tensor of angular momentum (see \S{}14) of the system be expressed in terms of the four-momentum by
+\[M^{ik} = \int (x^i \dd P^k - x^k \dd P^i) = \frac{1}{c} \int (x^i T^{kl} - x^k T^{il}) \dd S_l,\tag{32.8}\]
+that is its ``density'' is expressed in terms of the ``density'' of momentum by the usual formula.
+
+It is easy to determine what conditions the energy-momentum tensor must satisfy in order that this be valid. We note that the law of conservation of angular momentum can be expressed, as we already know, by setting equal to zero the divergence of the expression under the integral sign in $M^{ik}$. Thus
+\[\frac{\partial}{\partial x^i} (x^i T^{kl} - x^k T^{il}) = 0.\tag{32.9}\]
+Noting that $\partial x^i / \partial x^l = \delta_i^l$ and that $\partial T^{kl} / \partial x^l = 0$, we find from this
+\[\delta_i^l T^{kl} - \delta_l^k T^{il} = T^{ki} - T^{ik} = 0\]
+or
+\[T^{ik} = T^{ki},\tag{32.10}\]
+that is, the energy-momentum tensor must be symmetric.
+
+We note that $T^{ik}$, defined by formula (32.5), is generally speaking not symmetric, but can be made so by transformation (32.7) with suitable $\psi^{ikl}$. Later on (\S{}94) we shall see that there is a direct method for obtaining a symmetric tensor $T^{ik}$.
+
+As we mentioned above, if we carry out the integration in (32.6) over the hyperplane $x^0 = \text{const}$, then $P^i$ takes on the form
+\[P^i = \frac{1}{c} \int T^{i0} \dd V,\tag{32.11}\]
+where the integration extends over the whole (three-dimensional) space. The space components of $P^i$ form the three-dimensional momentum vector of the system and the time component is its energy multiplied by $1/c$. Thus the vector with components
+\[\frac{1}{c} T^{10}, \quad \frac{1}{c} T^{20}, \quad \frac{1}{c} T^{30}\]
+may be called the ``\emph{momentum density}'', and the quantity
+\[W = T^{00}\]
+the ``\emph{energy density}''.
+
+To clarify the meaning of the remaining components of $T^{ik}$, we separate the conservation equation (32.4) into space and time parts:
+\[\frac{1}{c} \frac{\partial T^{00}}{\partial t} + \frac{\partial T^{0\alpha}}{\partial x^\alpha} = 0, \quad \frac{1}{c} \frac{\partial T^{\alpha 0}}{\partial t} + \frac{\partial T^{\alpha \beta}}{\partial x^\beta} = 0.\tag{32.12}\]
+We integrate these equations over a volume $V$ in space. From the first equation
+\[\frac{1}{c} \frac{\partial}{\partial t} \int T^{00} \dd V + \int \frac{\partial T^{0\alpha}}{\partial x^\alpha} \dd V = 0\]
+or, transforming the second integral by Gauss' theorem,
+\[\frac{\partial}{\partial t} \int T^{00} \dd V = -c \oint T^{0\alpha} \dd f_\alpha,\tag{32.13}\]
+% Source PDF 92
+\origpage{80}%
+where the integral on the right is taken over the surface surrounding the volume $V$ ($\dd f_x$, $\dd f_y$, $\dd f_z$ are the components of the three-vector of the surface element $\dd \mathbf{f}$). The expression on the left is the rate of change of the energy contained in the volume $V$; from this it is clear that the expression on the right is the amount of energy transferred across the boundary of the volume $V$, and the vector $\mathbf{S}$ with components
+\[cT^{01}, cT^{02}, cT^{03}\]
+is its flux density---the amount of energy passing through unit surface in unit time. Thus we arrive at the important conclusion that the requirements of relativistic invariance, as expressed by the tensor character of the quantities $T^{ik}$, automatically lead to a definite connection between the energy flux and the momentum density: the energy flux density is equal to the momentum density multiplied by $c^2$.
+
+From the second equation in (32.12) we find similarly:
+\[\frac{\partial}{\partial t} \int \frac{1}{c} T^{\alpha 0} \dd V = - \oint T^{\alpha \beta} \dd f_\beta.\tag{32.14}\]
+On the left is the change of the momentum of the system in volume $V$ per unit time, therefore $\oint T^{\alpha \beta} \dd f_\beta$ is the momentum emerging from the volume $V$ per unit time. Thus the components $T^{\alpha \beta}$ of the energy-momentum tensor constitute the three-dimensional tensor of momentum flux density; we denote it by $-\sigma_{\alpha\beta}$, where $\sigma_{\alpha\beta}$ is the stress tensor. The energy flux density is a vector; the density of flux of momentum, which is itself a vector, must obviously be a tensor (the component $T_{\alpha\beta}$ of this tensor is the amount of the $\alpha$-component of the momentum passing per unit time through unit surface perpendicular to the $x^\beta$ axis).
+
+We give a table indicating the meanings of the individual components of the energy-momentum tensor:
+\[T_d^{ik} = \begin{bmatrix} W & S_x/c & S_y/c & S_z/c \\ S_x/c & -\sigma_{xx} & -\sigma_{xy} & -\sigma_{xz} \\ S_y/c & -\sigma_{yx} & -\sigma_{yy} & -\sigma_{yz} \\ S_z/c & -\sigma_{zx} & -\sigma_{zy} & -\sigma_{zz} \end{bmatrix}.\tag{32.15}\]
+\section{Energy-momentum tensor of the electromagnetic field}
+
+We now apply the general relations obtained in the previous section to the electromagnetic field. For the electromagnetic field, the quantity standing under the integral sign in (32.1) is equal, according to (27.4), to
+\[\Lambda = - \frac{1}{16\pi} F_{kl} F^{kl}.\]
+The quantities $q$ are the components of the four-potential of the field, $A_k$, so that the definition (32.5) of the tensor $T_i^k$ becomes
+\[T_i^k = \frac{\partial A_i}{\partial x^i} \frac{\partial \Lambda}{\partial \left( \frac{\partial A_i}{\partial x^k} \right)} - \delta_i^k \Lambda.\]
+
+% Source PDF 93
+\origpage{81}%
+To calculate the derivatives of $\Lambda$ which appear here, we find the variation $\delta\Lambda$. We have
+\[\delta\Lambda = -\frac{1}{8\pi} F^{kl} \delta F_{kl} = -\frac{1}{8\pi} F^{kl} \left( \delta \frac{\partial A_l}{\partial x^k} - \delta \frac{\partial A_k}{\partial x^l} \right)\]
+or, interchanging indices and making use of the fact that $F_{kl} = -F_{lk}$,
+\[\delta\Lambda = -\frac{1}{4\pi} F^{kl} \delta \frac{\partial A_l}{\partial x^k}.\]
+From this we see that
+\[\frac{\partial \Lambda}{\partial \left( \frac{\partial A_l}{\partial x^k} \right)} = -\frac{1}{4\pi} F^{kl},\]
+and therefore
+\[T_i^k = -\frac{1}{4\pi} \frac{\partial A_l}{\partial x^i} F^{kl} + \frac{1}{16\pi} \delta_i^k F_{lm} F^{lm},\]
+or, for the contravariant components:
+\[T^{ik} = -\frac{1}{4\pi} \frac{\partial A^i}{\partial x_i} F_i^k + \frac{1}{16\pi} g^{ik} F_{lm} F^{lm}.\]
+But this tensor is not symmetric. To symmetrize it we add the quantity
+\[\frac{1}{4\pi} \frac{\partial A^i}{\partial x_i} F_i^k.\]
+According to the field equation (30.2) in the absence of charges, $\partial F_i^k / \partial x_i = 0$, and therefore
+\[\frac{1}{4\pi} \frac{\partial A^i}{\partial x_i} F_i^k = \frac{1}{4\pi} \frac{\partial}{\partial x^i} (A^i F^{kl}),\]
+so that the change made in $T^{ik}$ is of the form (32.7) and is admissible. Since $\partial A^i / \partial x_i - \partial A^i / \partial x_i = F^{il}$, we get finally the following expression for the energy-momentum tensor of the electromagnetic field:
+\[T^{ik} = \frac{1}{4\pi} (-F^{il} F_i^k + \frac{1}{4} g^{ik} F_{lm} F^{lm}).\tag{33.1}\]
+This tensor is obviously symmetric. In addition it has the property that
+\[T_i^i = 0,\tag{33.2}\]
+i.e.~the sum of its diagonal terms is zero.
+
+Let us express the components of the tensor $T^{ik}$ in terms of the electric and magnetic field intensities. By using the values (23.5) for the components $F^{ik}$, we easily verify that the quantity $T^{00}$ coincides with the energy density (31.5), while the components $cT^{02}$ are the same as the components of the Poynting vector (31.2). The space components $T^{ab}$ form a three-dimensional tensor with components
+\[\begin{aligned} -\sigma_{xx} &= \frac{1}{8\pi} (E_y^2 + E_z^2 - E_x^2 + H_y^2 + H_z^2 - H_x^2), \\ -\sigma_{xy} &= -\frac{1}{4\pi} (E_x E_y + H_x H_y), \end{aligned}\]
+% Source PDF 94
+\origpage{82}%
+etc., or
+\[\sigma_{\alpha\beta} = \frac{1}{4\pi} \{ +E_\alpha E_\beta + H_\alpha H_\beta - \frac{1}{2} \delta_{\alpha\beta} (E^2 + H^2) \}.\tag{33.3}\]
+This tensor is called the \emph{Maxwell stress tensor}.
+
+To bring the tensor $T_{ik}$ to diagonal form, we must transform to a reference system in which the vectors $\mathbf{E}$ and $\mathbf{H}$ (at the given point in space and moment in time) are parallel to one another or where one of them is equal to zero; as we know (\S{}25), such a transformation is always possible except when $\mathbf{E}$ and $\mathbf{H}$ are mutually perpendicular and equal in magnitude. It is easy to see that after the transformation the only non-zero components of $T^{ik}$ will be
+\[T^{00} = -T^{11} = T^{22} = T^{33} = W\]
+(the $x$ axis has been taken along the direction of the field).
+
+But if the vectors $\mathbf{E}$ and $\mathbf{H}$ are mutually perpendicular and equal in magnitude, the tensor $T^{ik}$ cannot be brought to diagonal form.\fn{The fact that the reduction of the symmetric tensor $T^{ik}$ to principal axes may be impossible is related to the fact that the four-space is pseudo-euclidean. (See also the problem in \S{}94.)} The non-zero components in this case are
+\[T^{00} = T^{33} = T^{30} = W\]
+(where the $x$ axis is taken along the direction of $\mathbf{E}$ and the $y$ axis along $\mathbf{H}$).
+
+Up to now we have considered fields in the absence of charges. When charged particles are present, the energy-momentum tensor of the whole system is the sum of the energy-momentum tensors for the electromagnetic field and for the particles, where in the latter the particles are assumed not to interact with one another.
+
+To determine the form of the energy-momentum tensor of the particles we must describe their mass distribution in space by using a ``mass density'' in the same way as we describe a distribution of point charges in terms of their density. Analogously to formula (28.1) for the charge density, we can write the mass density in the form
+\[\mu = \sum_a m_a \delta(\mathbf{r} - \mathbf{r}_a),\tag{33.4}\]
+where $\mathbf{r}_a$ are the radius-vectors of the particles, and the summation extends over all the particles of the system.
+
+The ``four-momentum density'' of the particles is given by $\mu c u_i$. We know that this density is the component $T^{0x}/c$ of the energy-momentum tensor, i.e.~$T^{0x} = \mu c^2 u^2 (\alpha = 1, 2, 3)$. But the mass density is the time component of the four-vector $\mu/c (\dd x^k/\dd t)$ (in analogy to the charge density; see \S{}28). Therefore the energy-momentum tensor of the system of non-interacting particles is
+\[T^{ik} = \mu c \frac{\dd x^i}{\dd s} \frac{\dd x^k}{\dd t} = \mu c u^i u^k \frac{\dd s}{\dd t}.\tag{33.5}\]
+As expected, this tensor is symmetric.
+
+We verify by a direct computation that the energy and momentum of the system, defined as the sum of the energies and momenta of field and particles, are actually conserved. In other words we shall verify the equations.
+\[\frac{\partial}{\partial x_k} (T^{(j)k}_i + T^{(p)k}_i) = 0,\tag{33.6}\]
+which express these conservation laws.
+
+% Source PDF 95
+\origpage{83}%
+Differentiating (33.1), we write
+\[\frac{\partial T^{(J)k}}{\partial x^k} = \frac{1}{4\pi} \left( \frac{1}{2} F^{lm} \frac{\partial F_{lm}}{\partial x^i} - \frac{\partial F_{il}}{\partial x^k} F^{kl} - \frac{\partial F^{kl}}{\partial x^k} F_{il} \right).\]
+Substituting from the Maxwell equations (26.5) and (30.2),
+\[\frac{\partial F^{kl}}{\partial x^k} = \frac{4\pi}{c} j^l, \quad \frac{\partial F_{lm}}{\partial x^i} = -\frac{\partial F_{mi}}{\partial x^l} - \frac{\partial F_{il}}{\partial x^m},\]
+we have:
+\[\frac{\partial T^{(J)k}}{\partial x^k} = \frac{1}{4\pi} \left( -\frac{1}{2} \frac{\partial F_{mi}}{\partial x^l} F^{lm} - \frac{1}{2} \frac{\partial F_{il}}{\partial x^m} F^{lm} - \frac{\partial F_{il}}{\partial x^k} F^{kl} - \frac{4\pi}{c} F_{il} j^l \right).\]
+By permuting the indices, we easily show that the first three terms on the right cancel one another, and we arrive at the result:
+\[\frac{\partial T^{(J)k}}{\partial x_k} = -\frac{1}{c} F_{ik} j^k.\tag{33.7}\]
+Differentiating the expression (33.5) for the energy-momentum tensor of the particles gives
+\[\frac{\partial T^{(p)k}}{\partial x^k} = c u_i \frac{\partial}{\partial x^k} \left( \mu \frac{\dd x^k}{\dd t} \right) + \mu c \frac{\dd x^k}{\dd t} \frac{\partial u_i}{\partial x^k}.\]
+The first term in this expression is zero because of the conservation of mass for non-interacting particles. In fact, the quantities $\mu(\dd x^k/\dd t)$ constitute the ``mass current'' four-vector, analogous to the charge current four-vector (28.2); the conservation of mass is expressed by equating to zero the divergence of this four-vector:
+\[\frac{\partial}{\partial x^k} \left( \mu \frac{\dd x^k}{\dd t} \right) = 0,\tag{33.8}\]
+just as the conservation of charge is expressed by equation (29.4).
+
+Thus we have:
+\[\frac{\partial T^{(p)k}}{\partial x^k} = \mu c \frac{\dd x^k}{\dd t} \frac{\partial u_i}{\partial x^k} = \mu c \frac{\dd u_i}{\dd t}.\]
+Next we use the equation of motion of the charges in the field, expressed in the four-dimensional form (23.4).
+\[mc \frac{\dd u_i}{\dd s} = \frac{e}{c} F_{ik} u^k.\]
+Changing to continuous distributions of charge and mass, we have, from the definitions of the densities $\mu$ and $\rho$: $\mu/m = \rho/e$. We can therefore write the equation of motion in the form
+\[\mu c \frac{\dd u_i}{\dd s} = \frac{\rho}{c} F_{ik} u^k\]
+or
+\[\mu c \frac{\dd u_i}{\dd t} = \frac{1}{c} F_{ik} \rho u^k \frac{\dd s}{\dd t} = \frac{1}{c} F_{ik} j^k.\]
+Thus,
+\[\frac{\partial T^{(p)k}}{\partial x^k} = \frac{1}{c} F_{ik} j^k.\tag{33.9}\]
+Combining this with (33.7), we find that we actually get zero, i.e.~we arrive at equation (33.6).
+
+% Source PDF 96
+\origpage{84}%
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the law of transformation of the energy density, the energy flux density, and the components of the stress tensor under a Lorentz transformation.
+
+\solution Suppose that the $K'$ coordinate system moves relative to the $K$ system along the $x$ axis with velocity $V$. Applying the formulas of problem 1, \S{}6 to the symmetric tensor $T^k$, we find:
+\[W = \frac{1}{1 - \frac{V^2}{c^2}} \left( W' + \frac{V}{c^2} S_x - \frac{V^2}{c^2} \sigma'_{xx} \right),\]
+\[S_x = \frac{1}{1 - \frac{V^2}{c^2}} \left[ \left( 1 + \frac{V^2}{c^2} \right) S'_x - V W' - V \sigma'_{xx} \right],\]
+\[S_y = \frac{1}{\sqrt{1 - \frac{V^2}{c^2}}} (S'_y - V \sigma'_{xy}),\]
+\[\sigma_{xx} = \frac{1}{1 - \frac{V^2}{c^2}} \left( \sigma'_{xx} - 2 \frac{V}{c^2} S'_x - \frac{V^2}{c^2} W' \right),\]
+\[\sigma_{yy} = \sigma'_{yy}, \quad \sigma_{zz} = \sigma'_{zz}, \quad \sigma_{yz} = \sigma'_{yz},\]
+\[\sigma_{xy} = \frac{1}{\sqrt{1 - \frac{V^2}{c^2}}} \left( \sigma'_{xy} - \frac{V}{c^2} S'_y \right)\]
+and similar formulas for $S_z$ and $\sigma_{xz}$.
+
+\section{The virial theorem}
+
+Since the sum of the diagonal terms of the energy-momentum tensor of the electromagnetic field is equal to zero, the sum $T_i^i$ for any system of interacting particles reduces to the trace of the energy-momentum tensor for the particles alone. Using (33.5), we therefore have:
+\[T_i^i = T^{(p)i} = \mu c u_i u^i \frac{\dd s}{\dd t} = \mu c \frac{\dd s}{\dd t} = \mu c^2 \sqrt{1 - \frac{v^2}{c^2}}.\]
+Let us rewrite this result, shifting to a summation over the particles, i.e.~writing $\mu$ as the sum (33.4). We then get finally:
+\[T_i^i = \sum_a m_a c^2 \sqrt{1 - \frac{v_a^2}{c^2}} \delta(\mathbf{r} - \mathbf{r}_a).\tag{34.1}\]
+We note that, according to this formula, we have for every system:
+\[T_i^i \geq 0,\tag{34.2}\]
+where the equality sign holds only for the electromagnetic field without charges.
+
+Let us consider a closed system of charged particles carrying out a finite motion, in which all the quantities (coordinates, momenta) characterizing the system vary over finite ranges.\fn{Here we also assume that the electromagnetic field of the system goes to zero sufficiently rapidly at infinity. In specific cases this condition may require the neglect of radiation of electromagnetic waves by the system.}
+
+% Source PDF 97
+\origpage{85}%
+We average the equation
+\[\frac{1}{c} \frac{\partial T^{\alpha 0}}{\partial t} + \frac{\partial T^{\alpha \beta}}{\partial x^\beta} = 0\]
+[see (32.11)] with respect to the time. The average of the derivative $\partial T^{\alpha 0}/\partial t$, like the average of the derivative of any bounded quantity, is zero.\fn{Let $f(t)$ be such a quantity. Then the average value of the derivative $\dd f/\dd t$ over a certain time interval $T$ is
+\[\frac{\dd f}{\dd t} = \frac{1}{T} \int_0^T \frac{\dd f}{\dd t} \dd t = \frac{f(T) - f(0)}{T}.\]
+Since $f(t)$ varies only within finite limits, then as $T$ increases without limit, the average value of $\dd f/\dd t$ clearly goes to zero.} Therefore we get
+\[\frac{\partial}{\partial x^\beta} \overline{T}_a^\beta = 0.\]
+We multiply this equation by $x^\alpha$ and integrate over all space. We transform the integral by Gauss' theorem, keeping in mind that at infinity $T_a^\beta = 0$, and so the surface integral vanishes:
+\[\int x^\alpha \frac{\partial \overline{T}_a^\beta}{\partial x^\beta} \dd V = - \int \frac{\partial x^\alpha}{\partial x^\beta} \overline{T}_a^\beta \dd V = - \int \delta_\beta^\alpha \overline{T}_a^\beta \dd V = 0,\]
+or finally,
+\[\int \overline{T}_a^\alpha \dd V = 0.\tag{34.3}\]
+On the basis of this equality we can write for the integral of $\overline{T}_i^i = \overline{T}_a^\alpha + \overline{T}_0^0$:
+\[\int \overline{T}_i^i \dd V = \int \overline{T}_0^0 \dd V = \mathcal{E},\]
+where $\mathcal{E}$ is the total energy of the system.
+
+Finally, substituting (34.1) we get:
+\[\mathcal{E} = \sum_a m_a c^2 \sqrt{1 - \frac{v_a^2}{c^2}}.\tag{34.4}\]
+This relation is the relativistic generalization of the \emph{virial theorem} of classical mechanics. (See \emph{Mechanics}, \S{}10.) For low velocities, it becomes
+\[\mathcal{E} - \sum_a m_a c^2 = - \sum_a \frac{\overline{m_a v_a^2}}{2},\]
+that is, the total energy (minus the rest energy) is equal to the negative of the average value of the kinetic energy---in agreement with the result given by the classical virial theorem for a system of charged particles (interacting according to the Coulomb law).
+
+We must point out that our formulas have a quite formal character and need to be made more precise. The point is that the electromagnetic field energy contains terms that give an infinite contribution to the electromagnetic self-energy of point charges (see \S{}37). To give meaning to the corresponding expressions we should omit these terms, considering that the intrinsic electromagnetic energy is already included in the kinetic energy of the particle (9.4). This means that we should ``renormalize'' the energy making the replacement
+\[\mathcal{E} \rightarrow \mathcal{E} - \sum_a \int \frac{\mathbf{E}_a^2 + \mathbf{H}_a^2}{8\pi} \dd V\]
+% Source PDF 98
+\origpage{86}%
+in (34.4), where $\mathbf{E}_a$ and $\mathbf{H}_a$ are the fields produced by the $a$'th particle. Similarly in (34.3) we should make the replacement\fn{Note that without this change the expression $-\int T_a^a \dd V = \int \frac{\mathbf{E}_a^2 + \mathbf{H}_a^2}{8\pi} \dd V + \sum_a \frac{m_a v_a^2}{\sqrt{1 - v_a^2/c^2}}$ is essentially positive and cannot vanish.}
+\[\int T_a^a \dd V \rightarrow \int T_a^a \dd V + \sum_a \frac{\mathbf{E}_a^2 + \mathbf{H}_a^2}{8\pi} \dd V.\]
+\section{The energy-momentum tensor for macroscopic bodies}
+
+In addition to the energy-momentum tensor for a system of point particles (33.5), we shall also need the expression for this tensor for macroscopic bodies which are treated as being continuous.
+
+The flux of momentum through the element $\dd \mathbf{f}$ of the surface of the body is just the force acting on this surface element. Therefore $-\sigma_{\alpha\beta} \dd f_\beta$ is the $\alpha$-component of the force acting on the element. Now we introduce a reference system in which a given element of volume of the body is at rest. In such a reference system, Pascal's law is valid, that is, the pressure $p$ applied to a given portion of the body is transmitted equally in all directions and is everywhere perpendicular to the surface on which it acts.\fn{Strictly speaking, Pascal's law is valid only for liquids and gases. However, for solid bodies the maximum possible difference in the stress in different directions is negligible in comparison with the stresses which can play a role in the theory of relativity, so that its consideration is of no interest.} Therefore we can write $\sigma_{\alpha\beta} \dd f_\beta = -p \dd f_\alpha$, so that the stress tensor is $\sigma_{\alpha\beta} = -p \delta_{\alpha\beta}$. As for the components $T^{\alpha 0}$, which represent the momentum density, they are equal to zero for the given volume element in the reference system we are using. The component $T^{00}$ is as always the energy density of the body, which we denote by $\varepsilon$; $\varepsilon/c^2$ is then the mass density of the body, i.e.~the mass per unit volume. We emphasize that we are talking here about the unit ``proper'' volume, that is, the volume in the reference system in which the given portion of the body is at rest.
+
+Thus, in the reference system under consideration, the energy-momentum tensor (for the given portion of the body) has the form:
+\[T^{ik} = \begin{pmatrix} \varepsilon & 0 & 0 & 0 \\ 0 & p & 0 & 0 \\ 0 & 0 & p & 0 \\ 0 & 0 & 0 & p \end{pmatrix}\tag{35.1}\]
+Now it is easy to find the expression for the energy-momentum tensor in an arbitrary reference system. To do this we introduce the four-velocity $u^i$ for the macroscopic motion of an element of volume of the body. In the rest frame of the particular element, $u^i = (1, 0)$. The expression for $T^{ik}$ must be chosen so that in this reference system it takes on the form (35.1). It is easy to verify that this is
+\[T^{ik} = (p + \varepsilon) u^i u^k - p g^{ik},\tag{35.2}\]
+or, for the mixed components,
+\[T_i^k = (p + \varepsilon) u_i u^k - p \delta_i^k.\]
+This expression gives the energy-momentum tensor for a macroscopic body. The
+% Source PDF 99
+\origpage{87}%
+expressions for the energy density $W$, energy flow vector $\mathbf{S}$ and stress tensor $\sigma_{\alpha\beta}$ are:
+\[W = \frac{\varepsilon + p \frac{v^2}{c^2}}{1 - \frac{v^2}{c^2}}, \quad \mathbf{S} = \frac{(p + \varepsilon)\mathbf{v}}{1 - \frac{v^2}{c^2}},\tag{35.3}\]
+\[\sigma_{\alpha\beta} = -\frac{(p + \varepsilon)v_\alpha v_\beta}{c^2 \left(1 - \frac{v^2}{c^2}\right)} - p\delta_{\alpha\beta}.\]
+If the velocity $v$ of the macroscopic motion is small compared with the velocity of light, then we have approximately:
+\[\mathbf{S} = (p + \varepsilon)\mathbf{v}.\]
+Since $\mathbf{S}/c^2$ is the momentum density, we see that in this case the sum $(p + \varepsilon)/c^2$ plays the role of the mass density of the body.
+
+The expression for $T^{ik}$ simplifies in the case where the velocities of all the particles making up the body are small compared with the velocity of light (the velocity of the macroscopic motion itself can be arbitrary). In this case we can neglect, in the energy density $\varepsilon$, all terms small compared with the rest energy, that is, we can write $\mu_0 c^2$ in place of $\varepsilon$, where $\mu_0$ is the sum of the masses of the particles present in unit (proper) volume of the body (we emphasize that in the general case, $\mu_0$ must differ from the actual mass density $\varepsilon/c^2$ of the body, which includes also the mass corresponding to the energy of microscopic motion of the particles in the body and the energy of their interactions). As for the pressure determined by the energy of microscopic motion of the molecules, in the case under consideration it is also clearly small compared with the rest energy $\mu_0 c^2$. Thus we find
+\[T^{ik} = \mu_0 c^2 u^i u^k.\tag{35.4}\]
+From the expression (35.2), we get
+\[T_i^i = \varepsilon - 3p.\tag{35.5}\]
+The general property (34.2) of the energy-momentum tensor of an arbitrary system now shows that the following inequality is always valid for the pressure and density of a macroscopic body:
+\[p < \frac{\varepsilon}{3}.\tag{35.6}\]
+Let us compare the relation (35.5) with the general formula (34.1) which we saw was valid for an arbitrary system. Since we are at present considering a macroscopic body, the expression (34.1) must be averaged over all the values of $\mathbf{r}$ in unit volume. We obtain the result
+\[\varepsilon - 3p = \sum_a m_a c^2 \sqrt{1 - \frac{v_a^2}{c^2}}\tag{35.7}\]
+(the summation extends over all particles in unit volume).
+
+The right side of this equation tends to zero in the ultrarelativistic limit, so in this limit the equation of state of matter is:\fn{This limiting equation of state is obtained here assuming an electromagnetic interaction between the particles. We shall assume (when this is needed in Chapter 14) that it remains valid for the other possible interactions between particles, though there is at present no proof of this assumption.}
+\[p = \frac{\varepsilon}{3}.\tag{35.8}\]
+% Source PDF 100
+\origpage{88}%
+We apply our formula to an ideal gas, which we assume to consist of identical particles. since the particles of an ideal gas do not interact with one another, we can use formula (33.5) after averaging it. Thus for an ideal gas,
+\[T^{ik} = nmc \frac{\dd x^i}{\dd t} \frac{\dd x^k}{\dd s},\]
+where $n$ is the number of particles in unit volume and the dash means an average over all the particles. If there is no macroscopic motion in the gas then we can use for $T^{ik}$ the expression (35.1). Comparing the two formulas, we arrive at the equations:
+\[\varepsilon = nm \left( \frac{c^2}{\sqrt{1 - \frac{v^2}{c^2}}} \right), \quad p = \frac{nm}{3} \left( \frac{v^2}{\sqrt{1 - \frac{v^2}{c^2}}} \right).\tag{35.9}\]
+These equations determine the density and pressure of a relativistic ideal gas in terms of the velocity of its particles; the second of these replaces the well-known formula $p = nmv^2/3$ of the nonrelativistic kinetic theory of gases.

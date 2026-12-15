@@ -1,0 +1,63 @@
+<div data-bbox="33 7 84 25" data-label="Page-Header">§ 95</div>
+<div data-bbox="363 11 637 26" data-label="Page-Header">THE EINSTEIN EQUATIONS</div>
+<div data-bbox="928 11 970 27" data-label="Page-Header">275</div>
+<div data-bbox="56 38 453 59" data-label="Text">
+<p>Calculating the variation <math>\delta S_g</math>, we have</p>
+</div>
+<div data-bbox="123 60 842 124" data-label="Equation-Block">
+<math display="block">\begin{aligned}\delta \int R \sqrt{-g} d\Omega &amp;= \delta \int g^{ik} R_{ik} \sqrt{-g} d\Omega \\ &amp;= \int \{R_{ik} \sqrt{-g} \delta g^{ik} + R_{ik} g^{ik} \delta \sqrt{-g} + g^{ik} \sqrt{-g} \delta R_{ik}\} d\Omega.\end{aligned}</math>
+</div>
+<div data-bbox="33 128 343 146" data-label="Text">
+<p>From formula (86.4), we have</p>
+</div>
+<div data-bbox="262 152 722 194" data-label="Equation-Block">
+<math display="block">\delta \sqrt{-g} = -\frac{1}{2\sqrt{-g}} \delta g = -\frac{1}{2} \sqrt{-g} g_{ik} \delta g^{ik};</math>
+</div>
+<div data-bbox="31 197 287 216" data-label="Text">
+<p>substituting this, we find</p>
+</div>
+<div data-bbox="145 220 968 250" data-label="Equation-Block">
+<math display="block">\delta \int R \sqrt{-g} d\Omega = \int (R_{ik} - \frac{1}{2} g_{ik} R) \delta g^{ik} \sqrt{-g} d\Omega + \int g^{ik} \delta R_{ik} \sqrt{-g} d\Omega. \quad (95.1)</math>
+</div>
+<div data-bbox="28 253 968 394" data-label="Text">
+<p>For the calculation of <math>\delta R_{ik}</math> we note that although the quantities <math>\Gamma_{kl}^i</math> do not constitute a tensor, their variations <math>\delta \Gamma_{kl}^i</math> do form a tensor, for <math>\Gamma_{il}^k A_k dx^l</math> is the change in a vector under parallel displacement [see (85.5)] from some point <math>P</math> to an infinitesimally separated point <math>P'</math>. Therefore <math>\delta \Gamma_{il}^k A_k dx^l</math> is the difference between the two vectors, obtained as the result of two parallel displacements (one with the unvaried, the other with the varied <math>\Gamma_{kl}^i</math>) from the point <math>P</math> to one and the same point <math>P'</math>. The difference between two vectors at the same point is a vector, and therefore <math>\delta \Gamma_{kl}^i</math> is a tensor.</p>
+</div>
+<div data-bbox="28 394 966 454" data-label="Text">
+<p>Let us use a locally geodesic system of coordinates. Then at that point all the <math>\Gamma_{kl}^i = 0</math>. With the help of expression (92.10) for the <math>R_{ik}</math>, we have (remembering that the first derivatives of the <math>g^{ik}</math> are now equal to zero)</p>
+</div>
+<div data-bbox="143 458 838 500" data-label="Equation-Block">
+<math display="block">g^{ik} \delta R_{ik} = g^{ik} \left\{ \frac{\partial}{\partial x^l} \delta \Gamma_{ik}^l - \frac{\partial}{\partial x^k} \delta \Gamma_{il}^l \right\} = g^{ik} \frac{\partial}{\partial x^l} \delta \Gamma_{ik}^l - g^{il} \frac{\partial}{\partial x^l} \delta \Gamma_{ik}^k = \frac{\partial w^l}{\partial x^l},</math>
+</div>
+<div data-bbox="28 503 94 520" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="380 520 597 542" data-label="Equation-Block">
+<math display="block">w^l = g^{ik} \delta \Gamma_{ik}^l - g^{il} \delta \Gamma_{ik}^k.</math>
+</div>
+<div data-bbox="28 545 964 585" data-label="Text">
+<p>Since <math>w^l</math> is a vector, we may write the relation we have obtained, in an arbitrary coordinate system, in the form</p>
+</div>
+<div data-bbox="329 576 638 620" data-label="Equation-Block">
+<math display="block">g^{ik} \delta R_{ik} = \frac{1}{\sqrt{-g}} \frac{\partial}{\partial x^l} (\sqrt{-g} w^l)</math>
+</div>
+<div data-bbox="28 625 964 666" data-label="Text">
+<p>[replacing <math>\partial w^l / \partial x^l</math> by <math>w^l</math>, and using (86.9)]. Consequently the second integral on the right side of (95.1) is equal to</p>
+</div>
+<div data-bbox="283 666 693 710" data-label="Equation-Block">
+<math display="block">\int g^{ik} \delta R_{ik} \sqrt{-g} d\Omega = \int \frac{\partial (\sqrt{-g} w^l)}{\partial x^l} d\Omega,</math>
+</div>
+<div data-bbox="28 716 964 779" data-label="Text">
+<p>and by Gauss' theorem can be transformed into an integral of <math>w^l</math> over the hypersurface surrounding the whole four-volume. Since the variations of the field are zero at the integration limits, this term drops out. Thus, the variation <math>\delta S_g</math> is equal to <math>\dagger</math></p>
+</div>
+<div data-bbox="234 780 963 822" data-label="Equation-Block">
+<math display="block">\delta S_g = -\frac{c^3}{16\pi k} \int \left( R_{ik} - \frac{1}{2} g_{ik} R \right) \delta g^{ik} \sqrt{-g} d\Omega. \quad (95.2)</math>
+</div>
+<div data-bbox="51 827 577 847" data-label="Text">
+<p>We note that if we had started from the expression</p>
+</div>
+<div data-bbox="327 851 614 893" data-label="Equation-Block">
+<math display="block">S_g = -\frac{c^3}{16\pi k} \int G \sqrt{-g} d\Omega</math>
+</div>
+<div data-bbox="23 902 961 983" data-label="Footnote">
+<p><math>\dagger</math> We note here the following curious fact. If we calculate the variation <math>\delta \int R \sqrt{-g} d\Omega</math> [with <math>R_{ik}</math> from (92.10)], considering the <math>\Gamma_{kl}^i</math> as independent variables and the <math>g_{ik}</math> as constants, and then use expression (86.3) for the <math>\Gamma_{kl}^i</math>, we would obtain, as one easily verifies, identically zero. Conversely, one could determine the relation between the <math>\Gamma_{kl}^i</math> and the metric tensor by requiring that the variation we have mentioned should vanish.</p>
+</div>

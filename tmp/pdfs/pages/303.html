@@ -1,0 +1,75 @@
+<div data-bbox="28 11 80 30" data-label="Page-Header">§ 98</div>
+<div data-bbox="177 14 813 30" data-label="Page-Header">THE TETRAD REPRESENTATION OF THE EINSTEIN EQUATIONS</div>
+<div data-bbox="924 13 964 30" data-label="Page-Header">291</div>
+<div data-bbox="28 42 967 94" data-label="Text">
+<p>ordinates, and one to the arbitrariness in choosing the initial hypersurface for setting up the synchronous reference system. Therefore we are left with the correct number (see the end of § 95) of four "physically different" arbitrary functions.</p>
+</div>
+<div data-bbox="52 93 964 113" data-label="Text">
+<p>2. Calculate the components of the curvature tensor <math>R_{iklm}</math> in the synchronous reference system.</p>
+</div>
+<div data-bbox="52 110 689 128" data-label="Text">
+<p><i>Solution:</i> Using the Christoffel symbols (97.9) we find from (92.1):</p>
+</div>
+<div data-bbox="319 132 672 151" data-label="Equation-Block">
+<math display="block">R_{\alpha\beta\gamma\delta} = -P_{\alpha\beta\gamma\delta} + \frac{1}{2}(x_{\alpha\delta}x_{\beta\gamma} - x_{\alpha\gamma}x_{\beta\delta}),</math>
+</div>
+<div data-bbox="319 154 550 173" data-label="Equation-Block">
+<math display="block">R_{0\alpha\beta\gamma} = \frac{1}{2}(x_{\alpha\gamma}; \beta - x_{\alpha\beta}; \gamma),</math>
+</div>
+<div data-bbox="319 176 575 211" data-label="Equation-Block">
+<math display="block">R_{0\alpha0\beta} = \frac{1}{2} \frac{\partial}{\partial t} x_{\alpha\beta} - \frac{1}{4} x_{\alpha\gamma} x_{\beta}^\gamma,</math>
+</div>
+<div data-bbox="28 217 964 251" data-label="Text">
+<p>where <math>P_{\alpha\beta\gamma\delta}</math> is the three-dimensional curvature tensor corresponding to the three-dimensional metric <math>\gamma_{\alpha\beta}</math>.</p>
+</div>
+<div data-bbox="28 251 964 285" data-label="Text">
+<p>3. Find the general form of the infinitesimal transformation from one synchronous reference system to another.</p>
+</div>
+<div data-bbox="52 285 459 302" data-label="Text">
+<p><i>Solution:</i> The transformation has the form</p>
+</div>
+<div data-bbox="288 306 741 324" data-label="Equation-Block">
+<math display="block">t \rightarrow t + \varphi(x^1, x^2, x^3), \quad x^\alpha \rightarrow x^\alpha + \xi^\alpha(x^1, x^2, x^3, t),</math>
+</div>
+<div data-bbox="28 329 961 366" data-label="Text">
+<p>where <math>\varphi</math> and <math>\xi^\alpha</math> are small quantities. We are guaranteed that the condition <math>g_{00} = 1</math> is satisfied by keeping <math>\varphi</math> independent of <math>t</math>; to maintain the condition <math>g_{0\alpha} = 0</math>, we must satisfy the equations</p>
+</div>
+<div data-bbox="423 371 561 405" data-label="Equation-Block">
+<math display="block">\gamma_{\alpha\beta} \frac{\partial \xi^\beta}{\partial t} = \frac{\partial \varphi}{\partial x^\alpha},</math>
+</div>
+<div data-bbox="25 407 142 424" data-label="Text">
+<p>from which</p>
+</div>
+<div data-bbox="334 426 959 465" data-label="Equation-Block">
+<math display="block">\xi^\alpha = \frac{\partial \varphi}{\partial x^\beta} \int \gamma^{\alpha\beta} dt + f^\alpha(x^1, x^2, x^3), \quad (1)</math>
+</div>
+<div data-bbox="25 471 960 507" data-label="Text">
+<p>where the <math>f^\alpha</math> are again small quantities (forming a three-dimensional vector <math>\mathbf{f}</math>). The spatial metric tensor <math>\gamma_{\alpha\beta}</math> is replaced by</p>
+</div>
+<div data-bbox="338 502 959 522" data-label="Equation-Block">
+<math display="block">\gamma_{\alpha\beta} \rightarrow \gamma_{\alpha\beta} - \dot{\xi}_\alpha; \quad \beta - \dot{\xi}_\beta; \quad \alpha - \varphi x_{\alpha\beta} \quad (2)</math>
+</div>
+<div data-bbox="25 528 389 547" data-label="Text">
+<p>[as can be easily verified using (94.3)].</p>
+</div>
+<div data-bbox="52 546 912 564" data-label="Text">
+<p>Thus the transformation contains four arbitrary functions (<math>\varphi, f^\alpha</math>) of the space coordinates.</p>
+</div>
+<div data-bbox="27 621 611 640" data-label="Section-Header">
+<h3>§ 98. The tetrad representation of the Einstein equations</h3>
+</div>
+<div data-bbox="25 650 960 769" data-label="Text">
+<p>The determination of the components of the Ricci tensor (and the resulting formulation of the Einstein equations) for a metric of some special form generally involves quite complicated calculations. It is therefore important to consider various formulas that enable one to simplify these calculations in some cases and to represent the result in a more easily understood form. Among such formulas is the expression for the curvature tensor in tetrad form.</p>
+</div>
+<div data-bbox="25 770 957 810" data-label="Text">
+<p>We introduce a set of four linearly independent coordinate four-vectors <math>e_{(a)}^i</math> (labeled by the index <math>a</math>) and subject only to the condition that</p>
+</div>
+<div data-bbox="415 813 957 836" data-label="Equation-Block">
+<math display="block">e_{(a)}^i e_{(b)i} = \eta_{ab}, \quad (98.1)</math>
+</div>
+<div data-bbox="25 840 957 882" data-label="Text">
+<p>where <math>\eta_{ab}</math> is a given constant symmetric matrix with signature <math>+ - - -</math>; we denote the matrix reciprocal to <math>\eta_{ab}</math> by <math>\eta^{ab}</math> (<math>\eta^{ac} \eta_{cb} = \delta_a^c</math>). † Together with the tetrad of vectors <math>e_{(a)}^i</math>, we</p>
+</div>
+<div data-bbox="25 893 957 986" data-label="Footnote">
+<p>† In this section we use early Latin letters <math>a, b, c, \dots</math> for indices labeling coordinate vectors; four-tensor indices are again labeled by <math>i, k, l, \dots</math>. In the literature the indices of axes are usually enclosed in brackets. To avoid too cumbersome writing of formulas we shall use brackets only when indices for axes appear along with tensor indices and omit them for quantities which by their definition involve only coordinate axis indices (for example, <math>\eta_{ab}</math> and later <math>\gamma_{abc}, \lambda_{abc}</math>). A summation is understood throughout over repeated indices of both types.</p>
+</div>

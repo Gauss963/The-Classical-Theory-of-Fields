@@ -1,0 +1,66 @@
+<div data-bbox="38 7 81 24" data-label="Page-Header">
+<p>252</p>
+</div>
+<div data-bbox="298 9 713 25" data-label="Page-Header">
+<p>PARTICLE IN A GRAVITATIONAL FIELD</p>
+</div>
+<div data-bbox="922 7 974 25" data-label="Page-Header">
+<p>§ 88</p>
+</div>
+<div data-bbox="38 40 75 56" data-label="Text">
+<p>are</p>
+</div>
+<div data-bbox="200 58 973 125" data-label="Equation-Block">
+<math display="block">u^\alpha = \frac{v^\alpha}{c \sqrt{1 - \frac{v^2}{c^2}}}, \quad u^0 = \frac{1}{\sqrt{h} \sqrt{1 - \frac{v^2}{c^2}}} + \frac{g_x v^x}{c \sqrt{1 - \frac{v^2}{c^2}}} \quad (88.14)</math>
+</div>
+<div data-bbox="62 134 205 153" data-label="Text">
+<p>The energy is</p>
+</div>
+<div data-bbox="320 156 674 178" data-label="Equation-Block">
+<math display="block">\mathcal{E}_0 = mc^2 g_{0i} u^i = mc^2 h (u^0 - g_a u^a),</math>
+</div>
+<div data-bbox="38 188 576 208" data-label="Text">
+<p>and after substituting (88.14), takes the form (88.9).</p>
+</div>
+<div data-bbox="38 208 973 250" data-label="Text">
+<p>In the limiting case of a weak gravitational field and low velocities, by substituting <math>g_{00} = 1 + (2\phi/c^2)</math> in (88.9), we get approximately:</p>
+</div>
+<div data-bbox="365 259 973 299" data-label="Equation-Block">
+<math display="block">\mathcal{E}_0 = mc^2 + \frac{mv^2}{2} + m\phi, \quad (88.15)</math>
+</div>
+<div data-bbox="38 311 973 352" data-label="Text">
+<p>where <math>m\phi</math> is the potential energy of the particle in the gravitational field, which is in agreement with the Lagrangian (87.10).</p>
+</div>
+<div data-bbox="430 394 580 411" data-label="Section-Header">
+<p>PROBLEMS</p>
+</div>
+<div data-bbox="60 422 785 440" data-label="Text">
+<p>1. Determine the force acting on a particle in a constant gravitational field.</p>
+</div>
+<div data-bbox="60 439 895 458" data-label="Text">
+<p><i>Solution:</i> For the components of <math>\Gamma_{kl}</math> which we need, we find the following expressions:</p>
+</div>
+<div data-bbox="250 468 973 595" data-label="Equation-Block">
+<math display="block">\begin{aligned} \Gamma_{00}^\alpha &amp;= \frac{1}{2} h^{;\alpha}, \\ \Gamma_{0\beta}^\alpha &amp;= \frac{h}{2} (g_{;\beta}^\alpha - g_{\beta}^{;\alpha}) - \frac{1}{2} g_{\beta} h^{;\alpha}, \\ \Gamma_{\beta;}^\alpha &amp;= \lambda_{\beta;}^\alpha + \frac{h}{2} [g_{\beta}(g_{;}^\alpha - g_{;;}^\alpha) + g_{;}(g_{\beta}^{;\alpha} - g_{;\beta}^{;\alpha})] + \frac{1}{2} g_{\beta} g_{;} h^{;\alpha}. \end{aligned} \quad (1)</math>
+</div>
+<div data-bbox="38 603 973 690" data-label="Text">
+<p>In these expressions all the tensor operations (covariant differentiation, raising and lowering of indices) are carried out in the three-dimensional space with metric <math>\gamma_{\alpha\beta}</math>, on the three-dimensional vector <math>g^\alpha</math> and the three-dimensional scalar <math>h</math> (88.11); <math>\lambda_{\beta;}^\alpha</math> is the three-dimensional Christoffel symbol, constructed from the components of the tensor <math>\gamma_{\alpha\beta}</math> in just the same way as <math>\Gamma_{kl}^\alpha</math> is constructed from the components of <math>g_{kl}</math>; in the computations we use (84.9–12).</p>
+</div>
+<div data-bbox="60 688 465 705" data-label="Text">
+<p>Substituting (1) in the equation of motion</p>
+</div>
+<div data-bbox="320 715 680 755" data-label="Equation-Block">
+<math display="block">\frac{du^\alpha}{ds} = -\Gamma_{00}^\alpha(u^0)^2 - 2\Gamma_{0\beta}^\alpha u^0 u^\beta - \Gamma_{\beta;}^\alpha u^\beta u^{;\alpha}</math>
+</div>
+<div data-bbox="38 760 973 795" data-label="Text">
+<p>and using the expression (88.14) for the components of the four-velocity, we find after some simple transformations:</p>
+</div>
+<div data-bbox="190 800 973 865" data-label="Equation-Block">
+<math display="block">\frac{d}{ds} c \sqrt{1 - \frac{v^2}{c^2}} = - \frac{h^{;\alpha}}{2h \left(1 - \frac{v^2}{c^2}\right)} \frac{\sqrt{h}(g_{;\beta}^\alpha - g_{\beta}^{;\alpha})v^\beta}{c \left(1 - \frac{v^2}{c^2}\right)} \frac{\lambda_{\beta;}^\alpha v^\beta v^{;\alpha}}{c^2 \left(1 - \frac{v^2}{c^2}\right)}. \quad (2)</math>
+</div>
+<div data-bbox="38 875 973 910" data-label="Text">
+<p>The force <math>\mathbf{f}</math> acting on the particle is the derivative of its momentum <math>\mathbf{p}</math> with respect to the (synchronized) proper time, as defined by the three-dimensional covariant differential:</p>
+</div>
+<div data-bbox="190 915 810 985" data-label="Equation-Block">
+<math display="block">f^\alpha = c \sqrt{1 - \frac{v^2}{c^2}} \frac{Dp^\alpha}{ds} = c \sqrt{1 - \frac{v^2}{c^2}} \frac{d}{ds} \frac{mv^\alpha}{\sqrt{1 - \frac{v^2}{c^2}}} + \lambda_{\beta;}^\alpha \frac{mv^\beta v^{;\alpha}}{\sqrt{1 - \frac{v^2}{c^2}}}.</math>
+</div>

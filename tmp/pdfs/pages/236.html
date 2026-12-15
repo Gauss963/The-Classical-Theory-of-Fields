@@ -1,0 +1,54 @@
+<div data-bbox="37 9 80 27" data-label="Page-Header">224</div>
+<div data-bbox="269 13 742 30" data-label="Page-Header">RADIATION OF ELECTROMAGNETIC WAVES</div>
+<div data-bbox="926 13 973 33" data-label="Page-Header">§ 80</div>
+<div data-bbox="37 42 976 125" data-label="Text">
+<p>For scattering by an atom (or molecule), we can neglect the terms in the sum in (80.3) which come from the nuclei, because their masses are large compared with the electron mass. Later we shall be looking at just this case, so that we remove the factor <math>e^2/m</math> from the summation sign, and understand by <math>e</math> and <math>m</math> the charge and mass of the electron.</p>
+</div>
+<div data-bbox="62 124 674 145" data-label="Text">
+<p>For the field <math>\mathbf{H}'</math> of the scattered wave we find from (66.3):</p>
+</div>
+<div data-bbox="294 150 973 192" data-label="Equation-Block">
+<math display="block">\mathbf{H}' = \frac{\mathbf{E}_0 \times \mathbf{n}'}{c^2 R_0} e^{-i\omega} \left( t - \frac{R_0}{c} \right) \frac{e^2}{m} \sum e^{-i\mathbf{q} \cdot \mathbf{r}}. \quad (80.5)</math>
+</div>
+<div data-bbox="36 201 734 223" data-label="Text">
+<p>The energy flux into an element of solid angle in the direction <math>\mathbf{n}'</math> is</p>
+</div>
+<div data-bbox="245 228 735 273" data-label="Equation-Block">
+<math display="block">\frac{c|\mathbf{H}'|^2}{8\pi} R_0^2 d\omega = \frac{e^4}{8\pi c^3 m^2} (\mathbf{n}' \times \mathbf{E}_0)^2 \left| \sum e^{-i\mathbf{q} \cdot \mathbf{r}} \right|^2 d\omega.</math>
+</div>
+<div data-bbox="33 282 970 344" data-label="Text">
+<p>Dividing this by the energy flux <math>c|\mathbf{E}_0|^2/8\pi</math> of the incident wave, and introducing the angle <math>\theta</math> between the direction of the field <math>\mathbf{E}</math> of the incident wave and the direction of scattering, we finally obtain the effective scattering cross-section in the form</p>
+</div>
+<div data-bbox="333 357 970 404" data-label="Equation-Block">
+<math display="block">d\sigma = \left( \frac{e^2}{mc^2} \right)^2 \left| \sum e^{-i\mathbf{q} \cdot \mathbf{r}} \right|^2 \sin^2 \theta d\omega. \quad (80.6)</math>
+</div>
+<div data-bbox="33 413 970 474" data-label="Text">
+<p>The dash means a time average, i.e. an average over the motion of the charges of the system; it appears because the scattering is observed over a time interval large compared with the periods of motion of the charges of the system.</p>
+</div>
+<div data-bbox="33 474 970 535" data-label="Text">
+<p>For the wavelength of the incident radiation, there follows from the condition (80.1) the inequality <math>\lambda \ll ac/v</math>. As for the relative values of <math>\lambda</math> and <math>a</math>, both the limiting cases <math>\lambda \gg a</math> and <math>\lambda \ll a</math> are possible. In both these cases the general formula (80.6) simplifies considerably.</p>
+</div>
+<div data-bbox="33 534 970 575" data-label="Text">
+<p>In the case of <math>\lambda \gg a</math>, in the expression (80.6) <math>\mathbf{q} \cdot \mathbf{r} \ll 1</math>, since <math>q \sim 1/\lambda</math>, and <math>\mathbf{r}</math> is of order of <math>a</math>. Replacing <math>e^{-i\mathbf{q} \cdot \mathbf{r}}</math> by unity in accordance with this, we have:</p>
+</div>
+<div data-bbox="363 584 970 627" data-label="Equation-Block">
+<math display="block">d\sigma = \left( \frac{Ze^2}{mc^2} \right)^2 \sin^2 \theta d\omega \quad (80.7)</math>
+</div>
+<div data-bbox="33 639 826 659" data-label="Text">
+<p>that is, the scattering is proportional to the square of the atomic number <math>Z</math>.</p>
+</div>
+<div data-bbox="33 659 970 699" data-label="Text">
+<p>We now go over to the case of <math>\lambda \ll a</math>. In the square of the sum which appears in (80.6), in addition to the square modulus of each term, there appear products of the form <math>e^{-i\mathbf{q} \cdot (\mathbf{r}_1 - \mathbf{r}_2)}</math>.</p>
+</div>
+<div data-bbox="33 699 970 778" data-label="Text">
+<p>In averaging over the motion of the charges, i.e. over their mutual separations, <math>\mathbf{r}_1 - \mathbf{r}_2</math> takes on values in an interval of order <math>a</math>. Since <math>q \sim 1/\lambda</math>, <math>\lambda \ll a</math>, the exponential factor <math>e^{-i\mathbf{q} \cdot (\mathbf{r}_1 - \mathbf{r}_2)}</math> is a rapidly oscillating function in this interval, and its average value vanishes. Thus for <math>\lambda \ll a</math>, the effective scattering cross-section is</p>
+</div>
+<div data-bbox="364 792 963 837" data-label="Equation-Block">
+<math display="block">d\sigma = Z \left( \frac{e^2}{mc^2} \right)^2 \sin^2 \theta d\omega, \quad (80.8)</math>
+</div>
+<div data-bbox="31 847 970 908" data-label="Text">
+<p>that is, the scattering is proportional to the first power of the atomic number. We note that this formula is not applicable for small angles of scattering (<math>\Theta \sim \lambda/a</math>), since in this case <math>q \sim \Theta/\lambda \sim 1/a</math> and the exponent <math>\mathbf{q} \cdot \mathbf{r}</math> is not large compared to unity.</p>
+</div>
+<div data-bbox="31 907 970 988" data-label="Text">
+<p>To determine the effective coherent scattering cross-section, we must separate out that part of the field of the scattered wave which has the frequency <math>\omega</math>. The expression (80.5) depends on the time through the factor <math>e^{-i\omega t}</math>, and also involves the time in the sum <math>\sum e^{-i\mathbf{q} \cdot \mathbf{r}}</math>. This latter dependence leads to the result that in the field of the scattered wave there</p>
+</div>

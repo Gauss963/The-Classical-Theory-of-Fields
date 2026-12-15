@@ -1,0 +1,81 @@
+<div data-bbox="25 7 79 26" data-label="Page-Header">§ 85</div>
+<div data-bbox="329 9 657 25" data-label="Page-Header">COVARIANT DIFFERENTIATION</div>
+<div data-bbox="920 9 963 25" data-label="Page-Header">239</div>
+<div data-bbox="25 36 964 118" data-label="Text">
+<p>The change <math>\delta A^i</math> in the components of a vector under an infinitesimal parallel displacement depends on the values of the components themselves, where the dependence must clearly be linear. This follows directly from the fact that the sum of two vectors must transform according to the same law as each of the constituents. Thus <math>\delta A^i</math> has the form</p>
+</div>
+<div data-bbox="380 121 963 142" data-label="Equation-Block">
+<math display="block">\delta A^i = - \Gamma_{kl}^i A^k dx^l, \quad (85.2)</math>
+</div>
+<div data-bbox="25 143 962 186" data-label="Text">
+<p>where the <math>\Gamma_{kl}^i</math> are certain functions of the coordinates. Their form depends, of course, on the coordinate system; for a galilean coordinate system <math>\Gamma_{kl}^i = 0</math>.</p>
+</div>
+<div data-bbox="25 185 962 244" data-label="Text">
+<p>From this it is already clear that the quantities <math>\Gamma_{kl}^i</math> do not form a tensor, since a tensor which is equal to zero in one coordinate system is equal to zero in every other one. In a curvilinear space it is, of course, impossible to make all the <math>\Gamma_{kl}^i</math> vanish over all of space.</p>
+</div>
+<div data-bbox="25 243 962 322" data-label="Text">
+<p>But the principle of equivalence requires that by a suitable choice of coordinate system we can eliminate the gravitational field over a given infinitesimal region of space, i.e., we can make the quantities <math>\Gamma_{kl}^i</math> vanish in it. We shall see later in §87 that the <math>\Gamma_{kl}^i</math> play the role of field strengths.†</p>
+</div>
+<div data-bbox="50 321 887 344" data-label="Text">
+<p>The quantities <math>\Gamma_{kl}^i</math> are called “connection coefficients” or “Christoffel symbols”.</p>
+</div>
+<div data-bbox="50 342 960 364" data-label="Text">
+<p>In addition to the quantities <math>\Gamma_{kl}^i</math> we shall later also use quantities <math>\Gamma_{i,kl}</math>‡ defined as follows:</p>
+</div>
+<div data-bbox="397 368 959 389" data-label="Equation-Block">
+<math display="block">\Gamma_{i,kl} = g_{im} \Gamma_{kl}^m. \quad (85.3)</math>
+</div>
+<div data-bbox="25 384 149 404" data-label="Text">
+<p>Conversely,</p>
+</div>
+<div data-bbox="401 404 960 426" data-label="Equation-Block">
+<math display="block">\Gamma_{kl}^i = g^{im} \Gamma_{m,kl}^m. \quad (85.4)</math>
+</div>
+<div data-bbox="25 427 962 507" data-label="Text">
+<p>It is also easy to relate the change in the components of a covariant vector under a parallel displacement to the Christoffel symbols. To do this we note that under a parallel displacement, a scalar is unchanged. In particular, the scalar product of two vectors does not change under a parallel displacement.</p>
+</div>
+<div data-bbox="25 507 960 545" data-label="Text">
+<p>Let <math>A_i</math> and <math>B^i</math> be any covariant and contravariant vectors. Then from <math>\delta(A_i B^i) = 0</math>, we have</p>
+</div>
+<div data-bbox="307 544 640 565" data-label="Equation-Block">
+<math display="block">B^i \delta A_i = -A_i \delta B^i = \Gamma_{kl}^i B^k A_i dx^l</math>
+</div>
+<div data-bbox="25 558 280 577" data-label="Text">
+<p>or, changing the indices,</p>
+</div>
+<div data-bbox="377 576 596 597" data-label="Equation-Block">
+<math display="block">B^i \delta A_i = \Gamma_{il}^k A_k B^l dx^l.</math>
+</div>
+<div data-bbox="25 601 525 622" data-label="Text">
+<p>From this, in view of the arbitrariness of the <math>B^i</math>,</p>
+</div>
+<div data-bbox="399 622 959 644" data-label="Equation-Block">
+<math display="block">\delta A_i = \Gamma_{il}^k A_k dx^l, \quad (85.5)</math>
+</div>
+<div data-bbox="25 644 862 666" data-label="Text">
+<p>which determines the change in a covariant vector under a parallel displacement.</p>
+</div>
+<div data-bbox="50 664 678 685" data-label="Text">
+<p>Substituting (85.2) and <math>dA^i = (\partial A^i / \partial x^l) dx^l</math> in (85.1), we have</p>
+</div>
+<div data-bbox="351 687 959 730" data-label="Equation-Block">
+<math display="block">DA^i = \left( \frac{\partial A^i}{\partial x^l} + \Gamma_{kl}^i A^k \right) dx^l. \quad (85.6)</math>
+</div>
+<div data-bbox="25 730 446 751" data-label="Text">
+<p>Similarly, we find for a covariant vector,</p>
+</div>
+<div data-bbox="352 753 959 794" data-label="Equation-Block">
+<math display="block">DA_i = \left( \frac{\partial A_i}{\partial x^l} - \Gamma_{il}^k A_k \right) dx^l. \quad (85.7)</math>
+</div>
+<div data-bbox="25 795 958 896" data-label="Text">
+<p>The expressions in parentheses in (85.6) and (85.7) are tensors, since when multiplied by the vector <math>dx^l</math> they give a vector. Clearly, these are the tensors which give the desired generalization of the concept of a derivative to curvilinear coordinates. These tensors are called the <i>covariant derivatives</i> of the vectors <math>A^i</math> and <math>A_i</math> respectively. We shall denote them by <math>A_{;k}^i</math> and <math>A_{i;k}</math>. Thus,</p>
+</div>
+<div data-bbox="305 894 957 915" data-label="Equation-Block">
+<math display="block">DA^i = A_{;i}^l dx^l; \quad DA_i = A_{i;i} dx^l, \quad (85.8)</math>
+</div>
+<div data-bbox="25 917 960 952" data-label="Footnote">
+<p>† This is precisely the coordinate system which we have in mind in arguments where we, for brevity’s sake, speak of a “galilean” system; still all the proofs remain applicable not only to flat, but also to curved 4-space.</p>
+</div>
+<div data-bbox="40 950 708 981" data-label="Footnote">
+<p>‡ In place of <math>\Gamma_{kl}^i</math> and <math>\Gamma_{i,kl}</math>, the symbols <math>\{^{kl}_i\}</math> and <math>[^{kl}_i]</math> are sometimes used.</p>
+</div>

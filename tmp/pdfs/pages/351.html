@@ -1,0 +1,66 @@
+<div data-bbox="23 19 87 38" data-label="Page-Header">§ 106</div>
+<div data-bbox="221 21 754 38" data-label="Page-Header">EQUATIONS OF MOTION, SECOND APPROXIMATION</div>
+<div data-bbox="922 21 963 37" data-label="Page-Header">339</div>
+<div data-bbox="25 49 963 90" data-label="Text">
+<p>no terms lower than <math>1/c^3</math>; differentiation with respect to <math>x^0 = ct</math> raises the order of smallness of quantities by unity.</p>
+</div>
+<div data-bbox="25 90 963 131" data-label="Text">
+<p>The main terms in <math>R_{00}</math> are of order <math>1/c^2</math>; in addition to them we must also keep terms of the next non-vanishing order <math>1/c^4</math>. A simple computation gives the result:</p>
+</div>
+<div data-bbox="23 136 960 225" data-label="Equation-Block">
+<math display="block">R_{00} = \frac{1}{c} \frac{\partial}{\partial t} \left( \frac{\partial h_0^\alpha}{\partial x^\alpha} - \frac{1}{2c} \frac{\partial h_\alpha^\alpha}{\partial t} \right) + \frac{1}{2} \Delta h_{00} + \frac{1}{2} h^{\alpha\beta} \frac{\partial^2 h_{00}}{\partial x^\alpha \partial x^\beta} - \frac{1}{4} \left( \frac{\partial h_{00}}{\partial x^\alpha} \right)^2 - \frac{1}{4} \frac{\partial h_{00}}{\partial x^\beta} \left( 2 \frac{\partial h_\beta^\alpha}{\partial x^\alpha} - \frac{\partial h_\alpha^\alpha}{\partial x^\beta} \right).</math>
+</div>
+<div data-bbox="25 232 960 273" data-label="Text">
+<p>In this computation we have still not used any auxiliary condition for the quantities <math>h_{ik}</math>. Making use of this freedom, we now impose the condition</p>
+</div>
+<div data-bbox="375 280 962 321" data-label="Equation-Block">
+<math display="block">\frac{\partial h_0^\alpha}{\partial x^\alpha} - \frac{1}{2c} \frac{\partial h_\alpha^\alpha}{\partial t} = 0, \quad (106.7)</math>
+</div>
+<div data-bbox="25 331 963 372" data-label="Text">
+<p>as a result of which all the terms containing the components <math>h_{0\alpha}</math> drop out of <math>R_{00}</math>. In the remaining terms we substitute</p>
+</div>
+<div data-bbox="260 380 683 421" data-label="Equation-Block">
+<math display="block">h_\alpha^\beta = -\frac{2}{c^2} \phi \delta_\alpha^\beta, \quad h_{00} = \frac{2}{c^2} \phi + O\left(\frac{1}{c^4}\right),</math>
+</div>
+<div data-bbox="25 429 414 448" data-label="Text">
+<p>and obtain, to the required accuracy,</p>
+</div>
+<div data-bbox="283 454 963 493" data-label="Equation-Block">
+<math display="block">R_{00} = \frac{1}{2} \Delta h_{00} + \frac{2}{c^4} \phi \Delta \phi - \frac{2}{c^4} (\nabla \phi)^2, \quad (106.8)</math>
+</div>
+<div data-bbox="25 504 963 564" data-label="Text">
+<p>where we have gone over to three-dimensional notation. In computing the components <math>R_{0\alpha}</math> it is sufficient to keep only the terms of the first nonvanishing order—<math>1/c^3</math>. In similar fashion, we find:</p>
+</div>
+<div data-bbox="231 572 721 614" data-label="Equation-Block">
+<math display="block">R_{0\alpha} = \frac{1}{2c} \frac{\partial^2 h_\alpha^\beta}{\partial t \partial x^\beta} + \frac{1}{2} \frac{\partial^2 h_0^\beta}{\partial x^\alpha \partial x^\beta} - \frac{1}{2c} \frac{\partial^2 h_\beta^\alpha}{\partial t \partial x^\alpha} + \frac{1}{2} \Delta h_{0\alpha}</math>
+</div>
+<div data-bbox="25 625 421 645" data-label="Text">
+<p>and then, using the condition (106.7):</p>
+</div>
+<div data-bbox="354 655 962 696" data-label="Equation-Block">
+<math display="block">R_{0\alpha} = \frac{1}{2} \Delta h_{0\alpha} + \frac{1}{2c^3} \frac{\partial^2 \phi}{\partial t \partial x^\alpha}. \quad (106.9)</math>
+</div>
+<div data-bbox="51 709 824 730" data-label="Text">
+<p>Using the expressions (106.5)–(106.9), we now write the Einstein equations</p>
+</div>
+<div data-bbox="353 740 960 781" data-label="Equation-Block">
+<math display="block">R_{ik} = \frac{8\pi k}{c^4} \left( T_{ik} - \frac{1}{2} g_{ik} T \right). \quad (106.10)</math>
+</div>
+<div data-bbox="51 793 548 813" data-label="Text">
+<p>The time component of equation (106.10) gives:</p>
+</div>
+<div data-bbox="141 822 840 865" data-label="Equation-Block">
+<math display="block">\Delta h_{00} + \frac{4}{c^4} \phi \Delta \phi - \frac{4}{c^4} (\nabla \phi)^2 = \frac{8\pi k}{c^4} \sum_a m_a c^2 \left( 1 + \frac{5\phi_a}{c^2} + \frac{3v_a^2}{2c^2} \right) \delta(\mathbf{r} - \mathbf{r}_a);</math>
+</div>
+<div data-bbox="25 877 299 897" data-label="Text">
+<p>making use of the identity</p>
+</div>
+<div data-bbox="352 902 617 925" data-label="Equation-Block">
+<math display="block">4(\nabla \phi)^2 = 2\Delta(\phi^2) - 4\phi \Delta \phi</math>
+</div>
+<div data-bbox="25 935 489 955" data-label="Text">
+<p>and the equation of the Newtonian potential</p>
+</div>
+<div data-bbox="374 963 957 990" data-label="Equation-Block">
+<math display="block">\Delta \phi = 4\pi k \sum_a m_a \delta(\mathbf{r} - \mathbf{r}_a), \quad (106.11)</math>
+</div>

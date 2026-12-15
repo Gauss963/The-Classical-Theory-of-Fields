@@ -1,0 +1,46 @@
+<div data-bbox="27 4 74 23" data-label="Page-Header">§ 76</div>
+<div data-bbox="221 7 770 22" data-label="Page-Header">RADIATION DAMPING IN THE RELATIVISTIC CASE</div>
+<div data-bbox="925 4 967 21" data-label="Page-Header">211</div>
+<div data-bbox="25 42 116 60" data-label="Text">
+<p>particle:</p>
+</div>
+<div data-bbox="279 60 670 155" data-label="Equation-Block">
+<math display="block">\frac{du^i}{ds} = \frac{e}{mc^2} F^{ik} u_k,</math>
+<math display="block">\frac{d^2u^i}{ds^2} = \frac{e}{mc^2} \frac{\partial F^{ik}}{\partial x^l} u_k u^l + \frac{e^2}{m^2 c^4} F^{ik} F_{kl} u^l.</math>
+</div>
+<div data-bbox="23 167 964 228" data-label="Text">
+<p>In making substitutions, we must keep in mind that the product of the tensor <math>\partial F^{ik}/\partial x^l</math>, which is antisymmetric in the indices <math>i, k</math>, and the symmetric tensor <math>u_i u_k</math> gives identically zero. So,</p>
+</div>
+<div data-bbox="161 228 962 270" data-label="Equation-Block">
+<math display="block">g^i = \frac{2e^3}{3mc^3} \frac{\partial F^{ik}}{\partial x^l} u_k u^l - \frac{2e^4}{3m^2 c^5} F^{il} F_{kl} u^k + \frac{2e^4}{3m^2 c^5} (F_{kl} u^l)(F^{km} u_m) u^i. \quad (76.3)</math>
+</div>
+<div data-bbox="23 281 964 423" data-label="Text">
+<p>The integral of the four-force <math>g^i</math> over the world line of the motion of a charge, passing through a given field, must coincide (except for opposite sign) with the total four-momentum <math>\Delta P^i</math> of the radiation from the charge [just as the average value of the work of the force <math>\mathbf{f}</math> in the nonrelativistic case coincides with the intensity of dipole radiation; see (75.6)]. It is easy to check that this is actually so. The first term in (76.2) goes to zero on performing the integration, since at infinity the particle has no acceleration, i.e. <math>(du^i/ds) = 0</math>. We integrate the second term by parts and get:</p>
+</div>
+<div data-bbox="228 432 755 479" data-label="Equation-Block">
+<math display="block">- \int g^l ds = \frac{2e^2}{3c} \int u^k u^l \frac{d^2 u_k}{ds^2} ds = - \frac{2e^2}{3c} \int \frac{du_k}{ds} \frac{du^k}{ds} dx^l</math>
+</div>
+<div data-bbox="28 494 404 514" data-label="Text">
+<p>which coincides exactly with (73.4).</p>
+</div>
+<div data-bbox="26 514 960 613" data-label="Text">
+<p>When the velocity of the particle approaches the velocity of light, those terms in the space components of the four-vector (76.3) increase most rapidly which contain the components of the four-velocity in the third degree. Therefore, keeping only these terms in (76.3) and using the relation (9.18) between the space components of the four-vector <math>g^i</math> and the three-dimensional force <math>\mathbf{f}</math>, we find for the latter:</p>
+</div>
+<div data-bbox="325 623 606 664" data-label="Equation-Block">
+<math display="block">\mathbf{f} = \frac{2e^4}{3m^2 c^5} (F_{kl} u^l)(F^{km} u_m) \mathbf{n},</math>
+</div>
+<div data-bbox="25 678 964 736" data-label="Text">
+<p>where <math>\mathbf{n}</math> is a unit vector in the direction of <math>\mathbf{v}</math>. Consequently, in this case the force <math>\mathbf{f}</math> is opposite to the velocity of the particle; choosing the latter as the <math>X</math> axis, and writing out the four-dimensional expressions, we obtain:</p>
+</div>
+<div data-bbox="277 748 964 813" data-label="Equation-Block">
+<math display="block">f_x = - \frac{2e^4}{3m^2 c^4} \frac{(E_y - H_z)^2 + (E_z + H_y)^2}{1 - \frac{v^2}{c^2}} \quad (76.4)</math>
+</div>
+<div data-bbox="25 822 700 843" data-label="Text">
+<p>(where we have set <math>v = c</math> everywhere except in the denominator).</p>
+</div>
+<div data-bbox="25 843 964 883" data-label="Text">
+<p>We see that for an ultrarelativistic particle, the radiation damping is proportional to the square of its energy.</p>
+</div>
+<div data-bbox="25 883 964 984" data-label="Text">
+<p>Let us call attention to the following interesting situation. Earlier we pointed out that the expression obtained for the radiation damping is applicable only to fields which (in the reference system <math>K_0</math>, in which the particle is at rest) are small compared with <math>m^2 c^4/e^3</math>. Let <math>F</math> be the order of magnitude of the external field in the reference system <math>K</math>, in which the particle moves with velocity <math>v</math>. Then in the <math>K_0</math> frame, the field has the order of magnitude</p>
+</div>

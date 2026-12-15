@@ -1,0 +1,64 @@
+<div data-bbox="31 9 77 28" data-label="Page-Header">§ 67</div>
+<div data-bbox="388 13 604 28" data-label="Page-Header">DIPOLE RADIATION</div>
+<div data-bbox="926 13 967 30" data-label="Page-Header">177</div>
+<div data-bbox="419 41 569 59" data-label="Section-Header">PROBLEMS</div>
+<div data-bbox="52 68 942 92" data-label="List-Group">
+<p>1. Find the radiation from a dipole <math>\mathbf{d}</math>, rotating in a plane with constant angular velocity <math>\Omega</math>. †</p>
+</div>
+<div data-bbox="52 86 744 105" data-label="Text">
+<p><i>Solution:</i> Choosing the plane of the rotation as the <math>x</math>, <math>y</math> plane, we have:</p>
+</div>
+<div data-bbox="331 113 661 132" data-label="Equation-Block">
+<math display="block">d_z = d_0 \cos \Omega t, \quad d_y = d_0 \sin \Omega t.</math>
+</div>
+<div data-bbox="28 139 967 191" data-label="Text">
+<p>Since these functions are monochromatic, the radiation is also monochromatic, with frequency <math>\omega = \Omega</math>. From formula (67.7) we find for the angular distribution of the radiation (averaged over the period of the rotation):</p>
+</div>
+<div data-bbox="368 190 616 226" data-label="Equation-Block">
+<math display="block">\bar{dI} = \frac{d_0^2 \Omega^4}{8\pi c^3} (1 + \cos^2 \theta) do,</math>
+</div>
+<div data-bbox="28 236 964 256" data-label="Text">
+<p>where <math>\theta</math> is the angle between the direction <math>\mathbf{n}</math> of the radiation and the <math>z</math> axis. The total radiation is</p>
+</div>
+<div data-bbox="437 265 549 299" data-label="Equation-Block">
+<math display="block">\bar{I} = \frac{2d_0^2 \Omega^4}{3c^3}.</math>
+</div>
+<div data-bbox="26 310 964 379" data-label="Text">
+<p>The polarization of the radiation is along the vector <math>\mathbf{d} \times \mathbf{n} = \omega^2 \mathbf{n} \times \mathbf{d}</math>. Resolving it into components in the <math>\mathbf{n}</math>, <math>z</math> plane and perpendicular to it, we find that the radiation is elliptically polarized, and that the ratio of the axes of the ellipse is equal to <math>n_z = \cos \theta</math>; in particular, the radiation along the <math>z</math> axis is circularly polarized.</p>
+</div>
+<div data-bbox="26 377 964 429" data-label="Text">
+<p>2. Determine the angular distribution of the radiation from a system of charges, moving as a whole (with velocity <math>\mathbf{v}</math>), if the distribution of the radiation is known in the reference system in which the system is at rest as a whole.</p>
+</div>
+<div data-bbox="48 428 177 445" data-label="Text">
+<p><i>Solution:</i> Let</p>
+</div>
+<div data-bbox="258 444 680 463" data-label="Equation-Block">
+<math display="block">dI' = f(\cos \theta', \phi') do', \quad do' = d(\cos \theta') d\phi'</math>
+</div>
+<div data-bbox="25 472 962 541" data-label="Text">
+<p>be the intensity of the radiation in the <math>K'</math> frame which is attached to the moving charge system (<math>\theta'</math>, <math>\phi'</math> are the polar coordinates; the polar axis is along the direction of motion of the system). The energy <math>d\sigma</math> radiated during a time interval <math>dt</math> in the fixed (laboratory) reference frame <math>K</math>, is related to the energy <math>d\sigma'</math> radiated in the <math>K'</math> system by the transformation formula</p>
+</div>
+<div data-bbox="316 551 667 631" data-label="Equation-Block">
+<math display="block">d\sigma' = \frac{d\sigma - \mathbf{V} \cdot d\mathbf{P}}{\sqrt{1 - \frac{V^2}{c^2}}} = d\sigma \frac{1 - \frac{V}{c} \cos \theta}{\sqrt{1 - \frac{V^2}{c^2}}}</math>
+</div>
+<div data-bbox="24 638 960 706" data-label="Text">
+<p>(the momentum of radiation propagating in a given direction is related to its energy by the equation <math>|d\mathbf{P}| = d\sigma/c</math>). The polar angles, <math>\theta</math>, <math>\theta'</math> of the direction of the radiation in the <math>K</math> and <math>K'</math> frames are related by formulas (5.6), and the azimuths <math>\phi</math> and <math>\phi'</math> are equal. Finally, the time interval <math>dt'</math> in the <math>K'</math> system corresponds to the time</p>
+</div>
+<div data-bbox="410 711 567 772" data-label="Equation-Block">
+<math display="block">dt = \frac{dt'}{\sqrt{1 - \frac{V^2}{c^2}}}</math>
+</div>
+<div data-bbox="23 770 179 788" data-label="Text">
+<p>in the <math>K</math> system.</p>
+</div>
+<div data-bbox="48 787 696 806" data-label="Text">
+<p>As a result, we find for the intensity <math>dI = (d\sigma/dt) do</math> in the <math>K</math> system:</p>
+</div>
+<div data-bbox="266 812 713 893" data-label="Equation-Block">
+<math display="block">dI = \frac{\left(1 - \frac{V^2}{c^2}\right)^2}{\left(1 - \frac{V}{c} \cos \theta\right)^3} f \left( \frac{\cos \theta - \frac{V}{c}}{1 - \frac{V}{c} \cos \theta}, \phi \right) do.</math>
+</div>
+<div data-bbox="45 900 955 920" data-label="Text">
+<p>Thus, for a dipole moving along the direction of its own axis, <math>f = \text{const} \cdot \sin^2 \theta'</math>, and by using the</p>
+</div>
+<div data-bbox="23 937 954 986" data-label="Footnote">
+<p>† The radiation from a rotator or a symmetric top which has a dipole moment is of this type. In the first case, <math>\mathbf{d}</math> is the total dipole moment of the rotator; in the second case <math>\mathbf{d}</math> is the projection of the dipole moment of the top on a plane perpendicular to its axis of precession (i.e. the direction of the total angular momentum).</p>
+</div>

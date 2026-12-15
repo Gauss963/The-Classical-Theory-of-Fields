@@ -1,0 +1,57 @@
+<div data-bbox="25 4 90 24" data-label="Page-Header">§ 106</div>
+<div data-bbox="224 7 761 24" data-label="Page-Header">EQUATIONS OF MOTION, SECOND APPROXIMATION</div>
+<div data-bbox="925 7 967 23" data-label="Page-Header">341</div>
+<div data-bbox="23 36 685 57" data-label="Text">
+<p>where <math>\mathbf{n}_a</math> is a unit vector along the direction of the vector <math>\mathbf{r} - \mathbf{r}_a</math>.</p>
+</div>
+<div data-bbox="23 57 964 96" data-label="Text">
+<p>The expressions (106.1), (106.13) and (106.15) are sufficient for computing the required Lagrangian to terms of second order.</p>
+</div>
+<div data-bbox="23 98 970 137" data-label="Text">
+<p>The Lagrangian for a single body, in a gravitational field produced by other bodies and assumed to be given, is</p>
+</div>
+<div data-bbox="138 142 791 185" data-label="Equation-Block">
+<math display="block">L_a = -m_a c \frac{ds}{dt} = -m_a c^2 \left( 1 + h_{00} + 2h_{0a} \frac{v_a^a}{c} - \frac{v_a^2}{c^2} + h_{ab} \frac{v_a^a v_a^b}{c^2} \right)^{1/2}.</math>
+</div>
+<div data-bbox="23 191 964 232" data-label="Text">
+<p>Expanding the square root and dropping the irrelevant constant <math>-m_a c^2</math>, we rewrite this expression, to the required accuracy, as</p>
+</div>
+<div data-bbox="114 236 964 303" data-label="Equation-Block">
+<math display="block">L_a = \frac{m_a v_a^2}{2} + \frac{m_a v_a^4}{8c^2} - m_a c^2 \left( \frac{h_{00}}{2} + h_{0a} \frac{v_a^a}{c} + \frac{1}{2c^2} h_{ab} v_a^a v_a^b - \frac{h_{00}^2}{8} + \frac{h_{00}}{4c^2} v_a^2 \right). \quad (106.16)</math>
+</div>
+<div data-bbox="23 306 964 367" data-label="Text">
+<p>Here the values of all the <math>h_{ik}</math> are taken at the point <math>\mathbf{r}_a</math>; again we must drop terms which become infinite, which amounts to a "renormalization" of the mass <math>m_a</math> appearing as a coefficient in <math>L_a</math>.</p>
+</div>
+<div data-bbox="23 367 966 468" data-label="Text">
+<p>The further course of the calculations is the following. The total Lagrangian of the system is, of course, not equal to the sum of the Lagrangians <math>L_a</math> for the individual bodies, but must be constructed so that it leads to the correct values of the forces <math>\mathbf{f}_a</math> acting on each of the bodies for <math>\mathbf{a}</math> given motion of the others. For this purpose we compute the forces <math>\mathbf{f}_a</math> by differentiating the Lagrangian <math>L_a</math>:</p>
+</div>
+<div data-bbox="395 469 555 511" data-label="Equation-Block">
+<math display="block">\mathbf{f}_a = \left( \frac{\partial L_a}{\partial \mathbf{r}} \right)_{\mathbf{r}=\mathbf{r}_a}</math>
+</div>
+<div data-bbox="23 517 964 578" data-label="Text">
+<p>the differentiation is carried out with respect to the running coordinate <math>\mathbf{r}</math> of the "field point" in the expressions for <math>h_{ik}</math>). It is then easy to form the total Lagrangian <math>L</math>, from which all of the forces <math>\mathbf{f}_a</math> are obtained by taking the partial derivatives <math>\partial L / \partial \mathbf{r}_a</math>.</p>
+</div>
+<div data-bbox="23 578 962 618" data-label="Text">
+<p>Omitting the simple intermediate computations, we give immediately the final result for the Lagrangian:†</p>
+</div>
+<div data-bbox="23 624 963 720" data-label="Equation-Block">
+<math display="block">L = \sum_a \frac{m_a v_a^2}{2} \left( 1 + 3 \sum_b \frac{k m_b}{c^2 r_{ab}} \right) + \sum_a \frac{m_a v_a^4}{8c^2} + \sum_a \sum_b \frac{k m_a m_b}{2 r_{ab}} - \\ - \sum_a \sum_b \frac{k m_a m_b}{4c^2 r_{ab}} [7\mathbf{v}_a \cdot \mathbf{v}_b + (\mathbf{v}_a \cdot \mathbf{n}_{ab})(\mathbf{v}_b \cdot \mathbf{n}_{ab})] - \sum_a \sum_b \sum_c \frac{k^2 m_a m_b m_c}{2c^2 r_{ab} r_{ac}}, \quad (106.17)</math>
+</div>
+<div data-bbox="23 726 963 766" data-label="Text">
+<p>where <math>r_{ab} = |\mathbf{r}_a - \mathbf{r}_b|</math>, <math>\mathbf{n}_{ab}</math> is a unit vector along the direction <math>\mathbf{r}_a - \mathbf{r}_b</math>, and the prime on the summation sign means that we should omit the term with <math>b = a</math> or <math>c = a</math>.</p>
+</div>
+<div data-bbox="420 813 571 831" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="53 842 889 861" data-label="Text">
+<p>1. Find the action function for the gravitational field in the Newtonian approximation.</p>
+</div>
+<div data-bbox="29 859 964 893" data-label="Text">
+<p><i>Solution:</i> Using the <math>g_{ik}</math> from (106.3), we find from the general formula (93.3), <math>G = (2/c^4)(\nabla\varphi)^2</math>, so that the action for the field is</p>
+</div>
+<div data-bbox="350 893 639 933" data-label="Equation-Block">
+<math display="block">S_g = -\frac{1}{8\pi k} \int \int (\nabla\varphi)^2 dV dt.</math>
+</div>
+<div data-bbox="29 951 967 985" data-label="Footnote">
+<p>† The equations of motion corresponding to this Lagrangian were first obtained by A. Einstein, L. Infeld and B. Hoffmann (1938) and by A. Eddington and G. Clark (1938).</p>
+</div>

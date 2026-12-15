@@ -1,0 +1,58 @@
+<div data-bbox="31 11 74 28" data-label="Page-Header">
+<p>202</p>
+</div>
+<div data-bbox="264 14 734 28" data-label="Page-Header">
+<p>RADIATION OF ELECTROMAGNETIC WAVES</p>
+</div>
+<div data-bbox="918 11 967 30" data-label="Page-Header">
+<p>§ 74</p>
+</div>
+<div data-bbox="31 40 964 81" data-label="Text">
+<p>out in finite form. By a series of transformations, making use of certain relations from the theory of Bessel functions, the required integral can be written in the following form:</p>
+</div>
+<div data-bbox="146 89 964 166" data-label="Equation-Block">
+<math display="block">I_n = \frac{2e^4 H^2 \left(1 - \frac{v^2}{c^2}\right)}{m^2 c^2 v} \left[ \frac{nv^2}{c^2} J_{2n}' \left( \frac{2nv}{c} \right) - n^2 \left(1 - \frac{v^2}{c^2}\right) \int_0^c J_{2n}(2n\xi) d\xi \right]. \quad (74.9)</math>
+</div>
+<div data-bbox="31 170 964 209" data-label="Text">
+<p>We consider in more detail the ultrarelativistic case where the velocity of motion of the particle is close to the velocity of light.</p>
+</div>
+<div data-bbox="31 210 964 250" data-label="Text">
+<p>Setting <math>v = c</math> in the numerator of (74.2), we find that in the ultrarelativistic case the total intensity of the synchrotron radiation is proportional to the square of the particle energy <math>\mathcal{E}</math>:</p>
+</div>
+<div data-bbox="383 259 964 302" data-label="Equation-Block">
+<math display="block">I = \frac{2e^4 H^2}{3m^2 c^3} \left( \frac{\mathcal{E}}{mc^2} \right)^2. \quad (74.10)</math>
+</div>
+<div data-bbox="31 312 964 394" data-label="Text">
+<p>The angular distribution of the radiation is highly anisotropic. The radiation is concentrated mainly in the plane of the orbit. The “width” <math>\Delta\theta</math> of the angular range within which most of the radiation is included is easily evaluated from the condition <math>1 - (v^2/c^2) \cos^2 \theta \sim 1 - (v^2/c^2)</math>, writing <math>\theta = \pi/2 \pm \Delta\theta</math>, <math>\sin \theta \cong 1 - (\Delta\theta)^2/2</math>. It is clear that†</p>
+</div>
+<div data-bbox="360 399 964 442" data-label="Equation-Block">
+<math display="block">\Delta\theta \sim \sqrt{1 - \frac{v^2}{c^2}} = \frac{mc^2}{\mathcal{E}}. \quad (74.11)</math>
+</div>
+<div data-bbox="31 451 964 512" data-label="Text">
+<p>We shall see below that in the ultrarelativistic case the main role in the radiation is played by frequencies with large <math>n</math> (Arzimovich and Pomeranchuk, 1945). We can therefore use the asymptotic formula (70.9), according to which:</p>
+</div>
+<div data-bbox="312 520 964 562" data-label="Equation-Block">
+<math display="block">J_{2n}(2n\xi) \cong \frac{1}{\sqrt{\pi n^3}} \Phi[n^3(1 - \xi^2)]. \quad (74.12)</math>
+</div>
+<div data-bbox="31 575 964 615" data-label="Text">
+<p>Substituting in (74.9), we get the following formula for the spectral distribution of the radiation for large values of <math>n</math>:‡</p>
+</div>
+<div data-bbox="266 624 964 755" data-label="Equation-Block">
+<math display="block">I_n = - \frac{2e^4 H^2 \frac{mc^2}{\mathcal{E}} u^4}{\sqrt{\pi m^2 c^3}} \left\{ \Phi'(u) + \frac{u}{2} \int_u^\infty \Phi(u) du \right\}, \quad (74.13)</math>
+<math display="block">u = n^3 \left( \frac{mc^2}{\mathcal{E}} \right)^2.</math>
+</div>
+<div data-bbox="31 759 964 799" data-label="Text">
+<p>For <math>u \rightarrow 0</math> the function in the curly brackets approaches the constant limit <math>\Phi'(0) = -0.4587 \dots</math> Therefore for <math>u \ll 1</math>, we have</p>
+</div>
+<div data-bbox="31 811 964 858" data-label="Footnote">
+<p>† This result is, of course, in agreement with the angular distribution of the instantaneous intensity which we found in the preceding section [see (73.12)]; however, the reader should not confuse the angle <math>\theta</math> of this section with the angle <math>\theta</math> between <math>\mathbf{n}</math> and <math>\mathbf{v}</math> in § 73!</p>
+</div>
+<div data-bbox="31 856 964 918" data-label="Footnote">
+<p>‡ In making the substitution, the limit <math>n^{2/3}</math> of the integral can be changed to infinity, to within the required accuracy; we have also set <math>v = c</math> wherever possible. Even though values of <math>\xi</math> close to 1 are important in the integral (74.9), the use of formula (74.12) is still permissible, since the integral converges rapidly at the lower limit.</p>
+</div>
+<div data-bbox="51 917 520 934" data-label="Footnote">
+<p>§ From the definition of the Airy function, we have:</p>
+</div>
+<div data-bbox="182 937 812 983" data-label="Equation-Block">
+<math display="block">\Phi'(0) = - \frac{1}{\sqrt{\pi}} \int_0^\infty \xi \sin \frac{\xi^3}{3} d\xi = - \frac{1}{\sqrt{\pi} \cdot 3^{1/3}} \int_0^\infty x^{-1/3} \sin x dx = - \frac{3^{1/6} \Gamma(\frac{3}{2})}{2\sqrt{\pi}}.</math>
+</div>

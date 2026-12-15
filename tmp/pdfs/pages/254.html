@@ -1,0 +1,69 @@
+<div data-bbox="39 7 82 24" data-label="Page-Header">242</div>
+<div data-bbox="297 9 716 25" data-label="Page-Header">PARTICLE IN A GRAVITATIONAL FIELD</div>
+<div data-bbox="922 7 976 26" data-label="Page-Header">§ 86</div>
+<div data-bbox="37 38 974 98" data-label="Text">
+<p><b>so that it does not change the value of any tensor (including the tensor <math>g_{ik}</math>) at the given point, so that we can make the Christoffel symbols vanish at the same time as we bring the <math>g_{ik}</math> to galilean form.</b></p>
+</div>
+<div data-bbox="37 124 707 143" data-label="Section-Header">
+<p>§ 86. <b>The relation of the Christoffel symbols to the metric tensor</b></p>
+</div>
+<div data-bbox="37 153 974 192" data-label="Text">
+<p>Let us show that the covariant derivative of the metric tensor <math>g_{ik}</math> is zero. To do this we note that the relation</p>
+</div>
+<div data-bbox="414 194 562 214" data-label="Equation-Block">
+<math display="block">DA_i = g_{ik}DA^k</math>
+</div>
+<div data-bbox="37 216 920 239" data-label="Text">
+<p>is valid for the vector <math>DA_i</math>, as for any vector. On the other hand, <math>A_i = g_{ik}A^k</math>, so that</p>
+</div>
+<div data-bbox="321 243 684 265" data-label="Equation-Block">
+<math display="block">DA_i = D(g_{ik}A^k) = g_{ik}DA^k + A^k Dg_{ik}.</math>
+</div>
+<div data-bbox="37 270 881 292" data-label="Text">
+<p>Comparing with <math>DA_i = g_{ik}DA^k</math>, and remembering that the vector <math>A^k</math> is arbitrary,</p>
+</div>
+<div data-bbox="438 299 536 318" data-label="Equation-Block">
+<math display="block">Dg_{ik} = 0.</math>
+</div>
+<div data-bbox="37 316 393 335" data-label="Text">
+<p>Therefore the covariant derivative</p>
+</div>
+<div data-bbox="438 341 974 359" data-label="Equation-Block">
+<math display="block">g_{ik;l} = 0. \quad (86.1)</math>
+</div>
+<div data-bbox="37 361 808 383" data-label="Text">
+<p>Thus <math>g_{ik}</math> may be considered as a constant during covariant differentiation.</p>
+</div>
+<div data-bbox="37 382 974 423" data-label="Text">
+<p>The equation <math>g_{ik;l} = 0</math> can be used to express the Christoffel symbols <math>\Gamma_{kl}^i</math> in terms of the metric tensor <math>g_{ik}</math>. To do this we write in accordance with the general definition (85.14):</p>
+</div>
+<div data-bbox="225 426 776 466" data-label="Equation-Block">
+<math display="block">g_{ik;l} = \frac{\partial g_{ik}}{\partial x^l} - g_{mk} \Gamma_{il}^m - g_{im} \Gamma_{kl}^m = \frac{\partial g_{ik}}{\partial x^l} - \Gamma_{k,il} - \Gamma_{i,kl} = 0.</math>
+</div>
+<div data-bbox="37 471 974 512" data-label="Text">
+<p>Thus the derivatives of <math>g_{ik}</math> are expressed in terms of the Christoffel symbols.<sup>†</sup> We write the values of the derivatives of <math>g_{ik}</math>, permuting the indices <math>i, k, l</math>:</p>
+</div>
+<div data-bbox="369 515 612 642" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial g_{ik}}{\partial x^l} &amp;= \Gamma_{k,il} + \Gamma_{i,kl}, \\ \frac{\partial g_{il}}{\partial x^k} &amp;= \Gamma_{i,kl} + \Gamma_{l,ik}, \\ -\frac{\partial g_{kl}}{\partial x^i} &amp;= -\Gamma_{l,ki} - \Gamma_{k,li}. \end{aligned}</math>
+</div>
+<div data-bbox="37 645 868 669" data-label="Text">
+<p>Taking half the sum of these equations, we find (remembering that <math>\Gamma_{i,kl} = \Gamma_{i,lk}</math>)</p>
+</div>
+<div data-bbox="340 670 972 711" data-label="Equation-Block">
+<math display="block">\Gamma_{i,kl} = \frac{1}{2} \left( \frac{\partial g_{ik}}{\partial x^l} + \frac{\partial g_{il}}{\partial x^k} - \frac{\partial g_{kl}}{\partial x^i} \right). \quad (86.2)</math>
+</div>
+<div data-bbox="37 711 556 737" data-label="Text">
+<p>From this we have for the symbols <math>\Gamma_{kl}^i = g^{im} \Gamma_{m,kl}</math>,</p>
+</div>
+<div data-bbox="316 743 972 785" data-label="Equation-Block">
+<math display="block">\Gamma_{kl}^i = \frac{1}{2} g^{im} \left( \frac{\partial g_{mk}}{\partial x^l} + \frac{\partial g_{ml}}{\partial x^k} - \frac{\partial g_{kl}}{\partial x^i} \right). \quad (86.3)</math>
+</div>
+<div data-bbox="37 788 972 827" data-label="Text">
+<p>These formulas give the required expressions for the Christoffel symbols in terms of the metric tensor.</p>
+</div>
+<div data-bbox="32 827 972 951" data-label="Text">
+<p>We now derive an expression for the contracted Christoffel symbol <math>\Gamma_{ki}^i</math> which will be important later on. To do this we calculate the differential <math>dg</math> of the determinant <math>g</math> made up from the components of the tensor <math>g_{ik}</math>; <math>dg</math> can be obtained by taking the differential of each component of the tensor <math>g_{ik}</math> and multiplying it by its coefficient in the determinant, i.e. by the corresponding minor. On the other hand, the components of the tensor <math>g^{ik}</math> reciprocal to <math>g_{ik}</math> are equal to the minors of the determinant of the <math>g_{ik}</math>, divided by the determinant.</p>
+</div>
+<div data-bbox="32 952 968 987" data-label="Footnote">
+<p><sup>†</sup> Choosing a locally-geodesic system of coordinates therefore means that at the given point all the first derivatives of the components of the metric tensor vanish.</p>
+</div>

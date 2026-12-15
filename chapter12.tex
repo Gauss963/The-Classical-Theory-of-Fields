@@ -1,0 +1,1117 @@
+% Source PDF 307
+\chapter{The Field of Gravitating Bodies}
+\origpage{295}%
+\section{Newton's law}
+
+In the Einstein field equations we now carry out the transition to the limit of non-relativistic mechanics. As was stated in \S{}87, the assumption of small velocities of all particles requires also that the gravitational field be weak.
+
+The expression for the component $g_{00}$ of the metric tensor (the only one which we need) was found, for the limiting case which we are considering, in \S{}87:
+\[g_{00} = 1 + \frac{2\phi}{c^2}.\]
+Further, we can use for the components of the energy-momentum tensor the expression (35.4) $T_i^k = \mu c^2 u_i u^k$, where $\mu$ is the mass density of the body (the sum of the rest masses of the particles in a unit volume; we drop the subscript 0 on $\mu$). As for the four-velocity $u^i$, since the macroscopic motion is also considered to be slow, we must neglect all its space components and retain only the time component, that is, we must set $u^\alpha = 0$, $u^0 = u_0 = 1$. Of all the components $T_i^k$, there thus remains only
+\[T_0^0 = \mu c^2.\tag{99.1}\]
+The scalar $T = T_i^i$ will be equal to this same value $\mu c^2$.
+
+We write the field equations in the form (95.8):
+\[R_i^k = \frac{8\pi k}{c^4} \left( T_i^k - \frac{1}{2} \delta_i^k T \right);\]
+for $i = k = 0$
+\[R_0^0 = \frac{4\pi k}{c^2} \mu.\]
+One easily verifies that in the approximation we are considering all the other equations vanish identically.
+
+For the calculation of $R_0^0$ from the general formula (92.7), we note that terms containing products of the quantities $\Gamma_{kl}^i$ are in every case quantities of the second order. Terms containing derivatives with respect to $x^0 = ct$ are small (compared with terms with derivatives with respect to the coordinates $x^\alpha$) since they contain extra powers of $1/c$. As a result, there remains $R_{00} = R_0^0 = \partial \Gamma_{00}^\alpha / \partial x^\alpha$. Substituting
+% Source PDF 308
+\origpage{296}%
+\[\Gamma_{00}^\alpha \simeq -\frac{1}{2} g^{\alpha\beta} \frac{\partial g_{00}}{\partial x^\beta} = \frac{1}{c^2} \frac{\partial \phi}{\partial x^\alpha}\]
+we find
+\[R_0^0 = \frac{1}{c^2} \frac{\partial^2 \phi}{\partial x^{\alpha 2}} = \frac{1}{c^2} \Delta \phi.\]
+Thus the Einstein equations give
+\[\Delta \phi = 4\pi k \mu.\tag{99.2}\]
+This is the equation of the gravitational field in nonrelativistic mechanics. It is completely analogous to the Poisson equation (36.4) for the electric potential, where here in place of the charge density we have the mass density multiplied by $-k$. Therefore we can immediately write the general solution of equation (99.2) by analogy with (36.8) in the form
+\[\phi = -k \int \frac{\mu \dd V}{R}.\tag{99.3}\]
+This formula determines the potential of the gravitational field of an arbitrary mass distribution in the nonrelativistic approximation.
+
+In particular, we have for the potential of the field of a single particle of mass $m$
+\[\phi = -\frac{km}{R}\tag{99.4}\]
+and, consequently, the force $F = -m'(\partial\phi/\partial R)$, acting in this field on another particle (mass $m'$), is equal to
+\[F = -\frac{kmm'}{R^2}.\tag{99.5}\]
+This is the well-known \emph{law of attraction of Newton}.
+
+The potential energy of a particle in a gravitational field is equal to its mass multiplied by the potential of the field, in analogy to the fact that the potential energy in an electric field is equal to the product of the charge and the potential of the field. Therefore, we may write, by analogy with (37.1), for the potential energy of an arbitrary mass distribution, the expression
+\[U = \frac{1}{2} \int \mu \phi \dd V.\tag{99.6}\]
+For the Newtonian potential of a constant gravitational field at large distances from the masses producing it, we can give an expansion analogous to that obtained in \S{}\S{}40--41 for the electrostatic field. We choose the coordinate origin at the inertial center of the masses. Then the integral $\int \mu \mathbf r \dd V$, which is analogous to the dipole moment of a system of charges, vanishes identically. Thus, unlike the case of the electrostatic field, in the case of the gravitational field we can always eliminate the ``dipole terms''. Consequently, the expansion of the potential $\phi$ has the form:
+\[\phi = -k \left\{ \frac{M}{R_0} + \frac{1}{6} D_{\alpha\beta} \frac{\partial^2}{\partial X_\alpha \partial X_\beta} \frac{1}{R_0} + \dots \right\}\tag{99.7}\]
+where $M = \int \mu \dd V$ is the total mass of the system, and the quantity
+\[D_{\alpha\beta} = \int \mu(3x_\alpha x_\beta - r^2 \delta_{\alpha\beta}) \dd V\tag{99.8}\]
+may be called the \emph{mass quadrupole moment tensor}.\fn{We here write all indices $\alpha, \beta$ as subscripts, not distinguishing between co- and contravariant components, in accordance with the fact that all operations are carried out in ordinary Newtonian (Euclidean) space.} It is related to the usual \emph{moment of}
+
+% Source PDF 309
+\origpage{297}%
+\emph{inertia tensor}
+\[J_{\alpha\beta} = \int \mu(r^2 \delta_{\alpha\beta} - x_\alpha x_\beta) \dd V\]
+by the obvious relation
+\[D_{\alpha\beta} = J_{\gamma\gamma} \delta_{\alpha\beta} - 3J_{\alpha\beta}.\tag{99.9}\]
+The determination of the Newtonian potential from a given distribution of masses is the subject of one of the branches of mathematical physics; the exposition of the various methods for this is not the subject of the present book. Here we shall for reference purposes give only the formulas for the potential of the gravitational field produced by a homogeneous ellipsoidal body.
+
+Let the surface of the ellipsoid be given by the equation
+\[\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1, \quad a > b > c.\tag{99.10}\]
+Then the potential of the field at an arbitrary point outside the body is given by the following formula:
+\[\begin{aligned} \varphi &= -\pi\mu abck \int_{\xi}^{\infty} \left( 1 - \frac{x^2}{a^2+s} + \frac{y^2}{b^2+s} - \frac{z^2}{c^2+s} \right) \frac{\dd s}{R_s} \\ R_s &= \sqrt{(a^2+s)(b^2+s)(c^2+s)}, \end{aligned}\tag{99.11}\]
+where $\xi$ is the positive root of the equation
+\[\frac{x^2}{a^2+\xi} + \frac{y^2}{b^2+\xi} + \frac{z^2}{c^2+\xi} = 1.\tag{99.12}\]
+The potential of the field in the interior of the ellipsoid is given by the formula
+\[\varphi = -\pi\mu abck \int_0^{\infty} \left( 1 - \frac{x^2}{a^2+s} - \frac{y^2}{b^2+s} - \frac{z^2}{c^2+s} \right) \frac{\dd s}{R_s},\tag{99.13}\]
+which differs from (99.11) in having the lower limit replaced by zero; we note that this expression is a quadratic function of the coordinates $x, y, z$.
+
+The gravitational energy of the body is obtained, according to (99.6), by integrating the expression (99.13) over the volume of the ellipsoid. This integral can be done by elementary methods,\fn{The integration of the squares $x^2, y^2, z^2$ is most simply done by making the substitution $x = ax'$, $y = by'$, $z = cz'$, which reduces the integral over the volume of the ellipsoid to an integral over the volume of the unit sphere.} and gives:
+\[\begin{aligned} U &= \frac{3km^2}{8} \int_0^{\infty} \left[ \frac{1}{5} \left( \frac{a^2}{a^2+s} + \frac{b^2}{b^2+s} + \frac{c^2}{c^2+s} \right) - 1 \right] \frac{\dd s}{R_s} \\ &= \frac{3km^2}{8} \int_0^{\infty} \left[ \frac{2}{5} s\dd \left( \frac{1}{R_s} \right) - \frac{2}{5} \frac{\dd s}{R_s} \right] \end{aligned}\]
+($m = \frac{4\pi}{3} abc \mu$ is the total mass of the body); integrating the first term by parts, we
+% Source PDF 310
+\origpage{298}%
+obtain finally:
+\[U = -\frac{3km^2}{10} \int_0^\infty \frac{\dd s}{R_s}.\tag{99.14}\]
+All the integrals appearing in formulas (99.11)--(99.14) can be expressed in terms of elliptic integrals of the first and second kind. For ellipsoids of rotation, these integrals are expressed in terms of elementary functions. In particular, the gravitational energy of an oblate ellipsoid of rotation ($a = b > c$) is
+\[U = -\frac{3km^2}{5\sqrt{a^2-c^2}} \cos^{-1} \frac{c}{a}\tag{99.15}\]
+and for a prolate ellipsoid of rotation ($a > b = c$):
+\[U = -\frac{3km^2}{5\sqrt{a^2-c^2}} \cosh^{-1} \frac{a}{c}.\tag{99.16}\]
+For a sphere ($a = c$) both formulas give the value $U = -3km^2/5a$, which, of course, can also be obtained by elementary methods.\fn{The potential of the field inside a homogeneous sphere of radius $a$ is
+\[\varphi = -2\pi k \mu \left( a^2 - \frac{r^2}{3} \right).\]}
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the equilibrium shape of a homogeneous gravitating mass of liquid which is rotating as a whole.
+
+\solution The condition of equilibrium is the constancy on the surface of the body of the sum of the gravitational potential and the potential of the centrifugal forces:
+\[\phi - \frac{\Omega^2}{2} (x^2 + y^2) = \text{const.}\]
+($\Omega$ is the angular velocity; the axis of rotation is the $z$ axis). The required shape is that of an oblate ellipsoid of rotation. To determine its parameters we substitute (99.13) in the condition of equilibrium, and eliminate $z^2$ by using equation (99.10); this gives:
+\[(x^2 + y^2) \left[ \int_0^\infty \frac{\dd s}{(a^2 + s)^2 \sqrt{c^2 + s}} - \frac{\Omega^2}{2\pi\mu k a^2 c} - \frac{c^2}{a^2} \int_0^\infty \frac{\dd s}{(a^2 + s)(c^2 + s)^{3/2}} \right] = \text{const.},\]
+from which it follows that the expression in the square brackets must vanish. Performing the integration, we get the equation
+\[\frac{(a^2 + 2c^2)c}{(a^2 - c^2)^{3/2}} \cos^{-1} \frac{c}{a} - \frac{3c^2}{a^2 - c^2} = \frac{\Omega^2}{2\pi k \mu} = \frac{25}{6} \left( \frac{4\pi}{3} \right)^{1/3} \frac{M^2 \mu^{1/3}}{m^{10/3} k} \left( \frac{c}{a} \right)^{4/3}\]
+($M = \frac{2}{5} m a^2 \Omega$ is the angular momentum of the body around the $z$ axis), which determines the ratio of the semiaxes $c/a$ for given $\Omega$ or $M$. The dependence of the ratio $c/a$ on $M$ is single-valued; $c/a$ increases monotonically with increasing $M$.
+
+However, it turns out that the symmetrical form which we have found is stable (with respect to small perturbations) only for not too large values of $M$.\fn{References to the literature concerning this question can be found in the book by H. Lamb, \emph{Hydrodynamics}, chap. XII.} The stability is lost for $M = 2.89 k^{1/2} m^{5/3} \mu^{-1/6}$ (when $c/a = 0.58$). With further increase of $M$, the equilibrium shape becomes a general ellipsoid with gradually decreasing values of $b/a$ and $c/a$ (from 1 and from 0.58, respectively). This shape in turn becomes unstable for $M = 3.84 k^{1/2} m^{5/3} \mu^{-1/6}$ (when $a:b:c = 1:0.43:0.34$).
+
+% Source PDF 311
+\origpage{299}%
+\section{The centrally symmetric gravitational field}
+
+Let us consider a gravitational field possessing central symmetry. Such a field can be produced by any centrally symmetric distribution of matter; for this, of course, not only the distribution but also the motion of the matter must be centrally symmetric, i.e.~the velocity at each point must be directed along the radius.
+
+The central symmetry of the field means that the space-time metric, that is, the expression for the interval $\dd s$, must be the same for all points located at the same distance from the center. In euclidean space this distance is equal to the radius vector; in a non-euclidean space, such as we have in the presence of a gravitational field, there is no quantity which has all the properties of the euclidean radius vector (for example to be equal both to the distance from the center and to the length of the circumference divided by $2\pi$). Therefore the choice of a ``radius vector'' is now arbitrary.
+
+If we use ``spherical'' space coordinates $r, \theta, \phi$, then the most general centrally symmetric expression for $\dd s^2$ is
+\[\dd s^2 = h(r, t) \dd r^2 + k(r, t)(\sin^2 \theta \dd \phi^2 + \dd \theta^2) + l(r, t) \dd t^2 + a(r, t) \dd r \dd t,\tag{100.1}\]
+where $a, h, k, l$ are certain functions of the ``radius vector'' $r$ and the ``time'' $t$. But because of the arbitrariness in the choice of a reference system in the general theory of relativity, we can still subject the coordinates to any transformation which does not destroy the central symmetry of $\dd s^2$; this means that we can transform the coordinates $r$ and $t$ according to the formulas
+\[r = f_1(r', t'), \quad t = f_2(r', t'),\]
+where $f_1, f_2$ are any functions of the new coordinates $r', t'$.
+
+Making use of this possibility, we choose the coordinate $r$ and the time $t$ in such a way that, first of all, the coefficient $a(r, t)$ of $\dd r \dd t$ in the expression for $\dd s^2$ vanishes and, secondly, the coefficient $k(r, t)$ becomes equal simply to $-r^2$.\fn{These conditions do not determine the choice of the time coordinate uniquely. It can still be subjected to an arbitrary transformation $t = f(t')$, not containing $r$.} The latter condition implies that the radius vector $r$ is defined in such a way that the circumference of a circle with center at the origin of coordinates is equal to $2\pi r$ (the element of arc of a circle in the plane $\theta = \pi/2$ is equal to $\dd l = r \dd \phi$). It will be convenient to write the quantities $h$ and $l$ in exponential form, as $-e^\lambda$ and $c^2 e^\nu$ respectively, where $\lambda$ and $\nu$ are some functions of $r$ and $t$. Thus we obtain the following expression for $\dd s^2$:
+\[\dd s^2 = e^\nu c^2 \dd t^2 - r^2(\dd \theta^2 + \sin^2 \theta \dd \phi^2) - e^\lambda \dd r^2.\tag{100.2}\]
+Denoting by $x^0, x^1, x^2, x^3$, respectively, the coordinates $ct, r, \theta, \phi$, we have for the nonzero components of the metric tensor the expressions
+\[g_{00} = e^\nu, \quad g_{11} = -e^\lambda, \quad g_{22} = -r^2, \quad g_{33} = -r^2 \sin^2 \theta.\]
+Clearly,
+\[g^{00} = e^{-\nu}, \quad g^{11} = -e^{-\lambda}, \quad g^{22} = -r^{-2}, \quad g^{33} = -r^{-2} \sin^{-2} \theta.\]
+With these values it is easy to calculate the $\Gamma_{kl}^i$ from formula (86.3). The calculation leads to the following expressions (the prime means differentiation with respect to $r$, while a dot on a symbol means differentiation with respect to $ct$):
+% Source PDF 312
+\origpage{300}%
+\[\begin{aligned}
+ \Gamma_{11}^1 &= \frac{\lambda'}{2}, & \Gamma_{10}^0 &= \frac{\nu'}{2}, & \Gamma_{33}^2 &= -\sin \theta \cos \theta, \\
+ \Gamma_{11}^0 &= \frac{\dot\lambda}{2} e^{\lambda-\nu}, & \Gamma_{22}^1 &= -r e^{-\lambda}, & \Gamma_{00}^1 &= \frac{\nu'}{2} e^{\nu-\lambda}, \\
+ \Gamma_{12}^2 &= \Gamma_{13}^3 = \frac{1}{r}, & \Gamma_{23}^3 &= \cot \theta, & \Gamma_{00}^0 &= \frac{\dot\nu}{2}. \\
+ \Gamma_{10}^1 &= \frac{\dot\lambda}{2}, & \Gamma_{33}^1 &= -r \sin^2 \theta e^{-\lambda}.
+ \end{aligned} \tag{100.3}\]
+All other components (except for those which differ from the ones we have written by a transposition of the indices $k$ and $l$) are zero.
+
+To get the equations of gravitation we must calculate the components of the tensor $R_k^i$ according to formula (92.7). A simple calculation leads to the following equations:
+\[\frac{8\pi k}{c^4} T_1^1 = -e^{-\lambda} \left( \frac{\nu'}{r} + \frac{1}{r^2} \right) + \frac{1}{r^2}, \tag{100.4}\]
+\[\frac{8\pi k}{c^4} T_2^2 = \frac{8\pi k}{c^4} T_3^3 = -\frac{1}{2} e^{-\lambda} \left( \nu'' + \frac{\nu'^2}{2} + \frac{\nu' - \lambda'}{r} - \frac{\nu' \lambda'}{2} \right) + \frac{1}{2} e^{-\nu} \left( \ddot{\lambda} + \frac{\dot{\lambda}^2}{2} - \frac{\dot{\lambda} \dot{\nu}}{2} \right) \tag{100.5}\]
+\[\frac{8\pi k}{c^4} T_0^0 = -e^{-\lambda} \left( \frac{1}{r^2} - \frac{\lambda'}{r} \right) + \frac{1}{r^2}, \tag{100.6}\]
+\[\frac{8\pi k}{c^4} T_0^1 = -e^{-\lambda} \frac{\dot\lambda}{r}. \tag{100.7}\]
+The other components of (95.6) vanish identically. Using (94.9), the components of the energy momentum tensor can be expressed in terms of the energy density $\epsilon$ of the matter, its pressure $p$, and the radial velocity $v$.
+
+The equations (100.4--7) can be integrated exactly in the very important case of a centrally symmetric field in vacuum, that is, outside of the masses producing the field. Setting the energy-momentum tensor equal to zero, we get the following equations:
+\[e^{-\lambda} \left( \frac{\nu'}{r} + \frac{1}{r^2} \right) - \frac{1}{r^2} = 0, \tag{100.8}\]
+\[e^{-\lambda} \left( \frac{\lambda'}{r} - \frac{1}{r^2} \right) + \frac{1}{r^2} = 0, \tag{100.9}\]
+\[\dot\lambda = 0 \tag{100.10}\]
+[we do not write the fourth equation, that is, equation (100.5), since it follows from the other three equations].
+
+From (100.10) we see directly that $\lambda$ does not depend on the time. Further, adding equations (100.8) and (100.9), we find $\lambda' + \nu' = 0$, that is,
+\[\lambda + \nu = f(t), \tag{100.11}\]
+where $f(t)$ is a function only of the time. But when we chose the interval $\dd s^2$ in the form (100.2), there still remained the possibility of an arbitrary transformation of the time of the form $t = f(t')$. Such a transformation is equivalent to adding to $\nu$ an arbitrary function of
+% Source PDF 313
+\origpage{301}%
+the time, and with its aid we can always make $f(t)$ in (100.11) vanish. And so, without any loss in generality, we can set $\lambda + \nu = 0$. Note that the centrally symmetric gravitational field in vacuum is automatically static.
+
+The equation (100.9) is easily integrated and gives:
+\[e^{-\lambda} = e^\nu = 1 + \frac{\text{const}}{r}.\tag{100.12}\]
+Thus, at infinity ($r \rightarrow \infty$), $e^{-\lambda} = e^\nu = 1$, that is, far from the gravitating bodies the metric automatically becomes galilean. The constant is easily expressed in terms of the mass of the body by requiring that at large distances, where the field is weak, Newton's law should hold.\fn{For the field in the interior of a spherical cavity in a centrally symmetric distribution, we must have $\text{const} = 0$, since otherwise the metric would have a singularity at $r = 0$. Thus the metric inside such a cavity is automatically galilean, i.e., there is no gravitational field in the interior of the cavity (just as in Newtonian theory).} In other words, we should have $g_{00} = 1 + (2\phi/c^2)$, where the potential $\phi$ has its Newtonian value (99.4) $\phi = -(km/r)$ ($m$ is the total mass of the bodies producing the field). From this it is clear that $\text{const} = -(2km/c^2)$. This quantity has the dimensions of length; it is called the \emph{gravitational radius} $r_g$ of the body:
+\[r_g = \frac{2km}{c^2}.\tag{100.13}\]
+Thus we finally obtain the space-time metric in the form:
+\[\dd s^2 = \left(1 - \frac{r_g}{r}\right) c^2 \dd t^2 - r^2(\sin^2 \theta \dd \phi^2 + \dd \theta^2) - \frac{\dd r^2}{1 - \frac{r_g}{r}}.\tag{100.14}\]
+This solution of the Einstein equations was found by K. Schwarzschild (1916). It completely determines the gravitational field in vacuum produced by any centrally-symmetric distribution of masses. We emphasize that this solution is valid not only for masses at rest, but also when they are moving, so long as the motion has the required symmetry (for example, a centrally-symmetric pulsation). We note that the metric (100.14) depends only on the total mass of the gravitating body, just as in the analogous problem in Newtonian theory.
+
+The spatial metric is determined by the expression for the element of spatial distance:
+\[\dd l^2 = \frac{\dd r^2}{1 - \frac{r_g}{r}} + r^2(\sin^2 \theta \dd \phi^2 + \dd \theta^2).\tag{100.15}\]
+The geometrical meaning of the coordinate $r$ is determined by the fact that in the metric (100.15) the circumference of a circle with its center at the center of the field is $2\pi r$. But the distance between two points $r_1$ and $r_2$ along the same radius is given by the integral
+\[\int_{r_1}^{r_2} \frac{\dd r}{\sqrt{1 - \frac{r_g}{r}}} > r_2 - r_1.\tag{100.16}\]
+Furthermore, we see that $g_{00} \leq 1$. Combining with the formula (84.1) $\dd \tau = \sqrt{g_{00}} \dd t$, defining the proper time, it follows that
+\[\dd \tau \leq \dd t.\tag{100.17}\]
+% Source PDF 314
+\origpage{302}%
+The equality sign holds only at infinity, where $t$ coincides with the proper time. Thus at finite distances from the masses there is a ``slowing down'' of the time compared with the time at infinity.
+
+Finally, we present an approximate expression for $\dd s^2$ at large distances from the origin of coordinates:
+\[\dd s^2 = \dd s_0^2 - \frac{2km}{c^2 r} (\dd r^2 + c^2 \dd t^2).\tag{100.18}\]
+The second term represents a small correction to the galilean metric $\dd s_0^2$. At large distances from the masses producing it, every field appears centrally symmetric. Therefore (100.18) determines the metric at large distances from any system of bodies.
+
+Certain general considerations can also be made concerning the behavior of a centrally symmetric gravitational field in the interior of the gravitating masses. From equation (100.6) we see that for $r \rightarrow 0$, $\lambda$ must also vanish at least like $r^2$; if this were not so the right side of the equation would become infinite for $r \rightarrow 0$, that is, $T_0^0$ would have a singular point at $r = 0$, which is physically impossible. Formally integrating (100.6) with the limiting condition $\lambda|_{r=0} = 0$, we obtain
+\[\lambda = -\ln \left\{ 1 - \frac{8\pi k}{c^4 r} \int_0^r T_0^0 r^2 \dd r \right\}.\tag{100.19}\]
+Since, from (100.10), $T_0^0 = e^{-\nu} T_{00} \geq 0$, it is clear that $\lambda \geq 0$, that is,
+\[e^\lambda \geq 1.\tag{100.20}\]
+Subtracting equation (100.6) term by term from (100.4), we get:
+\[\frac{e^{-\lambda}}{r} (\nu' + \lambda') = \frac{8\pi k}{c^4} (T_0^0 - T_1^1) = \frac{(\epsilon + p) \left( 1 + \frac{v^2}{c^2} \right)}{1 - \frac{v^2}{c^2}} \geq 0,\]
+i.e.~$\nu' + \lambda' \geq 0$. But for $r \rightarrow \infty$ (far from the masses) the metric becomes galilean, i.e.~$\nu \rightarrow 0$, $\lambda \rightarrow 0$. Therefore, from $\nu' + \lambda' \geq 0$ it follows that over all space
+\[\nu + \lambda \leq 0.\tag{100.21}\]
+Since $\lambda \geq 0$, it then follows that $\nu \leq 0$, i.e.
+\[e^\nu \leq 1.\tag{100.22}\]
+The inequalities obtained show that the above properties (100.16) and (100.17) of the spatial metric and the behaviour of clocks in a centrally symmetric field in vacuum apply equally well to the field in the interior of the gravitating masses.
+
+If the gravitational field is produced by a spherical body of ``radius'' $a$, then for $r > a$, we have $T_0^0 = 0$. For points with $r > a$, formula (100.19) therefore gives
+\[\lambda = -\ln \left\{ 1 - \frac{8\pi k}{c^4 r} \int_0^a T_0^0 r^2 \dd r \right\}.\]
+On the other hand, we can here apply the expression (100.14) referring to vacuum, according to which
+\[\lambda = -\ln \left( 1 - \frac{2km}{c^2 r} \right).\]
+
+% Source PDF 315
+\origpage{303}%
+Equating the two expressions, we get the formula
+\[m = \frac{4\pi}{c^2} \int_0^a T_0^0 r^2 \dd r,\tag{100.23}\]
+expressing the total mass of a body in terms of its energy-momentum tensor.
+
+In particular, for a static distribution of matter in the body we have $T_0^0 = \varepsilon$, so that
+\[m = \frac{4\pi}{c^2} \int_0^a \varepsilon r^2 \dd r.\tag{100.24}\]
+We call attention to the fact that the integration is taken with respect to $4\pi r^2 \dd r$, whereas the element of spatial volume for the metric (100.2) is $\dd V = 4\pi r^2 e^{\lambda/2} \dd r$, where, according to (100.20), $e^{\lambda/2} > 1$. This difference indicates the gravitational mass defect of the body.
+
+\problems
+
+\problem Find the invariants of the curvature tensor for the Schwarzschild metric (100.14).
+
+\solution A calculation with (92.1) and the $\Gamma_{kl}^i$ from (100.3) (or using the formulas found in problem 2 of \S{}92) leads to the following values for the nonzero components of the curvature tensor:
+\[\begin{aligned} R_{0101} &= \frac{r_g}{r^3}, & R_{0202} &= \frac{R_{0303}}{\sin^2 \theta} = -\frac{r_g(r - r_g)}{2r^2}, \\ R_{1212} &= \frac{R_{1313}}{\sin^2 \theta} = \frac{r_g}{2(r - r_g)}, & R_{2323} &= -rr_g \sin^2 \theta. \end{aligned}\]
+For the invariants $I_1$ and $I_2$ of (92.20) we find:
+\[I_1 = \left(\frac{r_g}{2r^3}\right)^2, \quad I_2 = -\left(\frac{r_g}{2r^3}\right)^2\]
+(products including the dual tensor $\overset{*}{R}_{iklm}$ are identically zero). The curvature tensor belongs to type D of the Petrov classification (with real invariants $\lambda^{(1)} = \lambda^{(2)} = -r_g/2r^3$). We note that the curvature invariants have a singularity only at the point $r = 0$, and not at $r = r_g$.
+
+\problem Determine the spatial curvature for this metric.
+
+\solution The components of the spatial curvature tensor $P_{\alpha\beta\gamma\delta}$ can be expressed in terms of the components of the tensor $P_{\alpha\beta}$ (and the tensor $\gamma_{\alpha\beta}$) so that we need only calculate $P_{\alpha\beta}$ (see problem 1 in \S{}92). The tensor $P_{\alpha\beta}$ is expressed in terms of $\gamma_{\alpha\beta}$ just as $R_{ik}$ is expressed in terms of $g_{ik}$. Using the values of $\gamma_{\alpha\beta}$ from (100.15), we find from the calculations:
+\[P_\theta^\theta=P_\phi^\phi=\frac{r_g}{2r^3},\quad P_r^r=-\frac{r_g}{r^3},\]
+and $P_{\alpha}^{\beta} = 0$ for $\alpha \neq \beta$. We note that $P_\theta^\theta$, $P_\phi^\phi > 0$, $P_r^r < 0$, while $P \equiv P_{\alpha}^{\alpha} = 0$.
+
+From the formula given in problem 1 of \S{}92, we find:
+\[\begin{aligned}
+P_{r\theta r\theta}&=(P_r^r+P_\theta^\theta)\gamma_{rr}\gamma_{\theta\theta}=-P_\phi^\phi\gamma_{rr}\gamma_{\theta\theta},\\
+P_{r\phi r\phi}&=-P_\theta^\theta\gamma_{rr}\gamma_{\phi\phi},\\
+P_{\theta\phi\theta\phi}&=-P_r^r\gamma_{\theta\theta}\gamma_{\phi\phi}.
+\end{aligned}\]
+It then follows (see the footnote on p. 264) that for a ``plane'' perpendicular to the radius, the Gaussian curvature is
+\[K=\frac{P_{\theta\phi\theta\phi}}{\gamma_{\theta\theta}\gamma_{\phi\phi}}=-P_r^r>0,\]
+(which means that, in a small triangle drawn on the ``plane'' in the neighborhood of its intersection with the radius perpendicular to it, the sum of the angles of the triangle is greater than $\pi$). As to
+% Source PDF 316
+\origpage{304}%
+the ``planes'' which pass through the centre, their Gaussian curvature $K < 0$; this means that the sum of the angles of a small triangle in such a ``plane'' is less than $\pi$ (however this does not refer to the triangles embracing the centre---the sum of the angles in such a triangle is greater than $\pi$).
+
+\problem Determine the form of the surface of rotation on which the geometry would be the same as on a ``plane'' passing through the origin in a centrally symmetric gravitational field \emph{in vacuo}.
+
+\solution The geometry on the surface of rotation $z = z(r)$ is determined (in cylindrical coordinates) by the element of length:
+\[\dd l^2 = \dd r^2 + \dd z^2 + r^2 \dd \varphi^2 = \dd r^2(1 + z'^2) + r^2 \dd \varphi^2.\]
+Comparing with the element of length (100.15) in the ``plane'' $\theta = \pi/2$
+\[\dd l^2 = r^2 \dd \varphi^2 + \frac{\dd r^2}{1 - r_g/r},\]
+we find
+\[1 + z'^2 = \left(1 - \frac{r_g}{r}\right)^{-1},\]
+from which
+\[z = 2\sqrt{r_g(r - r_g)}.\]
+For $r = r_g$ this function has a singularity---a branch point. The reason for this is that the spatial metric (100.15) in contrast to the space-time metric (100.14), actually has a singularity at $r = r_g$.
+
+The general properties of the geometry on ``planes'' passing through the center, which were mentioned in the preceding problem, can also be found by considering the curvature in the pictorial model given here.
+
+\problem Transform the interval (100.14) to such coordinates that its element of spatial distance has conformal---euclidean form, i.e.~$\dd l^2$ is proportional to its euclidean expression.
+
+\solution Setting
+\[r = \left(1 + \frac{r_g}{4\rho}\right)^2 \rho,\]
+we get from (100.14)
+\[\dd s^2 = \left(\frac{1-r_g/(4\rho)}{1+r_g/(4\rho)}\right)^2 c^2 \dd t^2 - \left(1 + \frac{r_g}{4\rho}\right)^4 (\dd \rho^2 + \rho^2 \dd \theta^2 + \rho^2 \sin^2 \theta \dd \varphi^2).\]
+The coordinates $\rho$, $\theta$, $\varphi$ are called \emph{isotropic spherical coordinates}; instead of them we can also introduce isotropic cartesian coordinates $x$, $y$, $z$. In particular, at large distances ($\rho \gg r_g$) we have approximately:
+\[\dd s^2 = \left(1 - \frac{r_g}{\rho}\right) c^2 \dd t^2 - \left(1 + \frac{r_g}{\rho}\right) (\dd x^2 + \dd y^2 + \dd z^2).\]
+\problem Find the equations for a centrally symmetric gravitational field in matter in the comoving reference system.
+
+\solution We make use of the two possible transformations of the coordinates $r$, $t$ in the element of interval (100.1) in order to, first, make the coefficient $a(r, t)$ of $\dd r \dd t$ vanish, and, second, to make the radial velocity of the matter vanish at each point (because of the central symmetry the other components are not present). After this is done, $r$ and $t$ can still be subjected to an arbitrary transformation of the form $r = r(r')$ and $t = t(t')$.
+
+We denote the radial coordinate and time selected in this way by $R$ and $\tau$, and the coefficients $h$, $k$, $l$ by $-e^\lambda$, $-e^\mu$, $e^\nu$, respectively (where $\lambda$, $\mu$ and $\nu$ are functions of $R$ and $\tau$.) We then have for the line element:
+\[\dd s^2 = c^2 e^\nu \dd \tau^2 - e^\lambda \dd R^2 - e^\mu (\dd \theta^2 + \sin^2 \theta \dd \phi^2).\tag{1}\]
+In the comoving reference system the components of the energy-momentum tensor are:
+\[T_0^0 = \epsilon, \quad T_1^1 = T_2^2 = T_3^3 = -p.\]
+
+% Source PDF 317
+\origpage{305}%
+The calculation gives the following field equations:\fn{The components $R_{ik}$ can be calculated directly as was done in the text or with formulas obtained in problem 2 of \S{}92.}
+\[-\frac{8\pi k}{c^4} T_1^1 = \frac{8\pi k}{c^4} p = \frac{1}{2} e^{-\lambda} \left( \frac{\mu'^2}{2} + \mu' \nu' \right) - e^{-\nu} (\ddot{\mu} - \frac{1}{2} \dot{\mu} \dot{\nu} + \frac{3}{4} \dot{\mu}^2) - e^{-\mu},\tag{2}\]
+\[\begin{aligned}
+-\frac{8\pi k}{c^4}T_2^2=\frac{8\pi k}{c^4}p
+&=\tfrac14\e^{-\lambda}(2\nu''+\nu'^2+2\mu''+\mu'^2-\mu'\lambda'-\nu'\lambda'+\mu'\nu')\\
+&\quad+\tfrac14\e^{-\nu}(\dot\lambda\dot\nu+\dot\mu\dot\nu-\dot\lambda\dot\mu-2\ddot\lambda-\dot\lambda^2-2\ddot\mu-\dot\mu^2),
+\end{aligned}\tag{3}\]
+\[\frac{8\pi k}{c^4} T_0^0 = \frac{8\pi k}{c^4} \varepsilon = -e^{-\lambda} \left( \mu'' + \frac{3}{4} \mu'^2 - \frac{\mu' \lambda'}{2} \right) + \frac{1}{2} e^{-\nu} \left( \dot{\lambda} \dot{\mu} + \frac{\dot{\mu}^2}{2} \right) + e^{-\mu},\tag{4}\]
+\[\frac{8\pi k}{c^4} T_0^1 = 0 = \frac{1}{2} e^{-\lambda} (2\dot{\mu}' + \dot{\mu} \mu' - \dot{\lambda} \mu' - \nu' \dot{\mu})\tag{5}\]
+(where the prime denotes differentiation with respect to $R$ and the dot with respect to $c\tau$).
+
+General relations for $\lambda$, $\mu$ and $\nu$ can be found easily if we start from the equations $T_{i;k}^k = 0$ which are contained in the field equations. Using formula (86.11), we get the following two equations:
+\[\dot{\lambda} + 2\dot{\mu} = -\frac{2\dot{\varepsilon}}{p + \varepsilon}, \quad \nu' = -\frac{2p'}{p + \varepsilon}.\tag{6}\]
+If $p$ is known as a function of $\varepsilon$, equation (6) can be integrated in the form:
+\[\lambda + 2\mu = -2 \int \frac{\dd \varepsilon}{p + \varepsilon} + f_1(R), \quad \nu = -2 \int \frac{\dd p}{p + \varepsilon} + f_2(\tau),\tag{7}\]
+where the functions $f_1(R)$ and $f_2(\tau)$ can be chosen arbitrarily in view of the possibility mentioned above of making arbitrary transformations of the form $R = R(R')$, $\tau = \tau(\tau')$.
+
+\problem Find the equations determining the static gravitational field in vacuum around an axially symmetric body at rest (H. Weyl, 1917).
+
+\solution The static line element in cylindrical space coordinates $x^1 = \phi$, $x^2 = \rho$, $x^3 = z$ is assumed to have the form
+\[\dd s^2 = e^\nu c^2 \dd t^2 - e^\omega \dd \phi^2 - e^\mu (\dd \rho^2 + \dd z^2),\]
+where $\nu$, $\omega$, $\mu$ are functions of $\rho$ and $z$; such a representation fixes the choice of coordinates to within a transformation of the form $\rho = \rho(\rho', z')$, $z = z(\rho', z')$, which multiplies the quadratic form $\dd \rho^2 + \dd z^2$ simply by a common factor.
+
+From the equations
+\[R_0^0 = \frac{1}{4} e^{-\mu} [2\nu_{,\rho,\rho} + \nu_{,\rho}(\nu_{,\rho} + \omega_{,\rho}) + 2\nu_{,z,z} + \nu_{,z}(\nu_{,z} + \omega_{,z})] = 0,\]
+\[R_1^1 = \frac{1}{4} e^{-\mu} [2\omega_{,\rho,\rho} + \omega_{,\rho}(\nu_{,\rho} + \omega_{,\rho}) + 2\omega_{,z,z} + \omega_{,z}(\nu_{,z} + \omega_{,z})] = 0\]
+(where the subscripts $\rho$ and $z$ denote differentiation with respect to $\rho$ and $z$), and taking their sum, we find:
+\[\rho'_{,\rho,\rho} + \rho'_{,z,z} = 0,\]
+where
+\[\rho'(\rho, z) = e^{\frac{\nu+\omega}{2}}.\]
+Thus $\rho'(\rho, z)$ is a harmonic function of the variables $\rho$, $z$. According to the well-known properties of such functions, this means that there exists a conjugate harmonic function $z'(\rho, z)$ such that $\rho' + iz' = f(\rho + iz)$, where $f$ is an analytic function of the complex variable $\rho + iz$. If now we choose $\rho', z'$ as new coordinates, because of the conformality of the transformation $\rho, z \rightarrow \rho'z'$ we will have
+\[e^\mu(\dd \rho^2 + \dd z^2) = e^{\mu'}(\dd \rho'^2 + \dd z'^2),\]
+% Source PDF 318
+\origpage{306}%
+where $\mu'(\rho', z')$ is some new function. At the same time $e^{\omega} = \rho'^2 e^{-\nu}$; writing $\omega + \nu = \gamma$ and dropping the primes, we write $\dd s^2$ in the form
+\[\dd s^2 = e^\nu c^2 \dd t^2 - \rho^2 e^{-\nu} \dd \phi^2 - e^{\gamma-\nu} (\dd \rho^2 + \dd z^2),\tag{1}\]
+Forming the equations $R_0^0 = 0$, $R_3^3 - R_2^2 = 0$, $R_2^3 = 0$ for this metric, we find:
+\[\frac{1}{\rho} \frac{\partial}{\partial \rho} \left( \rho \frac{\partial \nu}{\partial \rho} \right) + \frac{\partial^2 \nu}{\partial z^2} = 0,\tag{2}\]
+\[\frac{\partial \gamma}{\partial z} = \rho \frac{\partial \nu}{\partial \rho} \frac{\partial \nu}{\partial z}, \quad \frac{\partial \gamma}{\partial \rho} = \rho \left[ \left( \frac{\partial \nu}{\partial \rho} \right)^2 - \left( \frac{\partial \nu}{\partial z} \right)^2 \right].\tag{3}\]
+We note that (2) has the form of the Laplace equation in cylindrical coordinates (for a function independent of $\phi$). If this equation is solved, then the function $\gamma(\rho, z)$ is completely determined by eqs. (2)--(3). At large distances from the body producing the field, the functions $\nu$ and $\gamma$ should tend to zero.
+
+\section{Motion in a centrally symmetric gravitational field}
+
+Let us consider the motion of a particle in a centrally symmetric gravitational field. As in every centrally symmetric field, the motion occurs in a single ``plane'' passing through the origin; we choose this plane as the plane $\theta = \pi/2$.
+
+To determine the trajectory of the particle, we use the Hamilton--Jacobi equation:
+\[g^{ik} \frac{\partial S}{\partial x^i} \frac{\partial S}{\partial x^k} - m^2 c^2 = 0.\]
+where $m$ is the mass of the particle (and we denote the mass of the central body by $m'$). Using the $g^{ik}$ given in the expression (100.14), we find the following equation:
+\[\left(1 - \frac{r_g}{r}\right)^{-1} \left( \frac{\partial S}{c\,\partial t} \right)^2 - \left(1 - \frac{r_g}{r}\right) \left( \frac{\partial S}{\partial r} \right)^2 - \frac{1}{r^2} \left( \frac{\partial S}{\partial \phi} \right)^2 - m^2 c^2 = 0,\tag{101.1}\]
+where $r_g = 2km'/c^2$ is the gravitational radius of the central body.
+
+By the general procedure for solving the Hamilton--Jacobi equation, we look for an $S$ in the form
+\[S = -\mathcal{E}_0 t + M\phi + S_r(r),\tag{101.2}\]
+with constant energy $\mathcal{E}_0$ and angular momentum $M$. Substituting (101.2) in (101.1), we find the derivative $\dd S_r/\dd r$, and thus:
+\[S_r = \int \sqrt{\frac{\mathcal{E}_0^2}{c^2} \left(1 - \frac{r_g}{r}\right)^{-2} - \left(m^2 c^2 + \frac{M^2}{r^2}\right) \left(1 - \frac{r_g}{r}\right)^{-1}} \cdot \dd r.\tag{101.3}\]
+The dependence $r = r(t)$ is given (cf.~\emph{Mechanics}, \S{}47) by the equation $\partial S / \partial \mathcal{E}_0 = \text{const}$, from which
+\[ct = \frac{\mathcal{E}_0}{mc^2} \int \frac{\dd r}{\left(1 - \frac{r_g}{r}\right) \left[ \left(\frac{\mathcal{E}_0}{mc^2}\right)^2 - \left(1 + \frac{M^2}{m^2 c^2 r^2}\right) \left(1 - \frac{r_g}{r}\right) \right]^{1/2}}\tag{101.4}\]
+The trajectory itself is determined by the equation $\partial S / \partial M = \text{const}$, so that
+% Source PDF 319
+\origpage{307}%
+\[\phi = \int \frac{Mdr}{r^2 \sqrt{\frac{\mathcal{E}_0^2}{c^2} - \left( m^2 c^2 + \frac{M^2}{r^2} \right) \left( 1 - \frac{r_g}{r} \right)}}\tag{101.5}\]
+This integral reduces to an elliptic integral.
+
+For the motion of a planet in the field of attraction of the Sun, the relativistic theory leads to only an insignificant correction compared to Newton's theory, since the velocities of the planets are very small compared to the velocity of light. In the integrand in the equation (101.5) for the trajectory, this corresponds to a small value for the ratio $r_g/r$, where $r_g$ is the gravitational radius of the Sun.\fn{For the Sun, $r_g = 3$ km; for Earth, $r_g = 0.9$ cm.}
+
+To calculate the relativistic corrections to the trajectory, it is convenient to start from the expression (101.3) for the radial part of the action, before differentiation with respect to $M$.
+
+We make a transformation of the integration variable, writing
+\[r(r - r_g) = r'^2, \quad \text{i.e.} \quad r - \frac{r_g}{2} \cong r',\]
+as a result of which the term with $M^2$ under the square root takes the form $M^2/r'^2$. In the other terms we make an expansion in powers of $r_g/r'$, and obtain to the required accuracy:
+\[S_r = \int \left[ \left( 2\mathcal{E}' m + \frac{\mathcal{E}'^2}{c^2} \right) + \frac{1}{r} (2m^2 m' k + 4\mathcal{E}' m r_g) - \frac{1}{r^2} \left( M^2 - \frac{3m^2 c^2 r_g^2}{2} \right) \right]^{1/2} \dd r,\tag{101.6}\]
+where for brevity we have dropped the prime on $r'$ and introduced the non-relativistic energy $\mathcal{E}'$ (without the rest energy).
+
+The correction terms in the coefficients of the first two terms under the square root have only the not particularly interesting effect of changing the relation between the energy and momentum of the particle and changing the parameters of its Newtonian orbit (ellipse). But the change in the coefficient of $1/r^2$ leads to a more fundamental effect---to a systematic (secular) shift in the perihelion of the orbit.
+
+Since the trajectory is defined by the equation $\phi + (\partial S_r / \partial M) = \text{const}$, the change of the angle $\phi$ after one revolution of the planet in its orbit is
+\[\Delta\phi = - \frac{\partial}{\partial M} \Delta S_r,\]
+where $\Delta S_r$ is the corresponding change in $S_r$. Expanding $S_r$ in powers of the small correction to the coefficient of $1/r^2$, we get:
+\[\Delta S_r = \Delta S_r^{(0)} - \frac{3m^2 c^2 r_g^2}{4M} \frac{\partial \Delta S_r^{(0)}}{\partial M},\]
+where $\Delta S_r^{(0)}$ corresponds to the motion in the closed ellipse which is unshifted. Differentiating this relation with respect to $M$, and using the fact that
+\[- \frac{\partial}{\partial M} \Delta S_r^{(0)} = \Delta\phi^{(0)} = 2\pi,\]
+we find:
+\[\Delta\phi = 2\pi + \frac{3\pi m^2 c^2 r_g^2}{2M^2} = 2\pi + \frac{6\pi k^2 m^2 m'^2}{c^2 M^2}.\]
+
+% Source PDF 320
+\origpage{308}%
+The second term is the required angular displacement $\delta\phi$ of the Newtonian ellipse during one revolution, i.e.~the shift in the perihelion of the orbit. Expressing it in terms of the length $a$ of the semimajor axis and the eccentricity $e$ of the ellipse by means of the formula
+\[\frac{M^2}{km'm^2} = a(1-e^2),\]
+we obtain:\fn{Numerical values of the shifts determined from formula (101.7) for Mercury and Earth are equal, respectively, to $43.0^{\prime\prime}$ and $3.8^{\prime\prime}$ per century.}
+\[\delta\phi = \frac{6\pi km'}{c^2 a(1-e^2)}\tag{101.7}\]
+Next we consider the path of a light ray in a centrally symmetric gravitational field. This path is determined by the eikonal equation (87.9)
+\[g^{ik} \frac{\partial\psi}{\partial x^i} \frac{\partial\psi}{\partial x^k} = 0,\]
+which differs from the Hamilton-Jacobi equation only in having $m$ set equal to zero. Therefore the trajectory of the ray can be obtained immediately from (101.5) by setting $m = 0$; at the same time, in place of the energy $\mathcal{E}_0 = -(\partial S/\partial t)$ of the particle we must write the frequency of the light, $\omega_0 = -(\partial\psi/\partial t)$. Also introducing in place of the constant $M$ a constant $\rho$ defined by $\rho = cM/\omega_0$, we get:
+\[\phi = \int \frac{\dd r}{r^2 \sqrt{\frac{1}{\rho^2} - \frac{1}{r^2} \left(1 - \frac{r_g}{r}\right)}}\tag{101.8}\]
+If we neglect the relativistic corrections ($r_g \rightarrow 0$), this equation gives $r = \rho/\cos\phi$, i.e.~a straight line passing at a distance $\rho$ from the origin. To study the relativistic corrections, we proceed in the same way as in the previous case.
+
+For the radial part of the eikonal we have [see (101.3)]:
+\[\psi_r(r) = \frac{\omega_0}{c} \int \sqrt{\frac{r^2}{(r-r_g)^2} - \frac{\rho^2}{r(r-r_g)}} \dd r.\]
+Making the same transformations as were used to go from (101.3) to (101.6), we find:
+\[\psi_r(r) = \frac{\omega_0}{c} \int \sqrt{1 + \frac{2r_g}{r} - \frac{\rho^2}{r^2}} \dd r.\]
+Expanding the integrand in powers of $r_g/r$, we have:
+\[\psi_r = \psi_r^{(0)} + \frac{r_g\omega_0}{c} \int \frac{\dd r}{\sqrt{r^2 - \rho^2}} = \psi_r^{(0)} + \frac{r_g\omega_0}{c} \cosh^{-1} \frac{r}{\rho},\]
+where $\psi_r^{(0)}$ corresponds to the classical straight ray.
+
+The total change in $\psi_r$ during the propagation of the light from some very large distance $R$ to the point $r = \rho$ nearest to the center and then back to the distance $R$ is equal to
+\[\Delta\psi_r = \Delta\psi_r^{(0)} + 2 \frac{r_g\omega_0}{c} \cosh^{-1} \frac{R}{\rho}.\]
+The corresponding change in the polar angle $\phi$ along the ray is obtained by differentiation
+% Source PDF 321
+\origpage{309}%
+with respect to $M = \rho_0/\omega c$:
+\[\Delta\phi = -\frac{\partial\Delta\psi_r}{\partial M} = -\frac{\partial\Delta\psi_r^{(0)}}{\partial M} + \frac{2r_g R}{\rho\sqrt{R^2 - \rho^2}}.\]
+Finally, going to the limit $R \rightarrow \infty$, and noting that the straight ray corresponds to $\Delta\phi = \pi$, we get:
+\[\Delta\phi = \pi + \frac{2r_g}{\rho}.\]
+This means that under the influence of the field of attraction the light ray is bent: its trajectory is a curve which is concave toward the center (the ray is ``attracted'' toward the center), so that the angle between its two asymptotes differs from $\pi$ by
+\[\delta\phi = \frac{2r_g}{\rho} = \frac{4km'}{c^2\rho};\tag{101.9}\]
+in other words, the ray of light, passing at a distance $\rho$ from the center of the field, is deflected through an angle $\delta\phi$.\fn{For a ray just skirting the edge of the Sun, $\delta\phi = 1.75^{\prime\prime}$.}
+
+\section{Gravitational collapse of a spherical body}
+
+In the Schwarzschild metric (101.14), $g_{00}$ goes to zero and $g_{11}$ to infinity at $r = r_g$ (on the ``Schwarzschild sphere''). This could give the basis for concluding that there must be a singularity of the space-time metric and that it is therefore impossible for bodies to exist that have a ``radius'' (for a given mass) that is less than the gravitational radius. Actually, however, this conclusion would be wrong. This is already evident from the fact that the determinant $g = -r^4 \sin^2 \theta$ has no singularity at $r_g = r$, so that the condition $g < 0$ (82.3) is not violated. We shall see that in fact we are dealing simply with the impossibility of establishing a rigid reference system for $r < r_g$.
+
+To make clear the true character of the space-time metric in this domain\fn{The physical meaning of the Schwarzschild singularity was first explained by D. Finkelstein (1958) using a different transformation. The metric (102.3) was first found by Lemaitre (1938).} we make a transformation of the coordinates of the form:
+\[c\tau = \pm ct \pm \int \frac{f(r)\dd r}{1 - \frac{r_g}{r}}, \quad R = ct + \int \frac{\dd r}{\left(1 - \frac{r_g}{r}\right)f(r)}.\tag{102.1}\]
+Then
+\[\dd s^2 = \frac{1 - \frac{r_g}{r}}{1 - f^2} (c^2 \dd \tau^2 - f^2 \dd R^2) - r^2 (\dd \theta^2 + \sin^2 \theta \dd \phi^2).\]
+We eliminate the singularity at $r = r_g$ by choosing $f(r)$ so that $f(r_g) = 1$. If we set $f(r) = \sqrt{r_g/r}$, then the new coordinate system will also be synchronous ($g_{\tau\tau} = 1$). First choosing the upper sign in (102.1), we have:
+\[R - c\tau = \int \frac{(1 - f^2)\dd r}{\left(1 - \frac{r_g}{r}\right)f} = \int \sqrt{\frac{r}{r_g}} \dd r = \frac{2}{3} \frac{r^{3/2}}{r_g^{1/2}},\]
+% Source PDF 322
+\origpage{310}%
+or
+\[r = \left( \frac{3}{2} (R - c\tau) \right)^{2/3} r_g^{1/3}\tag{102.2}\]
+(we set the integration constant, which depends on the time origin, equal to zero). The element of interval is:
+\[\dd s^2 = c^2 \dd \tau^2 - \frac{\dd R^2}{\left[ \frac{3}{2r_g} (R - c\tau) \right]^{2/3}} - \left[ \frac{3}{2} (R - c\tau) \right]^{4/3} r_g^{2/3} (\dd \theta^2 + \sin^2 \theta \dd \phi^2).\tag{102.3}\]
+In these coordinates the singularity on the Schwarzschild sphere [to which there corresponds the equality $\frac{3}{2} (R - c\tau) = r_g$] is absent. The coordinate $R$ is everywhere spacelike, while $\tau$ is timelike. The metric (102.3) is nonstationary. As in every synchronous reference system, the time lines are geodesics. In other words, ``test'' particles at rest relative to the reference system are particles moving freely in the given field.
+
+To given values of $r$ there correspond world lines $R - c\tau = \text{const}$ (the sloping straight lines in Fig.~20). The world lines of particles at rest relative to the reference system are shown on this diagram as vertical lines; moving along these lines, after a finite interval of
+\begin{figure}[htbp]
+  \centering\input{figures/fig020}
+  \caption{}\label{fig:20}
+\end{figure}
+proper time the particles ``fall in'' to the center of the field ($r = 0$), which is the location of the true singularity of the metric.
+
+Let us consider the propagation of radial light signals. The equation $\dd s^2 = 0$ (for $\theta, \phi = \text{const}$) gives for the derivative $\dd \tau/\dd R$ along the ray:
+\[c \frac{\dd \tau}{\dd R} = \pm \frac{1}{\left( \frac{3}{2r_g} (R - c\tau) \right)^{1/3}} = \pm \sqrt{\frac{r_g}{r}}\tag{102.4}\]
+the two signs corresponding to the two boundaries of the light ``cone'' with its vertex at the given world point. When $r > r_g$ (point $a$ in Fig.~20) the slope of these boundaries satisfies $|c \dd \tau/\dd R| < 1$, so that the straight line $r = \text{const}$ (along which $c \dd \tau/\dd R = 1$) falls inside the cone. But in the region $r < r_g$ (point $a'$) we have $|c \dd \tau/\dd R| > 1$, so that the line $r = \text{const}$, the world line of a particle at rest relative to the center of the field, lies outside the cone. Both boundaries of the cone intersect the line $r = 0$ at a finite distance, approaching it along a vertical. Since no causally related events can lie on the world line outside the
+% Source PDF 323
+\origpage{311}%
+light cone, it follows that in the region $r < r_g$ no particles can be at rest. Here all interactions and signals propagate in the direction toward the center, reaching it after a finite interval of time $\tau$.
+
+Similarly, choosing the lower signs in (102.1) we would obtain an ``expanding'' reference system with a metric differing from (102.3) by a change of the sign of $\tau$. It corresponds to a space-time in which (in the region $r < r_g$) again rest is impossible, but all signals propagate outward from the center.
+
+The results described here can be applied to the problem of the behavior of massive bodies in the general theory of relativity.
+
+The investigation of the relativistic conditions for equilibrium of a spherical body shows that for a body of sufficiently large mass, states of static equilibrium cannot exist.\fn{See \emph{Statistical Physics}, \S{}111.} It is clear that such a body must contract without limit (i.e.~it must undergo ``\emph{gravitational collapse}'').\fn{The essential properties of this phenomenon were first explained by J. R. Oppenheimer and H. Snyder (1939).}
+
+In a reference system not attached to the body and galilean at infinity [metric (100.14)], the radius of the central body cannot be less than $r_g$. This means that according to the clocks $t$ of a distant observer the radius of the contracting body only approaches the gravitational radius asymptotically as $t \rightarrow \infty$. It is easy to find the limiting form of this dependence.
+
+A particle on the surface of the contracting body is at all times in the field of attraction of a constant mass $m$, the total mass of the body. As $r \rightarrow r_g$ the gravitational force becomes very large; but the density of the body (and with it, the pressure) remains finite. Neglecting the pressure forces for this reason, we reduce the determination of the time dependence $r = r(t)$ of the radius of the body to a consideration of the free fall of a test particle in the field of the mass $m$.
+
+The function $r(t)$ for fall in a Schwarzschild field is given by the integral (101.4), where for purely radial motion $M = 0$. Thus, if the fall starts at a ``distance'' $r_0$ from the center with zero velocity at some time $t_0$, the energy of the particle is $\mathcal{E}_0 = mc^2 \sqrt{1 - r_g/r_0}$, and for the time $t$ for it to reach the ``distance'' $r$ we have:
+\[c(t-t_0)=\sqrt{1-\frac{r_g}{r_0}}\int_r^{r_0}\frac{\dd r}{(1-r_g/r)\sqrt{r_g/r-r_g/r_0}}.\tag{102.5}\]
+This integral diverges like $r_g \ln(r - r_g)$ for $r \rightarrow r_g$. Thus we find the asymptotic formula for the approach of $r$ to $r_g$:
+\[r - r_g = \text{const } e^{-(ct/r_g)}.\tag{102.6}\]
+Thus the final stage of approach of the collapsing body to the gravitational radius occurs according to an exponential law with a very small characteristic time $\sim r_g/c$.
+
+Although the rate of contraction as observed from outside goes to zero asymptotically, the velocity $v$ of fall of the particles, as measured in their proper time, increases and approaches the velocity of light. In fact, according to the definition (88.10):
+\[v^2 = -\frac{g_{11}}{g_{00}} \left( \frac{\dd r}{\dd t} \right)^2.\]
+
+% Source PDF 324
+\origpage{312}%
+Taking $g_{11}$ and $g_{00}$ from (100.14) and $\dd r/\dd t$ from (102.5), we find:
+\[1 - \frac{v^2}{c^2} = \frac{1 - \frac{r_g}{r}}{1 - \frac{r_g}{r_0}}.\tag{102.7}\]
+The approach to the gravitational radius, which according to the clocks of the outside observer takes an infinite time, occupies only a finite interval of proper time (i.e.~time in the reference system comoving with the body). This is already clear from the analysis given above, but one can also verify it directly by computing the proper time $\tau$ as the invariant integral
+\[c\tau = \int \dd s = \int \left[ c^2 g_{00} \frac{\dd t^2}{\dd r^2} + g_{11} \right]^{\frac{1}{2}} \dd r\]
+Taking $\dd r/\dd t$ for the falling particle from (102.5), we get for the proper time for fall from $r_0$ to $r$:
+\[\tau - \tau_0 = \frac{1}{c} \int_{r_0}^r \left( \frac{r_g}{r} - \frac{r_g}{r_0} \right)^{-\frac{1}{2}} \dd r.\tag{102.8}\]
+This integral converges for $r \rightarrow r_g$.
+
+Having reached the gravitational radius (as measured by proper time), the body will continue to contract, with all of its particles arriving at the center within a finite time; the moment of collapse of each portion of the matter into the center is a true singularity of the space-time metric. We do not, however, observe any of this process of collapse of the body within the Schwarzschild sphere. The moment when the surface of the body crosses this sphere corresponds to $t = \infty$; we may say that the whole process of collapse within the Schwarzschild sphere occurs ``after an infinite time'' for the distant observer---an extreme example of the relativity of time. There are, of course, no logical contradictions in this picture. In complete accord with it is the statement above about the property of the contracting coordinate system: in this system no signals emerge from the Schwarzschild sphere. Particles or light rays may intersect this sphere (in the comoving reference system) only in one direction---toward the inside, and once crossing there, can no longer emerge. Such a ``one-way valve'' is called the \emph{event horizon}.
+
+With respect to an external observer the contraction to the gravitational radius is accompanied by a ``closing up'' of the body. The time for propagation of signals sent from the body tends to infinity: for a light signal $c \dd t = \dd r/(1 - r_g/r)$, the time for propagation from $r$ to some $r_0 > r$ is given by the integral
+\[c\Delta t = \int_r^{r_0} \frac{\dd r}{1 - \frac{r_g}{r}} = r_0 - r + r_g \ln \frac{r_0 - r_g}{r - r_g},\tag{102.9}\]
+which [like the integral (102.5)] diverges for $r \rightarrow r_g$. Intervals of proper time on the surface of the body are shortened, as compared to intervals of time $t$ for the distant observer, in the ratio
+\[\sqrt{g_{00}} = \sqrt{1 - r_g/r};\]
+consequently, as $r \rightarrow r_g$ all processes on the body appear to be ``frozen'' with respect to the external observer.
+
+% Source PDF 325
+\origpage{313}%
+The frequency of a spectral line emitted by the body and received by a distant observer is reduced, but this is not only an effect of the gravitational red shift, but also the effect of the Doppler shift due to the motion of the source, which is falling toward the center along with the surface of the sphere. When the radius of the sphere is already close to $r_g$ (so that the velocity of fall is already close to the light velocity) this effect reduces the frequency by a factor
+\[\sqrt{1 - \frac{v^2}{c^2}} / \left(1 + \frac{v}{c}\right) \approx \frac{1}{2} \sqrt{1 - \frac{v^2}{c^2}}\]
+Under the influence of both effects, the observed frequency consequently goes to zero as $r \rightarrow r_g$ according to the law
+\[\omega = \text{const} \left(1 - \frac{r_g}{r}\right).\tag{102.10}\]
+Thus, from the point of view of a distant observer, the gravitational collapse leads to the appearance of a ``congealed'' body which sends no signals into the surrounding space and interacts with the external world only through its static gravitational field. Such a structure is called a \emph{black hole} or a \emph{collapsar}.
+
+In conclusion we make one further remark of a methodological nature. We have seen that for the central field in vacuum the ``system of the outside observer'' that is inertial at infinity is not complete: there is no place in it for the world lines of particles moving inside the Schwarzschild sphere. The metric (102.3) is still applicable inside the Schwarzschild sphere, but this system too is not complete in a certain sense. Consider, in this system, a particle carrying out a radial motion in the direction away from the center. As $\tau \rightarrow \infty$ its world line goes out to infinity, while for $\tau \rightarrow -\infty$ it must approach asymptotically to $r = r_g$, since, in this metric, within the Schwarzschild sphere motion can occur only along the direction to the center. On the other hand, emergence of the particle from $r = r_g$ to any given point $r > r_g$ occurs within a finite interval of proper time. In terms of proper time the particle must approach the Schwarzschild sphere from inside before it can begin to move outside it; but this part of the history of the particle is not kept by the particular reference system.\fn{The construction of a reference system that is not incomplete in this way is considered in problem 5 of this section.}
+
+We emphasize that this incompleteness arises only in a formal treatment of the metric of the field, where it is regarded as produced by a point mass. In a real physical problem, say the collapse of an extended body, this incompleteness does not occur: the solution obtained by matching the metric (102.3) with the solution inside of the matter, will, of course, be complete, and will describe the whole history of all possible motions of the particles. (The world lines of particles moving in the region $r > r_g$ in the direction toward the center necessarily begin from the surface of the sphere, even before its contraction to within the Schwarzschild sphere.)
+
+\problems
+
+\problem Find the radii of circular orbits for a particle in the field of a black hole (S. A. Kaplan, 1949).
+
+\solution The dependence $r = r(t)$ for a particle moving in the Schwarzschild field is given by
+% Source PDF 326
+\origpage{314}%
+(101.4), or, in differential form:
+\[\frac{1}{1 - r_q} \frac{\dd r}{r \, c\,\dd t} = \frac{1}{\mathcal{E}_0} [\mathcal{E}_0^2 - U^2(r)]^{1/2},\tag{1}\]
+where
+\[U(r) = mc^2 \left[ \left( 1 - \frac{r_q}{r} \right) \left( 1 + \frac{M^2}{m^2 c^2 r^2} \right) \right]^{1/2}\]
+($m$ is the mass of the particle, $r_q = 2\text{km}'/c^2$ is the gravitational radius of the central body with mass $m'$). The function $U(r)$ plays the role of an ``effective potential energy'' in the sense that the condition $\mathcal{E}_0 \geq U(r)$ determines the admissible range of the motion (in analogy to nonrelativistic theory). Figure 21 shows curves of $U(r)$ for various values of the angular momentum $M$ of the particle.
+\begin{figure}[htbp]
+  \centering\input{figures/fig021}
+  \caption{}\label{fig:21}
+\end{figure}
+The radii of curvature of the orbits and the corresponding values of $\mathcal{E}_0$ and $M$ are determined by the extrema of the function $U(r)$, where the minima correspond to stable, and the maxima to unstable orbits. Simultaneous solution of the equations $U(r) = \mathcal{E}_0$, $U'(r) = 0$ gives:
+\[\frac{r}{r_q} = \frac{M^2}{m^2 c^2 r_q^2} \left[ 1 \pm \sqrt{1 - \frac{3m^2 c^2 r_q^2}{M^2}} \right],\]
+\[\mathcal{E}_0 = Mc \sqrt{\frac{2}{rr_q} \left( 1 - \frac{r_q}{r} \right)},\]
+where the upper sign refers to stable, and the lower to unstable orbits. The stable orbit closest to the center has the parameters
+\[r = 3r_q, M = \sqrt{3} mcr_q, \mathcal{E}_0 = \sqrt{\frac{8}{9}} mc^2.\]
+The minimum radius for an unstable orbit is $3r_q/2$ and is reached in the limit $M \rightarrow \infty$, $\mathcal{E}_0 \rightarrow \infty$. Figure 22 shows the dependence of $r/r_q$ on $M/mcr_q$; the upper branch gives the radius for stable, and the lower for unstable orbits.\fn{For comparison we recall that in a Newtonian field circular orbits would be possible (and stable) at any distance from the center (the radius being related to the angular momentum by the formula $r = M^2/km'm^2$).}
+
+\problem For motion in this same field determine the cross-section for gravitational capture of (a) non-relativistic, (b) ultrarelativistic, particles coming from infinity (Ya. B. Zel'dovich and I. D. Novikov, 1964).
+
+% Source PDF 327
+\origpage{315}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig022}
+  \caption{}\label{fig:22}
+\end{figure}
+\solution (a) For a nonrelativistic velocity $v_\infty$ (at infinity) the energy of the particle is $\mathcal{E}_0 \approx mc^2$. From Fig.~21 we see that the line $\mathcal{E}_0 = mc^2$ lies above all the potential curves with angular momenta $M < 2mcr_g$, i.e.~all those with impact parameters $\rho < 2cr_g/v_\infty$. All particles with such values of $\rho$ undergo gravitational capture: they reach the Schwarzschild sphere (asymptotically, as $t \rightarrow \infty$) and do not emerge again to infinity. The capture cross-section is
+\[\sigma = 4\pi r_g^2 \left( \frac{c}{v_\infty} \right)^2.\]
+(b) In equation (1) of problem 1 the transition to the ultrarelativistic particle (or to a light ray) is achieved by the substitution $m \rightarrow 0$. Also introducing the impact parameter $\rho = cM/\mathcal{E}_0$, we get:
+\[\frac{1}{1 - \frac{r_g}{r} \frac{\dd r}{c\,\dd t}} = \sqrt{1 - \frac{\rho^2}{r^2} + \frac{\rho^2 r_g}{r^3}}.\]
+The limits of the radial motion (the turning points) are determined by the roots of the expression under the square root. They are plotted as functions of $\rho$ in Fig.~23; the regions of possible motions
+\begin{figure}[htbp]
+  \centering\input{figures/fig023}
+  \caption{}\label{fig:23}
+\end{figure}
+
+% Source PDF 328
+\origpage{316}%
+correspond to the unshaded part of the plane. The curve has a minimum at the point
+\[q = \frac{3\sqrt{3}}{2} r_u, \quad r = \frac{3}{2} r_u.\]
+For smaller values of the impact parameter the particle does not reach the turning point, i.e.~it moves to the Schwarzschild sphere. Then we get for the capture cross-section
+\[\sigma = \frac{27}{4} \pi r_g^2.\]
+\section{Gravitational collapse of a dustlike sphere}
+
+A discussion of the course of change of the internal state of a collapsing body (including in the course of the process its compression below the Schwarzschild sphere) requires the solution of the Einstein equations for the gravitational field in a material medium. In the centrally symmetric case the field equations can be solved in general form if we neglect the pressure of the matter: $p = 0$ (R. Tolman, 1934). Although the approximation made is not usually admissible in real situations, the general solution of this problem has considerable methodological interest.
+
+As was shown in \S{}97, for a dustlike medium one can choose a reference system which is both synchronous and comoving.\fn{The matter must move ``without rotation'' (cf.~the footnote on p. 288). In the present case this condition is surely satisfied, since spherical symmetry implies purely radial motion of the material.} Denoting the time and the radial coordinate chosen in this way by $\tau$ and $R$, we write the spherically symmetric line element in the form\fn{In this section, we set $c = 1$.}
+\[\dd s^2 = \dd \tau^2 - e^{\lambda(\tau, R)} \dd R^2 - r^2(\tau, R)(\dd \theta^2 + \sin^2 \theta \dd \phi^2).\tag{103.1}\]
+The function $r(\tau, R)$ is the ``radius,'' defined so that $2\pi r$ is the circumference of a circle (with center at the origin). The form (103.1) fixes the choice of $\tau$ uniquely, but still permits arbitrary transformations of the radial coordinate of the form $R = R(R')$.
+
+The calculation of the components of the Ricci tensor for this metric leads to the following system of Einstein equations:\fn{Compare problem 5 of \S{}100. Equations (103.2--5) are obtained, respectively, from eqs. (2)--(5) of the problem if we set $\nu = 0$, $e^\mu = r^2$, $p = 0$. We note that the second of eqs. (6) of this same problem gives $\nu' = 0$, i.e., $\nu = \nu(\tau)$, when $p = 0$; the remaining arbitrariness in the metric (1) in the choice of $\tau$ therefore allows us to make $\nu$ equal to zero, which again demonstrates the possibility of introducing a synchronous-comoving reference frame.}
+\[-e^{-\lambda} \dot{r}'^2 + 2r\ddot{r} + \dot{r}^2 + 1 = 0,\tag{103.2}\]
+\[-\frac{e^{-\lambda}}{r} (2r'' - r'\lambda') + \frac{\dot{r}\dot{\lambda}}{r} + \ddot{\lambda} + \frac{\dot{\lambda}^2}{2} + \frac{2\dot{r}}{r} = 0,\tag{103.3}\]
+\[-\frac{e^{-\lambda}}{r^2} (2rr'' + r'^2 - rr'\lambda') + \frac{1}{r^2} (r\dot{r}\dot{\lambda} + \dot{r}^2 + 1) = 8\pi k\varepsilon,\tag{103.4}\]
+\[2\dot{r}' - \dot{\lambda}r' = 0,\tag{103.5}\]
+where the prime denotes differentiation with respect to $R$, and the dot with respect to $\tau$.
+
+% Source PDF 329
+\origpage{317}%
+Equation (103.5) is immediately integrated over the time, giving
+\[e^\lambda = \frac{r'^2}{1+f(R)},\tag{103.6}\]
+where $f(R)$ is an arbitrary function, subject only to the condition that $1+f>0$. Substituting this expression in (103.2), we get
+\[2r\ddot{r} + \dot{r}^2 - f = 0\]
+[substitution in (103.3) gives nothing new]. The first integral of this equation is
+\[\dot{r}^2 = f(R) + \frac{F(R)}{r},\tag{103.7}\]
+where $F(R)$ is another arbitrary function. Thus
+\[\tau = \pm \int \frac{\dd r}{\sqrt{f + \frac{F}{r}}}\]
+The function $r(\tau, R)$ obtained from the integration can be written in the parametric form:
+\[r = \frac{F}{2f}(\cosh \eta - 1), \quad \tau_0(R) - \tau = \frac{F}{2f^{\frac{1}{2}}}(\sinh \eta - \eta) \text{ for } f > 0,\tag{103.8}\]
+\[r = \frac{F}{-2f}(1 - \cos \eta), \quad \tau_0(R) - \tau = \frac{F}{2(-f)^{\frac{1}{2}}}(\eta - \sin \eta) \text{ for } f < 0,\tag{103.9}\]
+where $\tau_0(R)$ is again an arbitrary function. If $f = 0$,
+\[r = \left(\frac{9F}{4}\right)^{\frac{1}{2}} [\tau_0(R) - \tau]^{\frac{1}{2}} \text{ for } f = 0.\tag{103.10}\]
+In all cases, substituting (103.6) in (103.4) and eliminating $f$ by using (103.7), we get the following expression for the matter density:\fn{The functions $F$, $f$, $\tau_0$ have only to satisfy conditions assuring the positivity of $e^\lambda$, $r$ and $\epsilon$. In addition to the condition $1-f>0$ given above, it follows that $F>0$. We shall also assume that $F'>0$, $r'>0$; this excludes cases that lead to crossing of spherical layers of matter during their radial motion.}
+\[8\pi k\epsilon = \frac{F'}{r'r^2}.\tag{103.11}\]
+Formulas (103.6--11) determine the required general solution.\fn{It does not, however, include the special case where $r = r(r)$, and does not depend on $R$, so that eq. (103.5) reduces to an identity; cf.~V. A. Ruban, \emph{JETP}, 56, 1914 (1969); \emph{Soviet Phys. JETP}, 29, 1027 (1969). This case does not, however, correspond to the conditions of the problem of collapse of a finite body.} We remark that it depends on only two ``physically different'' arbitrary functions: although three functions, $f$, $F$ and $\tau_0$ appear in it, the coordinate $R$ can still be subjected to an arbitrary transformation $R = R(R')$. This number corresponds exactly to the fact that the most general centrally symmetric distribution of matter is given by two functions (the density distribution and the radial velocity of the matter), while a free gravitational field with central symmetry does not exist.
+
+Since the reference frame is comoving with the matter, to each particle of matter there
+% Source PDF 330
+\origpage{318}%
+corresponds a definite value of $R$; the function $r(\tau, R)$ for this value of $R$ determines the law of motion of the particular particle, while the derivative $\dot{r}$ is its radial velocity. An important property of the solution obtained here is that the assignment of the arbitrary functions appearing in it over the interval from 0 to some $R_0$ completely determines the behaviour of the sphere of this radius; it does not depend on how the functions are assigned for $R > R_0$. One automatically obtains the solution of the interior problem for any finite sphere. The total mass of the sphere is given, according to (103.23), by the integral
+\[m = 4\pi \int_0^{r(\tau, R_0)} \varepsilon r^2 \dd r = 4\pi \int_r^{R_0} \varepsilon r^2 r' \dd R.\]
+Substituting (103.11) and noting that $F(0) = 0$ (when $R = 0$, we must have $r = 0$), we find
+\[m = \frac{F(R_0)}{2k}, \quad r_g = F(R_0)\tag{103.12}\]
+($r_g$ is the gravitational radius of the sphere).
+
+For $F = \text{const} \neq 0$, we find $\varepsilon = 0$ from (103.11), so that the solution applies to empty space, i.e.~it describes the field of a point mass (located at the center, the singular point of the metric). So, setting $F = r_g$, $f = 0$, $\tau_0 = R$, we obtain the metric (102.3).\fn{The case of $F = 0$ (where (103.7) gives $r = \sqrt{f}(\tau - \tau_0)$) corresponds to the absence of a field; by a suitable transformation of variables, the metric can be brought to Galilean form.}
+
+Formulas (103.8--10) describe both contraction and expansion of the sphere (depending on the range of values taken by the parameter $\eta$); both are equally admissible for the field equations. The important problem of behaviour of an unstable massive body corresponds to contraction---gravitational collapse. The solutions (103.8--10) are written so that contraction occurs when $\tau$, while increasing, tends to $\tau_0$. To the moment $\tau = \tau_0(R)$ there corresponds the arrival at the center of the matter with a given radial coordinate $R$ (where we must have $\tau'_0 > 0$).
+
+The limiting character of the metric inside the sphere as $\tau \rightarrow \tau_0(R)$ is the same for all three cases (103.8--10):
+\[r \approx \left(\frac{9F}{4}\right)^{\frac{1}{2}} (\tau_0 - \tau)^{\frac{1}{2}}, \quad e^{\lambda/2} \approx \left(\frac{2F}{3}\right)^{\frac{1}{2}} \frac{\tau'_0}{\sqrt{1+J}} (\tau_0 - \tau)^{-\frac{1}{2}}.\tag{103.13}\]
+This means that all radial distances (in the comoving reference frame used here) tend to infinity, while tangential distances go to zero (like $\tau - \tau_0$).\fn{The geometry on a ``plane'' passing through the center is that which would exist on a conical surface of revolution which is stretching in the course of time along its generators and at the same time contracting along its bounding circles.} Correspondingly the matter density increases without limit:\fn{The fact that in this solution collapse occurs for any mass of the sphere is a natural consequence of neglecting the pressure. Clearly, as $\varepsilon \rightarrow \infty$, from the physical point of view the assumption that the matter is dustlike is never admissible, and we should use the ultrarelativistic equation of state $p = \varepsilon/3$. It appears however, that the general character of the limiting laws of compression are to a large extent independent of the equation of state of the matter (cf.~E. M. Lifshitz and I. M. Khalatnikov, \emph{JETP} 39, 149, 1960; \emph{Soviet Phys. JETP}, 12, 108, 1961).}
+\[8\pi k\varepsilon \approx \frac{2F'}{3F\tau'_0(\tau_0 - \tau)}.\tag{103.114}\]
+% Source PDF 331
+\origpage{319}%
+Thus, in agreement with our remarks in \S{}102, there is a collapse of the whole matter distribution in to the center.\fn{The case where $\tau_0 = \text{const}$ includes, in particular, the collapse of a completely homogeneous sphere---see the problem.}
+
+In the special case where the function $\tau_0(R) = \text{const}$ (i.e.~all the particles reach the center simultaneously), the metric inside the contracting sphere has a different character. In this case
+\[r \approx \left(\frac{9F}{3}\right)^{\frac{1}{2}} (\tau_0 - \tau)^{\frac{3}{2}}, \quad e'^2 \approx \left(\frac{2}{3}\right)^{\frac{3}{2}} \frac{F'}{2F^{\frac{3}{2}}\sqrt{1+f}} (\tau_0 - \tau)^{\frac{3}{2}}\]
+\[8\pi k\epsilon \approx \frac{4}{3(\tau_0 - \tau)^2},\tag{103.15}\]
+i.e.~as $\tau \rightarrow \tau_0$, all distances, both tangential and radial, tend to zero according to the same law $\sim (\tau_0 - \tau)^{\frac{3}{2}}$; the matter density goes to infinity like $(\tau_0 - \tau)^{-2}$ and, in the limit, its distribution becomes uniform.
+
+We call attention to the fact that in all cases the moment of passage of the surface of the collapsing sphere through the Schwarzschild sphere $[r(\tau, R_0) = r_g]$ has no significance for its internal dynamics (described by the metric in the comoving reference frame). At each moment of time, however, a definite part of the sphere is already below its ``event horizon''. Just as $F(R_0)$, through (103.12), determines the gravitational radius of the sphere as a whole, so $F(R)$ for any given value of $R$ is the gravitational radius of the part of the sphere within the spherical surface $R = \text{const}$; thus this part of the sphere is determined at each moment of time $\tau$ by the condition $r(\tau, R) \leq F(R)$.
+
+Finally, we show how these formulas can be used to solve the problem posed at the end of \S{}102: to construct the most complete reference system for the field of a point mass.\fn{Such a system was first found by M. Kruskal using other variables (M. Kruskal, \emph{Phys. Rev.} 119, 1743, 1960). The form of the solution given here, in which the reference system is synchronous, is due to I. D. Novikov, 1963.}
+
+To achieve this goal we must start from a metric in vacuum that could contain both contracting and expanding space-time regions. Equation (103.8) is such a solution, in which we must set $F = \text{const} = r_g$. Also choosing
+\[f = -\frac{1}{(R/r_g)^2 + 1}, \quad \tau_0 = \frac{\pi}{2} r_g (-f)^{-\frac{1}{2}},\]
+we get:
+\[\frac{r}{r_g} = \frac{1}{2} \left( \frac{R^2}{r_g^2} + 1 \right) (1 - \cos \eta),\tag{103.16}\]
+\[\frac{\tau}{r_g} = \frac{1}{2} \left( \frac{R^2}{r_g^2} + 1 \right)^{\frac{1}{2}} (\pi - \eta + \sin \eta);\]
+where the parameter $\eta$ runs through values from 0 to $2\pi$, the time $\tau$ (for a given $R$) decreases monotonically, while $r$ increases from zero, goes through a maximum, and then again drops to zero.
+
+In Fig.~24, the lines $ACB$ and $A'C'B'$ correspond to the point $r = 0$ (parameter values $\eta = 2\pi$ and $\eta = 0$). The curves $AOA'$ and $BOB'$ correspond to the Schwarzschild sphere $r = r_g$. Between $A'C'B'$ and $A'OB'$ is the region of space-time in which only motion out
+% Source PDF 332
+\origpage{320}%
+from the center is possible, while between $ACB$ and $AOB$ there is the region in which motion occurs only toward the center.
+\begin{figure}[htbp]
+  \centering\input{figures/fig024}
+  \caption{}\label{fig:24}
+\end{figure}
+The world line of a particle that is at rest relative to this reference system is a vertical line ($R = \text{const}$). It starts from $r = 0$ (point $a$), cuts the Schwarzschild sphere at the point $b$, reaches its farthest distance $\left[ r = r_g \left( \frac{R^2}{r_g^2} + 1 \right) \right]$ at time $\tau = 0$, after which the particle again begins to fall in toward the Schwarzschild sphere, passes through it at point $c$, and arrives once more at $r = 0$ (point $d$) at the time
+\[\tau = r_g \frac{\pi}{2} \left( \frac{R^2}{r_g^2} + 1 \right)^{\frac{1}{2}}.\]
+This reference system is complete: both ends of the world line of any particle moving in the field are either at the true singularity $r = 0$, or go off to infinity. The incomplete metric (102.3) covers only the region to the right of the curve $AOA'$ (or to the left of $BOB'$), while the ``expanding'' reference system covers the region to the right of $BOB'$ (or to the left of $AOA'$). The Schwarzschild reference frame with the metric (100.14) covers only the region to the right of $BOA'$ (or to the left of $AOB'$).
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the solution of the interior problem for the gravitational collapse of a dustlike homogeneous sphere whose material is at rest initially.
+
+\solution Setting
+\[\tau_0 = \text{const}, \quad f = -\sin^2 R, \quad F = 2a_0 \sin^3 R,\]
+we find
+\[r = a_0 \sin R(1 - \cos \eta), \quad \tau - \tau_0 = a_0(\eta - \sin \eta)\tag{1}\]
+(the radial coordinate $R$ is dimensionless and runs through values from 0 to $2\pi$). Then the density is
+\[8\pi k\epsilon = \frac{6}{a_0^2(1 - \cos \eta)^3},\tag{2}\]
+% Source PDF 333
+\origpage{321}%
+and, for a given $\tau$, is independent of $R$, so the sphere is homogeneous. We can represent the metric (103.1) with $r$ from (1) in the form
+\[\dd s^2 = \dd \tau^2 - a^2(\tau)[\dd R^2 + \sin^2 R(\dd \theta^2 + \sin^2 \theta \dd \phi^2)],\tag{3}\]
+\[a = a_0(1 - \cos \eta).\]
+We call attention to the fact that it coincides with the Friedmann solution for the metric of a universe completely filled with uniform dustlike matter (\S{}112)---a completely natural result, since a sphere cut out of a uniform distribution of matter has central symmetry.\fn{The metric (3) corresponds to a space of constant positive curvature. In analogous fashion, setting $f = \sinh^2 R$, $F = 2a_0 \sinh^3 R$, we obtain the solution corresponding to a space of constant negative curvature (\S{}113).}
+
+The condition originally posed can be satisfied by (1) for definite choices of the constants $a_0$, $\tau_0$. Making a change of parameter for convenience ($\eta \rightarrow \pi - \eta$), we write the solution in the form
+\[r = \frac{r_0 \sin R}{2 \sin R_0} (1 - \cos \eta), \quad \tau = \frac{r_0}{2 \sin R_0} (\eta - \sin \eta),\tag{4}\]
+where [according to (103.12)] the gravitational radius of the sphere is $r_0 = r_0 \sin^2 R_0$. At the initial time ($\tau = 0$, $\eta = 0$) the matter is at rest ($\dot{r} = 0$), and $2\pi r_0 = 2\pi r(0, R_0)$ is the initial circumference of the sphere. The collapse of this matter into the center occurs at the time $\tau = \pi r_0/2 \sin R_0$.
+
+The time $t$ in the reference frame of a distant observer (the Schwarzschild frame) is related to the proper time $\tau$ on the sphere by the equation
+\[\dd \tau^2 = \left(1 - \frac{r_q}{r}\right) \dd t^2 - \frac{\dd r^2}{1 - r_q r},\]
+where by $r$ we mean the value $r(\tau, R_0)$ corresponding to the surface of the sphere. Integration of this equation leads to the following expression for $t$ as a function of the same parameter $\eta$:
+\[\frac{t}{r_q} = \ln \frac{\cot R_0 + \tan \eta}{\cot R_0 - \tan \eta} - \cot R_0 \left[ \eta - \frac{1}{2 \sin^2 R_0} (\eta - \sin \eta) \right]\tag{5}\]
+(where the time $t = 0$ corresponds to $\tau = 0$). The passage of the surface of the sphere through the Schwarzschild sphere ($r(\tau, R_0) = r_q$) corresponds to the value of the parameter $\eta$ determined by the equation
+\[\cos^2 \frac{\eta}{2} = \frac{r_q}{r_0} = \sin^2 R_0.\]
+As we approach this value, the time $t$ goes to infinity, in accordance with the remarks in \S{}102.\fn{The function $r(\tau, R_0)$ determined from formula (4) coincides, of course, with the function calculated from the external metric and given by the integral (102.8). The same remark applies to the function $t(r)$ defined by formulas (4) and (5); it coincides with that given by the integral (102.5).}
+
+\section{Gravitational collapse of nonspherical and rotating bodies}
+
+All the results of the preceding two sections were applicable strictly to bodies that are rigorously spherically symmetric. Simple arguments show, however, that the qualitative picture of gravitational collapse remains the same for bodies with small deviations from spherical symmetry (A. G. Doroshkevich, Ya. B. Zel'dovich and I. D. Novikov, 1965).
+
+We shall consider, first, bodies whose deviation from central symmetry is related to the matter distribution and not to a rotation of the body as a whole.
+
+It is obvious that if a massive centrally symmetric body is gravitationally unstable, this
+% Source PDF 334
+\origpage{322}%
+instability will remain for small disturbances of the symmetry, so that such a body will collapse. Treating the weak asymmetry as a small perturbation, we can follow its development (in the comoving frame) during the contraction of the body. Perturbations, generally speaking, increase with increasing density of the body. But if the perturbations are sufficiently weak at the start of the contraction, they will still be small at the time when the body reaches its gravitational radius; it was pointed out in \S{}103 that this moment is in no way special for the internal dynamics of the contracting body, while its density is, of course, still finite.\fn{The development of perturbations in a nonstationary, unbounded homogeneous distribution of matter is treated in \S{}115 (where the formulas obtained apply equally to the cases of expansion and contraction). Nonuniformities of the unperturbed distribution or infinite extent of the body do not change the conclusions drawn there.}
+
+Because the internal perturbations in the body are small, the perturbations of the external centrally symmetric gravitational field produced by it also remain small. This means that the surface of the ``event horizon,'' the Schwarzschild sphere, also remains almost unchanged, and nothing prevents the collapsing body from crossing it (in the comoving reference frame).
+
+No information reaches the external observer concerning the further growth of perturbations inside the body since no signals emerge from beyond the event horizon: the whole process remains ``infinitely delayed'' for the distant observer. From this it follows, in turn, that with respect to the external reference frame the gravitational field of the collapsing body must tend to become stationary as the body approaches the gravitational radius asymptotically. The characteristic time for this approach is very small ($\sim r_g/c$), and during it we may assume that in the external space there are only those perturbations that developed earlier in the centrally symmetric field. But all disturbances must in the course of time dissipate in space as gravitational waves, going out to infinity (or passing beyond the horizon).
+
+Time-independent static disturbances also cannot remain in the external gravitational field of a developing black hole. This conclusion can be obtained from an analysis of constant perturbations applied on the Schwarzschild sphere in vacuum. Such an analysis shows that in the static case every perturbation (which drops off at infinity) increases without limit as it approaches the Schwarzschild sphere of the unperturbed problem:\fn{Cf. T. Regge and J. A. Wheeler, \emph{Phys. Rev.} 108, 1063 (1957). We emphasize that we are speaking of perturbations coming from the central body itself. The condition imposed at infinity excludes cases where static perturbations arise from external sources: in such cases small perturbations only distort the Schwarzschild sphere without changing its qualitative properties and without producing a true space-time singularity on it.} but, as already stated, in the present case there is no reason for the appearance of large perturbations of the external field.
+
+The deviations from spherical symmetry in the density distribution of the body are described by quadrupole and higher multipole moments of the distribution; each of them gives its contribution to the external gravitational field. Our assertion means that all such perturbations of the external field damp out in the final stages (from the point of view of the external observer) of the collapse.\fn{For this damping law, cf.~R. H. Price, \emph{Phys. Rev. D}, 5, 2419, 2439 (1972). During collapse, initially static 2\textsuperscript{th}-pole perturbations of the external gravitational field damp like $1/t^{2l+2}$.} The developing gravitational field of the black hole is again the centrally symmetric Schwarzschild field, determined solely by the total mass of the body.
+
+% Source PDF 335
+\origpage{323}%
+The question of the ultimate fate of the body in its collapse beyond the event horizon (which is not observable from the external reference frame) is not completely clear. Apparently one can assert that here, too, the collapse terminates in a true singularity of the space-time metric, but a singularity of a completely different type than in the centrally symmetric case. This question is, however, not settled completely at present.
+
+Let us turn to the case where the weak disturbance of the spherical symmetry is associated not with the density distribution but with rotation of the body as a whole; the assumption that the perturbation is weak means that we must have a sufficiently slow rotation. All the previous remarks remain valid with one exception. It is clear from the start that, because of the conservation of the total angular momentum $\mathbf{M}$ of the body, the field of the black hole cannot depend on just the mass of the body. To this there corresponds the fact that among the stationary (but not static) time-independent perturbations of a centrally symmetric gravitational field there is one which does not increase without limit as $r \rightarrow r_0$. This perturbation is just the one that is associated with rotation of the body, and is described by adding to the Schwarzschild metric tensor $g_{ik}$ (in the coordinates $x^0 = t$, $x^1 = r$, $x^2 = \theta$, $x^3 = \phi$) the small off-diagonal component:\fn{In this section, we set $c = 1$.}
+\[g_{03} = \frac{2kM}{r} \sin^2 \theta\tag{104.1}\]
+(cf.~the problem in \S{}105). This expression remains valid (in the external space) as the body approaches the gravitational radius, and thus the gravitational field of a slowly rotating black hole will (to first approximation in the small angular momentum $M$) be a centrally symmetric Schwarzschild field with the small correction (104.1). This field is no longer static but only stationary.
+
+If gravitational collapse is possible for small disturbances of spherical symmetry, then collapse of the same character (with movement of the body beyond the event horizon) must also be possible in some finite range of sizeable deviations from sphericity; the conditions determining this region are not as yet established. Independent of these conditions, it appears that one can assert that, from the point of view of an external observer, the properties of the structure resulting from the collapse (a rotating collapsar) are independent of all characteristics of the initial body except for its total mass $m$ and angular momentum $M$.\fn{To avoid misunderstandings we remind the reader that we are not considering bodies that carry an uncompensated electric charge.} If the body does not rotate as a whole ($M = 0$), then the external gravitational field of the collapsar is the centrally symmetric Schwarzschild field.\fn{This assertion is strongly supported by the following theorem due to Israel: among all static solutions of the Einstein equations that are galilean at infinity and have closed single-sheeted spatial surfaces $g_{00} = \text{const}$, $t = \text{const}$, the Schwarzschild solution is the only one that has a horizon ($g_{00} = 0$) without a singularity of the space-time metric on it (for the proof cf.~W. Israel, \emph{Phys. Rev.} 164, 1776, 1967).}
+
+The gravitational field of the rotating black hole is given by the following axially symmetric stationary \emph{Kerr metric}:\fn{This solution of the Einstein equations was discovered by R. Kerr, 1963, in a different form, and reduced to (104.2) by R. H. Boyer and R. W. Lindquist, 1967. There is no constructive analytic derivation of the metric (104.2) in the literature that is adequate in its physical ideas, and even a direct check of this solution of the Einstein equations involves cumbersome calculations. The claim that the Kerr metric is the unique field for a rotating collapsar is supported by a theorem analogous to the theorem of Israel (cf.~B. Carter, \emph{Phys. Rev. Lett.} 26, 331, 1971).}
+
+% Source PDF 336
+\origpage{324}%
+\[\begin{gathered} \dd s^2 = \left(1 - \frac{r_g r}{\rho^2}\right) \dd t^2 - \frac{\rho^2}{\Delta} \dd r^2 - \rho^2 \dd \theta^2 - \\ - \left(r^2 + a^2 + \frac{r_g r a^2}{\rho^2} \sin^2 \theta\right) \sin^2 \theta \dd \phi^2 + \frac{2r_g r a}{\rho^2} \sin^2 \theta \dd \phi \dd t, \end{gathered}\tag{104.2}\]
+where we have introduced the notation
+\[\Delta = r^2 - r_g r + a^2, \quad \rho^2 = r^2 + a^2 \cos^2 \theta,\tag{104.3}\]
+while $r_g$ is again $r_g = 2mk$. This metric depends on two constant parameters, $m$ and $a$, whose meaning is clear from the limiting form of the metric at large distances $r$. To terms of order $\sim 1/r$, we have:
+\[g_{00} \approx 1 - \frac{r_g}{r}, \quad g_{03} \approx \frac{r_g a}{r} \sin^2 \theta;\]
+comparison of the first expression with (100.18) and of the second with (104.1) shows that $m$ is the mass of the body, while the parameter $a$ is related to the angular momentum $M$ by
+\[M = ma\tag{104.4}\]
+($M = mac$ in the usual units). For $a = 0$ the Kerr metric goes over into the Schwarzschild metric in its standard form (100.14).\fn{To terms of first order in $a$, the metric (104.2) for $a \ll 1$ differs from the Schwarzschild metric only in the term $(2r_g a/r) \sin^2 \theta \dd \phi \dd t$, in agreement with our remarks above about the case of weak deviations from spherical symmetry.} We also call attention to the fact that the form (104.2) exhibits explicitly the symmetry under time reversal: this transformation ($t \rightarrow -t$) also changes the rotation direction, i.e., the sign of the angular momentum ($a \rightarrow -a$), so that $\dd s^2$ remains unchanged.
+
+The determinant of the metric tensor (104.2) is
+\[-g = \rho^4 \sin^2 \theta.\tag{104.5}\]
+We also give the contravariant components $g^{ik}$, by introducing them into the following expression for the square of the four-gradient operator:
+\[\begin{gathered} g^{ik} \frac{\partial}{\partial x^i} \frac{\partial}{\partial x^k} = \frac{1}{\Delta} \left( r^2 + a^2 + \frac{r_g r a^2}{\rho^2} \sin^2 \theta \right) \left( \frac{\partial}{\partial t} \right)^2 - \frac{\Delta}{\rho^2} \left( \frac{\partial}{\partial r} \right)^2 - \\ - \frac{1}{\rho^2} \left( \frac{\partial}{\partial \theta} \right)^2 - \frac{1}{\Delta \sin^2 \theta} \left( 1 - \frac{r_g r}{\rho^2} \right) \left( \frac{\partial}{\partial \phi} \right)^2 + \frac{2r_g r a}{\rho^2 \Delta} \frac{\partial}{\partial \phi} \frac{\partial}{\partial t}. \end{gathered}\tag{104.6}\]
+When $m = 0$, in the absence of a gravitating mass, the metric (104.2) should become galilean. In fact, the expression
+\[\dd s^2 = \dd t^2 - \frac{\rho^2}{r^2 + a^2} \dd r^2 - \rho^2 \dd \theta^2 - (r^2 + a^2) \sin^2 \theta \dd \phi^2\tag{104.7}\]
+is the galilean metric
+\[\dd s^2 = \dd t^2 - \dd x^2 - \dd y^2 - \dd z^2\]
+written in spatially oblate spheroidal coordinates; the transformation to cartesian coordi%
+% Source PDF 337
+\origpage{325}%
+nates is accomplished with the formulas:
+\[x = \sqrt{r^2 + a^2} \sin \theta \cos \phi,\]
+\[y = \sqrt{r^2 + a^2} \sin \theta \sin \phi,\]
+\[z = r \cos \theta;\]
+the surfaces $r = \text{const}$ are oblate ellipsoids of rotation:
+\[\frac{x^2 + y^2}{r^2 + a^2} + \frac{z^2}{r^2} = 1.\]
+The metric (104.2) has a fictitious singularity, just as the Schwarzschild metric (100.14) has a fictitious singularity at $r = r_g$. But, whereas in the Schwarzschild case $g_{00}$ goes to 0 and $g_{11}$ to infinity simultaneously on the surface $r = r_g$, in the Kerr metric these two surfaces are separated. The equality $g_{00} = 0$ holds when $\rho^2 = rr_g$; the larger of the two roots of this quadratic equation is
+\[r_0 = \frac{r_g}{2} + \sqrt{\left(\frac{r_g}{2}\right)^2 - a^2 \cos^2 \theta} \quad (g_{00} = 0).\tag{104.8}\]
+The quantity $g_{11}$ goes to infinity when $\Delta = 0$; the larger of the two roots of this equation is
+\[r_{\text{hor}} = \frac{r_g}{2} + \sqrt{\left(\frac{r_g}{2}\right)^2 - a^2} \quad (g_{11} = \infty).\tag{104.9}\]
+For brevity, we shall denote the surfaces $r = r_0$ and $r = r_{\text{hor}}$, whose physical meaning is explained below, by $S_0$ and $S_{\text{hor}}$. The surface $S_{\text{hor}}$ is a sphere, while $S_0$ is an oblate figure of rotation; $S_{\text{hor}}$ is contained inside $S_0$, and the two surfaces touch at the poles ($\theta = 0$ and $\theta = \pi$).
+
+As we see from (104.8--9), the surfaces $S_0$ and $S_{\text{hor}}$ exist only when $a \leq r_g/2$. When $a > r_g/2$ the character of the metric (104.2) changes radically and begins to show physically inadmissible properties that violate the principle of causality.\fn{The violations manifest themselves in the appearance of closed timelike world lines: they would make it possible to head into the past and then later develop into the future. We point out immediately that these same violations would appear if we extended the Kerr metric inside of $S_{\text{hor}}$, even when $a < r_g/2$, which shows the physical inapplicability of this metric inside of $S_{\text{hor}}$ (we shall return to this point later). For this same reason, there is no physical interest in the surfaces defined by the two smaller roots of the quadratic equations $g_{00} = 0$ and $1/g_{11} = 0$, which lie inside $S_{\text{hor}}$; cf.~B. Carter, \emph{Phys. Rev.} 174, 1559 (1968).}
+
+The fact that the Kerr metric is no longer meaningful for $a > r_g/2$ implies that the value
+\[a_{\text{max}} = \frac{r_g}{2}, \quad M_{\text{max}} = \frac{mr_g}{2},\tag{104.10}\]
+gives the upper limit of possible angular momenta of a collapsar. It must be regarded as a limiting value that can be approached arbitrarily closely, while exact equality $a = a_{\text{max}}$ is impossible. The corresponding limiting values of the radii of the surfaces $S_0$ and $S_{\text{hor}}$ are
+\[r_0 = \frac{r_g}{2} (1 + \sin \theta), \quad r_{\text{hor}} = \frac{r_g}{2}.\tag{104.11}\]
+We shall show that the surface $S_{\text{ho}}$ is the event horizon, which is passed by a moving particle or light ray in only one direction, toward the interior.
+
+% Source PDF 338
+\origpage{326}%
+As a preliminary, we show that, from the general point of view, the property of unidirectional passage of world lines of moving particles holds for any null hypersurface (i.e.~a hypersurface whose normal at every point is a null vector). Suppose the hypersurface is defined by the equation $f(x^0, x^1, x^2, x^3) = \text{const}$. Its normal is directed along the four-gradient $n^i = \partial f / \partial x^i$, so that for a null hypersurface we have $n_i n^i = 0$. This means, in other words, that the direction of the normal lies in the surface itself: along the hypersurface $\dd f = n_i \dd x^i = 0$, and this equation is satisfied when the directions of the four-vectors $\dd x^i$ and $n^i$ coincide. From this same property $n_i n^i = 0$, the element of length on the hypersurface in this same direction is $\dd s = 0$. In other words, along this direction the hypersurface is tangent, at the given point, to the light cone constructed on the point. Thus, the light cones constructed at each point of a null hypersurface (say, in the direction of the future) lie entirely on one side of it, and are tangent to the hypersurface (at these points) along one of their generators. But this means precisely that (directed into the future) the world lines of particles or light rays can cross the hypersurface in only one direction.
+
+This property of null hypersurfaces is usually physically trivial: unidirectional passage through these surfaces simply expresses the impossibility of motion with a velocity greater than the light velocity (the simplest example of this sort is the hypersurface $x = t$ in a flat space-time). A nontrivial new physical situation arises when the null hypersurface does not extend out to spatial infinity, so that its sections $t = \text{const}$ are closed spatial surfaces; these surfaces are the event horizon in the same sense as the Schwarzschild sphere was in the centrally symmetric gravitational field.
+
+What is the surface $S_{\text{hor}}$ in the Kerr field? The condition $n_i n^i = 0$ for the hypersurface of the form $f(r, \theta) = \text{const}$ in the Kerr field has the form
+\[g^{11} \left( \frac{\partial f}{\partial r} \right)^2 + g^{22} \left( \frac{\partial f}{\partial \theta} \right)^2 = \frac{1}{\rho^2} \left[ \Delta \left( \frac{\partial f}{\partial r} \right)^2 + \left( \frac{\partial f}{\partial \theta} \right)^2 \right] = 0\tag{104.12}\]
+[with $g^{ik}$ from (104.6)]. This equation is not satisfied on $S_0$, but is satisfied on $S_{\text{hor}}$ (where $\partial f / \partial \theta = 0$, $\Delta = 0$).
+
+Continuation of the Kerr metric inside the surface of the horizon (as was done in \S{}\S{}102, 103 for the Schwarzschild metric) has no physical meaning. Such a continuation would depend on only the same two parameters ($m$ and $a$) as the field outside of $S_{\text{hor}}$, from which it is already clear that it could have no connection with the physical question of the fate of the collapsing body after its passing under the horizon. The effects of nonsphericity are not at all damped out in the comoving reference frame, and, on the contrary, must increase with further contraction of the body, so there is no reason to expect that the field beyond the horizon should be determined solely by the mass and angular momentum of the body.\fn{Mathematically, this situation manifests itself in the violation of the causality principle (mentioned above) when we extend the Kerr metric into the interior of $S_{\text{hor}}$.}
+
+Let us consider the properties of the surface $S_0$ and the space between it and the horizon (this region of the Kerr field is called the \emph{ergosphere}).
+
+The fundamental property of the ergosphere is that no particle in it can remain at rest relative to the frame of a distant observer: when $r, \theta, \phi = \text{const}$, we have $\dd s^2 < 0$, i.e.~the interval is not timelike, as it should be for the world line of a particle; the variable $t$ loses its temporal character. Thus a rigid reference frame cannot be extended from infinity into the ergosphere, and in this sense the surface $S_0$ might be called the limit of stationarity.
+
+The character of the motion of a particle in the ergosphere is essentially different from
+% Source PDF 339
+\origpage{327}%
+what we had inside the horizon of the Schwarzschild field. In the latter case, also, particles could not be at rest relative to an external reference system, and we could not have $r = \text{const}$; all particles had to move radially toward the center. In the ergosphere of the Kerr field it is $\phi = \text{const}$ that is impossible for particles (the particles must necessarily rotate around the axis of symmetry of the field), while $r = \text{const}$ is possible for a particle. Furthermore, particles (and light rays) can move both with increasing and decreasing $r$, and can emerge from the ergosphere into the external space. Corresponding to this last point, it is possible for particles coming from the external region to reach the ergosphere: the time for such a particle (or light ray) to reach the surface $S_0$, as measured with the clocks $t$ of a distant observer, is finite for all of $S_0$ except for the poles, at which $S_0$ touches $S_{\text{hor}}$; the time for reaching these points, just as for all points of $S_{\text{hor}}$, is again, of course, infinite.\fn{The time for reaching particular points of $S_0$ may also turn out to be infinite in particular cases of special values of the energy and angular momentum of the particle, chosen so that the radial velocity vanishes at the particular point of $S_0$.}
+
+Because of the inevitability of rotational motion of particles in the ergosphere, the natural form for writing the metric in this region is:
+\[\dd s^2 = \left( g_{00} - \frac{g_{03}^2}{g_{33}} \right) \dd t^2 + g_{11} \dd r^2 + g_{22} \dd \theta^2 + g_{33} \left( \dd \phi + \frac{g_{03}}{g_{33}} \dd t \right)^2.\tag{104.13}\]
+The coefficient of $\dd t^2$,
+\[g_{00} - \frac{g_{03}^2}{g_{33}} = \frac{\Delta}{r^2 + a^2 + r_g r a^2 \sin^2 \theta \rho^2}\]
+is positive everywhere outside of $S_{\text{hor}}$ (and does not vanish on $S_0$); the interval $\dd s$ is timelike when $r = \text{const}$, $\theta = \text{const}$, $\dd \phi = -(g_{03}/g_{33})\dd t$. The quantity
+\[-\frac{g_{03}}{g_{33}} = \frac{r_g a r}{\rho^2 (r^2 + a^2) + r_g r a^2 \sin^2 \theta}\tag{104.14}\]
+plays the role of a ``generalized angular velocity of rotation of the ergosphere'' relative to the external reference system (where this direction of rotation coincides with the direction of rotation of the central body).\fn{We call attention to the fact that intervals of proper time for particles moving along the boundary of the ergosphere do not vanish along with $g_{00}$. In this sense, $S_0$ is not the surface of ``infinite red shift''; the frequencies of light signals sent out from it by a moving source (here sources cannot be at rest) and observed by a distant observer, do not go to zero. We recall that in the centrally symmetric field there could be neither sources at rest nor moving sources on the Schwarzschild sphere (since a null surface cannot contain timelike world lines). The ``infinite red shift'' arose there because, as $r \rightarrow r_g$, intervals of proper time $\dd \tau = \sqrt{g_{00}} \dd t$ (for given $\dd t$), as measured with clocks at rest relative to the reference frame, went to zero.}
+
+The energy of a particle, defined as $-\partial S/\partial \tau$, the derivative of the action with respect to the proper time of the particle, synchronized along the trajectory, is always positive (cf.~\S{}88). But, as explained in \S{}88, during motion of the particle in a field independent of time $t$, the energy $\mathcal{E}_0$ defined as $-\partial S/\partial t$, is conserved; this quantity coincides with the covariant component of four-momentum $p_0 = mu_0 = mg_0 \dd x^i$ (where $m$ is the mass of the particle). The fact that the variable $t$ (the time according to the clocks of the distant observer) does not have temporal character inside the ergosphere results in a peculiar situation: in this region $g_{00} < 0$, and thus the quantity
+\[\mathcal{E}_0 = m(g_{00}u^0 + g_{03}u^3) = m \left( g_{00} \frac{\dd t}{\dd s} + g_{03} \frac{\dd \phi}{\dd s} \right)\]
+% Source PDF 340
+\origpage{328}%
+can be negative. Since, in the external space, where $t$ is the time, the energy $\mathcal{E}_0$ cannot be negative, a particle with $\mathcal{E}_0 < 0$ cannot fall into the ergosphere from outside. A possible source for the appearance of such a particle is the breakup of a body, entering the ergosphere, into, say, two parts, one of which is captured in a ``negative energy'' orbit. This part can no longer emerge from the ergosphere, and is finally captured within the horizon. The second part can return into the external space; since $\mathcal{E}_0$ is a conserved additive quantity, the energy of this part is greater than the energy of the initial body, so we get an extraction of energy from the rotating black hole (R. Penrose, 1969).
+
+Finally, we note that although the surface $S_0$ is not singular for the space-time metric, the purely spatial metric [in the reference frame (104.2)] does have a singularity there. Outside of $S_0$, where the variable $t$ has temporal character, the spatial metric tensor is calculated from (84.7), and the element of spatial distance has the form
+\[\dd l^2 = \frac{\rho^2}{\Delta} \dd r^2 + \rho^2 \dd \theta^2 + \frac{\Delta \sin^2 \theta}{1 - r r_g / \rho^2} \dd \phi^2.\tag{104.15}\]
+Near $S_0$ parallels ($\theta = \text{const}$, $r = \text{const}$) go to infinity according to the law $2\pi a \sin^2 \theta / \sqrt{g_{00}}$. The difference in readings of clocks [cf.~(88.5)] also goes to infinity here when they are synchronized along this closed contour.
+
+\problems
+
+\problem Carry out the separation of variables in the Hamilton-Jacobi equation for a particle moving in the Kerr field (B. Carter, 1968).
+
+\solution In the Hamilton-Jacobi equation
+\[g^{ik} \frac{\partial S}{\partial x^i} \frac{\partial S}{\partial x^k} - m^2 = 0\]
+($m$ is the mass of the particle, not to be confused with the mass of the central body) with $g^{ik}$ from (104.6) the time $t$ and the angle $\phi$ are cyclic variables; they therefore enter in the action $S$ in the form $-\mathcal{E}_0 t + L\phi$, where $\mathcal{E}_0$ is the conserved energy and $L$ denotes the component of the angular momentum along the axis of symmetry of the field. It turns out that the variables $\theta$ and $r$ can also be separated. Writing $S$ in the form
+\[S = -\mathcal{E}_0 t + L\phi + S_r(r) + S_\theta(\theta),\tag{1}\]
+we reduce the Hamilton-Jacobi equation to two ordinary differential equations (cf.~\emph{Mechanics}, \S{}48):
+\[\begin{aligned} \left( \frac{\dd S_\theta}{\dd \theta} \right)^2 + \left( a \mathcal{E}_0 \sin \theta \frac{L}{\sin \theta} \right)^2 + a^2 m^2 \cos^2 \theta &= K, \\ \left( \frac{\dd S_r}{\dd r} \right)^2 - \frac{1}{\Delta} [(r^2 + a^2) \mathcal{E}_0 - aL]^2 + m^2 r^2 &= -K, \end{aligned}\tag{2}\]
+where $K$ (the separation parameter) is a new arbitrary constant. The functions $S_\theta$ and $S_r$ are then determined by simple quadratures.
+
+The four-momentum of the particle is
+\[p' = m \frac{\dd x'}{\dd s} = g^{ik} p_k = - g^{ik} \frac{\partial S}{\partial x_k}.\]
+Calculating the right-hand side of this equation using (1) and (2), we get the following equations:
+% Source PDF 341
+\origpage{329}%
+\[m \frac{\dd t}{\dd s} = -\frac{r_g r_a}{\rho^2 \Delta} L + \frac{\mathcal{E}_0}{\Delta} \left( r^2 + a^2 + \frac{r_g r_a^2}{\rho^2} \sin^2 \theta \right),\tag{3}\]
+\[m \frac{\dd \phi}{\dd s} = \frac{L}{\Delta \sin^2 \theta} \left( 1 - \frac{r_g r}{\rho^2} \right) + \frac{r_g r_a}{\rho^2 \Delta} \mathcal{E}_0,\tag{4}\]
+\[m^2 \left( \frac{\dd r}{\dd s} \right)^2 = \frac{1}{\rho^4} [(r^2 + a^2) \mathcal{E}_0 - aL]^2 - \frac{\Delta}{\rho^4} (K + m^2 r^2),\tag{5}\]
+\[m^2 \left( \frac{\dd \theta}{\dd s} \right)^2 = \frac{1}{\rho^4} (K - a^2 m^2 \cos^2 \theta) - \frac{1}{\rho^4} \left( a \mathcal{E}_0 \sin \theta - \frac{L}{\sin \theta} \right)^2.\tag{6}\]
+These integrals are the first integrals of the equations of motion (the equations of the geodesics). The equation of the trajectory and the time dependence of the coordinates along the trajectory can be found either from (3) to (6) or directly from the equations
+\[\partial S / \partial \mathcal{E}_0 = \text{const}, \quad \partial S / \partial L = \text{const}, \quad \partial S / \partial K = \text{const}.\]
+For the case of light rays, we must set $m = 0$ on the right sides of equations (3)--(6) and write $\omega_0$ in place of $\mathcal{E}_0$ (cf.~\S{}101), while we must replace the derivatives $md/\dd s$ on the left sides by the derivatives $\dd d^\lambda$ with respect to the parameter $\lambda$, which varies along the ray (cf.~the end of \S{}87).
+
+Equations (4)--(6) permit purely radial motion only along the axis of rotation of the body, as is already clear from symmetry arguments. From these same considerations it is clear that motion in a ``plane'' is possible only if the plane is equatorial. In that case, setting $\theta = \pi/2$ and expressing $K$ in terms of $\mathcal{E}_0$ and $L$ from the condition $\dd \theta/\dd s = 0$, we obtain the equations of motion in the form
+\[m \frac{\dd t}{\dd s} = -\frac{r_g a}{r \Delta} L + \frac{\mathcal{E}_0}{\Delta} \left( r^2 + a^2 + \frac{r_g a^2}{r} \right),\tag{7}\]
+\[m \frac{\dd \phi}{\dd s} = \frac{M}{\Delta} \left( 1 - \frac{r_g}{r} \right) + \frac{r_g a}{r \Delta} \mathcal{E}_0,\tag{8}\]
+\[m^2 \left( \frac{\dd r}{\dd s} \right)^2 = \frac{1}{r^4} [(r^2 + a^2) \mathcal{E}_0 - aL]^2 - \frac{\Delta}{r^4} [(a \mathcal{E}_0 - L)^2 + m^2 r^2].\tag{9}\]
+\problem Determine the radius of the circle, closest to the center, that is a stable orbit for a particle moving in the equatorial plane of the limiting $(a \rightarrow r_g/2)$ Kerr field (R. Ruffini and J. A. Wheeler, 1969).
+
+\solution Proceeding as in problem 1 of \S{}102, we introduce the ``effective potential energy'' $U(r)$, defined from
+\[[(r^2 + a^2) U(r) - aL]^2 - \Delta [(a U(r) - L)^2 + r^2 m^2] = 0\]
+[for $\mathcal{E}_0 = U$ the right side of eq. (9) vanishes]. The radii of stable orbits are determined by the minima of the function $U(r)$, i.e.~by simultaneous solution of the equations $U(r) = \mathcal{E}_0$, $U'(r) = 0$ for $U''(r) > 0$. The orbit closest to the center corresponds to $U''(r_{min}) = 0$; for $r < r_{min}$, the function $U(r)$ has no minima. As a result we obtain the following values for the parameters of the motion:
+
+(a) When $L < 0$ (motion opposite to the direction of rotation of the collapsar)
+\[\frac{r_{min}}{r_a} = \frac{g}{2}, \quad \frac{\mathcal{E}_0}{m} = \frac{5}{3\sqrt{3}}, \quad \frac{L}{mr_g} = \frac{11}{3\sqrt{3}}.\]
+(b) For $L > 0$ (motion in the direction of rotation of the collapsar) as $a \rightarrow r_g/2$ the radius $r_{min}$ tends toward the radius of the horizon. Setting $a = (r_a/2)(1+\delta)$, we find, for $\delta \rightarrow 0$:
+\[\frac{r_{hor}}{r_g} = \frac{1}{2}(1 + \sqrt{2\delta}), \quad \frac{r_{min}}{r_g} = \frac{1}{2}[1 + (4\delta)^{1/2}].\]
+Then
+\[\frac{\mathcal{E}_0}{m} = \frac{L}{mr_g} = \frac{1}{\sqrt{3}} [1 + (4\delta)^{1/2}].\]
+
+% Source PDF 342
+\origpage{330}%
+We call attention to the fact that $r_{min}$ $r_{nor}$ remains greater than 1 throughout, i.e.~the orbit does not go outside the horizon. This is as it should be: the horizon is a null hypersurface, and no time-like world lines of moving particles can lie on it.
+
+\section{Gravitational fields at large distances from bodies}
+
+Let us consider a stationary gravitational field at large distances from the body producing it, and determine the first terms in its expansion in powers of $1/r$.
+
+Far from the body, the field is weak. This means that there is the space-time metric is almost galilean, i.e.~we can choose a reference system in which the components of the metric tensor are almost equal to their galilean values:
+\[g_{00}^{(0)} = 1, \quad g_{0x}^{(0)} = 0, \quad g_{x\beta}^{(0)} = -\delta_{x\beta}.\tag{105.1}\]
+We accordingly write the $g_{ik}$ in the form
+\[g_{ik} = g_{ik}^{(0)} + h_{ik},\tag{105.2}\]
+where the $h_{ik}$ are small corrections determined by the gravitational field.
+
+In operating with the tensor $h_{ik}$, we shall agree to raise and lower its indices using the ``unperturbed'' metric: $h_i^k = g^{(0)k}h_{ii}$, etc. Here we must distinguish the $h^{ik}$ from the corrections to the contravariant components of the metric tensor $g^{ik}$. The latter are determined by solving the equations:
+\[g_{ii}g^{ik} = (g_{ii}^{(0)} + h_{ii})g^{ik} = \delta_i^k,\]
+so that, to terms of second order, we find:
+\[g^{ik} = g^{ik(0)} - h^{ik} + h_i^i h^{ik}.\tag{105.3}\]
+To this same accuracy, the determinant of the metric tensor is
+\[g = g^{(0)}(1 + h + \frac{1}{2}h^2 - \frac{1}{2}h_i^i h_i^k),\tag{105.4}\]
+where $h \equiv h_i^i$.
+
+We emphasize immediately that the condition that the $h_{ik}$ be small in no way fixes a unique choice of reference frame. If this condition is satisfied in any one system, it will also be satisfied after any transformation $x^i = x^i + \xi^i$, where the $\xi^i$ are small quantities. According to (94.3), the tensor $h_{ik}$ then goes over into
+\[h_{ik}' = h_{ik} - \frac{\hat{c}\xi_i}{\hat{c}X^k} - \frac{\partial\xi_k}{\hat{c}X^i},\tag{105.5}\]
+where $\xi^i = g_{ik}^{(0)}\xi^k$ [because of the constancy of the $g_{ik}^{(0)}$ the covariant derivatives in (94.3) reduce to ordinary derivatives in the present case].\fn{For a stationary field it is natural to admit only those transformations that preserve the time-independence of the $g_{ik}$, i.e.~the $\xi^i$ must be functions only of the space coordinates.}
+
+In first approximation, to terms of order $1/r$, the small corrections to the galilean values are given by the corresponding terms in the expansion of the centrally symmetric Schwarzschild metric. Because of the indeterminacy in the choice of reference frame (galilean at infinity) mentioned above, the specific form of the $h_{ik}$ depends on the way the radial coordi%
+% Source PDF 343
+\origpage{331}%
+nate $r$ is defined. Thus, if the Schwarzschild metric is written in the form (100.14) the first terms in its expansion for large $r$ are given by the expression (100.18). Changing from spherical spatial coordinates to cartesian (for which we must write $\dd r = n_\alpha \dd x^\alpha$, where $n$ is the unit vector in the direction of $\mathbf{r}$), we obtain the following values:
+\[h_{00}^{(1)} = -\frac{r_g}{r}, \quad h_{\alpha\beta}^{(1)} = -\frac{r_g}{r} n_\alpha n_\beta, \quad h_{0\alpha}^{(1)} = 0,\tag{105.6}\]
+where $r_g = 2km/c^2$.
+
+Among the terms of second order proportional to $1/r^2$, there are terms having two different origins. Some of the terms result from the effect of nonlinearity of the Einstein equations on the first-order terms. Since the latter depend only on the mass (and on no other characteristics of the body), these second-order terms can depend only on the mass. It is therefore clear that these terms can be obtained by expanding the Schwarzschild metric. In these coordinates, we find
+\[h_{00}^{(2)} = 0, \quad h_{\alpha\beta}^{(2)} = -\left(\frac{r_g}{r}\right)^2 n_\alpha n_\beta.\tag{105.7}\]
+The remaining second-order terms arise as the corresponding solutions of the linearized field equations. Having in mind later applications, we shall carry out the linearization of the equations with the formulas written in more general form than is needed here; at the start we shall not make use of the stationarity of the field.
+
+For small $h_{ik}$ the quantities $\Gamma_{ik}^i$, expressed in terms of derivatives of the $h_{ik}$, are also small. Neglecting powers higher than the first, we can keep in the curvature tensor (92.1) only the terms in the first bracket:
+\[R_{iklm} = \frac{1}{2} \left( \frac{\partial^2 h_{im}}{\partial x^k \partial x^l} + \frac{\partial^2 h_{kl}}{\partial x^i \partial x^m} - \frac{\partial^2 h_{km}}{\partial x^i \partial x^l} - \frac{\partial^2 h_{il}}{\partial x^k \partial x^m} \right).\tag{105.8}\]
+For the Ricci tensor, we have to this same accuracy:
+\[R_{ik} = g^{lm} R_{limk} \approx g^{lm(0)} R_{limk},\]
+or
+\[R_{ik} = \frac{1}{2} \left( -g^{lm(0)} \frac{\partial^2 h_{ik}}{\partial x^l \partial x^m} + \frac{\partial^2 h_i^l}{\partial x^k \partial x^l} + \frac{\partial^2 h_k^l}{\partial x^i \partial x^l} - \frac{\partial^2 h}{\partial x^i \partial x^k} \right).\tag{105.9}\]
+The expression (105.9) can be simplified by making use of the remaining arbitrariness in the choice of reference frame. We can impose on the $h_{ik}$ four (the number of arbitrary functions $\xi^i$) supplementary conditions
+\[\frac{\partial \psi_i^k}{\partial x^k} = 0, \quad \psi_i^k = h_i^k - \delta_i^k h.\tag{105.10}\]\fn{If, however, we start from the Schwarzschild metric in isotropic spatial coordinates (cf.~problem 4 of \S{}100), we would get:
+\[h_{00}^{(1)} = -\frac{r_g}{r} \quad h_{\alpha\beta}^{(1)} = -\frac{r_g}{r} \delta_{\alpha\beta}, \quad h_{0\alpha}^{(1)} = 0.\tag{105.6a}\]
+The shift from (105.6) to (105.6a) is accomplished by the transformation (105.5) with
+\[\xi^0 = 0, \quad \xi^\alpha = -\frac{r_g x^\alpha}{2r}.\]}
+
+% Source PDF 344
+\origpage{332}%
+Then the last three terms in (105.9) cancel one another, and we are left with
+\[R_{ik} = -\frac{1}{2}g^{lm(0)} \frac{\partial^2 h_{ik}}{\partial x^l \partial x^m}.\tag{105.11}\]
+In the stationary case that we are considering here, when the $h_{ik}$ do not depend on the time, the expression (105.11) reduces to $R_{ik} = \frac{1}{2}\Delta h_{ik}$, where $\Delta$ is the Laplace operator in the three spatial coordinates. The Einstein equations for the field in vacuum thus reduce to the Laplace equation
+\[\Delta h_{ik} = 0,\tag{105.12}\]
+with the supplementary conditions (105.10), which take the form
+\[\frac{\partial}{\partial x^\beta} (h_\alpha^\beta - \frac{1}{2}h\delta_\alpha^\beta) = 0,\tag{105.13}\]
+\[\frac{\partial}{\partial x^\beta} h_0^\beta = 0.\tag{105.14}\]
+We call attention to the fact that these conditions still do not completely fix a unique choice of reference frame. It is easy to see that if the $h_{ik}$ satisfy eqs. (105.13--14), then the same conditions will be satisfied by the $h_{ik}$ of (105.5) so long as the $\xi^i$ satisfy the equations
+\[\Delta \xi^i = 0.\tag{105.15}\]
+The component $h_{00}$ must be given by a scalar solution of the three-dimensional Laplace equation. We know that such a solution, proportional to $1/r^2$, has the form $\mathbf{a} \cdot \nabla(1/r)$, where $\mathbf{a}$ is a constant vector. But a term of this type in $h_{00}$ can always be eliminated by simply shifting the coordinate origin in the term of first order in $1/r$. Thus the presence of such a term would indicate only a poor choice of the coordinate origin, and is therefore not of interest.
+
+The components $h_{0\alpha}$ are given by a vector solution of the Laplace equation, i.e.~they must have the form
+\[h_{0\alpha} = \lambda_{\alpha\beta} \frac{\partial}{\partial x^\beta} \frac{1}{r},\]
+where $\lambda_{\alpha\beta}$ is a constant tensor. The condition (105.14) gives
+\[\lambda_{\alpha\beta} \frac{\partial^2}{\partial x^\alpha \partial x^\beta} \frac{1}{r} = 0,\]
+from which it follows that the $\lambda_{\alpha\beta}$ must have the form $a_{\alpha\beta} + \lambda\delta_{\alpha\beta}$, where $a_{\alpha\beta}$ is an anti-symmetric tensor. But a solution of the form $\lambda \frac{\partial}{\partial x^\alpha} \frac{1}{r}$ can be eliminated by the transformation (105.5) with $\xi^0 = \lambda/r$, $\xi^\alpha = 0$ [satisfying the condition (105.15)]. Thus the only solution that has real meaning is
+\[h_{0\alpha} = a_{\alpha\beta} \frac{\partial}{\partial x^\beta} \frac{1}{r}.\]
+Finally, by similar but more complicated arguments one can show that by a suitable transformation of the spatial coordinates one can always eliminate the quantities $h_{\alpha\beta}$ given by a tensor solution (symmetric in $\alpha$ and $\beta$) of the Laplace equation.
+
+% Source PDF 345
+\origpage{333}%
+As for the tensor $a_{\alpha\beta}$, it is related to the total angular momentum tensor $M_{\alpha\beta}$, and the final expression for $h_{0\alpha}$ has the form
+\[h_{0\alpha}^{(2)} = \frac{2k}{c^3} M_{\alpha\beta} \frac{\partial}{\partial x^\beta} \frac{1}{r} = -\frac{2k}{c^3} M_{\alpha\beta} \frac{n_\beta}{r^2}\tag{105.16}\]
+We show this by calculating the integral (96.17).
+
+The angular momentum $M_{\alpha\beta}$ is related only to the $h_{0\alpha}$, and so in calculating it we may assume that all other components of $h_{ik}$ are absent. To terms of second order in the $h_{0\alpha}$, we have from (96.2--3) (we note that $g^{\alpha c} = -h^{\alpha 0} = h_{\alpha 0}$, while $-g$ differs from unity only by a term of second order:
+\[h^{\alpha 0\beta} = \frac{c^4}{16\pi k} \frac{\hat{c}}{\hat{c} x^\gamma} (g^{\alpha 0} g^{\beta \gamma} - g^{\gamma 0} g^{\alpha \beta}) = -\frac{c^4}{16\pi k} \frac{\partial}{\partial x^\gamma} (h_{\alpha 0} \delta_{\beta \gamma} - h_{\gamma 0} \delta_{\alpha \beta}).\]
+Upon substituting from (105.16), the second term under the derivative sign vanishes, while the first gives
+\[h^{\alpha 0\beta} = -\frac{c}{8\pi} M_{\alpha \gamma} \frac{\partial^2}{\partial x^\beta \partial x^\gamma} \frac{1}{r} = -\frac{c}{8\pi} M_{\alpha \gamma} \frac{3n_\beta n_\gamma - \delta_{\beta \gamma}}{r^2}.\]
+Using this expression we find that, carrying out the integration in (96.16) over the surface of a sphere of radius $r$ ($\dd f_\gamma = n_\gamma r^2 \dd o$):
+\[\begin{aligned} \frac{1}{c} \int (x^\alpha h^{\beta 0\gamma} - x^\beta h^{\alpha 0\gamma}) \dd f_\gamma &= \\ &= -\frac{1}{4\pi} \int (n_\alpha n_\gamma M_{\beta \gamma} - n_\beta n_\gamma M_{\alpha \gamma}) \dd o = -\frac{1}{4} (\delta_{\alpha \gamma} M_{\beta \gamma} - \delta_{\beta \gamma} M_{\alpha \gamma}) = \frac{2}{3} M_{\alpha \beta}. \end{aligned}\]
+An analogous calculation gives:
+\[\frac{1}{c} \int \lambda^{\alpha 0\gamma\beta} \dd f_\gamma = -\frac{c^3}{16\pi k} \int (h_{\alpha 0} \dd f_\beta - h_{\beta 0} \dd f_\alpha) = \frac{1}{3} M_{\alpha \beta}.\]
+Adding these two quantities, we obtain the required value of $M_{\alpha\beta}$.
+
+We emphasize that in the general case, when the field near the body may not be weak, $M_{\alpha\beta}$ is the total angular momentum of the body together with its gravitational field. Only if the field is weak at all distances can its contribution to the angular momentum be neglected.\fn{If the rotating body is spherical in shape, the direction of $\mathbf{M}$ remains the only distinguished direction for the field in all the space outside the body. If the field is weak everywhere (and not just at large distances from the body) formula (105.16) is valid over all the space outside the body. This formula remains valid over all space also for the case when the centrally symmetric part of the field is not weak everywhere, but the spherical body rotates sufficiently slowly (cf.~problem 1).}
+
+Formulas (105.6--7) and (105.16) solve our problem to terms of order $1/r^2$.\fn{The transformations (105.5) with $\xi^0 = 0$, $\xi^\alpha = \xi^\alpha (x^1, x^2, x^3)$ do not change the $h_{0\alpha}$. Thus the expression (105.16) does not depend on the choice of the coordinate $r$.} The covariant components of the metric tensor are:
+\[g_{ik} = g_{ik}^{(0)} + h_{ik}^{(1)} + h_{ik}^{(2)}.\tag{105.17}\]
+According to (105.3), to this same accuracy the contravariant components are
+\[g^{ik} = g^{ik(0)} - h^{ik(1)} - h^{ik(2)} + h_i^{(1)} h^{ik(1)}.\tag{105.18}\]
+% Source PDF 346
+\origpage{334}%
+Formula (105.16) can be rewritten in vector form as\fn{To the assumed accuracy, the vector $g_\alpha = -g_{0x}/g_{00} \approx -g_{0x}$. For this same reason, in the definitions of vector product and curl (cf.~the footnote on p. 253) we must set $\gamma = 1$, so that they may be understood in their usual sense for cartesian vectors.}
+\[\mathbf{g} = \frac{2k}{c^3 r^2} \mathbf{n} \times \mathbf{M}.\tag{105.19}\]
+where $\mathbf{M}$ is the total angular momentum vector of the body. It was shown in problem 1 of \S{}88 that in a stationary gravitational field a ``Coriolis force'' acts on the body which is the same as that which would act on the body in a reference frame rotating with angular velocity
+\[\Omega = \frac{c}{2} \sqrt{g_{00}} \nabla\times  \mathbf{g}.\]
+We may therefore say that in the field of a rotating body a coriolis force acts on a distant particle with strength corresponding to an angular velocity:
+\[\Omega \approx \frac{c}{2} \nabla\times  \mathbf{g} = \frac{k}{c^2 r^3} [\mathbf{M} - 3\mathbf{n}(\mathbf{M} \cdot \mathbf{n})].\tag{105.20}\]
+Finally, we apply the expression (105.6) to calculate the total energy of a gravitating body using the integral (96.16). Computing the necessary components of $h^{ikl}$ from formulas (96.2--3), we find to the required accuracy (we keep terms to order $1/r^2$):
+\[h^{x0\beta} = 0,\]
+\[h^{00x} = \frac{c^4}{16\pi k} \frac{\partial}{\partial x^\beta} (g^{00} g^{x\beta}) = \frac{mc^2}{8\pi} \frac{\partial}{\partial x^\beta} \left( -\frac{\delta^{x\beta}}{r} + \frac{x^x x^\beta}{r^3} \right) = \frac{mc^2}{4\pi} \frac{n^\alpha}{r^2}.\]
+Now, integrating in (96.16) over a sphere of radius $r$, we get, finally,
+\[P^\alpha = 0, \quad P^0 = mc,\tag{105.21}\]
+a result which was naturally to be expected. It is an expression of the equality of ``gravitational'' and ``inertial'' mass (``gravitational'' mass is the mass that determines the gravitational field produced by the body, the same mass that appears in the metric tensor in a gravitational field, or, in particular, in Newton's law; ``inertial'' mass is the mass that determines the ratio of energy and momentum of the body; in particular, the rest energy of the body is equal to this mass multiplied by $c^2$).
+
+In the case of a constant gravitational field it is possible to derive a simple expression for the total energy of matter plus field in the form of an integral only over the space occupied by the matter. We can do this, for example, by starting from the following expression, which is valid when all quantities are independent of $x^0$:\fn{From (92.7) we have
+\[R_0^0 = g^{0'} R_{,0} = g^{0'} \left( \frac{\partial \Gamma'_{,0}}{\partial x^i} - \Gamma'_{,0} \Gamma'_{,i} - \Gamma'_{,i} \Gamma_{,0}^i \right).\]}
+
+and, using (86.5) and (86.8), we find that this expression can be written as
+\[R_0^0 = \frac{1}{\sqrt{-g}} \frac{\partial}{\partial x^i} (\sqrt{-g} g^{0'} \Gamma'_{,0} - g^{,i} \Gamma_{,0}^i \Gamma'_{,0});\]
+using the same relation (86.8) it is easy to show that the second term on the right is identically equal to $-\frac{1}{2} \Gamma_{,im}^0 \frac{\partial g^{,m}}{\partial x^0}$, and, because all quantities are independent of $x^0$, is equal to zero. Finally, replacing the summation over $l$ by one over $\alpha$ in the first term, for this same reason, we get (105.22).
+
+% Source PDF 347
+\origpage{335}%
+\[R_0^0 = \frac{1}{\sqrt{-g}} \frac{\partial}{\partial x^\alpha} (\sqrt{-g} g^{i0} \Gamma_{0i}^z).\tag{105.22}\]
+Integrating $R_0^0 \sqrt{-g}$ over (three-dimensional) space and using the three-dimensional Gauss formula, we obtain:
+\[\int R_0^0 \sqrt{-g} \dd V = \oint \sqrt{-g} g^{i0} \Gamma_{0i}^z \dd f_\alpha.\]
+Taking a sufficiently remote surface for the integration and using the expressions (105.6) for the $g_{ki}$, we find, after simple calculations:
+\[\int R_0^0 \sqrt{-g} \dd V = \frac{4\pi k}{c^2} m = \frac{4\pi k}{c^3} P^0.\]
+Noting also that, according to the field equations,
+\[R_0^0 = \frac{8\pi k}{c^4} (T_0^0 - \frac{1}{2} T) = \frac{4\pi k}{c^4} (T_0^0 - T_1^1 - T_2^2 - T_3^3),\]
+we get the required formula:
+\[P^0 = mc = \frac{1}{c} \int (T_0^0 - T_1^1 - T_2^2 - T_3^3) \sqrt{-g} \dd V.\tag{105.23}\]
+This formula expresses the total energy of the matter and the constant gravitational field (i.e., the total mass of the body) in terms of the energy-momentum tensor of the matter alone (R. Tolman, 1930). We recall that in the case of central symmetry of the field we had still another expression for this quantity---formula (100.23).
+
+\problems
+
+\problem Show that formula (105.16) remains valid for the field over all space outside of the rotating spherical body under conditions of slow rotation ($M \ll cmr_s$) but without the requirement that the centrally symmetric part of the field be small (A. G. Doroshkevich, Ya. B. Zel'dovich and I. D. Novikov, 1965; V. Gurovich, 1965).
+
+\solution In spherical spatial coordinates ($x^1 = r$, $x^2 = \theta$, $x^3 = \phi$) formula (105.16) is written as
+\[h_{03} = \frac{2kM}{rc^2} \sin^2 \theta.\tag{1}\]
+Considering this quantity to be a small correction to the Schwarzschild metric (100.14), we must verify that the equation $R_{03} = 0$, linearized in $h_{03}$, is satisfied (since in the other field equations the correction terms drop out identically). $R_{03}$ can be calculated using formula (4) of the problem in \S{}95, where the linearization means that the three-dimensional tensor operations should be carried out with the ``unperturbed'' metric (100.15). As a result we get the following equation
+\[\left(1 - \frac{r_y}{r}\right) \frac{\partial^2 h_{03}}{\partial r^2} + \frac{2r_y}{r^3} h_{03} + \frac{\sin \theta}{r^2} \frac{\partial}{\partial \theta} \left( \frac{1}{\sin \theta} \frac{\partial h_{03}}{\partial \theta} \right) = 0,\]
+which expression (1) actually does satisfy.
+
+\problem Determine the systematic (``secular'') shift of the orbit of a particle moving in the field of a central body, associated with the rotation of the latter (J. Lense, H. Thirring, 1918).
+
+\solution Because all the relativistic effects are small, they superpose linearly with one another,
+% Source PDF 348
+\origpage{336}%
+so in calculating the effects resulting from the rotation of the central body we can neglect the influence of the non-Newtonian centrally symmetric force field which we considered in \S{}101; in other words, we can make the computations assuming that of all the $h_{ik}$ only the $h_{0a}$ are different from zero.
+
+The orientation of the classical orbit of the particle is determined by two conserved quantities: the angular momentum of the particle, $\mathbf{M} = \mathbf{r} \times \mathbf{p}$, and the vector
+\[\mathbf{A} = \frac{\mathbf{p}}{m} \times \mathbf{M} - \frac{kmm'r}{r}\]
+whose conservation is peculiar to the Newtonian field $\varphi = -km'/r$ (where $m'$ is the mass of the central body).\fn{See \emph{Mechanics}, \S{}15.} The vector $\mathbf{M}$ is perpendicular to the plane of the orbit, while the vector $\mathbf{A}$ is directed along the major axis of the ellipse toward the perihelion (and is equal in magnitude to $kmm'e$, where $e$ is the eccentricity of the orbit). The required secular shift of the orbit can be described in terms of the change in direction of these vectors.
+
+The Lagrangian for a particle moving in the field (105.19) is
+\[L = -mc \frac{\dd s}{\dd t} = L_0 + \delta L, \delta L = mc \mathbf{g} \cdot \mathbf{v} = \frac{2km}{c^2 r^3} \mathbf{M}' \cdot \mathbf{v} \times \mathbf{r}\tag{1}\]
+(where we denote the angular momentum of the central body by $\mathbf{M}'$ to distinguish it from the angular momentum $\mathbf{M}$ of the particle). Then the Hamiltonian is [cf.~\emph{Mechanics} (40.7)]:
+\[\mathcal{H} = \mathcal{H}_0 + \delta \mathcal{H}, \quad \delta \mathcal{H} = \frac{2k}{c^2 r^3} \mathbf{M}' \cdot \mathbf{r} \times \mathbf{p}\]
+Computing the derivative $\dot{\mathbf{M}} = \dot{\mathbf{r}} \times \mathbf{p} + \mathbf{r} \times \dot{\mathbf{p}}$ using the Hamilton equations $\dot{\mathbf{r}} = \partial \mathcal{H} / \partial \mathbf{p}$, $\dot{\mathbf{p}} = -(\partial \mathcal{H} / \partial \mathbf{r})$, we get:
+\[\dot{\mathbf{M}} = \frac{2k}{c^2 r^3} \mathbf{M}' \times \mathbf{M}.\tag{2}\]
+Since we are interested in the secular variation of $\mathbf{M}$, we should average this expression over the period of rotation of the particle. The averaging is conveniently done using the parametric representation of the dependence of $r$ on the time for motion in an elliptical orbit, in the form
+\[r = a(1 - e \cos \xi), \quad t = \frac{T}{2\pi} (\xi - e \sin \xi)\]
+($a$ and $e$ are the semimajor axis and eccentricity of the ellipse; cf.~\emph{Mechanics}, \S{}15):
+\[\overline{r^{-3}} = \frac{1}{T} \int_0^T \frac{\dd t}{r^3} = \frac{1}{2\pi a^3} \int_0^{2\pi} \frac{\dd \xi}{(1 - e \cos \xi)^2} = \frac{1}{a^3(1 - e^2)^{3/2}}.\]
+Thus the secular change of $\mathbf{M}$ is given by the formula
+\[\frac{\dd \mathbf{M}}{\dd t} = \frac{2k\mathbf{M}' \times \mathbf{M}}{c^2 a^3(1 - e^2)^{3/2}}\tag{3}\]
+i.e.~the vector $\mathbf{M}$ rotates around the axis of rotation of the central body, remaining fixed in magnitude.
+
+An analogous calculation for the vector $\mathbf{A}$ gives:
+\[\dot{\mathbf{A}} = \frac{2k}{c^2 r^3} \mathbf{M}' \times \mathbf{A} + \frac{6k}{c^2 mr^5} (\mathbf{M} \cdot \mathbf{M}')(\mathbf{r} \times \mathbf{M}).\]
+The averaging of this expression is carried out in the same way as before; from symmetry considerations it is clear beforehand that the averaged vector $\overline{\mathbf{r}/r^5}$ will be along the major axis of the ellipse, i.e.~along the direction of the vector $\mathbf{A}$. The computation leads to the following expression for the secular change of the vector $\mathbf{A}$:
+\[\frac{\dd \mathbf{A}}{\dd t} = \Omega \times \mathbf{A}, \quad \Omega = \frac{2kM'}{c^2 a^3(1 - e^2)^{3/2}} \{\mathbf{n}' - 3\mathbf{n}(\mathbf{n} \cdot \mathbf{n}')\}\tag{4}\]
+% Source PDF 349
+\origpage{337}%
+(n and n' are unit vectors along the directions of $\mathbf{M}$ and $\mathbf{M}'$), i.e.~the vector $\mathbf{A}$ rotates with angular velocity $\Omega$, remaining fixed in magnitude; this last point shows that the eccentricity of the orbit does not undergo any secular change.
+
+Formula (3) can be written in the form
+\[\frac{\dd \mathbf{M}}{\dd t} = \Omega \times \mathbf{M},\]
+with the same $\Omega$ as in (4); in other words, $\Omega$ is the angular velocity of rotation of the ellipse ``as a whole''. This rotation includes both the additional (compared to that considered in \S{}101) shift of the perihelion of the orbit, and the secular rotation of its plane about the direction of the axis of the body (where the latter effect is absent if the plane of the orbit coincides with the equatorial plane of the body).
+
+For comparison we note that to the effect considered in \S{}101 there corresponds
+\[\Omega = \frac{6\pi km'}{c^2 a(1-e^2)T} n.\]
+\section{The equations of motion of a system of bodies in the second approximation}
+
+As we shall see later (\S{}110), a system of moving bodies radiates gravitational waves and thus loses energy. This loss appears only in the fifth approximation in $1/c$. In the first four approximations, the energy of the system remains constant. From this it follows that a system of gravitating bodies can be described by a Lagrangian correctly to terms of order $1/c^4$ in the absence of an electromagnetic field, for which a Lagrangian exists in general only to terms of second order (\S{}65). Here we shall give the derivation of the Lagrangian of a system of bodies to terms of second order. We thus find the equations of motion of the system in the next approximation after the Newtonian.
+
+We shall neglect the dimensions and internal structure of the bodies, regarding them as ``pointlike''; in other words, we shall restrict ourselves to the zero'th approximation in the expansion in powers of the ratios of the dimensions $a$ of the bodies to their mutual separations $l$.
+
+To solve our problem we must start with the determination, in this same approximation, of the weak gravitational field produced by the bodies at distances large compared to their dimensions, but at the same time small compared to the wavelength $\lambda$ of the gravitational waves radiated by the system ($a \ll r \ll \lambda \sim lc/v$).
+
+To terms of order $1/c^2$ the field far from the body is given by the expressions obtained in the preceding section and denoted there by $h_{ik}^{(1)}$; here we use these expressions in the form (105.6a). In \S{}105 it was tacitly assumed that the field was produced by just one body, located at the coordinate origin. But since the field $h_{ik}^{(1)}$ is a solution of the linearized Einstein equations, the principle of superposition holds for it. Thus the field far from a system of bodies is obtained by simply summing the fields of each of them; we write the field in the form
+\[h_\alpha^\beta = -\frac{2}{c^2} \phi \delta_\alpha^\beta,\tag{106.1}\]
+\[h_0^\alpha = 0, \quad h_0^0 = \frac{2}{c^2} \phi,\tag{106.2}\]
+where
+\[\phi(\mathbf{r}) = -k \sum_a \frac{m_a}{|\mathbf{r} - \mathbf{r}_a|}\]
+% Source PDF 350
+\origpage{338}%
+is the Newtonian gravitational potential of a system of point objects ($\mathbf{r}_a$ is the radius vector to the body with mass $m_a$). The expression for the line element with the metric tensor (106.1--2) is:
+\[\dd s^2 = \left(1 + \frac{2}{c^2} \phi\right) c^2 \dd t^2 - \left(1 - \frac{2}{c^2} \phi\right) (\dd x^2 + \dd y^2 + \dd z^2).\tag{106.3}\]
+We note that first order terms containing $\phi$ appear not only in $g_{00}$ but also in $g_{\alpha\beta}$; in \S{}87 it was already stated that, in the equations of motion of the particle, the correction terms in $g_{\alpha\beta}$ give quantities of higher order than the terms coming from $g_{00}$; as a consequence, of this, by a comparison with the Newtonian equations of motion we can determine only $g_{00}$.
+
+As will be seen from the sequel, to obtain the required equations of motion it is sufficient to know the spatial components $h_{\alpha\beta}$ to the accuracy ($\sim 1/c^2$) with which they are given in (106.1); the mixed components (which are absent in the $1/c^2$ approximation) are needed to terms of order $1/c^3$, and the time component $h_{00}$ to terms in $1/c^4$. To calculate them we turn once again to the general equations of gravitation, and consider the terms of corresponding order in these equations.
+
+Disregarding the fact that the bodies are macroscopic, we must write the energy-momentum tensor of the matter in the form (33.4), (33.5). In curvilinear coordinates, this expression is rewritten as
+\[T^{ik} = \sum_a \frac{m_a c}{\sqrt{-g}} \frac{\dd x^i}{\dd s} \frac{\dd x^k}{\dd t} \delta(\mathbf{r} - \mathbf{r}_a)\tag{106.4}\]
+[for the appearance of the factor $1/\sqrt{-g}$, see the analogous transition in (90.4)]; the summation extends over all the bodies in the system.
+
+The component
+\[T_{00} = \sum_a \frac{m_a c^3}{\sqrt{-g}} g_{00}^2 \frac{\dd t}{\dd s} \delta(\mathbf{r} - \mathbf{r}_a)\]
+in first approximation (for galilean $g_{ik}$) is equal to $\sum_a m_a c^2 \delta(\mathbf{r} - \mathbf{r}_a)$; in the next approximation, we substitute for $g_{ik}$ from (106.3) and find, after a simple computation:
+\[T_{00} = \sum_a m_a c^2 \left(1 + \frac{5\phi_a}{c^2} + \frac{v_a^2}{2c^2}\right) \delta(\mathbf{r} - \mathbf{r}_a),\tag{106.5}\]
+where $\mathbf{v}$ is the ordinary three-dimensional velocity ($v^a = \dd x^a/\dd t$) and $\phi_a$ is the potential of the field at the point $\mathbf{r}_a$. (As yet we pay no attention to the fact that $\phi_a$ contains an infinite part---the potential of the self-field of the particle $m_a$; concerning this, see below.)
+
+As regards the components $T_{\alpha\beta}$, $T_{0\alpha}$ of the energy-momentum tensor, in this approximation it is sufficient to keep for them only the first terms in the expansion of the expression (106.4)
+\[\begin{aligned} T_{\alpha\beta} &= \sum_a m_a v_{\alpha\alpha} v_{\alpha\beta} \delta(\mathbf{r} - \mathbf{r}_a), \\ T_{0\alpha} &= - \sum_a m_a c v_{\alpha\alpha} \delta(\mathbf{r} - \mathbf{r}_a). \end{aligned}\tag{106.6}\]
+Next we proceed to compute the components of the tensor $R_{ik}$. The calculation is conveniently done using the formula $R_{ik} = g^{lm} R_{limk}$ with $R_{limk}$ given by (92.1). Here we must remember that the quantities $h_{\alpha\beta}$ and $h_{00}$ contain no terms of order lower than $1/c^2$, and $h_{0\alpha}$
+% Source PDF 351
+\origpage{339}%
+no terms lower than $1/c^3$; differentiation with respect to $x^0 = ct$ raises the order of smallness of quantities by unity.
+
+The main terms in $R_{00}$ are of order $1/c^2$; in addition to them we must also keep terms of the next non-vanishing order $1/c^4$. A simple computation gives the result:
+\[R_{00} = \frac{1}{c} \frac{\partial}{\partial t} \left( \frac{\partial h_0^\alpha}{\partial x^\alpha} - \frac{1}{2c} \frac{\partial h_\alpha^\alpha}{\partial t} \right) + \frac{1}{2} \Delta h_{00} + \frac{1}{2} h^{\alpha\beta} \frac{\partial^2 h_{00}}{\partial x^\alpha \partial x^\beta} - \frac{1}{4} \left( \frac{\partial h_{00}}{\partial x^\alpha} \right)^2 - \frac{1}{4} \frac{\partial h_{00}}{\partial x^\beta} \left( 2 \frac{\partial h_\beta^\alpha}{\partial x^\alpha} - \frac{\partial h_\alpha^\alpha}{\partial x^\beta} \right).\]
+In this computation we have still not used any auxiliary condition for the quantities $h_{ik}$. Making use of this freedom, we now impose the condition
+\[\frac{\partial h_0^\alpha}{\partial x^\alpha} - \frac{1}{2c} \frac{\partial h_\alpha^\alpha}{\partial t} = 0,\tag{106.7}\]
+as a result of which all the terms containing the components $h_{0\alpha}$ drop out of $R_{00}$. In the remaining terms we substitute
+\[h_\alpha^\beta = -\frac{2}{c^2} \phi \delta_\alpha^\beta, \quad h_{00} = \frac{2}{c^2} \phi + O\left(\frac{1}{c^4}\right),\]
+and obtain, to the required accuracy,
+\[R_{00} = \frac{1}{2} \Delta h_{00} + \frac{2}{c^4} \phi \Delta \phi - \frac{2}{c^4} (\nabla \phi)^2,\tag{106.8}\]
+where we have gone over to three-dimensional notation. In computing the components $R_{0\alpha}$ it is sufficient to keep only the terms of the first nonvanishing order---$1/c^3$. In similar fashion, we find:
+\[R_{0\alpha} = \frac{1}{2c} \frac{\partial^2 h_\alpha^\beta}{\partial t \partial x^\beta} + \frac{1}{2} \frac{\partial^2 h_0^\beta}{\partial x^\alpha \partial x^\beta} - \frac{1}{2c} \frac{\partial^2 h_\beta^\alpha}{\partial t \partial x^\alpha} + \frac{1}{2} \Delta h_{0\alpha}\]
+and then, using the condition (106.7):
+\[R_{0\alpha} = \frac{1}{2} \Delta h_{0\alpha} + \frac{1}{2c^3} \frac{\partial^2 \phi}{\partial t \partial x^\alpha}.\tag{106.9}\]
+Using the expressions (106.5)--(106.9), we now write the Einstein equations
+\[R_{ik} = \frac{8\pi k}{c^4} \left( T_{ik} - \frac{1}{2} g_{ik} T \right).\tag{106.10}\]
+The time component of equation (106.10) gives:
+\[\Delta h_{00} + \frac{4}{c^4} \phi \Delta \phi - \frac{4}{c^4} (\nabla \phi)^2 = \frac{8\pi k}{c^4} \sum_a m_a c^2 \left( 1 + \frac{5\phi_a}{c^2} + \frac{3v_a^2}{2c^2} \right) \delta(\mathbf{r} - \mathbf{r}_a);\]
+making use of the identity
+\[4(\nabla \phi)^2 = 2\Delta(\phi^2) - 4\phi \Delta \phi\]
+and the equation of the Newtonian potential
+\[\Delta \phi = 4\pi k \sum_a m_a \delta(\mathbf{r} - \mathbf{r}_a),\tag{106.11}\]
+% Source PDF 352
+\origpage{340}%
+we rewrite this equation in the form
+\[\Delta \left( h_{00} - \frac{2}{c^4} \phi^2 \right) = \frac{8\pi k}{c^2} \sum_a m_a \left( 1 + \frac{\phi'_a}{c^2} + \frac{3v_a^2}{2c^2} \right) \delta(\mathbf{r} - \mathbf{r}_a).\tag{106.12}\]
+After completing all the computations, we have replaced $\phi_a$ on the right side of (106.12) by
+\[\phi'_a = -k \sum_b' \frac{m_b}{|\mathbf{r}_a - \mathbf{r}_b|},\]
+i.e.~by the potential at the point $\mathbf{r}_a$ of the field produced by all the bodies except for the body $m_a$; the exclusion of the infinite self-potential of the bodies (in the method used by us, which regards the bodies as pointlike) corresponds to a ``renormalization'' of their masses, as a result of which they take on their true values, which take into account the field produced by the bodies themselves.\fn{Actually, if there is only one body at rest, the right side of the equation will have simply $(8\pi k/c^2) m_a \delta(\mathbf{r} - \mathbf{r}_a)$, and this equation will determine correctly (in second approximation) the field produced by the body.}
+
+The solution of (106.12) can be given immediately, using the familiar relation (36.9)
+\[\Delta \frac{1}{r} = -4\pi\delta(\mathbf{r}).\]
+We thus find:
+\[h_{00} = \frac{2\phi}{c^2} + \frac{2\phi^2}{c^4} - \frac{2k}{c^4} \sum_a \frac{m_a \phi'_a}{|\mathbf{r} - \mathbf{r}_a|} - \frac{3k}{c^4} \sum_a \frac{m_a v_a^2}{|\mathbf{r} - \mathbf{r}_a|}.\tag{106.13}\]
+The mixed component of equation (106.10) gives:
+\[\Delta h_{0a} = -\frac{16\pi k}{c^3} \sum_a m_a v_{aa} \delta(\mathbf{r} - \mathbf{r}_a) - \frac{1}{c^3} \frac{\partial^2 \phi}{\partial t \partial x^a}.\tag{106.14}\]
+The solution of this linear equation is\fn{In the stationary case, the second term on the right of equation (106.14) is absent. At large distances from the system, its solution can be written immediately by analogy with the solution (44.3) of equation (43.4)
+\[h_{0a} = \frac{2k}{c^3 r^2} (\mathbf{M} \times \mathbf{n})_a\]
+(where $\mathbf{M} = \int \mathbf{r} \times \mu \mathbf{v} \dd V = \sum m_a \mathbf{r}_a \times \mathbf{v}_a$ is the angular momentum of the system), in agreement with formula (105.19).}
+\[h_{0a} = \frac{4k}{c^3} \sum_a \frac{m_a v_{aa}}{|\mathbf{r} - \mathbf{r}_a|} - \frac{1}{c^3} \frac{\partial^2 f}{\partial t \partial x^a},\]
+where $f$ is the solution of the auxiliary equation
+\[\Delta f = \phi = - \sum_a \frac{k m_a}{|\mathbf{r} - \mathbf{r}_a|}.\]
+Using the relation $\Delta r = 2/r$, we find:
+\[f = - \frac{k}{2} \sum_a m_a |\mathbf{r} - \mathbf{r}_a|,\]
+and then, after a simple computation, we finally obtain:
+\[h_{0a} = \frac{k}{2c^3} \sum_a \frac{m_a}{|\mathbf{r} - \mathbf{r}_a|} [7v_{aa} + (\mathbf{v}_a \cdot \mathbf{n}_a) n_{az}],\tag{106.15}\]
+% Source PDF 353
+\origpage{341}%
+where $\mathbf{n}_a$ is a unit vector along the direction of the vector $\mathbf{r} - \mathbf{r}_a$.
+
+The expressions (106.1), (106.13) and (106.15) are sufficient for computing the required Lagrangian to terms of second order.
+
+The Lagrangian for a single body, in a gravitational field produced by other bodies and assumed to be given, is
+\[L_a = -m_a c \frac{\dd s}{\dd t} = -m_a c^2 \left( 1 + h_{00} + 2h_{0a} \frac{v_a^a}{c} - \frac{v_a^2}{c^2} + h_{ab} \frac{v_a^a v_a^b}{c^2} \right)^{1/2}.\]
+Expanding the square root and dropping the irrelevant constant $-m_a c^2$, we rewrite this expression, to the required accuracy, as
+\[L_a = \frac{m_a v_a^2}{2} + \frac{m_a v_a^4}{8c^2} - m_a c^2 \left( \frac{h_{00}}{2} + h_{0a} \frac{v_a^a}{c} + \frac{1}{2c^2} h_{ab} v_a^a v_a^b - \frac{h_{00}^2}{8} + \frac{h_{00}}{4c^2} v_a^2 \right).\tag{106.16}\]
+Here the values of all the $h_{ik}$ are taken at the point $\mathbf{r}_a$; again we must drop terms which become infinite, which amounts to a ``renormalization'' of the mass $m_a$ appearing as a coefficient in $L_a$.
+
+The further course of the calculations is the following. The total Lagrangian of the system is, of course, not equal to the sum of the Lagrangians $L_a$ for the individual bodies, but must be constructed so that it leads to the correct values of the forces $\mathbf{f}_a$ acting on each of the bodies for $\mathbf{a}$ given motion of the others. For this purpose we compute the forces $\mathbf{f}_a$ by differentiating the Lagrangian $L_a$:
+\[\mathbf{f}_a = \left( \frac{\partial L_a}{\partial \mathbf{r}} \right)_{\mathbf{r}=\mathbf{r}_a}\]
+the differentiation is carried out with respect to the running coordinate $\mathbf{r}$ of the ``field point'' in the expressions for $h_{ik}$). It is then easy to form the total Lagrangian $L$, from which all of the forces $\mathbf{f}_a$ are obtained by taking the partial derivatives $\partial L / \partial \mathbf{r}_a$.
+
+Omitting the simple intermediate computations, we give immediately the final result for the Lagrangian:\fn{The equations of motion corresponding to this Lagrangian were first obtained by A. Einstein, L. Infeld and B. Hoffmann (1938) and by A. Eddington and G. Clark (1938).}
+\[\begin{gathered} L = \sum_a \frac{m_a v_a^2}{2} \left( 1 + 3 \sum_b \frac{k m_b}{c^2 r_{ab}} \right) + \sum_a \frac{m_a v_a^4}{8c^2} + \sum_a \sum_b \frac{k m_a m_b}{2 r_{ab}} - \\ - \sum_a \sum_b \frac{k m_a m_b}{4c^2 r_{ab}} [7\mathbf{v}_a \cdot \mathbf{v}_b + (\mathbf{v}_a \cdot \mathbf{n}_{ab})(\mathbf{v}_b \cdot \mathbf{n}_{ab})] - \sum_a \sum_b \sum_c \frac{k^2 m_a m_b m_c}{2c^2 r_{ab} r_{ac}}, \end{gathered}\tag{106.17}\]
+where $r_{ab} = |\mathbf{r}_a - \mathbf{r}_b|$, $\mathbf{n}_{ab}$ is a unit vector along the direction $\mathbf{r}_a - \mathbf{r}_b$, and the prime on the summation sign means that we should omit the term with $b = a$ or $c = a$.
+
+\problems
+
+\problem Find the action function for the gravitational field in the Newtonian approximation.
+
+\solution Using the $g_{ik}$ from (106.3), we find from the general formula (93.3), $G = (2/c^4)(\nabla\varphi)^2$, so that the action for the field is
+\[S_g = -\frac{1}{8\pi k} \int \int (\nabla\varphi)^2 \dd V \dd t.\]
+
+% Source PDF 354
+\origpage{342}%
+The total action, for the field plus the masses distributed in space with density $\mu$, is:
+\[S = \int \int \left[ \frac{\mu v^2}{2} - \mu \varphi - \frac{1}{8\pi k} (\nabla \varphi)^2 \right] \dd V \dd t.\tag{1}\]
+One easily verifies that variation of $S$ with respect to $\varphi$ gives the Poisson equation (99.2), as it should.
+
+The energy density is found from the Lagrangian density $\Lambda$ [the integrand in (1)] by using the general formula (32.5), which reduces in the present case (because of the absence of time derivatives of $\varphi$ in $\Delta$) to changing the signs of the second and third terms. Integrating the energy density over all space, where we substitute $\mu \varphi = (1/4\pi k)\varphi \Delta \varphi$ in the second term and integrate by parts, we finally obtain the total energy of field plus matter in the form
+\[\int \left[ \frac{\mu v^2}{2} - \frac{1}{8\pi k} (\nabla \varphi)^2 \right] \dd V.\]
+Consequently the energy density of the gravitational field in the Newtonian theory is $W = -(1/8\pi k)(\nabla \varphi)^2$.
+
+\problem Find the coordinates of the center of inertia of a system of gravitating bodies in the second approximation.
+
+\solution In view of the complete formal analogy between Newton's law for gravitational interaction and Coulomb's law for electrostatic interaction, the coordinates of the center of inertia are given by the formula
+\[R = \frac{1}{\epsilon} \sum_a r_a \left( m_a c^2 + \frac{p_a^2}{2m_a} - \frac{km_a}{2} \sum_b' \frac{m_b}{r_{ab}} \right),\]
+\[\epsilon = \sum_a \left( m_a c^2 + \frac{p_a^2}{2m_a} - \frac{km_a}{2} \sum_b' \frac{m_b}{r_{ab}} \right),\]
+which is analogous to the formula found in Problem 1 of \S{}65.
+
+\problem Find the secular shift of the perihelion of the orbit of two gravitating bodies of comparable mass (H. Robertson, 1938).
+
+\solution The Lagrangian of the system of two bodies is
+\[L = \frac{m_1 v_1^2}{2} + \frac{m_2 v_2^2}{2} + \frac{km_1 m_2}{r} + \frac{1}{8c^2} (m_1 v_1^4 + m_2 v_2^4) + \frac{km_1 m_2}{2c^2 r} [3(v_1^2 + v_2^2) - 7v_1 \cdot v_2 - (v_1 \cdot n)(v_2 \cdot n)] - \frac{k^2 m_1 m_2 (m_1 + m_2)}{2c^2 r^2}.\]
+Going over to the Hamiltonian function and eliminating from it the motion of the center of inertia (see problem 2 in \S{}65), we get:
+\[\dot{x} = \frac{p^2}{2} \left( \frac{1}{m_1} + \frac{1}{m_2} \right) - \frac{km_1 m_2}{r} - \frac{p^4}{8c^2} \left( \frac{1}{m_1^3} + \frac{1}{m_2^3} \right) - \frac{k}{2c^2 r} \left[ 3p^2 \left( \frac{m_2}{m_1} + \frac{m_1}{m_2} \right) + 7p^2 + (p \cdot n)^2 \right] + \frac{k^2 m_1 m_2 (m_1 + m_2)}{2c^2 r^2},\tag{1}\]
+where $p$ is the momentum of the relative motion.
+
+We determine the radial component of momentum $p_r$ as a function of the variable $r$ and the parameters $M$ (the angular momentum) and $\epsilon$ (the energy). This function is determined from the equation $\mathcal{R} = \epsilon$ (in which, in the second-order terms, we must replace $p^2$ by its expression from the zero'th approximation):\fn{To avoid any misunderstanding, we state that this expression is not the same as the component $(-g) t_{00}$ of the energy-momentum pseudotensor (as calculated with the $g_{ik}$ from (106.3)); there is also a contribution to $W$ from $(-g) T_{ik}$.}
+
+% Source PDF 355
+\origpage{343}%
+\[\begin{aligned}
+ \bm{\varepsilon} = \frac{1}{2} \left( \frac{1}{m_1} + \frac{1}{m_2} \right) \left( p_r^2 + \frac{M^2}{r^2} \right) - \frac{km_1 m_2}{r} - \frac{1}{8c^2} \left( \frac{1}{m_1^3} + \frac{1}{m_2^3} \right) \left( \frac{2m_1 m_2}{m_1 + m_2} \right)^2 \left( \bm{\varepsilon} + \frac{km_1 m_2}{r} \right)^2 - \\
+ - \frac{k}{2c^2 r} \left[ 3 \left( \frac{m_2}{m_1} + \frac{m_1}{m_2} \right) + 7 \right] \frac{2m_1 m_2}{m_1 + m_2} \left( \bm{\varepsilon} + \frac{km_1 m_2}{r} \right) - \frac{k}{2c^2 r} p_r^2 + \frac{k^2 m_1 m_2 (m_1 + m_2)}{2c^2 r^2}.
+ \end{aligned}\]
+The further course of the computations is analogous to that used in \S{}98. Having determined $p$, from the algebraic equation given above, we make a transformation of the variable $r$ in the integral
+\[S_r = \int p_r \dd r,\]
+so that the term containing $M^2$ is brought to the form $M^2/r^2$. Then expanding the expression under the square root in terms of the small relativistic corrections, we obtain:
+\[S_r = \int \sqrt{A + \frac{B}{r} - \left( M^2 - \frac{6k^2 m_1^2 m_2^2}{c^2} \right) \frac{1}{r^2}} \dd r\]
+[see (101.6)], where $A$ and $B$ are constant coefficients whose explicit computation is not necessary.
+
+As a result we find for the shift in the perihelion of the orbit of the relative motion:
+\[\delta\varphi = \frac{6\pi k^2 m_1^2 m_2^2}{c^2 M^2} = \frac{6\pi k (m_1 + m_2)}{c^2 a(1-e^2)}.\]
+Comparing with (101.7) we see that for given dimensions and shape of the orbit, the shift in the perihelion will be the same as it would be for the motion of one body in the field of a fixed center of mass $m_1 + m_2$.
+
+\problem Determine the frequency of precession of a spherical top, performing an orbital motion in the gravitational field of a central body that is rotating about its axis.
+
+\solution In the first approximation the effect is the sum of two independent parts, one of which is related to the non-Newtonian character of the centrally symmetric field (H. Weyl, 1923) and the other to the rotation of the central body (L. Schiff, 1960).
+
+The first part is described by an additional term in the Lagrangian of the top, corresponding to the second term in (106.17). We write the velocities of individual elements of the top (with mass $\dd m$) in the form $\mathbf{v} = \mathbf{V} + \bm{\omega} \times \mathbf{r}$, where $\mathbf{V}$ is the velocity of the orbital motion, $\bm{\omega}$ is the angular velocity, and $\mathbf{r}$ is the radius vector of the element $\dd m$ relative to the center of the top (so that the integral over the volume of the top $\int \mathbf{r} \dd m = 0$). Dropping terms independent of $\bm{\omega}$ and also neglecting terms quadratic in $\bm{\omega}$, we have:
+\[\delta^{(1)}L = \frac{3km'}{2c^2} \int 2 \frac{\mathbf{V} \cdot \bm{\omega} \times \mathbf{r}}{R} \dd m,\]
+where $m'$ is the mass of the central body, $R = |\mathbf{R}_0 + \mathbf{r}|$ is the distance from the center of the field to the element $\dd m$, $\mathbf{R}_0$ is the radius vector of the center of inertia of the top. In the expansion $1/R \approx 1/R_0 - (\mathbf{n} \cdot \mathbf{r})/R_0^2$ (where $\mathbf{n} = \mathbf{R}_0/R_0$) the integral of the first term vanishes, while integration of the second term is done using the formula
+\[\int x_a x_b \dd m = \frac{1}{2} I \delta_{ab}\]
+where $I$ is the moment of inertia of the top. As a result we get:
+\[\delta^{(1)}L = \frac{3km'}{2c^2 R_0^2} \mathbf{M} \cdot \mathbf{v} \times \mathbf{n},\]
+where $\mathbf{M} = I\bm{\omega}$ is the angular momentum of the top.
+
+The additional term in the Lagrangian, due to the rotation of the central body, can also be found from (106.17), but it is even simpler to calculate it using formula (1) of the problem in \S{}105:
+\[\delta^{(2)}L = \frac{2k}{c^2} \int \frac{\mathbf{M}' \cdot (\bm{\omega} \times \mathbf{r}) \times \mathbf{R}}{R^3} \dd m,\]
+where $\mathbf{M}'$ is the angular momentum of the central body. Expanding,
+\[\frac{\mathbf{R}}{R^3} \approx \frac{\mathbf{n}}{R_0^2} + \frac{1}{R_0^3} (\mathbf{r} - 3\mathbf{n}(\mathbf{n} \cdot \mathbf{r}))\]
+% Source PDF 356
+\origpage{344}%
+and performing the integration, we get:
+\[\delta^{(2)}L = \frac{k}{c^2 R_0^3} \{ \mathbf{M} \cdot \mathbf{M}' - 3(\mathbf{n} \cdot \mathbf{M})(\mathbf{n} \cdot \mathbf{M}') \}.\]
+Thus the total correction to the Lagrangian is
+\[\delta L = -\mathbf{M} \cdot \bm{\Omega}, \quad \bm{\Omega} = \frac{3km'}{2c^2 R_0^2} \mathbf{n} \times \mathbf{v}_0 + \frac{k}{c^2 R_0^3} \{ 3\mathbf{n}(\mathbf{n} \cdot \mathbf{M}') - \mathbf{M}' \}.\]
+To this function there corresponds the equation of motion
+\[\frac{\dd \mathbf{M}}{\dd t} = \bm{\Omega} \times \mathbf{M}\]
+[see equation (2) of the problem in \S{}105]. This means that the angular momentum $\mathbf{M}$ of the top precesses with angular velocity $\Omega$, remaining constant in magnitude.

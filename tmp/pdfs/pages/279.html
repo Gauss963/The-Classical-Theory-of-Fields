@@ -1,0 +1,78 @@
+<div data-bbox="32 12 84 31" data-label="Page-Header">§ 92</div>
+<div data-bbox="274 15 713 30" data-label="Page-Header">PROPERTIES OF THE CURVATURE TENSOR</div>
+<div data-bbox="924 14 967 31" data-label="Page-Header">267</div>
+<div data-bbox="30 43 968 125" data-label="Text">
+<p>The complex quantity <math>\lambda = \lambda' + i\lambda''</math> is a scalar and cannot be changed. But the quantity <math>\mu</math> can be given any nonzero value by a suitable complex rotation; we can therefore, without loss of generality, assume it to be real. As a result we get the following canonical type for the real tensors <math>A_{\alpha\beta}</math> and <math>B_{\alpha\beta}</math>:</p>
+</div>
+<div data-bbox="163 131 965 192" data-label="Equation-Block">
+<math display="block">A_{\alpha\beta} = \begin{pmatrix} \lambda' &amp; \mu &amp; 0 \\ \mu &amp; \lambda' &amp; 0 \\ 0 &amp; 0 &amp; -2\lambda' \end{pmatrix}, \quad B_{\alpha\beta} = \begin{pmatrix} \lambda'' - \mu &amp; 0 &amp; 0 \\ 0 &amp; \lambda'' + \mu &amp; 0 \\ 0 &amp; 0 &amp; -2\lambda'' \end{pmatrix}. \quad (92.22)</math>
+</div>
+<div data-bbox="27 197 963 238" data-label="Text">
+<p>In this case there are just two invariants <math>\lambda'</math> and <math>\lambda''</math>. Then, in accordance with (92.22), <math>I_1 = \lambda^2</math>, <math>I_2 = \lambda^3</math>, so that <math>I_1^3 = I_2^2</math>.</p>
+</div>
+<div data-bbox="27 240 963 303" data-label="Text">
+<p>(III) There is just one eigenvector, and its square is zero. All the eigenvalues <math>\lambda</math> are then identical and consequently equal to zero. The solutions of equations (92.18) can be brought to the form <math>D_{11} = D_{22} = D_{12} = 0</math>, <math>D_{13} = \mu</math>, <math>D_{23} = i\mu</math>, so that</p>
+</div>
+<div data-bbox="261 310 967 370" data-label="Equation-Block">
+<math display="block">A_{\alpha\beta} = \begin{pmatrix} 0 &amp; 0 &amp; \mu \\ 0 &amp; 0 &amp; 0 \\ \mu &amp; 0 &amp; 0 \end{pmatrix}, \quad B_{\alpha\beta} = \begin{pmatrix} 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; \mu \\ 0 &amp; \mu &amp; 0 \end{pmatrix}. \quad (92.23)</math>
+</div>
+<div data-bbox="27 377 968 436" data-label="Text">
+<p>In this case the curvature tensor has no invariants at all and we have a peculiar situation: the four-space is curved, but there are no invariants which could be used as a measure of its curvature.†</p>
+</div>
+<div data-bbox="416 453 565 471" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="27 481 963 516" data-label="Text">
+<p>1. Express the curvature tensor <math>P_{\alpha\beta, \alpha}</math> of three-dimensional space in terms of the second-rank tensor <math>P_{\alpha\beta}</math>.</p>
+</div>
+<div data-bbox="50 515 430 532" data-label="Text">
+<p><i>Solution:</i> We look for <math>P_{\alpha\beta, \alpha}</math> in the form</p>
+</div>
+<div data-bbox="285 537 691 555" data-label="Equation-Block">
+<math display="block">P_{\alpha\beta\gamma\delta} = A_{\alpha, \gamma\beta\delta} - A_{\alpha\delta\gamma\beta} + A_{\beta\delta\gamma\alpha} - A_{\beta\gamma\gamma\delta},</math>
+</div>
+<div data-bbox="27 560 967 595" data-label="Text">
+<p>which satisfies the symmetry conditions; here <math>A_{\alpha\beta}</math> is some symmetric tensor whose relation to <math>P_{\alpha\beta}</math> is determined by contracting the expression we have written on the indices <math>\alpha</math> and <math>\gamma</math>. We thus find:</p>
+</div>
+<div data-bbox="300 599 684 617" data-label="Equation-Block">
+<math display="block">P_{\alpha\beta} = A\gamma_{\alpha\beta} + A_{\alpha\beta}, \quad A_{\alpha\beta} = P_{\alpha\beta} - \frac{1}{2}P\gamma_{\alpha\beta},</math>
+</div>
+<div data-bbox="27 612 140 629" data-label="Text">
+<p>and finally,</p>
+</div>
+<div data-bbox="198 629 790 662" data-label="Equation-Block">
+<math display="block">P_{\alpha\beta\gamma\delta} = P_{\alpha\gamma\gamma\delta} - P_{\alpha\delta\gamma\beta\gamma} + P_{\beta\delta\gamma\alpha\gamma} - P_{\beta\gamma\gamma\alpha\delta} + \frac{P}{2}(\gamma_{\alpha\delta}\gamma_{\beta\gamma} - \gamma_{\alpha\gamma}\gamma_{\beta\delta}).</math>
+</div>
+<div data-bbox="50 666 968 687" data-label="Text">
+<p>2. Calculate the components of the tensors <math>R_{ikim}</math> and <math>R_{ik}</math> for a metric in which <math>g_{ik} = 0</math> for <math>i \neq k</math>.</p>
+</div>
+<div data-bbox="50 684 820 700" data-label="Text">
+<p><i>Solution:</i> We represent the nonzero components of the metric tensor in the form</p>
+</div>
+<div data-bbox="311 703 661 721" data-label="Equation-Block">
+<math display="block">g_{ii} = e_i e^{2F_i}, \quad e_0 = 1, \quad e_\alpha = -1.</math>
+</div>
+<div data-bbox="27 727 963 761" data-label="Text">
+<p>The calculation according to formula (92.4) gives the following expressions for the nonzero components of the curvature tensor:</p>
+</div>
+<div data-bbox="23 764 596 783" data-label="Equation-Block">
+<math display="block">R_{iik} = e_i e^{2F_i} [F_{i,k} F_{k,i} + F_{i,k} F_{i,i} - F_{i,i} F_{i,k} - F_{i,i,k}], \quad i \neq k \neq l;</math>
+</div>
+<div data-bbox="25 784 961 833" data-label="Equation-Block">
+<math display="block">R_{iiii} = e_i e^{2F_i} (F_{i,i} F_{i,i} - F_{i,i}^2 - F_{i,i,i}) + e_i e^{2F_i} (F_{i,i} F_{i,i} - F_{i,i,i}^2 - F_{i,i,i}) - e_i e^{2F_i} \sum_{m \neq i, l} e_i e_m e^{2(F_i - F_m)} F_{i,m} F_{i,m}, \quad i \neq l</math>
+</div>
+<div data-bbox="23 835 961 870" data-label="Text">
+<p>(no summation over repeated indices!). The subscripts preceded by a comma denote ordinary differentiation with respect to the corresponding coordinate.</p>
+</div>
+<div data-bbox="46 869 618 887" data-label="Text">
+<p>Contracting the curvature tensor on two indices, we obtain:</p>
+</div>
+<div data-bbox="107 896 627 926" data-label="Equation-Block">
+<math display="block">R_{ik} = \sum_{i \neq k} (F_{i,k} F_{k,i} + F_{i,k} F_{i,i} - F_{i,i} F_{i,k} - F_{i,i,k}), \quad i \neq k;</math>
+</div>
+<div data-bbox="110 932 899 961" data-label="Equation-Block">
+<math display="block">R_{ii} = \sum_{i \neq k} [F_{i,i} F_{i,i} - F_{i,i,i}^2 - F_{i,i,i} + e_i e_i e^{2(F_i - F_i)} (F_{i,i} F_{i,i} - F_{i,i,i}^2 - F_{i,i,i} - F_{i,i,i} \sum_{m \neq i, l} F_{m,i})].</math>
+</div>
+<div data-bbox="50 968 933 986" data-label="Footnote">
+<p>† The same situation occurs in the degenerate case (II) when <math>\lambda' = \lambda'' = 0</math>; this case is called type N.</p>
+</div>

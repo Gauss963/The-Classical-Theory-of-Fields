@@ -1,0 +1,63 @@
+<div data-bbox="25 9 69 26" data-label="Page-Header">§ 71</div>
+<div data-bbox="212 11 766 26" data-label="Page-Header">QUADRUPOLE AND MAGNETIC DIPOLE RADIATION</div>
+<div data-bbox="914 9 954 26" data-label="Page-Header">189</div>
+<div data-bbox="27 36 957 71" data-label="Text">
+<p>where <math>\mathbf{n}</math> is the unit vector in the direction of <math>do</math>. Expressing the integrand in terms of <math>t</math> and performing the integration, we get:</p>
+</div>
+<div data-bbox="283 75 698 114" data-label="Equation-Block">
+<math display="block">d\mathcal{E}_{\mathbf{n}} = \frac{\alpha^2}{32vc^3} \psi^3 \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right)^2 (4 - n_z^2 - 3n_y^2) do.</math>
+</div>
+<div data-bbox="29 175 517 194" data-label="Section-Header">
+<h3>§ 71. Quadrupole and magnetic dipole radiation</h3>
+</div>
+<div data-bbox="29 204 957 304" data-label="Text">
+<p>We now consider the radiation associated with the succeeding terms in the expansion of the vector potential in powers of the ratio <math>a/\lambda</math> of the dimensions of the system to the wave length. Since <math>a/\lambda</math> is assumed to be small, these terms are generally small compared with the first (dipole) term, but they are important in those cases where the dipole moment of the system is zero, so that dipole radiation does not occur.</p>
+</div>
+<div data-bbox="55 305 409 324" data-label="Text">
+<p>Expanding the integrand in (66.2),</p>
+</div>
+<div data-bbox="376 330 606 371" data-label="Equation-Block">
+<math display="block">\mathbf{A} = \frac{1}{cR_0} \int \mathbf{j}_{t'} + \frac{\mathbf{r} \cdot \mathbf{n}}{c} dV,</math>
+</div>
+<div data-bbox="29 380 635 400" data-label="Text">
+<p>in powers of <math>\mathbf{r} \cdot \mathbf{n}/c</math>, we find, correct to terms of first order:</p>
+</div>
+<div data-bbox="260 407 692 448" data-label="Equation-Block">
+<math display="block">\mathbf{A} = \frac{1}{cR_0} \int \mathbf{j}_{t'} dV + \frac{1}{c^2 R_0} \frac{\partial}{\partial t'} \int (\mathbf{r} \cdot \mathbf{n}) \mathbf{j}_{t'} dV.</math>
+</div>
+<div data-bbox="29 457 666 478" data-label="Text">
+<p>Substituting <math>\mathbf{j} = \varrho \mathbf{v}</math> and changing to point charges, we obtain:</p>
+</div>
+<div data-bbox="306 483 959 526" data-label="Equation-Block">
+<math display="block">\mathbf{A} = \frac{\sum e\mathbf{v}}{cR_0} + \frac{1}{c^2 R_0} \frac{\partial}{\partial t} \sum e\mathbf{v}(\mathbf{r} \cdot \mathbf{n}). \quad (71.1)</math>
+</div>
+<div data-bbox="29 534 703 554" data-label="Text">
+<p>(From now on, as in § 67, we drop the index <math>t'</math> in all quantities).</p>
+</div>
+<div data-bbox="55 556 344 573" data-label="Text">
+<p>In the second term we write</p>
+</div>
+<div data-bbox="260 580 680 668" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathbf{v}(\mathbf{r} \cdot \mathbf{n}) &amp;= \frac{1}{2} \frac{\partial}{\partial t} \mathbf{r}(\mathbf{n} \cdot \mathbf{r}) + \frac{1}{2} \mathbf{v}(\mathbf{n} \cdot \mathbf{r}) - \frac{1}{2} \mathbf{r}(\mathbf{n} \cdot \mathbf{v}) \\ &amp;= \frac{1}{2} \frac{\partial}{\partial t} \mathbf{r}(\mathbf{n} \cdot \mathbf{r}) + \frac{1}{2} (\mathbf{r} \times \mathbf{v}) \times \mathbf{n}. \end{aligned}</math>
+</div>
+<div data-bbox="29 677 382 696" data-label="Text">
+<p>We then find for <math>\mathbf{A}</math> the expression</p>
+</div>
+<div data-bbox="237 700 957 744" data-label="Equation-Block">
+<math display="block">\mathbf{A} = \frac{\mathbf{d}}{cR_0} + \frac{1}{2c^2 R_0} \frac{\partial^2}{\partial t^2} \sum e\mathbf{r}(\mathbf{n} \cdot \mathbf{r}) + \frac{1}{cR_0} (\mathbf{v} \times \mathbf{n}), \quad (71.2)</math>
+</div>
+<div data-bbox="29 752 533 772" data-label="Text">
+<p>where <math>\mathbf{d}</math> is the dipole moment of the system, and</p>
+</div>
+<div data-bbox="401 778 568 816" data-label="Equation-Block">
+<math display="block">\mathbf{m} = \frac{1}{2c} \sum e\mathbf{r} \times \mathbf{v}</math>
+</div>
+<div data-bbox="29 824 957 886" data-label="Text">
+<p>is its magnetic moment. For further transformation, we note that we can, without changing the field, add to <math>\mathbf{A}</math> any vector proportional to <math>\mathbf{n}</math>, since according to formula (66.3), <math>\mathbf{H}</math> and <math>\mathbf{E}</math> are unchanged by this. For this reason we can replace (71.2) by</p>
+</div>
+<div data-bbox="216 889 760 933" data-label="Equation-Block">
+<math display="block">\mathbf{A} = \frac{\mathbf{d}}{cR_0} + \frac{1}{6c^2 R_0} \frac{\partial^2}{\partial t^2} \sum e[3\mathbf{r}(\mathbf{n} \cdot \mathbf{r}) - \mathbf{n}r^2] + \frac{1}{cR_0} \mathbf{v} \times \mathbf{n}.</math>
+</div>
+<div data-bbox="29 937 957 981" data-label="Text">
+<p>But the expression under the summation sign is just the product <math>n_\beta D_{\alpha\beta}</math> of the vector <math>\mathbf{n}</math> and the quadrupole moment tensor <math>D_{\alpha\beta} = \sum e(3x_\alpha x_\beta - \delta_{\alpha\beta} r^2)</math> (see § 41). We introduce the vector</p>
+</div>

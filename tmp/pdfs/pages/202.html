@@ -1,0 +1,57 @@
+<div data-bbox="36 4 77 22" data-label="Page-Header">190</div>
+<div data-bbox="266 9 738 24" data-label="Page-Header">RADIATION OF ELECTROMAGNETIC WAVES</div>
+<div data-bbox="922 7 968 25" data-label="Page-Header">§ 71</div>
+<div data-bbox="34 36 920 57" data-label="Text">
+<p><math>\mathbf{D}</math> with components <math>D_\alpha = D_{\alpha\beta} n_\beta</math>, and get the final expression for the vector potential:</p>
+</div>
+<div data-bbox="314 60 967 103" data-label="Equation-Block">
+<math display="block">\mathbf{A} = \frac{\mathbf{d}}{cR_0} + \frac{1}{6c^2R_0} \ddot{\mathbf{D}} + \frac{1}{cR_0} \dot{\mathbf{n}} \times \mathbf{n}. \quad (71.3)</math>
+</div>
+<div data-bbox="34 109 967 148" data-label="Text">
+<p>Knowing <math>\mathbf{A}</math>, we can now determine the fields <math>\mathbf{H}</math> and <math>\mathbf{E}</math> of the radiation, using the general formula (66.3):</p>
+</div>
+<div data-bbox="245 150 967 241" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathbf{H} &amp;= \frac{1}{c^2R_0} \left\{ \dot{\mathbf{d}} \times \mathbf{n} + \frac{1}{6c} \ddot{\mathbf{D}} \times \mathbf{n} + (\dot{\mathbf{n}} \times \mathbf{n}) \times \mathbf{n} \right\}, \\ \mathbf{E} &amp;= \frac{1}{c^2R_0} \left\{ (\dot{\mathbf{d}} \times \mathbf{n}) \times \mathbf{n} + \frac{1}{6c} (\ddot{\mathbf{D}} \times \mathbf{n}) \times \mathbf{n} + \mathbf{n} \times \dot{\mathbf{n}} \right\}. \end{aligned} \quad (71.4)</math>
+</div>
+<div data-bbox="34 247 970 367" data-label="Text">
+<p>The intensity <math>dI</math> of the radiation in the solid angle <math>do</math> is given by the general formula (66.6). We calculate here the total radiation, i.e., the energy radiated by the system in unit time in all directions. To do this, we average <math>dI</math> over all directions of <math>\mathbf{n}</math>; the total radiation is equal to this average multiplied by <math>4\pi</math>. In averaging the square of the magnetic field, all the cross-products of the three terms in <math>\mathbf{H}</math> vanish, so that there remain only the mean squares of the three. A simple calculation† gives the following result for <math>I</math>:</p>
+</div>
+<div data-bbox="317 374 967 413" data-label="Equation-Block">
+<math display="block">I = \frac{2}{3c^3} \ddot{\mathbf{d}}^2 + \frac{1}{180c^5} \ddot{D}_{\alpha\beta}^2 + \frac{2}{3c^3} \dot{\mathbf{n}}^2. \quad (71.5)</math>
+</div>
+<div data-bbox="34 421 969 461" data-label="Text">
+<p>Thus the total radiation consists of three independent parts; they are called, respectively, <i>dipole</i>, <i>quadrupole</i>, and <i>magnetic dipole</i> radiation.</p>
+</div>
+<div data-bbox="34 462 970 602" data-label="Text">
+<p>We note that the magnetic dipole radiation is actually not present for many systems. Thus it is not present for a system in which the charge-to-mass ratio is the same for all the moving charges (in this case the dipole radiation also vanishes, as already shown in § 67). Namely, for such a system the magnetic moment is proportional to the angular momentum (see § 44) and therefore, since the latter is conserved, <math>\dot{\mathbf{n}} = 0</math>. For the same reason, magnetic dipole radiation does not occur for a system consisting of just two particles (cf. the problem in § 44. In this case we cannot draw any conclusion concerning the dipole radiation).</p>
+</div>
+<div data-bbox="448 644 588 661" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="39 672 970 706" data-label="Text">
+<p>1. Calculate the total effective radiation in the scattering of a beam of charged particles by particles identical with them.</p>
+</div>
+<div data-bbox="37 705 970 757" data-label="Text">
+<p><i>Solution:</i> In the collision of identical particles, dipole radiation (and also magnetic dipole radiation) does not occur, so that we must calculate the quadrupole radiation. The quadrupole moment tensor of a system of two identical particles (relative to their center of mass) is</p>
+</div>
+<div data-bbox="388 764 620 795" data-label="Equation-Block">
+<math display="block">D_{\alpha\beta} = \frac{e}{2} (3x_\alpha x_\beta - r^2 \delta_{\alpha\beta}),</math>
+</div>
+<div data-bbox="37 802 970 821" data-label="Text">
+<p>where <math>x_\alpha</math> are the components of the radius vector <math>\mathbf{r}</math> between the particles. After threefold differentia-</p>
+</div>
+<div data-bbox="37 837 970 885" data-label="Footnote">
+<p>† We present a convenient method for averaging the products of components of a unit vector. Since the tensor <math>n_\alpha n_\beta</math> is symmetric, it can be expressed in terms of the unit tensor <math>\delta_{\alpha\beta}</math>. Also noting that its trace is 1, we have:</p>
+</div>
+<div data-bbox="448 884 560 902" data-label="Equation-Block">
+<math display="block">\overline{n_\alpha n_\beta} = \frac{1}{3} \delta_{\alpha\beta}.</math>
+</div>
+<div data-bbox="37 906 539 924" data-label="Text">
+<p>The average value of the product of four components is:</p>
+</div>
+<div data-bbox="332 927 678 946" data-label="Equation-Block">
+<math display="block">\overline{n_\alpha n_\beta n_\gamma n_\delta} = \frac{1}{3} (\delta_{\alpha\beta} \delta_{\gamma\delta} + \delta_{\alpha\gamma} \delta_{\beta\delta} + \delta_{\alpha\delta} \delta_{\beta\gamma}).</math>
+</div>
+<div data-bbox="37 949 970 982" data-label="Text">
+<p>The right side is constructed from unit tensors to give a fourth-rank tensor that is symmetric in all its indices; the overall coefficient is determined by contracting on two pairs of indices, which must give unity.</p>
+</div>

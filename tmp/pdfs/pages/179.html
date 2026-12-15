@@ -1,0 +1,54 @@
+<div data-bbox="32 4 79 23" data-label="Page-Header">§ 65</div>
+<div data-bbox="229 9 768 26" data-label="Page-Header">THE LAGRANGIAN TO TERMS OF SECOND ORDER</div>
+<div data-bbox="928 9 970 27" data-label="Page-Header">167</div>
+<div data-bbox="27 36 970 97" data-label="Text">
+<p>remark is related to the fact that the radiation of electromagnetic waves by moving charges (and consequently, the appearance of a "self"-field) occurs only in the third approximation in <math>v/c</math> (see later, in § 67).†</p>
+</div>
+<div data-bbox="27 98 970 139" data-label="Text">
+<p>As a preliminary, we note that in zero'th approximation, that is, when we completely neglect the retardation of the potentials, the Lagrangian for a system of charges has the form</p>
+</div>
+<div data-bbox="353 140 966 178" data-label="Equation-Block">
+<math display="block">L^{(0)} = \sum_a \frac{1}{2} m_a v_a^2 - \sum_{a&gt;b} \frac{e_a e_b}{R_{ab}} \quad (65.1)</math>
+</div>
+<div data-bbox="25 183 966 224" data-label="Text">
+<p>(the summation extends over the charges which make up the system). The second term is the potential energy of interaction as it would be for charges at rest.</p>
+</div>
+<div data-bbox="25 224 966 264" data-label="Text">
+<p>To get the next approximation, we proceed in the following fashion. The Lagrangian for a charge <math>e_a</math> in an external field is</p>
+</div>
+<div data-bbox="264 265 964 308" data-label="Equation-Block">
+<math display="block">L_a = -m_a c^2 \sqrt{1 - \frac{v_a^2}{c^2}} - e_a \phi + \frac{e_a}{c} \mathbf{A} \cdot \mathbf{v}_a. \quad (65.2)</math>
+</div>
+<div data-bbox="23 315 966 457" data-label="Text">
+<p>Choosing any one of the charges of the system, we determine the potentials of the field produced by all the other charges at the position of the first, and express them in terms of the coordinates and velocities of the charges which produce this field (this can be done only approximately—for <math>\phi</math>, to terms of order <math>v^2/c^2</math>, and for <math>\mathbf{A}</math>, to terms in <math>v/c</math>). Substituting the expressions for the potentials obtained in this way in (65.2), we get the Lagrangian for one of the charges of the system (for a given motion of the other charges). From this, one can then easily find the Lagrangian for the whole system.</p>
+</div>
+<div data-bbox="49 457 640 478" data-label="Text">
+<p>We start from the expressions for the retarded potentials</p>
+</div>
+<div data-bbox="256 483 683 524" data-label="Equation-Block">
+<math display="block">\phi = \int \frac{\varrho_{t-R/c}}{R} dV, \quad \mathbf{A} = \frac{1}{c} \int \frac{\mathbf{j}_{t-R/c}}{R} dV.</math>
+</div>
+<div data-bbox="23 531 964 611" data-label="Text">
+<p>If the velocities of all the charges are small compared with the velocity of light, then the charge distribution does not change significantly during the time <math>R/c</math>. Therefore we can expand <math>\varrho_{t-R/c}</math> and <math>\mathbf{j}_{t-R/c}</math> in series of powers of <math>R/c</math>. For the scalar potential we thus find, to terms of second order:</p>
+</div>
+<div data-bbox="232 612 709 654" data-label="Equation-Block">
+<math display="block">\phi = \int \frac{\varrho dV}{R} - \frac{1}{c} \frac{\partial}{\partial t} \int \varrho dV + \frac{1}{2c^2} \frac{\partial^2}{\partial t^2} \int R \varrho dV</math>
+</div>
+<div data-bbox="23 661 962 723" data-label="Text">
+<p>(<math>\varrho</math> without indices is the value of <math>\varrho</math> at time <math>t</math>; the time differentiations can clearly be taken out from under the integral sign). But <math>\int \varrho dV</math> is the constant total charge of the system. Therefore the second term in our expression is zero, so that</p>
+</div>
+<div data-bbox="302 727 960 769" data-label="Equation-Block">
+<math display="block">\phi = \int \frac{\varrho dV}{R} + \frac{1}{2c^2} \frac{\partial^2}{\partial t^2} \int R \varrho dV. \quad (65.3)</math>
+</div>
+<div data-bbox="23 775 963 859" data-label="Text">
+<p>We can proceed similarly with <math>\mathbf{A}</math>. But the expression for the vector potential in terms of the current density already contains <math>1/c</math>, and when substituted in the Lagrangian is multiplied once more by <math>1/c</math>. Since we are looking for a Lagrangian which is correct only to terms of second order, we can limit ourselves to the first term in the expansion of <math>\mathbf{A}</math>, that is,</p>
+</div>
+<div data-bbox="395 862 958 903" data-label="Equation-Block">
+<math display="block">\mathbf{A} = \frac{1}{c} \int \frac{\varrho \mathbf{v}}{R} dV \quad (65.4)</math>
+</div>
+<div data-bbox="23 901 320 922" data-label="Text">
+<p>(we have substituted <math>\mathbf{j} = \varrho \mathbf{v}</math>).</p>
+</div>
+<div data-bbox="21 936 960 984" data-label="Footnote">
+<p>† For systems consisting of particles with the same charge-to-mass ratio, the appearance of radiation is put off to the fifth approximation in <math>v/c</math>; in such a case there is a Lagrangian to terms of fourth order in <math>v/c</math>. [See B. M. Barker and R. F. O'Connell, <i>Can. J. Phys.</i> <b>58</b>, 1659 (1980).]</p>
+</div>

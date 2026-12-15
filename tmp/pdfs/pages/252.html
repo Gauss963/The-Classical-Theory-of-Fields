@@ -1,0 +1,66 @@
+<div data-bbox="35 12 78 30" data-label="Page-Header">240</div>
+<div data-bbox="296 16 714 32" data-label="Page-Header">PARTICLE IN A GRAVITATIONAL FIELD</div>
+<div data-bbox="922 16 976 35" data-label="Page-Header">§ 85</div>
+<div data-bbox="35 43 520 62" data-label="Text">
+<p>while the covariant derivatives themselves are:</p>
+</div>
+<div data-bbox="388 69 974 111" data-label="Equation-Block">
+<math display="block">A_{;i}^i = \frac{\partial A^i}{\partial x^i} + \Gamma_{kl}^i A^k, \quad (85.9)</math>
+</div>
+<div data-bbox="388 120 974 159" data-label="Equation-Block">
+<math display="block">A_{i;l} = \frac{\partial A_i}{\partial x^l} - \Gamma_{il}^k A_k. \quad (85.10)</math>
+</div>
+<div data-bbox="33 168 974 208" data-label="Text">
+<p>In galilean coordinates, <math>\Gamma_{kl}^i = 0</math>, and covariant differentiation reduces to ordinary differentiation.</p>
+</div>
+<div data-bbox="33 209 974 291" data-label="Text">
+<p>It is also easy to calculate the covariant derivative of a tensor. To do this we must determine the change in the tensor under an infinitesimal parallel displacement. For example, let us consider any contravariant tensor, expressible as a product of two contravariant vectors <math>A^i B^k</math>. Under parallel displacement,</p>
+</div>
+<div data-bbox="199 296 770 318" data-label="Equation-Block">
+<math display="block">\delta(A^i B^k) = A^i \delta B^k + B^k \delta A^i = -A^i \Gamma_{lm}^k B^l dx^m - B^k \Gamma_{lm}^i A^l dx^m.</math>
+</div>
+<div data-bbox="33 322 972 362" data-label="Text">
+<p>By virtue of the linearity of this transformation we must also have, for an arbitrary tensor <math>A^{ik}</math>,</p>
+</div>
+<div data-bbox="315 361 974 384" data-label="Equation-Block">
+<math display="block">\delta A^{ik} = -(A^{im} \Gamma_{ml}^k + A^{mk} \Gamma_{ml}^i) dx^l. \quad (85.11)</math>
+</div>
+<div data-bbox="33 383 235 403" data-label="Text">
+<p>Substituting this in</p>
+</div>
+<div data-bbox="340 401 654 424" data-label="Equation-Block">
+<math display="block">DA^{ik} = dA^{ik} - \delta A^{ik} \equiv A^{ik}_{;l} dx^l,</math>
+</div>
+<div data-bbox="33 427 657 449" data-label="Text">
+<p>we get the covariant derivative of the tensor <math>A^{ik}</math> in the form</p>
+</div>
+<div data-bbox="315 453 974 494" data-label="Equation-Block">
+<math display="block">A^{ik}_{;l} = \frac{\partial A^{ik}}{\partial x^l} + \Gamma_{ml}^i A^{mk} + \Gamma_{ml}^k A^{im}. \quad (85.12)</math>
+</div>
+<div data-bbox="33 501 972 543" data-label="Text">
+<p>In completely similar fashion we obtain the covariant derivative of the mixed tensor <math>A_i^k</math> and the covariant tensor <math>A_{ik}</math> in the form</p>
+</div>
+<div data-bbox="339 547 974 589" data-label="Equation-Block">
+<math display="block">A_{k;l}^i = \frac{\partial A_k^i}{\partial x^l} - \Gamma_{kl}^m A_m^i + \Gamma_{ml}^i A_k^m, \quad (85.13)</math>
+</div>
+<div data-bbox="339 598 974 638" data-label="Equation-Block">
+<math display="block">A_{ik;l} = \frac{\partial A_{ik}}{\partial x^l} - \Gamma_{il}^m A_{mk} - \Gamma_{kl}^m A_{im}. \quad (85.14)</math>
+</div>
+<div data-bbox="33 645 974 747" data-label="Text">
+<p>One can similarly determine the covariant derivative of a tensor of arbitrary rank. In doing this one finds the following rule of covariant differentiation. To obtain the covariant derivative of the tensor <math>A_{;;;;}^i</math> with respect to <math>x^l</math>, we add to the ordinary derivative <math>\partial A_{;;;;}^i / \partial x^l</math> for each covariant index <math>i(A_{;;;;}^i)</math> a term <math>-\Gamma_{il}^k A_{;k;}^i</math>, and for each contravariant index <math>i(A_{;;;;}^{-i})</math> a term <math>+\Gamma_{kl}^i A_{;;;}^k</math>.</p>
+</div>
+<div data-bbox="33 746 974 847" data-label="Text">
+<p>One can easily verify that the covariant derivative of a product is found by the same rule as for ordinary differentiation of products. In doing this we must consider the covariant derivative of a scalar <math>\phi</math> as an ordinary derivative, that is, as the covariant vector <math>\phi_k = \partial \phi / \partial x^k</math>, in accordance with the fact that for a scalar <math>\delta\phi = 0</math>, and therefore <math>D\phi = d\phi</math>. For example, the covariant derivative of the product <math>A_i B_k</math> is</p>
+</div>
+<div data-bbox="340 852 612 873" data-label="Equation-Block">
+<math display="block">(A_i B_k)_{;l} = A_{i;l} B_k + A_i B_{k;l}.</math>
+</div>
+<div data-bbox="33 876 972 916" data-label="Text">
+<p>If in a covariant derivative we raise the index signifying the differentiation, we obtain the so-called <i>contravariant derivative</i>. Thus,</p>
+</div>
+<div data-bbox="318 919 651 942" data-label="Equation-Block">
+<math display="block">A_i^{;k} = g^{kl} A_{i;l}, \quad A_{;;k}^{;k} = g^{kl} A_{;;l}^i.</math>
+</div>
+<div data-bbox="33 947 976 987" data-label="Text">
+<p>We now derive formulas for the transformation of the Christoffel symbols from one coordinate system to another.</p>
+</div>

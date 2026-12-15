@@ -1,0 +1,161 @@
+% Landau & Lifshitz, Course of Theoretical Physics, Vol. 2
+% THE CLASSICAL THEORY OF FIELDS (Fourth revised English edition)
+% LaTeX transcription. Compile with: tectonic main.tex
+\documentclass[11pt,a4paper,twoside,openany]{book}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[no-math]{fontspec} % TeX Gyre Heros on the cover only
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,bm}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,decorations.pathmorphing,decorations.markings,patterns,shapes,positioning,angles,quotes,3d}
+% Paths, vectors and construction lines.
+\definecolor{BodyBlue}{HTML}{145580}
+\definecolor{ForceRed}{HTML}{B33C18}
+\definecolor{FieldTeal}{HTML}{00736D}
+\definecolor{Guide}{HTML}{586778}
+\definecolor{AngleInk}{HTML}{713B82}
+\tikzset{
+  profile/.style={color=BodyBlue,line width=.95pt},
+  load arrow/.style={color=ForceRed,line width=.95pt,->},
+  direction/.style={color=FieldTeal,line width=.95pt,->},
+  construction/.style={color=Guide,thin,dashed},
+  angle arc/.style={color=AngleInk,semithick},
+  section hatch/.style={pattern=north east lines,pattern color=Guide,draw=Guide,thin},
+}
+\input{diagram-styles}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{caption,float}
+\setcounter{tocdepth}{1}
+\usepackage{array,booktabs}
+\usepackage{enumitem}
+\usepackage{needspace,multicol}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+% ---------- Layout ----------
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{1.5em}
+\setlength{\emergencystretch}{2em}
+\let\cleardoublepage\clearpage
+\raggedbottom
+\setlength{\headheight}{14pt}
+\renewcommand{\sectionmark}[1]{\markright{\S\thesection.\enspace #1}}
+\captionsetup{font=small,labelfont=sc,labelsep=period}
+
+% Chapter heading in the style of the book: "CHAPTER I" then title
+\renewcommand{\thechapter}{\Roman{chapter}}
+% Leave room for the Roman numerals and keep long entries clear of the folio.
+\makeatletter
+\renewcommand*\l@section[2]{%
+  \begingroup
+  \def\numberline##1{\hb@xt@\@tempdima{\S##1.\hfil}}%
+  \@dottedtocline{1}{3.1em}{3.3em}{#1}{#2}%
+  \endgroup}
+\let\bookchapterentry\l@chapter
+\renewcommand*\l@chapter[2]{%
+  \begingroup
+  \def\numberline##1{\hb@xt@3.1em{##1.\hfil}}%
+  \bookchapterentry{#1}{#2}%
+  \endgroup}
+\makeatother
+\titleformat{\chapter}[display]
+  {\normalfont\centering}
+  {\large\scshape Chapter \thechapter}
+  {1.5ex}
+  {\LARGE\bfseries\MakeUppercase}
+\titlespacing*{\chapter}{0pt}{30pt}{30pt}
+
+% Sections are numbered continuously through the book with the § sign
+\renewcommand{\thesection}{\arabic{section}}
+\titleformat{\section}
+  {\normalfont\normalsize\bfseries}{\S\thesection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{3.5ex plus 1ex minus .2ex}{1.5ex plus .2ex}
+\counterwithout{section}{chapter}
+
+% Equations numbered (section.number), e.g. (1.1), (22.4)
+\numberwithin{equation}{section}
+
+% Figures numbered continuously through the book (Fig. 1, Fig. 2, ...)
+\counterwithout{figure}{chapter}
+\renewcommand{\figurename}{Fig.}
+
+% ---------- Problems ----------
+\newcounter{problem}[section]
+\newcommand{\problems}{\par\Needspace{6\baselineskip}\medskip\centerline{\scshape Problems}\par\nobreak\smallskip}
+\newcommand{\problem}{\par\stepcounter{problem}\medskip\noindent{\scshape Problem \theproblem.}\ }
+\newcommand{\solution}{\par\smallskip\noindent{\scshape Solution.}\ }
+\newcommand{\problemtitle}[1]{\par\medskip\noindent{\scshape #1}\ }
+
+% ---------- Notation macros ----------
+\newcommand{\vect}[1]{\mathbf{#1}}
+\newcommand{\dd}{\text{\normalfont d}} % differential, distinct from italic length d
+\newcommand{\pd}[2]{\frac{\partial #1}{\partial #2}}
+\newcommand{\pdd}[2]{\frac{\partial^2 #1}{\partial #2^2}}
+\newcommand{\pdm}[3]{\frac{\partial^2 #1}{\partial #2\,\partial #3}}
+\newcommand{\const}{\text{const}}
+\newcommand{\e}{\mathrm{e}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\rn}[1]{\textsc{\romannumeral #1}}
+\newcommand{\fn}[1]{\footnote{#1}}
+% Keep editorial notes distinct from the book's numbered footnotes.
+\newcommand{\ednote}[1]{%
+  \begingroup
+  \renewcommand{\thefootnote}{\ensuremath{\ast}}%
+  \footnote[0]{\emph{Transcription note.} #1}%
+  \endgroup}
+% The index retains the folios of the scanned edition.
+\newcommand{\origpage}[1]{\hypertarget{original.#1}{}}
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\Real}{re}
+\DeclareMathOperator{\Imag}{im}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\sh}{sinh}
+\DeclareMathOperator{\ch}{cosh}
+\DeclareMathOperator{\cth}{coth}
+\DeclareMathOperator{\arccosh}{arccosh}
+\DeclareMathOperator{\arcsinh}{arcsinh}
+\DeclareMathOperator{\arctanh}{arctanh}
+
+% Book-style small-caps opening
+\newcommand{\lead}[1]{\textsc{#1}}
+% Helpers used by Pandoc-generated chapter fragments.
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+
+\title{\Huge\bfseries THE CLASSICAL THEORY OF FIELDS}
+\author{L.\,D.~LANDAU \and E.\,M.~LIFSHITZ}
+
+% Reproducible TikZ output.
+\pgfmathsetseed{731}
+\hypersetup{pdftitle={The Classical Theory of Fields, Fourth Revised English Edition},pdfauthor={L. D. Landau and E. M. Lifshitz}}
+\newcommand{\frontchapter}[1]{\chapter*{#1}\markboth{#1}{#1}\addcontentsline{toc}{chapter}{#1}}
+\begin{document}
+
+% ================= Front matter =================
+\frontmatter
+% The cover and its verso have no folios or PDF page anchors.
+\hypersetup{pageanchor=false}
+\include{cover}
+\thispagestyle{empty}\null\clearpage
+\hypersetup{pageanchor=true}
+\setcounter{page}{1}
+\input{publication}
+\tableofcontents
+\input{preface}
+\input{notation}
+
+\mainmatter
+\input{chapter1}
+\input{chapter2}
+\input{chapter3}
+\input{chapter4}
+\input{chapter5}
+\input{chapter6}
+\input{chapter7}
+\input{chapter8}
+\end{document}
